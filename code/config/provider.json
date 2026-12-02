@@ -1,0 +1,15 @@
+{
+  "base_url": "https://maas.qianwenaiapi.com/compatible-mode/v1",
+  "model": "qwen3.8-omni-flash",
+  "api_key_env": "QWEN_API_KEY",
+  "max_tokens": 16384,
+  "request_timeout_seconds": 300,
+  "max_request_bytes": 83886080,
+  "extra_body": {
+    "enable_thinking": false,
+    "temperature": 0.15
+  },
+  "max_json_string_characters": 2048,
+  "max_validation_repairs": 0,
+  "transport": "requests"
+}

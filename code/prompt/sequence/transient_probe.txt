@@ -1,0 +1,7 @@
+Listen to the supplied audio excerpt. A signal detector has nominated one waveform peak. Determine what is actually heard at THAT peak, distinguishing it from nearby words, music or other noises. No video, source activity, expected cause or expected number of sounds is supplied.
+
+Classify as isolated_non_speech only if a distinct short non-vocal foreground acoustic event is actually audible there. This can coexist with speech and can be quieter than a neighboring voice. A speech consonant, plosive, syllable onset, musical beat, sustained rustle, or recording artifact is not automatically a physical contact event. A loud numerical waveform peak alone is insufficient. Use speech, music, continuous_noise, or uncertain as appropriate. Do not report a different nearby sound just because it is clearer. If the distinction cannot be heard, mark uncertain.
+
+Describe only audible timbre/envelope and separation from surrounding sounds. Do not infer a racket, instrument, foot, object, actor or action that was not supplied. A wider context may contain other peaks; decide only the designated target.
+
+Return JSON {"classification":"isolated_non_speech|speech|music|continuous_noise|uncertain","description":"English description of what is audible at the target","evidence":"English auditory basis, including how it differs from neighboring voice or continuous sound"}. No timestamps or event count need to be invented.

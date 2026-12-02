@@ -1,0 +1,18 @@
+{
+  "upstream_repository": "https://github.com/Tencent-Hunyuan/OmniCapBench",
+  "upstream_commit": "24328d3faff0a6f8519fc5072a195edac6f093d1",
+  "reference_files": [
+    {
+      "relative_path": "omnicapbench_pipeline/prompts/stage1_gen.py",
+      "sha256": "2450bf9733fc0e194683af24f911adf631bbda9bc16657aeb6b070eeafbaf82c",
+      "relevant_line": 542
+    },
+    {
+      "relative_path": "omnicapbench_eval/mtss_generate_prompts/shot_system_prompt.txt",
+      "sha256": "0ad55fccd21a77726c3935138847607b07246f9d0b57e69e85b8573dd4b0f4ab",
+      "relevant_line": 106
+    }
+  ],
+  "adaptation": "Adapted atomic-action and overlapping-time concepts for the current English event JSON. Preserves brief/detail and frame evidence; does not adopt fixed 0.5-3s action duration guidance. Not an execution of the upstream annotation pipeline.",
+  "prompt_sha256": "161ebb41ac5803ec67aeb114d786f6471ae941dd4eeb1b7d132cde16b05f246c"
+}
