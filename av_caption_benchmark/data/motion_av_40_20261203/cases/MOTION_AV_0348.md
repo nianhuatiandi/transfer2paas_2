@@ -1,0 +1,14 @@
+# MOTION_AV_0348
+
+乐器演奏 / Playing guitarra · 24.000 秒
+
+[视频](../videos/MOTION_AV_0348.mp4) · [YouTube 原视频](https://www.youtube.com/watch?v=8_XQPqLdblg)
+
+| 模型 | 2 fps | 5 fps | 10 fps |
+|---|---|---|---|
+| avocado | [完整输出](../captions/MOTION_AV_0348/avocado_2fps.txt) · 48 帧 · 840×448 | [完整输出](../captions/MOTION_AV_0348/avocado_5fps.txt) · 120 帧 · 756×420 | [完整输出](../captions/MOTION_AV_0348/avocado_10fps.txt) · 240 帧 · 532×280 |
+| avowed | [完整输出](../captions/MOTION_AV_0348/avowed_2fps.txt) · 48 帧 · 1280×704 | [完整输出](../captions/MOTION_AV_0348/avowed_5fps.txt) · 120 帧 · 1152×640 | [完整输出](../captions/MOTION_AV_0348/avowed_10fps.txt) · 240 帧 · 800×448 |
+| timechat | [完整输出](../captions/MOTION_AV_0348/timechat_2fps.txt) · 48 帧 · 700×392 | [完整输出](../captions/MOTION_AV_0348/timechat_5fps.txt) · 120 帧 · 672×364 | [完整输出](../captions/MOTION_AV_0348/timechat_10fps.txt) · 240 帧 · 476×252 |
+| diadem | [完整输出](../captions/MOTION_AV_0348/diadem_2fps.txt) · 48 帧 · 840×448 | [完整输出](../captions/MOTION_AV_0348/diadem_5fps.txt) · 120 帧 · 756×420 | [完整输出](../captions/MOTION_AV_0348/diadem_10fps.txt) · 240 帧 · 532×280 |
+
+结果为模型候选标注，未经人工事实核验。

@@ -1,0 +1,38 @@
+{
+  "selected_videos": 40,
+  "models": [
+    "avocado",
+    "avowed",
+    "timechat",
+    "diadem"
+  ],
+  "fps": [
+    2,
+    5,
+    10
+  ],
+  "expected_outputs": 480,
+  "reused_outputs": 12,
+  "new_outputs": 468,
+  "reused_case_ids": [
+    "MOTION_AV_0001"
+  ],
+  "reused_protocol": "fps_ablation_20261203 after native clock repair",
+  "fixed_visual_token_budgets": {
+    "avocado": 25600,
+    "avowed": 45000,
+    "timechat": 20000,
+    "diadem": 25600
+  },
+  "original_audio": true,
+  "output_caps": {
+    "avocado": 2048,
+    "avowed": 8196,
+    "timechat": 8192,
+    "diadem": 2048
+  },
+  "source_selection_sha256": "7cd368e99c082cc1c98ba11f3d7ec98ab2eda95d4fa8f18d2694c7be6778fa89",
+  "max_frames": 1024,
+  "min_frame_tokens": 32,
+  "note": "Fixed per-model visual input upper bounds; higher FPS can reduce frame resolution. Two-FPS baseline outputs are not substituted for FPS-ablation outputs. No human ground truth."
+}
