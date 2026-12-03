@@ -1,0 +1,25 @@
+{
+  "total": 70,
+  "motion": 40,
+  "daily_life": 30,
+  "duration_bins": {
+    "short": "<30 seconds",
+    "medium": "30–60 seconds inclusive",
+    "long": ">60 seconds"
+  },
+  "duration_counts": {
+    "short": 42,
+    "medium": 21,
+    "long": 7
+  },
+  "minimum_source_short_side": 720,
+  "minimum_clip_short_side": 720,
+  "upscaling": false,
+  "original_source_soundtrack": true,
+  "maximum_simultaneously_visible_people": 3,
+  "source_ids_unique": true,
+  "people_screening": "YOLO11l on every frame at confidence 0.30, plus manual contact-sheet inspection and explicit review of selected duplicate/false-positive events. Sampled human review is not exhaustive frame-by-frame ground truth.",
+  "captions_are_ground_truth": false,
+  "purpose": "40 motion clips plus 30 daily-life clips; fourteen groups of five, native source and exported media at least 720p, original soundtrack, at most three visible people under recorded screening, evaluated at 2/5/10 FPS.",
+  "visual_reviewer": "AI assistant; contact-sheet and flagged-event review, not exhaustive human ground truth."
+}

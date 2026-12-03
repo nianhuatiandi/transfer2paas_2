@@ -10,6 +10,8 @@
 
 | Collection | Entries | Files |
 |---|---:|---|
+| Motion and daily-life HD comparison | 70 | [Videos, screening evidence and run status](motion_life_hd70_20261203/README.md) · [Manifest](motion_life_hd70_20261203/manifest.csv) |
+| Earlier motion FPS comparison | 40 | [Videos and 480 captions](motion_av_40_20261203/README.md) |
 | Baseline collection | 400 | [Manifest](bench_collection_400/manifest.jsonl) · [Summary](bench_collection_400/summary.json) |
 | HD collection | 400 | [Manifest](bench_collection_400_hd/manifest.jsonl) · [Summary](bench_collection_400_hd/summary.json) |
 | YouTube candidate pilot | 100 | [Manifest](youtube_100/manifest.jsonl) · [Preview page](youtube_100/index.html) |
