@@ -1,0 +1,32 @@
+{
+  "expected_videos": 70,
+  "expected_outputs": 840,
+  "new_outputs": 840,
+  "reused_outputs": 0,
+  "models": [
+    "avocado",
+    "avowed",
+    "timechat",
+    "diadem"
+  ],
+  "fps": [
+    2,
+    5,
+    10
+  ],
+  "source_selection_sha256": "0345120b81ddb6a2fcf1c3a4bc44546e0a99a6ace13f0de0cc6d0b7f44208119",
+  "original_audio": true,
+  "visual_token_budgets": {
+    "avocado": 25600,
+    "avowed": 45000,
+    "timechat": 20000,
+    "diadem": 25600
+  },
+  "output_caps": {
+    "avocado": 2048,
+    "avowed": 8196,
+    "timechat": 8192,
+    "diadem": 2048
+  },
+  "protocol_note": "Same full-clip audiovisual FPS protocol, native model prompts, seed 42, concurrency 6 and original output limits as prior experiment. Source media >=720p. Model input resolution adapts to fixed visual budgets and is recorded separately."
+}

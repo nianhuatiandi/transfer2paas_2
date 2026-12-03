@@ -1,0 +1,178 @@
+{
+  "scope": "Assistant inspection of generated text; not a factual video-caption evaluation. Repetition observed in the text does not establish a single causal reason for reaching the output limit.",
+  "cases": [
+    {
+      "case_id": "HD70_0004",
+      "model": "avowed",
+      "fps": 10,
+      "repetitive_output_observed": true,
+      "observation": "The tail repeatedly alternates near-identical ready-stance and forehand descriptions in adjacent approximately 0.3-second shot intervals.",
+      "caption_sha256": "4772b0a94be05da3b86f5c4386fbdb84b766771f46b164458c4d3c7641d59ed3"
+    },
+    {
+      "case_id": "HD70_0009",
+      "model": "avowed",
+      "fps": 10,
+      "repetitive_output_observed": true,
+      "observation": "The tail repeats the same beach pose and camera description across consecutive approximately 0.3-second intervals, with only small audio wording changes.",
+      "caption_sha256": "93784be5c98b9acfb8dec0d7756d2e9c3393a72ef89d7bcd4c604d993799f731"
+    },
+    {
+      "case_id": "HD70_0010",
+      "model": "avowed",
+      "fps": 10,
+      "repetitive_output_observed": true,
+      "observation": "The transcript tail repeats Speaker: Dancer, State: singing, Content: a period, advancing timestamps by approximately 0.02 seconds.",
+      "caption_sha256": "b517665a4b6d8936dad340db5e383d3a6e4e4ed6cdfa1f7c9bf4efbd4838aa75"
+    },
+    {
+      "case_id": "HD70_0017",
+      "model": "avowed",
+      "fps": 5,
+      "repetitive_output_observed": true,
+      "observation": "The tail loops the same sequence of blue fencer lunging, black fencer parrying, and camera panning left and right, with long verbatim repeats.",
+      "caption_sha256": "166d6905a0f9e2b25672a4c73722529a9301cb0d7961d8d164f1c6b90eac5e3e"
+    },
+    {
+      "case_id": "HD70_0020",
+      "model": "avowed",
+      "fps": 10,
+      "repetitive_output_observed": true,
+      "observation": "The tail repeats almost the same high-kick, boxing-stance, gym-background and spoken-phrase description in consecutive approximately 0.125-second shot intervals.",
+      "caption_sha256": "4fbc0404b47bbb680734b14d4c9b38c74aaa2209b6050edfd6efc509fdccae94"
+    },
+    {
+      "case_id": "HD70_0034",
+      "model": "avowed",
+      "fps": 5,
+      "repetitive_output_observed": true,
+      "observation": "The tail repeatedly cycles through the same child-at-keyboard hand movements, orange object, laptop, plush toy and warm-lighting sentences, with long verbatim repeats.",
+      "caption_sha256": "2dab57a951a43c741d2cfa1717de244f11d449a58a98d998caabc4f148c901bc"
+    },
+    {
+      "case_id": "HD70_0040",
+      "model": "avowed",
+      "fps": 5,
+      "repetitive_output_observed": true,
+      "observation": "The tail repeats nearly identical descriptions of an older woman knitting in a floral armchair across consecutive approximately 0.36-second shot intervals.",
+      "caption_sha256": "c097aca19f16ea62df4e8cd0abffe2cac88c4d2a859f7a07305efe60b4fcaa23"
+    },
+    {
+      "case_id": "HD70_0040",
+      "model": "avowed",
+      "fps": 10,
+      "repetitive_output_observed": true,
+      "observation": "The tail repeats long near-identical descriptions of a knitting woman and a partially visible boy, advancing adjacent shot timestamps while reiterating posture, furniture and room tone.",
+      "caption_sha256": "db9805a67c4ddc0a719f410d9500cba74b4842c54756a0718d1918efe315ac66"
+    },
+    {
+      "case_id": "HD70_0044",
+      "model": "avowed",
+      "fps": 5,
+      "repetitive_output_observed": true,
+      "observation": "The tail repeats nearly identical potato-peeling descriptions in successive one-second intervals, including hands, knife, warm lighting and scraping sound.",
+      "caption_sha256": "72d3185f7d5c281edffcf870ed174edfe15904539c5e5f2426809a43437d27dc"
+    },
+    {
+      "case_id": "HD70_0045",
+      "model": "avowed",
+      "fps": 5,
+      "repetitive_output_observed": true,
+      "observation": "The tail repeats the same fruit-preparation paragraph in successive intervals; several interval endpoints also reset to an earlier minute.",
+      "caption_sha256": "e323ecc527c386574e602e40b686421aa16e391c047e0feb64b9c80a08b7bc09"
+    },
+    {
+      "case_id": "HD70_0045",
+      "model": "avowed",
+      "fps": 10,
+      "repetitive_output_observed": true,
+      "observation": "The tail cycles through repeated fruit-preparation paragraphs while every shot interval is stuck at 00:59.999 - 00:59.999.",
+      "caption_sha256": "e4580eb2719e3a54426022c956b03b89631a408f592090d5012cc2f020e3aac0"
+    },
+    {
+      "case_id": "HD70_0060",
+      "model": "avowed",
+      "fps": 10,
+      "repetitive_output_observed": true,
+      "observation": "The tail repeats near-identical close-up hair-braiding descriptions in adjacent approximately 0.3-second shot intervals, reiterating hands, rings, hair and lighting.",
+      "caption_sha256": "1a5913a3f946487f5e5adebd78fd35053d5ade34000beb90c2d4ba0c1937e5f3"
+    },
+    {
+      "case_id": "HD70_0045",
+      "model": "timechat",
+      "fps": 10,
+      "repetitive_output_observed": true,
+      "observation": "The segment list restarts at 00:00 six times and repeats the same opening fruit-preparation description and subsequent timestamp sequence.",
+      "caption_sha256": "377bd8d005569044c0ebe09ebd93b74e954c36a34abab06745cf450796ee1ccf"
+    },
+    {
+      "case_id": "HD70_0010",
+      "model": "avowed",
+      "fps": 2,
+      "repetitive_output_observed": true,
+      "observation": "The tail repeatedly describes a dancer lunging, rising and kicking in adjacent approximately 1.56-second shot intervals; generated timestamps run beyond the 71.55-second clip.",
+      "caption_sha256": "f00b2c539f4dea2c5d434c0355ff53e1ac173dc50b68856a6ccffa403673bc5a"
+    },
+    {
+      "case_id": "HD70_0035",
+      "model": "avowed",
+      "fps": 2,
+      "repetitive_output_observed": true,
+      "observation": "The tail repeats nearly identical guitarist and keyboardist descriptions, including unchanged background and lighting, in adjacent approximately 0.166-second shot intervals.",
+      "caption_sha256": "82d86909368cfadba5a142955cb1392254a55e0b340984ac2dd0330db6bd1484"
+    },
+    {
+      "case_id": "HD70_0040",
+      "model": "avowed",
+      "fps": 2,
+      "repetitive_output_observed": true,
+      "observation": "The tail repeatedly describes the same seated woman knitting, red yarn and needle sounds in adjacent approximately 0.36-second shot intervals, with small wording changes.",
+      "caption_sha256": "7b0c1d6636e2402f541ffe59ec4add01781e7af200feca259c1b1a563d39fc36"
+    },
+    {
+      "case_id": "HD70_0005",
+      "model": "avocado",
+      "fps": 10,
+      "repetitive_output_observed": true,
+      "observation": "The tail repeats the same long badminton sequence of rally, diving return, retrieving the shuttlecock and serving again, with verbatim repeated sentences.",
+      "caption_sha256": "6d7800e6a82ef43ee696c2e36fa1984c9b09219e83b5e7151daa4a8c49cb9be7"
+    },
+    {
+      "case_id": "HD70_0066",
+      "model": "avowed",
+      "fps": 2,
+      "repetitive_output_observed": true,
+      "observation": "The tail loops the same dog-bathing sentences about scrubbing neck, shoulders, hind legs and tail, the calm dog, wet fur and water droplets, with long verbatim repeats.",
+      "caption_sha256": "d7d50a991bfdfe2b7b67a3b634e6d20c8bd00e9d3d28acad71b228562afaa715"
+    },
+    {
+      "case_id": "HD70_0005",
+      "model": "avocado",
+      "fps": 2,
+      "repetitive_output_observed": true,
+      "observation": "The tail loops the same badminton rally, shuttlecock landing out of bounds, retrieval and serve sequence, with long verbatim repeated sentence groups.",
+      "caption_sha256": "e2c4d3c52492e74e995461348f76c035c19de3119236a6c593b571304b574578"
+    },
+    {
+      "case_id": "HD70_0024",
+      "model": "avocado",
+      "fps": 2,
+      "repetitive_output_observed": true,
+      "observation": "The tail repeatedly cycles through tossing and hitting the ball, watching it bounce, walking to retrieve it and preparing another serve, with long verbatim repeats.",
+      "caption_sha256": "17967405536ac04e5016fb897210e8d0a651088c2d991ab2da7f01d39274de17"
+    },
+    {
+      "case_id": "HD70_0025",
+      "model": "avocado",
+      "fps": 5,
+      "repetitive_output_observed": true,
+      "observation": "The tail loops the same table-tennis wide-shot and low-angle close-up descriptions of two men, with long verbatim repeated sentence groups.",
+      "caption_sha256": "af2c2f9d12348d34abc6519655061e4897815c36765c0abf82d20acb0463806e"
+    }
+  ],
+  "all_length_outputs_reviewed": false,
+  "reviewed_count": 21,
+  "repetitive_output_observed": 21,
+  "no_obvious_repetition_observed": 0,
+  "unreviewed_count": 7
+}
