@@ -33,7 +33,7 @@ class RestoredAudioTests(unittest.TestCase):
                     audio_requests.requester(root)(root/'probe','listen','Listen.',[],lambda value:None)
             self.assertEqual(execute.call_count,1)
 
-    def test_restored_prompt_bytes_match_source_manifest(self):
+    def test_current_audio_prompt_bytes_match_version_manifest(self):
         source=json.loads((PROMPTS.parent/'config/audio_restore_source.json').read_text('utf8'))
         for item in source['prompts']:
             self.assertEqual(file_hash(PROMPTS/'sequence'/Path(item['destination']).name),item['sha256'])

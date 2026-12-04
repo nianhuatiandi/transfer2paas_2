@@ -53,7 +53,8 @@ def source_events(observations):
         for raw in result['events']:
             e=copy.deepcopy(raw);e['id']=mapping[e['id']]
             if e['actor_id'] not in ('screen','unknown'):e['actor_id']=prefix+e['actor_id']
-            e['sequence_group']+=offset;e['shot_id']=shot['id']
+            if isinstance(e.get('sequence_group'),int):e['sequence_group']+=offset
+            e['shot_id']=shot['id']
             if isinstance(e.get('execution_time'),(int,float)):
                 e['execution_time']=round(e['execution_time']+shot['start'],5)
             for row in (e,*e.get('phases',[])):
@@ -62,7 +63,7 @@ def source_events(observations):
             for ev in e.get('evidence_frames',[]):ev['time']=round(ev['time']+shot['start'],5)
             events.append(e)
         pairs.extend({**p,'left_id':mapping[p['left_id']],'right_id':mapping[p['right_id']]} for p in result.get('concurrent_pairs',[]))
-        offset=max((e['sequence_group'] for e in events),default=offset)
+        offset=max((e['sequence_group'] for e in events if isinstance(e.get('sequence_group'),int)),default=offset)
         uncertainties.extend(result.get('uncertainties',[]))
     return cast,{'events':events,'concurrent_pairs':pairs,'uncertainties':uncertainties}
 def template(name):return (TEMPLATES/(name+'.txt')).read_text('utf8')
@@ -70,10 +71,10 @@ def template(name):return (TEMPLATES/(name+'.txt')).read_text('utf8')
 
 def visual_check(obj,duration,cast):
     rows=visual_events(obj,duration,cast,strict=False)
-    raw=obj['events'];ids=[e.get('id') for e in raw]
+    raw=rows;ids=[e.get('id') for e in raw]
     if len(set(ids))!=len(ids) or any(not isinstance(k,str) or not k.startswith('V') for k in ids):raise ValueError('Unique V-prefixed event IDs required')
     for e in raw:
-        if not isinstance(e.get('sequence_group'),int) or e['sequence_group']<1:raise ValueError('Provide a positive integer sequence_group for every event')
+        if e.get('sequence_group') is not None and (not isinstance(e['sequence_group'],int) or e['sequence_group']<1):raise ValueError('Sequence group must be positive or explicitly unresolved')
         if e['kind']=='title_card' and not e.get('visible_text'):raise ValueError('Title cards require exact visible_text')
     for pair in obj.get('concurrent_pairs',[]):
         if pair.get('left_id') not in ids or pair.get('right_id') not in ids or pair['left_id']==pair['right_id']:raise ValueError('Concurrency must reference two distinct supplied events')

@@ -208,7 +208,7 @@ def execute_text(folder, spec, provider, get_key, sections):
         try:
             with requests.post(provider['base_url'].rstrip('/')+'/chat/completions', data=body,
                                headers={'Authorization':'Bearer '+key,'Content-Type':'application/json'},
-                               stream=True, timeout=(20,provider.get('request_timeout_seconds',240))) as response:
+                               stream=True, timeout=(provider.get('connect_timeout_seconds',20),provider.get('request_timeout_seconds',240))) as response:
                 meta['http_status']=response.status_code
                 if response.status_code != 200:
                     raise RuntimeError(f'HTTP {response.status_code}: '+response.text.replace(key,'[REDACTED]')[:800])

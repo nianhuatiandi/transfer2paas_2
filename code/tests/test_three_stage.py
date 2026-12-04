@@ -31,7 +31,7 @@ class ShotwiseTests(unittest.TestCase):
 
     def test_atomic_mode_uses_plain_action_prompt_without_glossary(self):
         group={'id':'C001','start':0,'end':4,'internal_cuts_local':[]}
-        refs=[{'kind':'video'},{'kind':'image','time':0}]
+        refs=[{'kind':'video','fps':10}]
         with patch.object(mod,'single_json',return_value={'people':[],'events':[]}) as call,patch.object(mod,'write_json'):
             mod.observe_visual(group,Path('unused'),refs,{'domains':[],'terms':[]},granularity='atomic')
         prompt=call.call_args.args[2]
@@ -39,18 +39,20 @@ class ShotwiseTests(unittest.TestCase):
         self.assertIn('Permit overlapping intervals',prompt)
         self.assertNotIn('Reference terms',prompt)
         self.assertNotIn('Badminton',prompt)
-        self.assertEqual(call.call_args.args[3],[refs[1]])
+        self.assertEqual(call.call_args.args[3],refs)
 
     def test_cached_modes_cannot_be_interchanged(self):
         with tempfile.TemporaryDirectory() as folder:
             source=Path(folder)/'source.mp4';source.write_bytes(b'fixture')
-            prior={'schema':'shotwise-caption/7-explicit-av-relations',
+            prior={'schema':mod.EXPERIMENT_SCHEMA,
                    'source_sha256':mod.file_hash(source),'terminology_mode':'none','visual_granularity':'atomic',
                    'script_sha256':mod.file_hash(Path(mod.__file__)),
                    'implementation_hashes':mod.implementation_hashes(),'prompt_hashes':mod.active_prompt_hashes()}
             self.assertTrue(mod.compatible_experiment(prior,source,'none','atomic'))
             self.assertFalse(mod.compatible_experiment(prior,source,'domain','atomic'))
             self.assertFalse(mod.compatible_experiment(prior,source,'none','operation'))
+            prior['schema']='shotwise-caption/7-explicit-av-relations'
+            self.assertFalse(mod.compatible_experiment(prior,source,'none','atomic'))
 
     def test_empty_candidates_are_valid_and_do_not_change_visual_prompt(self):
         self.assertEqual(mod.annotations.check_candidate_terms({'domains':[],'terms':[]}),[])
@@ -67,11 +69,11 @@ class ShotwiseTests(unittest.TestCase):
         self.assertIn('may be wrong',text)
         self.assertNotIn('PRELIMINARY_OBSERVATION_SENTINEL',text)
         group={'id':'C001','start':0,'end':4,'internal_cuts_local':[]}
-        refs=[{'kind':'video'},{'kind':'image','time':0}]
+        refs=[{'kind':'video','fps':10}]
         with patch.object(mod,'single_json',return_value={'people':[],'events':[]}) as call,patch.object(mod,'write_json'):
             mod.observe_visual(group,Path('unused'),refs,{'domains':['example activity'],'terms':[candidate]})
         self.assertIn(text,call.call_args.args[2])
-        self.assertEqual(call.call_args.args[3],[refs[1]])
+        self.assertEqual(call.call_args.args[3],refs)
 
     def test_discovery_uses_full_native_video_once(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -148,12 +150,12 @@ class ShotwiseTests(unittest.TestCase):
 
     def test_visual_branch_uses_one_observation_without_review(self):
         group={'id':'C001','start':0,'end':4,'internal_cuts_local':[]}
-        refs=[{'kind':'video'},{'kind':'image','time':0}]
+        refs=[{'kind':'video','fps':10}]
         with tempfile.TemporaryDirectory() as folder, patch.object(mod,'single_json',return_value={'people':[],'events':[]}) as call:
             mod.observe_visual(group,Path(folder),refs,None)
             self.assertEqual(call.call_count,1)
             self.assertEqual(call.call_args.args[1],'inventory')
-            self.assertEqual(call.call_args.args[3],[refs[1]])
+            self.assertEqual(call.call_args.args[3],refs)
 
     def test_audio_branch_runs_full_recording_pipeline(self):
         with tempfile.TemporaryDirectory() as folder, patch.object(mod.audio_pipeline,'listen',return_value={'events':[]}) as call,patch.object(mod.prepare,'detail_media',return_value=([{'kind':'image'}],[])):
@@ -162,7 +164,7 @@ class ShotwiseTests(unittest.TestCase):
             result=mod.observe_restored_audio(video,out,wav,8)
             self.assertEqual(call.call_count,1)
             self.assertEqual(call.call_args.args[1:4],(video,wav,8))
-            self.assertEqual(result['profile'],'restored_v4_full_recording_audio')
+            self.assertEqual(result['profile'],'restored_v4_with_minor_error_tolerance')
 
     def test_trailing_short_shot_keeps_internal_edit(self):
         source=shots([3.87,3.76,.37]);before=copy.deepcopy(source)

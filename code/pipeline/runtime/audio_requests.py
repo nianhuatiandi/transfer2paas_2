@@ -3,7 +3,8 @@ import os
 import shutil
 from .api import describe_request, execute
 from .config import CFG
-from .io_utils import read_json, write_json
+from .io_utils import read_json, write_json, parse_completed_model_json, file_hash
+from .robustness import POLICY, provider_rejection, fatal_request_error
 
 
 def requester(root, reuse_roots=()):
@@ -42,8 +43,20 @@ def requester(root, reuse_roots=()):
             if meta and meta.get('signature')!=spec['signature']:
                 raise ValueError('Audio checkpoint inputs changed')
             if meta.get('status')=='failed':
+                if meta.get('finish_reason')=='stop' and (dest/'response.txt').exists():
+                    try:
+                        value,_=parse_completed_model_json((dest/'response.txt').read_text('utf8'),'stop')
+                        validator(value)
+                    except (ValueError,KeyError,TypeError,RuntimeError):
+                        pass
+                    else:
+                        write_json(dest/'previous_failure_metadata.json',meta)
+                        write_json(dest/'result.json',value)
+                        write_json(dest/'metadata.json',{**{k:v for k,v in meta.items() if k!='error'},'status':'complete','original_validation_error':meta.get('error'),
+                            'revalidated_without_api_call':True,'robustness_policy':POLICY,'result_sha256':file_hash(dest/'result.json')})
+                        return value
                 prior=meta.get('error','invalid')[:400]
-                if any(word in prior.lower() for word in ('http 401','http 403','quota','balance')):
+                if fatal_request_error(prior) or provider_rejection(prior):
                     raise RuntimeError(prior)
                 continue
             cached=(dest/'result.json').exists()
@@ -53,8 +66,8 @@ def requester(root, reuse_roots=()):
             print('Audio: '+dest.relative_to(root).as_posix()+(' [cached]' if cached else ' [request]'),flush=True)
             try:
                 return execute(dest,spec,msg,refs,CFG,lambda:os.environ['QWEN_API_KEY'],validator)
-            except RuntimeError as exc:
+            except (RuntimeError,ValueError,KeyError,TypeError) as exc:
                 prior=str(exc)[:400]
-                if any(word in prior.lower() for word in ('http 401','http 403','quota','balance')):raise
+                if fatal_request_error(exc) or provider_rejection(exc):raise
         raise RuntimeError('Audio checkpoint repair chain exceeded supported length')
     return ask

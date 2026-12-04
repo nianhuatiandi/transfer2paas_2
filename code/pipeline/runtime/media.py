@@ -138,6 +138,23 @@ def media_cache_scope(folder,source,audio,lo,hi,**profile):
     return scoped
 
 
+def native_visual_media(folder, source, *, fps=10):
+    """One silent native video; sampling is requested through the API, not FFmpeg."""
+    if fps <= 0:
+        raise ValueError('Video request FPS must be positive')
+    folder=media_cache_scope(folder,source,None,0,None,api_fps=fps,profile='native_silent_video_v1')
+    target=folder/'silent.mp4'
+    if not target.exists():
+        temporary=folder/'silent.part.mp4'
+        run_ffmpeg(ffmpeg_path(),'-v','error','-i',source,'-map','0:v:0','-c:v','copy',
+                   '-an','-sn','-dn','-movflags','+faststart','-y',temporary)
+        temporary.replace(target)
+    with av.open(str(target)) as container:
+        if len(container.streams.video)!=1 or container.streams.audio:
+            raise ValueError('Visual input must contain exactly one video stream and no audio')
+    return [reference('video',target,fps=fps)]
+
+
 def media(folder, source, audio, lo, hi):
     folder=media_cache_scope(folder,source,audio,lo,hi,proxy_fps=10,width=768,profile='proxy_v1')
     folder.mkdir(parents=True,exist_ok=True)

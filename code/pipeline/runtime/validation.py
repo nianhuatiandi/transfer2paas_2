@@ -1,6 +1,7 @@
 """Deterministic schema/clock normalization; no API calls or factual review."""
 import math
 import re
+from .robustness import english_with_quotes, normalize_groups
 POSTURES={"standing","seated","moving","lying","unclear"}
 ORDINAL = re.compile(
     r'\b(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|'
@@ -81,8 +82,8 @@ def events(obj, mode, length, *, communication=False):
         for k in required:
             if not isinstance(e.get(k),str) or not e[k].strip():
                 raise ValueError(f"events[{i}].{k} must be a nonempty string")
-        if mode=="audio" and e["layer"] not in ("foreground","background"):
-            raise ValueError(f"events[{i}].layer must be foreground or background")
+        if mode=="audio" and e["layer"] not in ("foreground","background","unknown"):
+            raise ValueError(f"events[{i}].layer must be foreground, background or unknown")
         a,b = float(e["start"]),float(e["end"])
         if not (-.1 <= a < b <= length+.15 and b>0 and a<length):
             raise ValueError(f"events[{i}] range must be within 0 to {length:.3f}")
@@ -102,8 +103,8 @@ def events(obj, mode, length, *, communication=False):
             row["phases"] = phases
         result.append(row)
     return result
-def english(value):
-    return isinstance(value,str) and bool(re.search(r"[A-Za-z]",value)) and not re.search(r"[\u3400-\u9fff]",value)
+def english(value, visible_quotes=()):
+    return english_with_quotes(value, visible_quotes)
 
 
 def frame_evidence(row, frames):
@@ -133,6 +134,13 @@ def visual_events(obj, length, cast, *, strict=False, frames=None):
     normalized=[]
     for item in rows:
         e=clock(item)
+        if not isinstance(e.get('sequence_group'),int) or isinstance(e.get('sequence_group'),bool):
+            e.setdefault('source_sequence_group',e.get('sequence_group'))
+            e['sequence_group']=None
+            e['sequence_status']='unknown_order_group_not_inferred'
+            e['requires_human_review']=True
+            note='Sequence group was not supplied as an integer; the observation is retained without inventing an order.'
+            if note not in e.setdefault('review_flags',[]):e['review_flags'].append(note)
         if not e.get("actor_id") or e["actor_id"] not in roster:
             desc=str(e.get("actor") or "")
             ids=set(re.findall(r"\bP[1-3]\b",desc+" "+str(e.get("label",""))))
@@ -161,11 +169,16 @@ def visual_events(obj, length, cast, *, strict=False, frames=None):
             e["phase_note"]="Incomplete phase data withheld"
         e=phase_timing(e,length)
         normalized.append(e)
+    changes=normalize_groups(normalized)
+    for row in normalized:
+        if any(c['id']==row.get('id') for c in changes):
+            row.setdefault('normalization_notes',[]).append('Sequence group labels normalized; relative order and equality preserved.')
     result=events(normalized,"visual",length,communication=True)
+    quoted_text=[e.get('visible_text') for e in rows if e.get('visible_text')]
     frame_times = {str(ref["index"]): ref["time"] for ref in frames or [] if ref["kind"] == "image"}
     for row in result:
         for key in ("activity","actor","label","brief","detail"):
-            if not english(row.get(key)):
+            if not english(row.get(key),quoted_text):
                 raise ValueError(f"Provide {key} in English for every visual event.")
         allowed = {p["id"] for p in cast}|{"unknown"}
         if row["kind"] == "title_card":
@@ -174,7 +187,7 @@ def visual_events(obj, length, cast, *, strict=False, frames=None):
                 raise ValueError("A title card needs its visible_text.")
         if row.get("actor_id") not in allowed:
             raise ValueError("Use an actor_id from the roster or unknown.")
-        if any(not english(p["label"]) for p in row["phases"]):
+        if any(not english(p["label"],quoted_text) for p in row["phases"]):
             raise ValueError("Write phase labels in English.")
         if frames is not None:
             for key in ("body_parts", "movement_roles"):
@@ -198,9 +211,28 @@ def audio_events(obj, length):
         for key,alias in (("actor","speaker"),("kind","type"),("start","start_time"),("end","end_time"),("text","transcript")):
             if key not in e and alias in e:
                 e[key]=e[alias]
+        if e.get('start') is None or e.get('end') is None:
+            e.setdefault('model_time_fields',{k:e.get(k) for k in ('start','end')})
+            e['start']=0.;e['end']=length
+            e['observation_window_local']=[0.,length]
+            e['timing_status']='unknown_model_boundaries_observation_window_only'
+            e['timing_note']='Start/end bound the observation window only, not measured speech or sound boundaries.'
+            e['requires_human_review']=True
+            note='Audio event boundaries were not supplied; timing remains unknown within the observation window.'
+            if note not in e.setdefault('review_flags',[]):e['review_flags'].append(note)
         if not e.get("actor"):
             e["actor"]="unidentified voice" if e.get("kind")=="speech" else "unidentified source"
         e.setdefault("label",e.get("kind"))
+        if not e.get('layer'):
+            e['layer']='unknown'
+            e['layer_status']='not_supplied_by_model'
+            e.setdefault('review_flags',[]).append('Foreground/background layer was not supplied; retained as unknown.')
+        if e.get('kind') in ('music','sound','ambience') and not english(e.get('text')) and english(e.get('label')):
+            if e.get('text'):
+                e['original_non_speech_text']=e['text']
+                e.setdefault('review_flags',[]).append('Source-language text retained separately from the acoustic description.')
+            e['text']=e['label']
+            e['english']=e['label']
         if not e.get("text") and e.get("kind") in ("music","sound","ambience"):
             e["text"]=e["label"] or e["kind"]
         prepared.append(e)

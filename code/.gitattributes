@@ -1,3 +1,3 @@
 # Prompt byte hashes are recorded in config/audio_restore_source.json.
 # Preserve their original line endings on every platform.
-prompt/**/*.txt -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+prompt/**/*.txt -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol

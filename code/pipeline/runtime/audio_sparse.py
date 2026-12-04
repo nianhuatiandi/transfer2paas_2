@@ -19,6 +19,10 @@ def inspect(root,src,wav,rows,duration,request,minimum_length=2.):
     output=[];audit=[]
     for index,row in enumerate(rows):
         if row['kind']!='speech':output.append(row);continue
+        if row.get('segmentation_status')=='unresolved_prior_observation_retained':
+            output.append(row)
+            audit.append({'original':row,'accepted':False,'skipped':'Unresolved parent transcript; do not repeatedly repartition it.'})
+            continue
         row.setdefault('review_flags',[])
         clue=energy.valleys(wav,row['start'],row['end']);pieces=spans(row,clue,minimum_length)
         if not pieces:output.append(row);continue

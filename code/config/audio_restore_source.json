@@ -1,6 +1,6 @@
 {
   "source_release": "qwen_conservative_20261202_v04",
-  "adaptation": "Self-contained imports and explicit request callback; audio stage algorithms and prompt bytes preserved.",
+  "adaptation": "Restored audio stages with minor-errors-v1: scoped speech partitioning, audited normalizations and conservative fallback of optional refinements.",
   "functions": [
     {
       "source": "pipeline/3_audio_energy.py",
@@ -97,7 +97,9 @@
     {
       "source": "prompt\\sequence\\speech_turns.txt",
       "destination": "code\\prompt\\sequence\\speech_turns.txt",
-      "sha256": "8cf9fc2e51e951b68f36ae956b74b775bdd340a776c43f840536d2a31d423ea4"
+      "sha256": "ef12d82839c7895ab0cc057f6cbae05c47d0d34986a261e1253e2dc97dac0ae2",
+      "original_sha256": "8cf9fc2e51e951b68f36ae956b74b775bdd340a776c43f840536d2a31d423ea4",
+      "adaptation": "Dedicated target speech scope; minor variants and explicit unresolved output."
     },
     {
       "source": "prompt\\sequence\\transient_probe.txt",

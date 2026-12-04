@@ -32,6 +32,28 @@ def interval_candidates(visual,audio):
 
 def extract(text):
     blocks=list(re.finditer(r'<av_alignment>\s*(.*?)\s*</av_alignment>',text,re.S))
+    if len(blocks)>1 and '## Chinese Display' in text:
+        split=text.index('## Chinese Display')
+        originals=[b for b in blocks if b.start()<split]
+        translations=[b for b in blocks if b.start()>split]
+        if len(originals)==1 and len(translations)==len(blocks)-1:
+            def structure(value):
+                if isinstance(value,dict):return {k:structure(v) for k,v in value.items() if k not in ('evidence','unmatched_reason')}
+                if isinstance(value,list):return [structure(v) for v in value]
+                return value
+            try:
+                first=json.loads(originals[0].group(1))
+                copies=[json.loads(b.group(1)) for b in translations]
+            except ValueError:
+                return None,text,['Malformed duplicated alignment JSON']
+            if any(structure(v)!=structure(first) for v in copies):
+                return None,text,['Translated alignment block conflicts with the original relation structure']
+            clean=text
+            for b in reversed(blocks):clean=clean[:b.start()]+clean[b.end():]
+            first['_serialization_notes']=['Repeated relation JSON in Chinese Display omitted from rendered prose; original response retained. Relation IDs, fields and status values agree; translated evidence was not semantically verified.']
+            errors=[]
+            if text.find('## Storyline')<originals[0].start():errors.append('Alignment table must precede Storyline')
+            return first,clean.strip(),errors
     if len(blocks)!=1:
         return None,text,['Expected exactly one av_alignment block']
     block=blocks[0]

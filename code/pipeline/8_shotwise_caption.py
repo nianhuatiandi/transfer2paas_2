@@ -26,10 +26,12 @@ from runtime import media as prepare
 from runtime import annotations
 from runtime import audio_pipeline
 from runtime import av_alignment
+from runtime import robustness
 from runtime.audio_requests import requester as audio_requester
 PROMPTS = ROOT/'code/prompt/shotwise_caption'
 OFFICIAL = ROOT/'code/prompt/baselines/qwen38_official_caption.txt'
 TERMINOLOGY_PROMPT=ROOT/'code/prompt/terminology/discover.txt'
+EXPERIMENT_SCHEMA='shotwise-caption/8-native-silent-visual'
 
 
 def active_prompt_hashes():
@@ -45,7 +47,7 @@ def implementation_hashes():
 def compatible_experiment(prior, video, terminology_mode='domain', visual_granularity='operation'):
     """Reuse only results with the same source and current automatic-term pipeline."""
     if prior.get('source_sha256')!=file_hash(video):return False
-    return (prior.get('schema')=='shotwise-caption/7-explicit-av-relations'
+    return (prior.get('schema')==EXPERIMENT_SCHEMA
             and prior.get('terminology_mode')==terminology_mode
             and prior.get('visual_granularity')==visual_granularity
             and prior.get('script_sha256')==file_hash(Path(__file__))
@@ -58,6 +60,8 @@ def normalize_stage_format(value, stage, length):
     obj=copy.deepcopy(value);audit=[]
     rows=obj.get('events',[]) if isinstance(obj,dict) else []
     if stage=='inventory' and rows:
+        groups=robustness.normalize_groups(rows)
+        if groups:audit.append({'type':'sequence_group_numbering','changes':groups,'relative_order_and_concurrency_preserved':True})
         ids=[r.get('id') for r in rows]
         if all(isinstance(i,str) and i for i in ids) and len(set(ids))==len(ids) and any(not i.startswith('V') for i in ids):
             mapping={old:f'V{i+1:04}' for i,old in enumerate(ids)}
@@ -66,6 +70,20 @@ def normalize_stage_format(value, stage, length):
             for pair in obj.get('concurrent_pairs',[]):
                 for key in ('left_id','right_id'):pair[key]=mapping.get(pair.get(key),pair.get(key))
             audit.append({'type':'event_id_prefix_normalization','mapping':mapping,'descriptions_changed':False})
+        ids={r.get('id') for r in rows}
+        pairs=obj.get('concurrent_pairs',[])
+        if isinstance(pairs,list):
+            valid=[];unresolved=[]
+            for pair in pairs:
+                if (isinstance(pair,dict) and pair.get('left_id') in ids and pair.get('right_id') in ids
+                        and pair['left_id']!=pair['right_id']):valid.append(pair)
+                else:unresolved.append(pair)
+            if unresolved:
+                obj['concurrent_pairs']=valid
+                obj.setdefault('unresolved_concurrent_pairs',[]).extend(unresolved)
+                obj.setdefault('uncertainties',[]).append('Some proposed concurrent pairs had invalid or self-referencing IDs; no replacement relation was inferred.')
+                audit.append({'type':'invalid_concurrency_retained_as_unresolved','original_pairs':unresolved,
+                              'requires_human_review':True,'events_removed':False})
     if stage=='listen':
         for row in rows:
             missing=[k for k in ('start','end') if row.get(k) is None]
@@ -185,22 +203,29 @@ def stage_text(folder, name, prompt, refs, key, provenance, sections):
     return execute_text(folder,(spec,prompt,refs),provider,lambda:key,sections)
 
 
-def segment_media(video, group, out, full_wav):
+def segment_media(video, group, out, full_wav, source_info=None):
     folder = out/group['id']; folder.mkdir(parents=True,exist_ok=True)
     clip = folder/'clip.mp4'; lo,hi = group['start'],group['end']
     if not clip.exists():
-        run_ffmpeg(ffmpeg_path(),'-v','error','-i',video,'-ss',f'{lo:.9f}','-t',f'{hi-lo:.9f}',
-                   '-map','0:v:0','-map','0:a:0?','-c:v','libx264','-preset','fast','-crf','18',
-                   '-c:a','aac','-b:a','192k','-movflags','+faststart','-y',clip)
+        if source_info is not None and abs(lo)<1e-8 and abs(hi-source_info['duration'])<1e-8:
+            shutil.copy2(video,clip)
+        else:
+            run_ffmpeg(ffmpeg_path(),'-v','error','-i',video,'-ss',f'{lo:.9f}','-t',f'{hi-lo:.9f}',
+                       '-map','0:v:0','-map','0:a:0?','-c:v','libx264','-preset','fast','-crf','18',
+                       '-c:a','aac','-b:a','192k','-movflags','+faststart','-y',clip)
     info = inspect_source(clip)
     if abs(info['duration']-(hi-lo)) > 1/max(1,info['nominal_fps'])+.002:
         raise ValueError('Cut video duration does not match source span')
     wav = folder/'audio.wav' if full_wav else None
     if wav and not wav.exists(): wav_slice(full_wav,wav,lo,hi)
-    # JPEGs come directly from the original source, retaining resolution and PTS.
-    refs,_ = prepare.detail_media(folder/'visual_media',video,None,lo,hi,fps=10)
+    # Preserve the excerpt video stream; remove audio without local resampling.
+    refs = prepare.native_visual_media(folder/'visual_media',clip,fps=10)
     write_json(folder/'segment.json',{**group,'source_sha256':file_hash(video),
-                                    'clip_sha256':file_hash(clip),'jpeg_count':len(refs)-1,
+                                    'clip_sha256':file_hash(clip),'jpeg_count':0,
+                                    'visual_input':'native_silent_video','visual_api_fps':10,
+                                    'visual_video_sha256':refs[0]['sha256'],
+                                    'local_frame_resampling':False,
+                                    'service_actual_sampling_independently_verified':False,
                                     'audio_from_original_pcm':wav is not None})
     return folder,clip,wav,refs
 
@@ -214,10 +239,11 @@ def single_json(folder, stage, prompt, refs, validator, reuse_root=None, length=
         source=reuse_root/stage/'attempt1'
         if (source/'request.json').exists() and (source/'metadata.json').exists():
             prior=read_json(source/'request.json');meta=read_json(source/'metadata.json')
-            if prior['signature']==descriptor['signature'] and meta.get('status')=='complete':
+            reusable=(meta.get('status')=='complete' or (meta.get('finish_reason')=='stop' and (source/'response.txt').exists()))
+            if prior['signature']==descriptor['signature'] and reusable:
                 shutil.copytree(source,dest)
                 write_json(dest/'reused_response.json',{'source':str(source),'signature':descriptor['signature'],
-                          'reason':'Exact same first-pass prompt, model, media bytes and clock; no reviewed result used.'})
+                          'reason':'Identical request; completed raw replies may be revalidated by the current serialization policy.'})
     def normalized_validator(value):
         normalized,audit=normalize_stage_format(value,stage,length)
         validator(normalized)
@@ -279,7 +305,9 @@ def observe_visual(group, folder, refs, candidate_terms, reuse_root=None, granul
         ids = [p['id'] for p in obj['people']]
         if len(ids)!=len(set(ids)): raise ValueError('Duplicate person IDs')
         annotations.visual_check(obj,length,obj['people'])
-    final = single_json(folder,'inventory',common,refs[1:],check,reuse_root,length=length)
+    if len(refs)!=1 or refs[0].get('kind')!='video' or refs[0].get('fps')!=10:
+        raise ValueError('Visual observation requires one native silent video with API fps=10')
+    final = single_json(folder,'inventory',common,refs,check,reuse_root,length=length)
     final['events'] = annotations.visual_check(final,length,final['people'])
     write_json(folder/'visual_result.json',final)
     print(group['id']+': visual complete, '+str(len(final['events']))+' events',flush=True)
@@ -302,10 +330,10 @@ def observe_restored_audio(video, out, wav, duration, reuse_root=None):
                                     request=audio_requester(folder,reuse_roots))
     write_json(folder/'audio_result.json',result)
     audio=global_audio([({'id':'FULL_AUDIO','start':0,'end':duration},result)])
-    audio['profile']='restored_v4_full_recording_audio'
+    audio['profile']='restored_v4_with_minor_error_tolerance'
     audio['cross_clip_speech_policy']='Original v4 acoustic segmentation retained; visual processing cuts do not set utterance boundaries.'
     write_json(folder/'profile.json',{'profile':audio['profile'],'source_sha256':file_hash(video),
-               'original_prompt_bytes_preserved':True,'expected_impact_count':None,
+               'original_prompt_bytes_preserved':False,'robustness_policy':robustness.POLICY,'expected_impact_count':None,
                'visual_action_annotations_supplied':False,'has_audio':wav is not None})
     print('Restored audio complete: '+str(len(audio['events']))+' events',flush=True)
     return audio
@@ -318,6 +346,9 @@ def render_page(out, video, groups):
     experiment=read_json(out/'experiment.json')
     mode_note=('已关闭专业术语提取及词表输入。' if experiment['terminology_mode']=='none' else '先生成领域参考词表，允许包含本视频未出现的技术。')
     mode_note+=('视觉按一个最小可独立辨认的动作一条记录拆分。' if experiment['visual_granularity']=='atomic' else '视觉按连续、有独立意义的操作拆分。')
+    quality=read_json(out/'robustness_audit.json') if (out/'robustness_audit.json').exists() else {}
+    if quality.get('requires_human_review'):
+        mode_note+=' 本条使用了保留上一步候选的容错处理，仍有未解决的观察或语音分段；请查看容错记录。'
     relations=read_json(out/'av_alignment.json') if (out/'av_alignment.json').exists() else None
     relation_table=av_alignment.render_table(relations)
     clips = ''.join(f'<p>{escape(g["id"])}：{g["start"]:.3f}–{g["end"]:.3f} 秒 · '
@@ -325,9 +356,9 @@ def render_page(out, video, groups):
     document = '''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>按镜头切片：视觉与音频分支后整合</title><style>body{max-width:1250px;margin:24px auto;padding:0 18px;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif;color:#183149;background:#f3f6fa}article,aside{background:white;padding:20px;border:1px solid #dae1e9;border-radius:8px;margin:16px 0}video{width:100%;max-height:480px;background:#111}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}a{color:#076aa0}h1{font-size:25px}</style>
 <h1>视频：分镜头标注后整合</h1><aside>Qwen3.8-Omni-Flash。切镜后合并不足 3 秒的片段；视觉、音频分别标注，再输入完整带音频视频和两份结果进行整合。
-<p>MODE_NOTE 视觉按处理段标注；音频恢复旧版 v4 的整段及重叠片段识别、语音分段、短促声音检测与局部复听、背景声处理。最后一次联合输入生成英文和中文展示稿。时间及音画关系尚未人工核准。</p>
+<p>MODE_NOTE 视觉按处理段输入无声原生视频，API 设置 fps=10；不再发送逐帧图片，也不在本地降低帧率或分辨率。音频恢复旧版 v4 的整段及重叠片段识别、语音分段、短促声音检测与局部复听、背景声处理。最后一次联合输入生成英文和中文展示稿。时间及音画关系尚未人工核准。</p>
 <p><a href="candidate_terms_zh.txt">领域参考术语</a> · <a href="candidate_terms.json">术语定义与层级</a></p>CLIPS
-<a href="caption_zh.txt">中文全文</a> · <a href="caption_en.txt">英文原文</a> · <a href="visual_global.json">整合前视觉</a> · <a href="audio_global.json">整合前音频</a> · <a href="cost.json">用量费用</a></aside>
+<a href="caption_zh.txt">中文全文</a> · <a href="caption_en.txt">英文原文</a> · <a href="visual_global.json">整合前视觉</a> · <a href="audio_global.json">整合前音频</a> · <a href="robustness_audit.json">容错及待审记录</a> · <a href="cost.json">用量费用</a></aside>
 <video controls preload="metadata" src="VIDEO"></video>
 <p>故事线中的联合引用由模型关系表补齐，正文措辞不改。<a href="caption_bilingual_raw.txt">模型原始回复</a> · <a href="av_alignment_raw_audit.json">原始输出检查</a> · <a href="caption_render_audit.json">展示整理记录</a></p>
 <details open><summary>音画关系：先确定对应，再写故事线</summary><article>RELATION_TABLE<p><a href="av_alignment.json">关系原文及证据</a> · <a href="av_alignment_audit.json">关系检查</a></p></article></details>
@@ -347,13 +378,16 @@ def run(args):
     if info['duration']>30: raise ValueError('This pilot is limited to videos <=30 seconds')
     shots,audit = detect_shots(video,info,{'scene_threshold':.12},ffmpeg_path())
     groups = merge_short_shots(shots,args.minimum)
-    manifest = {'schema':'shotwise-caption/7-explicit-av-relations','video':str(video),'source_sha256':file_hash(video),
+    manifest = {'schema':EXPERIMENT_SCHEMA,'video':str(video),'source_sha256':file_hash(video),
                 'duration':info['duration'],'shots':shots,'cut_detection':audit,'processing_clips':groups,
                 'minimum_seconds':args.minimum,'model':'qwen3.8-omni-flash','gt_supplied':False,
                 'previous_caption_supplied':False,'original_video_supplied_at_fusion':True,
                 'model_stages':(['full_video_terminology'] if terminology_mode=='domain' else [])+['single_visual_per_clip','restored_v4_audio_pipeline','single_av_fusion'],
                 'independent_review_enabled':True,'audio_review_enabled':True,'visual_review_enabled':False,
-                'audio_profile':'restored_v4_full_recording_audio','translation_in_fusion_call':True,
+                'audio_profile':'restored_v4_with_minor_error_tolerance','translation_in_fusion_call':True,
+                'visual_input':'native_silent_video','visual_api_fps':10,'visual_image_attachments':0,
+                'visual_local_frame_resampling':False,'service_actual_sampling_independently_verified':False,
+                'robustness_policy':robustness.POLICY,
                 'alignment_profile':'explicit_relations_then_storyline_in_same_fusion_call',
                 'reuse_initial_from':str(args.reuse_initial_from.resolve()) if args.reuse_initial_from else None,
                 'reuse_audio_from':[str(p.resolve()) for p in getattr(args,'reuse_audio_from',None) or []],
@@ -376,7 +410,7 @@ def run(args):
     if full_wav and not full_wav.exists():
         run_ffmpeg(ffmpeg_path(),'-v','error','-copyts','-start_at_zero','-i',video,'-map','0:a:0','-vn',
                    '-af','aresample=16000:async=1:first_pts=0','-ac','1','-ar','16000','-c:a','pcm_s16le','-y',full_wav)
-    prepared = [(g,*segment_media(video,g,out,full_wav)) for g in groups]
+    prepared = [(g,*segment_media(video,g,out,full_wav,info)) for g in groups]
     print('Source shots:',len(shots),'Processing clips:',[(g['start'],g['end']) for g in groups],flush=True)
     if args.prepare_only: return
     key = os.environ.get('QWEN_API_KEY') or getpass.getpass('Qwen credential: ')
@@ -395,8 +429,23 @@ def run(args):
         visual['people']=cast
         visual['identity_policy']='Keep processing-clip-local identities; no separate identity or continuity model call.'
         write_json(out/'visual_global.json',visual);write_json(out/'audio_global.json',audio)
+        repair_records=[]
+        for p in sorted(out.rglob('*_robustness.json')):
+            if 'implementation_snapshot' not in p.parts:
+                repair_records.append({'path':p.relative_to(out).as_posix(),'audit':read_json(p)})
+        format_repairs=[{'path':p.relative_to(out).as_posix(),'audit':read_json(p)}
+                        for p in sorted(out.glob('C*/inventory/attempt*/format_normalization.json'))]
+        flagged_audio=[e['id'] for e in audio['events'] if e.get('requires_human_review') or e.get('review_flags')]
+        flagged_visual=[e['id'] for e in visual['events'] if e.get('requires_human_review') or e.get('review_flags')]
+        format_review=any(c.get('requires_human_review') for r in format_repairs for c in r['audit'].get('changes',[]))
+        quality={'policy':robustness.POLICY,'requires_human_review':bool(flagged_audio or flagged_visual or format_review) or any(
+                   r['audit'].get('requires_human_review') for r in repair_records),
+                 'flagged_audio_ids':flagged_audio,'flagged_visual_ids':flagged_visual,'stage_audits':repair_records,'format_repairs':format_repairs,
+                 'automatic_repair_is_not_factual_verification':True}
+        write_json(out/'robustness_audit.json',quality)
         context={'source_duration':info['duration'],'source_shots':shots,'processing_clips':groups,
                  'visual_observations':visual,'audio_observations':audio,'timing_status':'approximate, not human calibrated'}
+        context['observation_reliability']={k:quality[k] for k in ('policy','requires_human_review','flagged_audio_ids','flagged_visual_ids')}
         candidates=av_alignment.interval_candidates(visual,audio)
         write_json(out/'av_interval_candidates.json',candidates)
         context['recorded_interval_candidates']=candidates
@@ -439,6 +488,8 @@ def run(args):
                     'semantic_fidelity_human_verified':False})
         render_page(out,video,groups)
         write_json(out/'status.json',{'status':'complete','visual_events':len(visual['events']),
+                    'robustness_policy':robustness.POLICY,'robustness_needs_review':quality['requires_human_review'],
+                    'robustness_flagged_audio_ids':flagged_audio,
                     'candidate_term_count':len(candidate_terms['terms']),
                     'candidate_terms_sha256':file_hash(out/'candidate_terms.json'),
                     'audio_events':len(audio['events']),'fusion_format_passed':checks['passed'],

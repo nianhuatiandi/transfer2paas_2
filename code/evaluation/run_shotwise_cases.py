@@ -62,6 +62,8 @@ def report(out,cases):
                        | {'cost_cny':r['cost'].get('estimated_total_cny'),'candidate_terms':r['candidate_terms']} for r in records],
              'five_case_equivalent_cny':billed_total,'new_api_spend_cny':new_spend,
              'complete_count':sum(r['status'].get('status')=='complete' for r in records),
+             'robustness_needs_review_count':sum(r['status'].get('robustness_needs_review',False) for r in records),
+             'case_count':len(cases),
              'cost_is_usage_estimate_not_invoice':True,'model':'qwen3.8-omni-flash',
              'stages_by_case':{r['case_id']:r['model_stages'] for r in records},
              'audio_review_enabled':True,'visual_review_enabled':False}
@@ -76,7 +78,7 @@ def report(out,cases):
 <title>五条视频：自动术语与音视频 caption</title><style>
 body{font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif;color:#19344b;background:#f3f6fa;max-width:1320px;margin:auto;padding:20px}h1{font-size:26px}h2{font-size:21px}aside,article,.controls{background:white;border:1px solid #d8e2eb;padding:18px;border-radius:8px;margin:15px 0}select{font:inherit;padding:7px;max-width:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}video{width:100%;max-height:480px;background:#111}a{color:#006fa9}table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;padding:8px;border-bottom:1px solid #dce4ed}.table{overflow-x:auto}.controls{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.notice{color:#705426}details{margin:14px 0}@media(max-width:650px){body{padding:10px}aside,article{padding:12px}h1{font-size:23px}}
 </style><h1>五条视频：视觉、音频与联合 caption</h1>
-<aside>全部使用 Qwen3.8-Omni-Flash；术语模式和动作粒度记录在各案例 experiment.json 中。视觉按镜头切分，短于 3 秒的片段并入相邻段；音频恢复旧版 v4 的完整处理分支。最后输入完整带音频视频和两份结果进行整合。视觉为带时间戳的源帧，目标 10 fps、每片最多 120 帧；联合输入为原视频，API 请求 fps=10。
+<aside>全部使用 Qwen3.8-Omni-Flash；术语模式和动作粒度记录在各案例 experiment.json 中。视觉按镜头切分，短于 3 秒的片段并入相邻段；每段输入无声视频，API 设置 fps=10，不在本地降帧或缩小分辨率。音频保留旧版 v4 的完整处理分支。最后输入完整带音频视频和两份结果进行整合，API 同样设置 fps=10。服务端实际采样未独立验证。
 <p>音频包含整段及重叠片段识别、语音分段、短促声音检测和局部复听，以及背景声处理。视觉没有另加复核。联合阶段在同次响应中先输出音画关系表，再据此生成故事线及中文展示稿。关系表可在单条视频页查看。支持领域词表或关闭术语输入，以及操作级或原子动作级标注。</p>
 <p class="notice">结果是模型候选。动作、声音及对应关系尚未人工确认；ID/时间格式检查不等于事实正确。若中文与英文有差异，请以英文原始输出追溯。每条问题见下方阅读记录。</p>
 <div class="table"><table><thead><tr><th>视频</th><th>时长</th><th>镜头 → 处理段</th><th>视觉记录</th><th>音频记录</th><th>估算费用/元</th></tr></thead><tbody>ROWS</tbody></table></div>
@@ -94,6 +96,9 @@ $('checks').textContent=c.status.status==='complete'?(c.status.fusion_format_pas
 $('case').onchange=()=>{history.replaceState(null,'','#'+$('case').value);show()};$('language').onchange=()=>show(false);
 if(D.some(c=>c.case_id===location.hash.slice(1)))$('case').value=location.hash.slice(1);show();
 </script></html>'''
+    page=page.replace('五条视频',str(len(cases))+' 条视频')
+    page=page.replace("o.textContent=c.name;","o.textContent=c.case_id+' · '+c.name;")
+    page=page.replace("$('case').onchange=", "const priorShow=show;show=function(changeVideo=true){priorShow(changeVideo);const c=D.find(x=>x.case_id===$('case').value);if(c.status.robustness_needs_review){$('checks').append(document.createTextNode(' 本条有容错后保留的待审内容。 '),link('容错记录',c.case_id+'/robustness_audit.json'));}};\n$('case').onchange=")
     (out/'review.html').write_text(page.replace('ROWS',rows).replace('PAYLOAD',payload),encoding='utf8')
     return summary
 
