@@ -1,110 +1,92 @@
-# Qwen 10 FPS 三阶段音视频 Caption 管道
+﻿# Qwen 音画联合 Caption 最终管线
 
-发布版：`native10-three-stage-20261204`。所有模型阶段使用 `qwen3.8-omni-flash`。核心实现和 prompt 来自当前 HD70 批次的固定快照；批量调度已整理成可移植入口，不导入 `output/test` 或历史 `sports_annotation` 中的代码。
+发布配置：`whole-av-two-visual-20261207`。固定用户确认的流程：**两次视觉观察与逐条争议复核 → 整段音频 + 波形候选 → 音画复审 → 英文联合成稿 → 网页阶段中文翻译**。
 
-## 与此前仓库版本的区别
+感知、复核和成稿使用 `qwen3.8-omni-flash`，展示翻译使用 `qwen-flash`。配置及代码校验值见 [final_pipeline_release.json](config/final_pipeline_release.json)。本版固定代码与 prompt，远端同名模型的服务端版本不由本仓库控制。
 
-| 项目 | 2026-12-02 已上传版 | 当前发布版 |
-| --- | --- | --- |
-| 视觉输入 | 带时间戳图片，目标10 FPS，每段最多120张，尺寸上限1280×960 | 原生无声视频，API `fps=10`，默认像素预算；不本地降帧或缩小分辨率 |
-| 联合输入 | 带原声视频，API `fps=10` | 保持这一方式 |
-| 音频 | v4识别、分段、复听 | 沿用框架，加入格式容错与待审记录 |
-| 长视频 | 核心限30秒 | 最长约28秒的连续窗口，展示稿恢复源视频时间 |
-| 批量调度 | 基础批量入口 | 可调并发、动态ETA、断点续跑、批次锁、日志及JSONL导出 |
+## 固定流程
 
-未加入后续试验中的 GPT 复核、独立视觉复核、逐动作放大或完整重写。
+1. **两次独立视觉观察**：按原有镜头/窗口处理无声原生视频，API 请求 `fps=10`，输出人物、每次动作、细节和近似起止时间。两次共有且一致的观察保留。
+2. **逐条争议复核**：仅出现一次或有细节分歧的动作均复核。每次发送一个争议点、该时段内的动作，以及前后各扩展 3 秒的画面；到源片段边界时截断。使用模型最终判断决定保留与描述。
+3. **整段音频与波形候选**：每个源视频使用完整原音轨，转换为 16 kHz 单声道 PCM。本地波形分析提供候选峰值时间，英文 prompt 要求逐次描述可辨认声音。候选仅作定位提示，允许拒绝候选及发现候选外声音。语音保留原文与英文翻译，音乐和环境声保留持续层。音频识别不输入视觉动作答案。
+4. **音画联合复审**：逐条音频事件检查其与画面动作/场景的关系，允许动作关联、场景背景、独立声音和无法确定。视觉和音频保留独立时间轴。
+5. **英文联合成稿**：输出 `Storyline`、`Action Details`、`Audio Events`、`Reconciliation Notes`，保留事件引用及审计。
+6. **网页与中文翻译**：制作网页时才调用 `qwen-flash` 翻译。网页保留英文原文、最终联合稿、两次视觉结果、争议复核、音频和音画复审，各阶段 prompt 可展开。
 
-## 三阶段流程
+长视频仍使用原有最长约 28 秒窗口。音频先对完整源音轨推理，再将事件投影到各窗口，跨窗口语音保留完整句子的来源范围。视觉与联合推理按窗口运行，尚无跨窗口全局人物/事件合并。`fps=10` 是 API 请求设置，服务端实际采样未独立测量。
 
-1. **视觉**：检测镜头，短于3秒的镜头并入相邻处理段。每段输入无声原生视频，以通用原子动作规则输出人物、动作简述、详细描述和近似时间。
-2. **音频**：独立进行整段与重叠片段识别、语音分段、短促声音局部复听和背景声整理。保留原音频分支的同步画面辅助策略；不输入视觉动作答案或预期次数。
-3. **联合**：输入带原声视频及两份观察，先生成音画关系，再生成英文 Storyline、Action Details、Audio Events、Reconciliation Notes，以及同次生成的中文展示稿。
+## 安装
 
-视觉和联合附件的 API `fps` 均为10，服务端实际采样未独立核验。短片段裁剪可能重新编码；完整处理段移除音轨时复制视频码流。推荐批量模式关闭专业词表，使用普通语言描述可见动作。
-
-原子动作是当前证据下可独立辨认的最小有意义视觉动作，不等于每个关节变化；允许动作并发、重复执行及保持状态。音画关系允许多对多，也允许声音独立存在。
-
-## 安装和运行70条视频
-
-需要 Python 3.10+、FFmpeg。以下命令在仓库根目录执行：
+需要 Python 3.10+ 和 FFmpeg。在仓库根目录执行：
 
 ```powershell
 py -3 -m venv .venv
 $pythonExe = ".venv/Scripts/python.exe"
 & $pythonExe -m pip install -r code/requirements.txt
 $env:PYTHONIOENCODING = "utf-8"
-& $pythonExe -u code/evaluation/run_batch.py --manifest code/config/hd70.json --out output/test/hd70_native10 --jobs 8 --api-concurrency 12 --progress-every 15
 ```
 
-将 FFmpeg 加入 `PATH`。模型和接口见 [config/provider.json](config/provider.json)，沿用实验中已配置的接口；请确认密钥与接口匹配。密钥从 `QWEN_API_KEY` 读取，未设置时终端提示隐藏输入，不写入仓库或日志。
+将 FFmpeg 加入 `PATH`。接口见 [provider.json](config/provider.json)。程序从 `QWEN_API_KEY` 读取密钥，未设置时提示隐藏输入。不要将密钥写入代码或清单。HD70 清单使用仓库相对路径，运行前须取得对应媒体文件。
 
-HD70清单使用仓库内视频的相对路径。全新环境须同时获取清单引用的视频；只有 `code/` 不能代替媒体文件。
+## 运行此前的前 10 个 case
+
+发布入口自动开启两次视觉观察和英文音画复审，包含已跑通实验的格式恢复与上传超时处理：
+
+```powershell
+& $pythonExe -u code/evaluation/run_final_pipeline.py --manifest code/config/hd70.json --out output/test/hd70_final_20261207 --cases HD70_0001 HD70_0002 HD70_0003 HD70_0004 HD70_0005 HD70_0006 HD70_0007 HD70_0008 HD70_0009 HD70_0010 --jobs 4 --api-concurrency 8
+& $pythonExe code/evaluation/build_final_report.py --batch output/test/hd70_final_20261207 --jobs 8
+```
+
+打开 `output/test/hd70_final_20261207/site/index.html`。去掉 `--cases` 及列表可运行全部 70 条；清单中的未运行条目可能仍显示为待处理。相同命令可续跑，已有成功且签名一致的阶段会复用。
+
+基础入口 `run_whole_audio_batch.py` 使用相同感知/成稿流程，但不安装额外的视觉格式恢复包装，需要显式传入 `--visual-vote-review --review-av-english`。推荐使用上面的发布入口。
 
 | 参数 | 作用 |
 | --- | --- |
-| `--jobs 8` | 同时处理8条视频 |
-| `--api-concurrency 12` | 最多12个同时进行的模型请求；单条视频的音频分支可包含多个请求 |
-| `--progress-every 15` | 每15秒显示完成视频/窗口、API并发、耗时和剩余时间 |
-| `--cases HD70_0001 HD70_0010` | 只运行指定条目 |
-| `--video-root <目录>` | 相对视频路径的基准，默认仓库根目录 |
-| `--check-only` | 检查输入与断点兼容性，不调用模型 |
-| `--prepare-only` / `--report-only` | 只准备媒体 / 离线刷新结果页 |
-| `--verbose` | 终端显示所有阶段日志；默认日志写入 `execution_runs/<时间>/stages.log` |
+| `--jobs` / `--api-concurrency` | 视频并发数 / 模型请求并发上限 |
+| `--cases` | 指定 case ID，省略时运行全部 |
+| `--video-root` | 相对媒体路径基准，默认为仓库根目录 |
+| `--check-only` | 检查清单、源文件哈希与续跑协议，不调用模型 |
+| `--prepare-only` | 只准备媒体 |
+| `--report-only` | 刷新基础进度页；完整中文网页用 `build_final_report.py` |
+| `--progress-every` / `--verbose` | 进度间隔 / 详细阶段日志 |
 
-完成两个新窗口后开始估算ETA，依据本次已完成视频时长的吞吐量；音频复杂度、重试和已有缓存会使估计波动。
+修改模型、prompt 或实现后应使用新输出目录。不要用新发布入口修改历史批次；本机 `hd70_whole_av_10_20261206` 保留原有签名和实验包装脚本。发布入口从源视频开始运行，不依赖 `output/test` 中的 Python 模块或已有视觉缓存。
 
-同一命令可续跑，成功且签名一致的阶段会复用。修改模型、prompt、输入或核心实现后应换输出目录；并发和日志参数可调整，每次启动记录实际配置。`Ctrl+C` 请求停止新调用并等待在途请求保存。批次锁防止同一目录被两个进程同时写入。
+## 输出与可追溯性
 
-意外中断的 partial 回答会归档，不作为完整结果使用；尚未返回用量的调用可能已收费，汇总会注明。小格式容错不补写事实：缺失序号保持未知，无效并发引用留作待审，`locomotion` 类型别名映射保留原值。视觉阶段最多一次相同输入重试，音频保留历史规则。
+批次目录保存 `cases.json`、`dataset_experiment.json`、`batch_summary.json`、`captions.jsonl`、`validation.json` 和用量记录。每个视频保存英文联合稿、视觉/音频观察与窗口计划。窗口内保留两次视觉结果、单项争议复核、完整音频和波形候选来源、音画复审、成稿、请求、原始回答及审计。
 
-本机正在运行的 `hd70_three_stage_native10_20261204_v01` 批次继续使用其固定入口和快照。不要将新发布入口指向该正在运行的目录；新环境使用上面的新输出目录。
+`site/` 保存各阶段网页、翻译及翻译 prompt；中文仅用于展示。格式恢复使用独立路径，保留失败回答。鉴权/额度失败不作为普通格式错误重试。
 
-## 自定义输入和单视频
+本地生成结果和媒体缓存位于 Git 忽略的 `output/` 中，不随本次代码发布上传。2026-12-06 的前 10 条试跑完成 15 个窗口，不代表模型描述已通过人工核验。该批次使用已有视觉缓存，并对个别失败请求和一条翻译做过有记录的恢复；新发布入口不保证重新采样时逐字复现。
 
-自定义JSON清单，路径相对仓库根目录，也可用绝对路径：
+## 当前已知限制
 
-```json
-{"cases":[{"case_id":"example","name":"示例","video":"video/example.mp4","duration_seconds":24.0}]}
-```
+波形峰值不等于声音事件，模型起止时间仍是估计。密集声音可能漏检、重复计数或出现不合理的相同长度。两次视觉一致也不构成人工真值，联合复审仍可能误判同步关系。翻译可能改变次数等语义，事件 ID/时间戳锚点检查不能发现所有翻译错误。
 
-通过 `--manifest path/to/cases.json` 使用。`duration_seconds` 可省略，会本地解码探测；已提供的时长用于ETA，实际切分仍依据源视频。可选 `source_sha256` 用于校验输入。
+**冻结管线不等于冻结 benchmark GT**。已发现的羽毛球次数翻译和音画时间对应问题仍需人工核验。本次发布保留原始模型行为，没有修改识别规则或修写历史模型结果。
 
-30秒以内可直接使用核心入口：
-
-```powershell
-& $pythonExe code/pipeline/8_shotwise_caption.py --video video/example.mp4 --out output/test/example --terminology-mode none --visual-granularity atomic
-```
-
-核心入口历史默认模式仍为 `domain`、`operation`，单独调用时请带上上述两个参数。推荐批量入口固定使用 `none`、`atomic`。文件的 `8_` 为历史编号，不表示八个模型阶段。
-
-## 目录
+## 代码入口与离线验证
 
 | 路径 | 用途 |
 | --- | --- |
-| [pipeline/8_shotwise_caption.py](pipeline/8_shotwise_caption.py) | 三阶段核心入口 |
-| [pipeline/runtime/](pipeline/runtime/) | 媒体、请求、音频、音画关系与容错 |
-| [evaluation/run_batch.py](evaluation/run_batch.py) | 推荐批量入口、并发、续跑、ETA |
-| [evaluation/run_dataset.py](evaluation/run_dataset.py) | 长视频窗口、时间恢复和浏览页 |
-| [evaluation/batch_console.py](evaluation/batch_console.py) | 进度、ETA、中断归档 |
-| [evaluation/batch_export.py](evaluation/batch_export.py) | 离线检查、JSONL和费用导出 |
-| [prompt/sequence/atomic_inventory.txt](prompt/sequence/atomic_inventory.txt) | 原子动作、简述和详述 |
-| [prompt/sequence/](prompt/sequence/) | 视觉及音频识别、分段、复听prompt |
-| [prompt/baselines/](prompt/baselines/) | 官方caption基础prompt与出处 |
-| [prompt/shotwise_caption/](prompt/shotwise_caption/) | 联合成稿、音画对应与中文展示规则 |
-| [config/hd70.json](config/hd70.json) | 70条视频清单与校验值 |
-| [config/native10_release.json](config/native10_release.json) | 版本来源及核心文件校验值 |
-
-可选词表仍在 `prompt/terminology/`；推荐批量流程不调用它。旧批量与离线回放工具保留，但推荐入口为 `run_batch.py`。
-
-## 输出、限制与验证
-
-批次根目录有 `review.html`、`batch_summary.json`、`progress_live.json`、`dataset_experiment.json`。每条视频有 `caption_en.txt`、`caption_zh.txt`、视觉/音频观察和窗口计划；`W001` 等目录保留请求、原始回答、关系、容错、代码和prompt快照。
-
-结束后自动导出 `captions.jsonl`（只含完整视频）、`usage_summary.json`（去重用量及历史费率估算，非账单）、`validation.json`（哈希、窗口覆盖、模型/FPS和必需文件检查）。可手动重建：
+| [evaluation/run_final_pipeline.py](evaluation/run_final_pipeline.py) | 推荐入口，固定最终流程开关 |
+| [evaluation/run_whole_audio_batch.py](evaluation/run_whole_audio_batch.py) | 整段音频、波形候选与英文 prompt |
+| [pipeline/visual_vote.py](pipeline/visual_vote.py) | 两次视觉匹配和逐条复核 |
+| [pipeline/av_event_review.py](pipeline/av_event_review.py) | 音画复审与成稿约束 |
+| [evaluation/visual_response_recovery.py](evaluation/visual_response_recovery.py) | 既有视觉格式/上传恢复 |
+| [evaluation/av_review_resume.py](evaluation/av_review_resume.py) | 音画复审遗漏恢复 |
+| [evaluation/build_final_report.py](evaluation/build_final_report.py) | 完整中文网页与翻译遗漏恢复 |
+| [evaluation/build_av_report.py](evaluation/build_av_report.py) | 网页和翻译基础实现 |
+| [evaluation/run_batch.py](evaluation/run_batch.py) | 并发、断点、进度和 ETA |
+| [pipeline/8_shotwise_caption.py](pipeline/8_shotwise_caption.py) | 核心视觉/成稿；历史编号不表示八个阶段 |
+| [prompt/shotwise_caption/](prompt/shotwise_caption/) | 争议、复审和成稿 prompt |
+| [config/hd70.json](config/hd70.json) | 70 条视频清单 |
 
 ```powershell
-& $pythonExe code/evaluation/batch_export.py --out output/test/hd70_native10
 & $pythonExe -m unittest discover -s code/tests -v
+& $pythonExe code/evaluation/run_final_pipeline.py --manifest code/config/hd70.json --out output/test/hd70_final_preflight --check-only
 ```
 
-长视频窗口独立推理，接缝可能切开动作或语音，跨窗口人物及事件未自动合并。音频瞬态检测仍受初始前景声音判断与音乐条件限制。时间近似，生成结果需人工核验；格式检查通过不代表动作、转写或音画对应正确。测试不调用付费模型。
+以上检查不调用付费模型。结构、覆盖、引用检查通过不等于事实正确。`native10_release.json` 保留为 2026-12-04 历史快照，不用于描述本版流程。

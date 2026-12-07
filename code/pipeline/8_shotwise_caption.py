@@ -28,31 +28,45 @@ from runtime import audio_pipeline
 from runtime import av_alignment
 from runtime import robustness
 from runtime.audio_requests import requester as audio_requester
+from av_event_review import REVIEW_PROMPT, audit_independent_audio, review_events, reviewed_fusion_prompt
+import visual_vote
 PROMPTS = ROOT/'code/prompt/shotwise_caption'
 OFFICIAL = ROOT/'code/prompt/baselines/qwen38_official_caption.txt'
 TERMINOLOGY_PROMPT=ROOT/'code/prompt/terminology/discover.txt'
 EXPERIMENT_SCHEMA='shotwise-caption/8-native-silent-visual'
 
 
-def active_prompt_hashes():
-    return {str(p.relative_to(ROOT)):file_hash(p) for p in ACTIVE_PROMPTS}
-
-
-def implementation_hashes():
-    paths=[Path(__file__),*Path(__file__).with_name('runtime').glob('*.py'),
-           ROOT/'code/config/provider.json', ROOT/'code/config/audio_restore_source.json']
+def active_prompt_hashes(review_av_english=False, visual_vote_review=False):
+    paths = list(ACTIVE_PROMPTS)
+    if review_av_english:
+        paths.append(REVIEW_PROMPT)
+    if visual_vote_review:
+        paths.extend((visual_vote.VOTE_PROMPT, visual_vote.DISPUTE_PROMPT))
     return {str(p.relative_to(ROOT)):file_hash(p) for p in paths}
 
 
-def compatible_experiment(prior, video, terminology_mode='domain', visual_granularity='operation'):
+def implementation_hashes(review_av_english=False, visual_vote_review=False):
+    paths=[Path(__file__),*Path(__file__).with_name('runtime').glob('*.py'),
+           ROOT/'code/config/provider.json', ROOT/'code/config/audio_restore_source.json']
+    if review_av_english:
+        paths.append(Path(__file__).with_name('av_event_review.py'))
+    if visual_vote_review:
+        paths.append(Path(visual_vote.__file__))
+    return {str(p.relative_to(ROOT)):file_hash(p) for p in paths}
+
+
+def compatible_experiment(prior, video, terminology_mode='domain', visual_granularity='operation',
+                          review_av_english=False, visual_vote_review=False):
     """Reuse only results with the same source and current automatic-term pipeline."""
     if prior.get('source_sha256')!=file_hash(video):return False
     return (prior.get('schema')==EXPERIMENT_SCHEMA
             and prior.get('terminology_mode')==terminology_mode
             and prior.get('visual_granularity')==visual_granularity
             and prior.get('script_sha256')==file_hash(Path(__file__))
-            and prior.get('implementation_hashes')==implementation_hashes()
-            and prior.get('prompt_hashes')==active_prompt_hashes())
+            and prior.get('review_av_english', False)==review_av_english
+            and prior.get('visual_vote_review', False)==visual_vote_review
+            and prior.get('implementation_hashes')==implementation_hashes(review_av_english, visual_vote_review)
+            and prior.get('prompt_hashes')==active_prompt_hashes(review_av_english, visual_vote_review))
 
 
 def normalize_stage_format(value, stage, length):
@@ -372,6 +386,10 @@ def run(args):
     video = args.video.resolve(); out = args.out.resolve(); out.mkdir(parents=True,exist_ok=True)
     terminology_mode=getattr(args,'terminology_mode','domain')
     visual_granularity=getattr(args,'visual_granularity','operation')
+    review_av_english = getattr(args, 'review_av_english', False)
+    visual_vote_review = getattr(args, 'visual_vote_review', False)
+    if visual_vote_review and args.reuse_initial_from:
+        raise ValueError('A single reused visual response cannot stand in for independent votes.')
     if terminology_mode not in ('domain','none') or visual_granularity not in ('operation','atomic'):
         raise ValueError('Unsupported terminology or granularity mode')
     info = inspect_source(video)
@@ -393,17 +411,24 @@ def run(args):
                 'reuse_audio_from':[str(p.resolve()) for p in getattr(args,'reuse_audio_from',None) or []],
                 'terminology_mode':terminology_mode,'visual_granularity':visual_granularity,
                 'script_sha256':file_hash(Path(__file__)),
-                'implementation_hashes':implementation_hashes(),
-                'prompt_hashes':active_prompt_hashes()}
+                'implementation_hashes':implementation_hashes(review_av_english, visual_vote_review),
+                'prompt_hashes':active_prompt_hashes(review_av_english, visual_vote_review)}
+    if review_av_english:
+        manifest['review_av_english'] = True
+        manifest['model_stages'].insert(-1, 'per_audio_event_av_review')
+    if visual_vote_review:
+        manifest['visual_vote_review'] = True
+        visual_index = manifest['model_stages'].index('single_visual_per_clip')
+        manifest['model_stages'][visual_index] = 'two_visual_observations_and_review'
     previous = out/'experiment.json'
     if previous.exists() and object_hash(read_json(previous))!=object_hash(manifest):
         raise ValueError('Experiment changed; use a fresh output directory')
     write_json(previous,manifest)
     snap = out/'implementation_snapshot';snap.mkdir(exist_ok=True)
     shutil.copy2(__file__,snap/Path(__file__).name)
-    for relative in implementation_hashes():
+    for relative in manifest['implementation_hashes']:
         p=ROOT/relative;target=snap/relative;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,target)
-    for p in ACTIVE_PROMPTS:
+    for p in [ROOT / relative for relative in manifest['prompt_hashes']]:
         target=snap/p.relative_to(ROOT);target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,target)
     shutil.copy2(OFFICIAL,snap/'official_prompt.txt')
     full_wav = out/'full.wav' if info['audio']['present'] else None
@@ -420,12 +445,20 @@ def run(args):
     with run_lock(out):
         candidate_terms=prepare_terms(video,out,terminology_mode)
         with ThreadPoolExecutor(4) as pool:
-            vf = [pool.submit(observe_visual,g,folder,refs,candidate_terms,
-                    args.reuse_initial_from/g['id'] if args.reuse_initial_from else None,visual_granularity) for g,folder,clip,wav,refs in prepared]
-            af = pool.submit(observe_restored_audio,video,out,full_wav,info['duration'],getattr(args,'reuse_audio_from',None))
-            visual_observations = [f.result() for f in vf]
+            if visual_vote_review:
+                af = pool.submit(observe_restored_audio,video,out,full_wav,info['duration'],getattr(args,'reuse_audio_from',None))
+                visual_votes = [[pool.submit(visual_vote.collect_visual_trial, observe_visual, g,
+                                             folder/'visual_votes'/f'trial_{trial:02}', refs, candidate_terms, None,
+                                             visual_granularity) for g,folder,clip,wav,refs in prepared]
+                                for trial in range(1, visual_vote.VISUAL_RUNS + 1)]
+                observations = [[request.result() for request in trial] for trial in visual_votes]
+                cast,visual = visual_vote.vote_and_resolve(out, video, info['duration'], observations, CFG, key)
+            else:
+                vf = [pool.submit(observe_visual,g,folder,refs,candidate_terms,
+                        args.reuse_initial_from/g['id'] if args.reuse_initial_from else None,visual_granularity) for g,folder,clip,wav,refs in prepared]
+                af = pool.submit(observe_restored_audio,video,out,full_wav,info['duration'],getattr(args,'reuse_audio_from',None))
+                cast,visual = annotations.source_events([f.result() for f in vf])
             audio = af.result()
-        cast,visual = annotations.source_events(visual_observations)
         visual['people']=cast
         visual['identity_policy']='Keep processing-clip-local identities; no separate identity or continuity model call.'
         write_json(out/'visual_global.json',visual);write_json(out/'audio_global.json',audio)
@@ -452,13 +485,20 @@ def run(args):
         prompt = OFFICIAL.read_text('utf8')+'\n\n'+(PROMPTS/'official_merge_adapter.txt').read_text('utf8')
         if visual_granularity=='atomic':prompt+='\n\n'+(PROMPTS/'atomic_merge_adapter.txt').read_text('utf8')
         prompt += '\n\nFALLIBLE ANNOTATION DATA:\n'+json.dumps(context,ensure_ascii=False)
-        prompt+='\n\nEND OF OBSERVATION DATA. OUTPUT CONTRACT:\n'+(PROMPTS/'av_alignment.txt').read_text('utf8')
+        contract = (PROMPTS/'av_alignment.txt').read_text('utf8')
         refs=[reference('video',video,fps=10)]
         provenance={'source_sha256':file_hash(video),'gt_supplied':False,'input':'original native video including original audio',
                     'official_prompt_sha256':file_hash(OFFICIAL),'adapted_output_and_observation_reconciliation':True}
+        if review_av_english:
+            review = review_events(out, visual, audio, info['duration'], shots, refs, CFG, key)
+            prompt = reviewed_fusion_prompt(prompt, contract, review, english_only=True)
+            provenance['review_sha256'] = object_hash(review)
+        else:
+            prompt += '\n\nEND OF OBSERVATION DATA. OUTPUT CONTRACT:\n' + contract
         combined=stage_text(out/'fusion','official_av_merge',prompt,refs,key,provenance,
                        ['<av_alignment>','</av_alignment>','## Storyline','## Action Details','## Audio Events','## Reconciliation Notes'])
-        (out/'caption_bilingual_raw.txt').write_text(combined,encoding='utf8')
+        raw_filename = 'caption_en_raw.txt' if review_av_english else 'caption_bilingual_raw.txt'
+        (out/raw_filename).write_text(combined,encoding='utf8')
         relations,prose,alignment_errors=av_alignment.extract(combined)
         write_json(out/'av_alignment_raw.json',relations)
         relations,phase_changes=av_alignment.normalize_uncertain_phases(relations)
@@ -468,6 +508,9 @@ def run(args):
             raw,zh=prose.split(marker,1);raw=raw.strip();zh=zh.strip()
         else:
             raw=prose;zh='本次联合输出缺少中文展示部分。请查看英文原文。'
+        if review_av_english:
+            zh = ''
+            alignment_errors += audit_independent_audio(relations, review, raw, '')
         raw_checks=av_alignment.audit(read_json(out/'av_alignment_raw.json'),visual,audio,raw,alignment_errors)
         write_json(out/'av_alignment_raw_audit.json',raw_checks)
         raw,en_changes=av_alignment.render_references(raw,relations)
@@ -481,12 +524,13 @@ def run(args):
         checks=fusion_audit(raw,visual,audio,info['duration'])
         (out/'caption_en.txt').write_text(raw,encoding='utf8')
         write_json(out/'fusion_audit.json',checks)
-        (out/'caption_zh.txt').write_text(zh,encoding='utf8')
         token_pattern=r'(?<!\d)\d{1,2}:\d{2}\.\d{3}(?!\d)|\b(?:NA|N|V|A)\d{3,4}\b'
-        write_json(out/'translation_audit.json',{'timestamp_and_id_sequence_preserved':re.findall(token_pattern,raw)==re.findall(token_pattern,zh),
-                    'chinese_display_present':marker in combined,'generated_in_same_fusion_call':True,
-                    'semantic_fidelity_human_verified':False})
-        render_page(out,video,groups)
+        if not review_av_english:
+            (out/'caption_zh.txt').write_text(zh,encoding='utf8')
+            write_json(out/'translation_audit.json',{'timestamp_and_id_sequence_preserved':re.findall(token_pattern,raw)==re.findall(token_pattern,zh),
+                        'chinese_display_present':marker in combined,'generated_in_same_fusion_call':True,
+                        'semantic_fidelity_human_verified':False})
+            render_page(out,video,groups)
         write_json(out/'status.json',{'status':'complete','visual_events':len(visual['events']),
                     'robustness_policy':robustness.POLICY,'robustness_needs_review':quality['requires_human_review'],
                     'robustness_flagged_audio_ids':flagged_audio,
@@ -494,7 +538,8 @@ def run(args):
                     'candidate_terms_sha256':file_hash(out/'candidate_terms.json'),
                     'audio_events':len(audio['events']),'fusion_format_passed':checks['passed'],
                     'av_alignment_passed':alignment_checks['passed'],
-                    'human_accuracy_evaluated':False,'english_characters':len(raw),'chinese_characters':len(zh)})
+                    'human_accuracy_evaluated':False,'english_characters':len(raw),'chinese_characters':len(zh),
+                    **({'caption_language':'en'} if review_av_english else {})})
 
 
 def main():
@@ -507,6 +552,8 @@ def main():
     p.add_argument('--terminology-mode',choices=('domain','none'),default='domain')
     p.add_argument('--visual-granularity',choices=('operation','atomic'),default='operation')
     p.add_argument('--prepare-only',action='store_true')
+    p.add_argument('--review-av-english',action='store_true',help='Review each audio event before English-only fusion')
+    p.add_argument('--visual-vote-review',action='store_true',help='Run two visual passes and review unmatched actions and disputes individually')
     args=p.parse_args()
     try:run(args)
     finally:

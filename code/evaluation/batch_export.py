@@ -11,6 +11,7 @@ def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main(out):
     global OUT
     OUT=Path(out).resolve()
+    english_only=read(OUT/'dataset_experiment.json',{}).get('caption_language')=='en'
     cases=read(OUT/'cases.json')['cases'];errors=[];checks=[];rows=[];unique={};unmetered=[]
     for case in cases:
         folder=OUT/case['case_id'];plan=read(folder/'window_plan.json');state=read(folder/'dataset_case_status.json',{})
@@ -23,10 +24,11 @@ def main(out):
             edge=w['end'];sub=folder/w['id'];s=read(sub/'status.json',{})
             if s.get('status')=='complete':
                 completed+=1
-                for filename in ('caption_zh.txt','caption_en.txt','caption_bilingual_raw.txt','visual_global.json','audio_global.json','fusion_audit.json','av_alignment_audit.json'):
+                required=('caption_en_raw.txt','av_event_review.json') if english_only else ('caption_zh.txt','caption_bilingual_raw.txt')
+                for filename in (*required,'caption_en.txt','visual_global.json','audio_global.json','fusion_audit.json','av_alignment_audit.json'):
                     p=sub/filename
                     if not p.exists() or not p.stat().st_size:errors.append(str(p.relative_to(OUT))+': missing')
-            for p in [*sub.glob('C*/inventory/attempt*/request.json'),*sub.glob('C*/batch_retry_once/inventory/attempt*/request.json'),sub/'fusion/request.json']:
+            for p in [*sub.glob('C*/**/inventory/attempt*/request.json'),sub/'fusion/request.json']:
                 if not p.exists():continue
                 request=read(p);attachments=request.get('attachments',[])
                 if request['inference']['model']!='qwen3.8-omni-flash':errors.append(str(p.relative_to(OUT))+': wrong model')
@@ -44,7 +46,8 @@ def main(out):
         if abs(edge-plan['duration'])>.002:errors.append(case['case_id']+': last edge')
         checks.append({'case_id':case['case_id'],'status':state.get('status'),'completed_windows':completed,'expected_windows':len(plan['windows']),'visual_requests':visual_requests,'fusion_requests':fusion_requests,'format_passed':state.get('format_passed'),'alignment_passed':state.get('alignment_passed'),'robustness_review_windows':state.get('robustness_review_windows',[]),'seam_review_required':len(plan['windows'])>1})
         if state.get('status')=='complete':
-            rows.append({**case,'source_sha256':plan['source_sha256'],'duration':plan['duration'],'caption_en':(folder/'caption_en.txt').read_text('utf8'),'caption_zh':(folder/'caption_zh.txt').read_text('utf8'),'visual_observations':read(folder/'visual_global.json'),'audio_observations':read(folder/'audio_global.json'),'window_plan':plan,'status':state,'human_verified':False})
+            rows.append({**case,'source_sha256':plan['source_sha256'],'duration':plan['duration'],'caption_en':(folder/'caption_en.txt').read_text('utf8'),'visual_observations':read(folder/'visual_global.json'),'audio_observations':read(folder/'audio_global.json'),'window_plan':plan,'status':state,'human_verified':False})
+            if not english_only:rows[-1]['caption_zh']=(folder/'caption_zh.txt').read_text('utf8')
     pt=ot=vt=cost=0
     for m in unique.values():
         u=m['usage'];a=u.get('prompt_tokens',0);b=u.get('completion_tokens',0);d=u.get('prompt_tokens_details') or {};cached=d.get('cached_tokens',0)

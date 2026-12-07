@@ -39,9 +39,10 @@ def shift_caption(text,offset,prefix):
     text=re.sub(r'(?<!\d)(\d{1,2}):(\d{2})\.(\d{3})(?!\d)',stamp,text)
     return re.sub(r'\b([VA]\d{4})\b',lambda m:prefix+'_'+m[1],text)
 
-def export_case(out,case):
+def export_case(out,case,english_only=False):
     folder=out/case['case_id'];plan=read_json(folder/'window_plan.json');windows=plan['windows'];finished=[];failure=[]
-    texts={'en':[],'zh':[]};visual=[];audio=[];reviews=[];cost=0.;format_ok=True;alignment_ok=True
+    texts={'en':[]} if english_only else {'en':[],'zh':[]}
+    visual=[];audio=[];reviews=[];cost=0.;format_ok=True;alignment_ok=True
     for w in windows:
         sub=folder/w['id'];state=read_json(sub/'batch_case_status.json') if (sub/'batch_case_status.json').exists() else {'status':'pending'}
         cost+=read_json(sub/'cost.json').get('new_api_spend_cny',0) if (sub/'cost.json').exists() else 0
@@ -73,13 +74,13 @@ def export_case(out,case):
         'robustness_review_windows':reviews,'seam_review_required':len(windows)>1,'format_passed':format_ok if finished else False,
         'alignment_passed':alignment_ok if finished else False,'new_api_spend_cny':cost,'factually_verified':False}
     write_json(folder/'dataset_case_status.json',status)
-    return {**case,**status,'windows':windows,'zh':(folder/'caption_zh.txt').read_text('utf8'),'en':(folder/'caption_en.txt').read_text('utf8')}
+    return {**case,**status,'windows':windows,'zh':'' if english_only else (folder/'caption_zh.txt').read_text('utf8'),'en':(folder/'caption_en.txt').read_text('utf8')}
 
-def report(out,cases):
+def report(out,cases,english_only=False):
     records=[]
     for c in cases:
         folder=out/c['case_id']
-        if (folder/'window_plan.json').exists():r=export_case(out,c)
+        if (folder/'window_plan.json').exists():r=export_case(out,c,english_only=english_only)
         else:r={**c,'status':'pending','windows':[],'zh':'正在准备。','en':'Preparing.'}
         r['video_url']=quote(os.path.relpath(c['video'],out).replace('\\','/'),safe='/.:');records.append(r)
     write_json(out/'review_data.json',records)
@@ -94,6 +95,11 @@ def report(out,cases):
     page=page.replace('70 条视频',f'{len(cases)} 条视频')
     page=page.replace('视觉、音频分别观察，随后联合输入生成中英结果。',
                       '视觉输入无声原生视频并设置 API fps=10；音频分支独立观察，随后输入带音频原视频生成中英结果。')
+    if english_only:
+        page=page.replace('生成中英结果','逐条复审音画关联并生成英文稿')
+        page=page.replace('<option value="zh">中文</option>','')
+        page=page.replace("link('中文全文',c.case_id+'/caption_zh.txt'),document.createTextNode(' · '),",'')
+        page=page.replace("c.case_id+'/'+w.id+'/review.html'","c.case_id+'/'+w.id+'/caption_en.txt'")
     temp=out/'review.tmp.html';temp.write_text(page.replace('PAYLOAD',payload),'utf8');temp.replace(out/'review.html')
     return summary
 
