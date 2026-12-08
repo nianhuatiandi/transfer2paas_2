@@ -1,0 +1,58 @@
+{
+  "event_id": "V0002",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "One knee remains near the ground during hand placement",
+  "final_observation": "As the hands descend to the floor, the left knee stays close to or touching the ground while the right hand is being placed.",
+  "evidence": "At 0.6s and 0.9s the left knee is visibly near or on the floor while the right hand reaches down and makes contact.",
+  "evidence_times": [
+    0.6,
+    0.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does one knee remain near the ground during the hand placement?",
+    "start": 0.3,
+    "end": 1.0,
+    "alternatives": [
+      "Trial 1: one knee remains near the ground",
+      "Trial 2: not mentioned"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0002_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0002_01",
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "One knee remains near the ground during hand placement",
+      "final_observation": "As the hands descend to the floor, the left knee stays close to or touching the ground while the right hand is being placed.",
+      "evidence": "At 0.6s and 0.9s the left knee is visibly near or on the floor while the right hand reaches down and makes contact.",
+      "evidence_times": [
+        0.6,
+        0.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

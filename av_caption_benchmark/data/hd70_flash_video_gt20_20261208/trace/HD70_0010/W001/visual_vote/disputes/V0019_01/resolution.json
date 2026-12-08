@@ -1,0 +1,58 @@
+{
+  "event_id": "V0019",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "legs bend and draw in as arms extend",
+  "final_observation": "Her legs bend and draw in beside her as she extends her arms.",
+  "evidence": "At 13.2 and 13.4, while lying prone and reaching her arms forward, her knees are bent and her feet are drawn in close to her hips.",
+  "evidence_times": [
+    13.2,
+    13.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she extend one leg while rolling through, or do her legs bend and draw in beside her as she extends her arms?",
+    "start": 13.2,
+    "end": 14.0,
+    "alternatives": [
+      "Trial 1: rolls through, extending one leg",
+      "Trial 2: legs bend and draw in beside her while arms slide forward"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0019_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0019_01",
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "legs bend and draw in as arms extend",
+      "final_observation": "Her legs bend and draw in beside her as she extends her arms.",
+      "evidence": "At 13.2 and 13.4, while lying prone and reaching her arms forward, her knees are bent and her feet are drawn in close to her hips.",
+      "evidence_times": [
+        13.2,
+        13.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

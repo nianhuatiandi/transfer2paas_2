@@ -1,0 +1,1976 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 35,
+  "excluded_event_ids": [
+    "V0009",
+    "V0025"
+  ],
+  "resolutions": [
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Knee bend, weight drop, and head turn",
+      "final_observation": "He bends his knees, drops his weight, and turns his head to one side.",
+      "evidence": "At 1.2s the man is in a slightly lower stance with his head turned to his right (viewer's left), confirming the knee bend, weight drop, and head turn.",
+      "evidence_times": [
+        1.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 1.1,
+        "end": 1.2
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Knee bend, weight drop, and head turn",
+          "final_observation": "He bends his knees, drops his weight, and turns his head to one side.",
+          "evidence": "At 1.2s the man is in a slightly lower stance with his head turned to his right (viewer's left), confirming the knee bend, weight drop, and head turn.",
+          "evidence_times": [
+            1.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Left arm thrust with right arm raised beside head",
+      "final_observation": "The left arm thrusts forward as the right bends up beside the head.",
+      "evidence": "At 1.3s the right arm is raised with a fist beside the head while the left arm extends forward at shoulder height, matching the described gesture.",
+      "evidence_times": [
+        1.3
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 1.1,
+        "end": 1.3
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Left arm thrust with right arm raised beside head",
+          "final_observation": "The left arm thrusts forward as the right bends up beside the head.",
+          "evidence": "At 1.3s the right arm is raised with a fist beside the head while the left arm extends forward at shoulder height, matching the described gesture.",
+          "evidence_times": [
+            1.3
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "At 2.7s the right arm is extended forward; at 2.8s both fists are at the chest in a guard (not crossed); at 2.9s the right arm rises overhead. No X-cross of both forearms occurs in this interval.",
+      "evidence_times": [
+        2.8,
+        2.9,
+        3.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 2.7,
+        "end": 3.0
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "At 2.7s the right arm is extended forward; at 2.8s both fists are at the chest in a guard (not crossed); at 2.9s the right arm rises overhead. No X-cross of both forearms occurs in this interval.",
+          "evidence_times": [
+            2.8,
+            2.9,
+            3.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Both hands rise to frame the face",
+      "final_observation": "Both hands rise to frame the face between the cross and the drop to the hips.",
+      "evidence": "At 4.2s and 4.3s, after the arms uncross, both hands are elevated to either side of the face before dropping to the hips at 4.5s.",
+      "evidence_times": [
+        4.2,
+        4.3
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Do both hands rise to frame the face between the cross and the drop to the hips?",
+        "start": 4.1,
+        "end": 4.4,
+        "alternatives": [
+          "Trial 2 reports both hands lift with elbows out to frame the face (V0012). Trial 1 does not mention this intermediate position."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0012_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Both hands rise to frame the face",
+          "final_observation": "Both hands rise to frame the face between the cross and the drop to the hips.",
+          "evidence": "At 4.2s and 4.3s, after the arms uncross, both hands are elevated to either side of the face before dropping to the hips at 4.5s.",
+          "evidence_times": [
+            4.2,
+            4.3
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Crossed arms open with hands rising beside face",
+      "final_observation": "The crossed arms open with hands rising to either side of the face.",
+      "evidence": "At 4.0s arms are crossed; by 4.2-4.3s the arms open and both hands rise to flank the face, confirming the described action.",
+      "evidence_times": [
+        4.2,
+        4.3
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 4.1,
+        "end": 4.4
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Crossed arms open with hands rising beside face",
+          "final_observation": "The crossed arms open with hands rising to either side of the face.",
+          "evidence": "At 4.0s arms are crossed; by 4.2-4.3s the arms open and both hands rise to flank the face, confirming the described action.",
+          "evidence_times": [
+            4.2,
+            4.3
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Head rotates to look over shoulder during T-hold",
+      "final_observation": "The head rotates to look over one shoulder during the hold.",
+      "evidence": "At 6.8s and 7.0s, while arms remain extended in a T-shape, the head is clearly turned to look over his left shoulder (viewer's right).",
+      "evidence_times": [
+        6.8,
+        7.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the head rotate to look over one shoulder during the hold?",
+        "start": 6.2,
+        "end": 7.0,
+        "alternatives": [
+          "Trial 1 reports the head rotates to look over one shoulder (V0009). Trial 2 does not mention head movement."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0016_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Head rotates to look over shoulder during T-hold",
+          "final_observation": "The head rotates to look over one shoulder during the hold.",
+          "evidence": "At 6.8s and 7.0s, while arms remain extended in a T-shape, the head is clearly turned to look over his left shoulder (viewer's right).",
+          "evidence_times": [
+            6.8,
+            7.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Left arm thrust forward, right fist retracts to chest",
+      "final_observation": "The left arm thrusts forward while the right fist retracts to the chest.",
+      "evidence": "At 8.3s the left arm is extending forward while the right arm pulls back toward the chest; at 8.4s the left arm is fully extended and the right fist is at the chest.",
+      "evidence_times": [
+        8.3,
+        8.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 8.1,
+        "end": 8.4
+      },
+      "folder": "V0019_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0019_01",
+          "event_id": "V0019",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Left arm thrust forward, right fist retracts to chest",
+          "final_observation": "The left arm thrusts forward while the right fist retracts to the chest.",
+          "evidence": "At 8.3s the left arm is extending forward while the right arm pulls back toward the chest; at 8.4s the left arm is fully extended and the right fist is at the chest.",
+          "evidence_times": [
+            8.3,
+            8.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0020",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Both arms fold into an X across the chest",
+      "final_observation": "After the left arm's forward extension, the forearms rotate inward and fold into an X across the chest.",
+      "evidence": "At 8.6s the left arm is still extended forward; by 8.8s the forearms are crossed in an X in front of the chest, marking the fold.",
+      "evidence_times": [
+        8.607,
+        8.807
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 8.4,
+        "end": 8.7
+      },
+      "folder": "V0020_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0020_01",
+          "event_id": "V0020",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Both arms fold into an X across the chest",
+          "final_observation": "After the left arm's forward extension, the forearms rotate inward and fold into an X across the chest.",
+          "evidence": "At 8.6s the left arm is still extended forward; by 8.8s the forearms are crossed in an X in front of the chest, marking the fold.",
+          "evidence_times": [
+            8.607,
+            8.807
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0021",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Left-arm extension and second cross between first cross and right punch",
+      "final_observation": "The sequence between the first cross and the right punch includes a left-arm extension and a second cross.",
+      "evidence": "First cross at 7.7-8.1s (V0018); left-arm extension at 8.1-8.4s (V0019); second cross at 8.4-8.7s (V0020); right punch follows at ~9.0s. The intermediate left extension and second cross are confirmed.",
+      "evidence_times": [
+        8.1,
+        8.3,
+        8.4,
+        8.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the sequence between the first cross and the right punch include a left-arm extension and a second cross?",
+        "start": 7.7,
+        "end": 8.9,
+        "alternatives": [
+          "Trial 1 describes only one cross followed by one right punch (V0011). Trial 2 describes cross, left arm forward, cross, then right arm forward (V0018–V0021)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0021_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0021_01",
+          "event_id": "V0021",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Left-arm extension and second cross between first cross and right punch",
+          "final_observation": "The sequence between the first cross and the right punch includes a left-arm extension and a second cross.",
+          "evidence": "First cross at 7.7-8.1s (V0018); left-arm extension at 8.1-8.4s (V0019); second cross at 8.4-8.7s (V0020); right punch follows at ~9.0s. The intermediate left extension and second cross are confirmed.",
+          "evidence_times": [
+            8.1,
+            8.3,
+            8.4,
+            8.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0022",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm extends forward after the cross",
+      "final_observation": "The right arm extends forward after the cross, not before it.",
+      "evidence": "At 8.8s the arms are crossed; at 9.0s the right arm is already fully extended forward, so the extension follows the cross.",
+      "evidence_times": [
+        8.807,
+        9.007
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the right arm extend forward before or after the cross in this interval?",
+        "start": 9.1,
+        "end": 9.6,
+        "alternatives": [
+          "Trial 1 reports right arm forward then cross (V0012). Trial 2 reports cross then right arm forward (V0022, V0023)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0022_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0022_01",
+          "event_id": "V0022",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right arm extends forward after the cross",
+          "final_observation": "The right arm extends forward after the cross, not before it.",
+          "evidence": "At 8.8s the arms are crossed; at 9.0s the right arm is already fully extended forward, so the extension follows the cross.",
+          "evidence_times": [
+            8.807,
+            9.007
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0024",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Both arms lift up above the head",
+      "final_observation": "The right arm rises overhead while the left hand lifts to face height, raising the arms above the head.",
+      "evidence": "At 9.5s the right arm is extended forward at shoulder height; by 9.9s the right arm is raised vertically overhead with the left hand up at the face.",
+      "evidence_times": [
+        9.507,
+        9.907
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 9.6,
+        "end": 9.9
+      },
+      "folder": "V0024_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0024_01",
+          "event_id": "V0024",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Both arms lift up above the head",
+          "final_observation": "The right arm rises overhead while the left hand lifts to face height, raising the arms above the head.",
+          "evidence": "At 9.5s the right arm is extended forward at shoulder height; by 9.9s the right arm is raised vertically overhead with the left hand up at the face.",
+          "evidence_times": [
+            9.507,
+            9.907
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0025",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "At 9.9s it is the right arm that is raised overhead while the left hand stays at the chest; at 10.1s the right leg kicks and the arms are in a chest guard. No frame shows the left arm above the head with the right hand at the waist.",
+      "evidence_times": [
+        9.907,
+        10.107
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 9.8,
+        "end": 10.1
+      },
+      "folder": "V0025_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0025_01",
+          "event_id": "V0025",
+          "status": "resolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "At 9.9s it is the right arm that is raised overhead while the left hand stays at the chest; at 10.1s the right leg kicks and the arms are in a chest guard. No frame shows the left arm above the head with the right hand at the waist.",
+          "evidence_times": [
+            9.907,
+            10.107
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0026",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "He lifts the right leg forward and up while the arms drop to a chest guard",
+      "final_observation": "The right leg rises into a forward kick while both hands drop to a guard at the chest.",
+      "evidence": "At 9.9s the right arm is raised overhead; by 10.1s the right leg is extended forward in a kick and both hands are at the chest.",
+      "evidence_times": [
+        9.907,
+        10.107
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 9.9,
+        "end": 10.2
+      },
+      "folder": "V0026_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0026_01",
+          "event_id": "V0026",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "He lifts the right leg forward and up while the arms drop to a chest guard",
+          "final_observation": "The right leg rises into a forward kick while both hands drop to a guard at the chest.",
+          "evidence": "At 9.9s the right arm is raised overhead; by 10.1s the right leg is extended forward in a kick and both hands are at the chest.",
+          "evidence_times": [
+            9.907,
+            10.107
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0027",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The right leg returns to the ground as the forearms fold into an X",
+      "final_observation": "The kicking right leg steps back down to a wide stance as the forearms fold into an X across the chest.",
+      "evidence": "At 10.1s the right leg is extended in a kick; by 10.4s both feet are planted in a wide stance with the forearms crossed in front of the chest.",
+      "evidence_times": [
+        10.107,
+        10.407
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 10.2,
+        "end": 10.5
+      },
+      "folder": "V0027_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0027_01",
+          "event_id": "V0027",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The right leg returns to the ground as the forearms fold into an X",
+          "final_observation": "The kicking right leg steps back down to a wide stance as the forearms fold into an X across the chest.",
+          "evidence": "At 10.1s the right leg is extended in a kick; by 10.4s both feet are planted in a wide stance with the forearms crossed in front of the chest.",
+          "evidence_times": [
+            10.107,
+            10.407
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0028",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "He lifts the right leg up to a chambered knee while balancing on the left, both hands in guard near the chest",
+      "final_observation": "The right leg rises to a chambered knee while he balances on the left leg, both hands held in guard at the chest.",
+      "evidence": "At 10.6s the right arm punches with both feet down; by 10.8s the right knee is raised and chambered while the left leg supports and the forearms are folded in guard.",
+      "evidence_times": [
+        10.607,
+        10.807
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 10.3,
+        "end": 10.6
+      },
+      "folder": "V0028_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0028_01",
+          "event_id": "V0028",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "He lifts the right leg up to a chambered knee while balancing on the left, both hands in guard near the chest",
+          "final_observation": "The right leg rises to a chambered knee while he balances on the left leg, both hands held in guard at the chest.",
+          "evidence": "At 10.6s the right arm punches with both feet down; by 10.8s the right knee is raised and chambered while the left leg supports and the forearms are folded in guard.",
+          "evidence_times": [
+            10.607,
+            10.807
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0029",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The right arm thrusts forward while the left fist retracts to the chest",
+      "final_observation": "The right arm thrusts straight forward while the left fist pulls back to the chest.",
+      "evidence": "At 10.8s the arms are folded in guard with the right knee raised; by 11.0s the right arm is fully extended forward and the left fist is at the chest.",
+      "evidence_times": [
+        10.807,
+        11.007
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 10.5,
+        "end": 10.8
+      },
+      "folder": "V0029_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0029_01",
+          "event_id": "V0029",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The right arm thrusts forward while the left fist retracts to the chest",
+          "final_observation": "The right arm thrusts straight forward while the left fist pulls back to the chest.",
+          "evidence": "At 10.8s the arms are folded in guard with the right knee raised; by 11.0s the right arm is fully extended forward and the left fist is at the chest.",
+          "evidence_times": [
+            10.807,
+            11.007
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0031",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The right leg steps down into a forward stance simultaneously with the arm extension",
+      "final_observation": "The chambered right leg steps down into a forward lunge stance at the same time the right arm extends forward.",
+      "evidence": "At 10.8s the right knee is chambered with the arms crossed; by 11.0s the right foot is planted forward in a lunge while the right arm is extended.",
+      "evidence_times": [
+        10.807,
+        11.007
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the right leg step down into a forward stance simultaneously with the arm extension?",
+        "start": 10.8,
+        "end": 11.6,
+        "alternatives": [
+          "Trial 1 reports the raised right leg descends to a forward stance as the arms extend (V0015). Trial 2 does not mention a leg step-down in this interval."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0031_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0031_01",
+          "event_id": "V0031",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The right leg steps down into a forward stance simultaneously with the arm extension",
+          "final_observation": "The chambered right leg steps down into a forward lunge stance at the same time the right arm extends forward.",
+          "evidence": "At 10.8s the right knee is chambered with the arms crossed; by 11.0s the right foot is planted forward in a lunge while the right arm is extended.",
+          "evidence_times": [
+            10.807,
+            11.007
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0033",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The body shifts as the left leg lifts off the ground with the knee bent",
+      "final_observation": "While holding the crossed-arm stance, the body shifts and the left leg lifts off the ground with the knee bent.",
+      "evidence": "At 12.6s both feet are planted in the crossed-arm stance; by 12.8s the left leg is raised with the knee bent while he balances on the right.",
+      "evidence_times": [
+        12.607,
+        12.807
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 12.4,
+        "end": 12.7
+      },
+      "folder": "V0033_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0033_01",
+          "event_id": "V0033",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The body shifts as the left leg lifts off the ground with the knee bent",
+          "final_observation": "While holding the crossed-arm stance, the body shifts and the left leg lifts off the ground with the knee bent.",
+          "evidence": "At 12.6s both feet are planted in the crossed-arm stance; by 12.8s the left leg is raised with the knee bent while he balances on the right.",
+          "evidence_times": [
+            12.607,
+            12.807
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0034",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The left leg executes the side kick",
+      "final_observation": "The left leg executes the side kick, extending horizontally to his left as the body turns away from the camera.",
+      "evidence": "At 12.8s the chambered leg is his left; at 13.0-13.2s, with his back turned toward the camera, the leg extended to the image left is his left leg.",
+      "evidence_times": [
+        12.807,
+        13.007,
+        13.207
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which leg executes the side kick?",
+        "start": 12.7,
+        "end": 13.6,
+        "alternatives": [
+          "Trial 1 reports the right leg snaps out to the side (V0017). Trial 2 reports the left leg extends outward to the side (V0032)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0034_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0034_01",
+          "event_id": "V0034",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The left leg executes the side kick",
+          "final_observation": "The left leg executes the side kick, extending horizontally to his left as the body turns away from the camera.",
+          "evidence": "At 12.8s the chambered leg is his left; at 13.0-13.2s, with his back turned toward the camera, the leg extended to the image left is his left leg.",
+          "evidence_times": [
+            12.807,
+            13.007,
+            13.207
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0036",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The left arm thrusts forward while the right fist retracts",
+      "final_observation": "The left arm thrusts forward while the right fist retracts to the chest.",
+      "evidence": "At 13.4s the left arm is extended forward and the right fist is at the chest; at 13.6s the arms fold into the cross, bracketing the thrust.",
+      "evidence_times": [
+        13.407,
+        13.607
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 13.6,
+        "end": 13.9
+      },
+      "folder": "V0036_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0036_01",
+          "event_id": "V0036",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The left arm thrusts forward while the right fist retracts",
+          "final_observation": "The left arm thrusts forward while the right fist retracts to the chest.",
+          "evidence": "At 13.4s the left arm is extended forward and the right fist is at the chest; at 13.6s the arms fold into the cross, bracketing the thrust.",
+          "evidence_times": [
+            13.407,
+            13.607
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0037",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The left arm extends forward",
+      "final_observation": "In this interval the left arm extends forward while the right fist retracts to the chest.",
+      "evidence": "At 13.6s the arms are crossed; by 13.8s the left arm is fully extended forward with the right fist at the chest.",
+      "evidence_times": [
+        13.607,
+        13.807
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which arm extends forward in the interval 13.9–14.9?",
+        "start": 13.9,
+        "end": 14.9,
+        "alternatives": [
+          "Trial 1 reports the right arm reaches forward open-handed (V0018). Trial 2 reports the left arm extends forward (V0034, V0036, V0038)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0037_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0037_01",
+          "event_id": "V0037",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The left arm extends forward",
+          "final_observation": "In this interval the left arm extends forward while the right fist retracts to the chest.",
+          "evidence": "At 13.6s the arms are crossed; by 13.8s the left arm is fully extended forward with the right fist at the chest.",
+          "evidence_times": [
+            13.607,
+            13.807
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0038",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The left arm thrusts forward again while the right stays at the chest",
+      "final_observation": "The left arm thrusts forward once more while the right hand remains at the chest.",
+      "evidence": "At 14.0s the arms are crossed; by 14.2s the left arm is extended forward again with the right fist held at the chest.",
+      "evidence_times": [
+        14.007,
+        14.207
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.2,
+        "end": 14.5
+      },
+      "folder": "V0038_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0038_01",
+          "event_id": "V0038",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The left arm thrusts forward again while the right stays at the chest",
+          "final_observation": "The left arm thrusts forward once more while the right hand remains at the chest.",
+          "evidence": "At 14.0s the arms are crossed; by 14.2s the left arm is extended forward again with the right fist held at the chest.",
+          "evidence_times": [
+            14.007,
+            14.207
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0039",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Both arms fold into an X across the chest",
+      "final_observation": "Both arms fold into an X across the chest after the left thrust.",
+      "evidence": "At 14.2s the left arm is extended; by 14.4s the forearms are crossed in an X in front of the chest.",
+      "evidence_times": [
+        14.207,
+        14.407
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.5,
+        "end": 14.8
+      },
+      "folder": "V0039_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0039_01",
+          "event_id": "V0039",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Both arms fold into an X across the chest",
+          "final_observation": "Both arms fold into an X across the chest after the left thrust.",
+          "evidence": "At 14.2s the left arm is extended; by 14.4s the forearms are crossed in an X in front of the chest.",
+          "evidence_times": [
+            14.207,
+            14.407
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0040",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The left arm thrusts forward once more while the right stays at the chest",
+      "final_observation": "The left arm thrusts forward again while the right hand stays at the chest.",
+      "evidence": "At 14.4s the arms are crossed; by 14.6s the left arm is extended forward with the right fist at the chest.",
+      "evidence_times": [
+        14.407,
+        14.607
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.8,
+        "end": 15.1
+      },
+      "folder": "V0040_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0040_01",
+          "event_id": "V0040",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The left arm thrusts forward once more while the right stays at the chest",
+          "final_observation": "The left arm thrusts forward again while the right hand stays at the chest.",
+          "evidence": "At 14.4s the arms are crossed; by 14.6s the left arm is extended forward with the right fist at the chest.",
+          "evidence_times": [
+            14.407,
+            14.607
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0041",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Both arms fold into an X and remain crossed",
+      "final_observation": "Both arms fold into an X across the chest and are held crossed.",
+      "evidence": "At 14.6s the left arm is extended; from 14.8s onward the forearms are crossed in an X and remain so through 15.6s.",
+      "evidence_times": [
+        14.807,
+        15.007,
+        15.407
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 15.1,
+        "end": 15.7
+      },
+      "folder": "V0041_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0041_01",
+          "event_id": "V0041",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Both arms fold into an X and remain crossed",
+          "final_observation": "Both arms fold into an X across the chest and are held crossed.",
+          "evidence": "At 14.6s the left arm is extended; from 14.8s onward the forearms are crossed in an X and remain so through 15.6s.",
+          "evidence_times": [
+            14.807,
+            15.007,
+            15.407
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0042",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The right hand extends forward in an open strike while the left fist chambers, then both arms sweep into a cross",
+      "final_observation": "The right hand extends forward in an open strike while the left fist chambers at the chest, and then both arms sweep into a cross.",
+      "evidence": "At 14.8s the left arm is extended with the right fist at the chest; by 15.0s the right hand reaches forward open while the left fist chambers, and at 15.2s the arms are swept into the cross.",
+      "evidence_times": [
+        14.807,
+        15.007,
+        15.207
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 15.1,
+        "end": 15.9
+      },
+      "folder": "V0042_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0042_01",
+          "event_id": "V0042",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The right hand extends forward in an open strike while the left fist chambers, then both arms sweep into a cross",
+          "final_observation": "The right hand extends forward in an open strike while the left fist chambers at the chest, and then both arms sweep into a cross.",
+          "evidence": "At 14.8s the left arm is extended with the right fist at the chest; by 15.0s the right hand reaches forward open while the left fist chambers, and at 15.2s the arms are swept into the cross.",
+          "evidence_times": [
+            14.807,
+            15.007,
+            15.207
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0043",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right open-hand extension during lunge",
+      "final_observation": "The right arm extends forward with an open hand (fingers spread) during the lunge, not a closed fist.",
+      "evidence": "At local 2.0-2.7s (processing 16.0-16.7s) the man is in a lunge with the right arm fully extended forward and the hand clearly open with spread fingers; no fist is visible.",
+      "evidence_times": [
+        16.1,
+        16.3,
+        16.5,
+        16.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the right arm extend with an open hand or a closed fist during the lunge?",
+        "start": 16.1,
+        "end": 16.9,
+        "alternatives": [
+          "Trial 1 describes the right arm extended forward with the left arm drawn back (V0020). Trial 2 describes the right arm extending forward in a lunge (V0040) without specifying hand shape."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0043_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0043_01",
+          "event_id": "V0043",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right open-hand extension during lunge",
+          "final_observation": "The right arm extends forward with an open hand (fingers spread) during the lunge, not a closed fist.",
+          "evidence": "At local 2.0-2.7s (processing 16.0-16.7s) the man is in a lunge with the right arm fully extended forward and the hand clearly open with spread fingers; no fist is visible.",
+          "evidence_times": [
+            16.1,
+            16.3,
+            16.5,
+            16.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0045",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Left arm reaches out while right hand rises to guard near the face",
+      "final_observation": "The left arm reaches out while the right hand rises to guard near the face.",
+      "evidence": "At local 1.8-2.0s (processing 15.8-16.0s) the right hand is raised near the face while the left arm is back; at local 2.1s (processing 16.1s) the left arm begins reaching out as the right hand transitions forward. The described action is visible in this interval.",
+      "evidence_times": [
+        15.8,
+        15.9,
+        16.0,
+        16.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.6,
+        "end": 17.2
+      },
+      "folder": "V0045_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0045_01",
+          "event_id": "V0045",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Left arm reaches out while right hand rises to guard near the face",
+          "final_observation": "The left arm reaches out while the right hand rises to guard near the face.",
+          "evidence": "At local 1.8-2.0s (processing 15.8-16.0s) the right hand is raised near the face while the left arm is back; at local 2.1s (processing 16.1s) the left arm begins reaching out as the right hand transitions forward. The described action is visible in this interval.",
+          "evidence_times": [
+            15.8,
+            15.9,
+            16.0,
+            16.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0046",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm extends forward",
+      "final_observation": "The right arm extends forward during the interval 16.6-17.9.",
+      "evidence": "At local 2.6-2.7s (processing 16.6-16.7s) the right arm is extended forward in the lunge. At local 2.8-3.7s (processing 16.8-17.7s) the left arm is extended forward. Since the disputed interval 16.6-17.9 spans both, the arm that extends forward changes from right to left; the right arm extends forward at the start of the interval.",
+      "evidence_times": [
+        16.6,
+        16.7,
+        16.8,
+        17.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which arm extends forward in the interval 16.6–17.9?",
+        "start": 16.6,
+        "end": 17.9,
+        "alternatives": [
+          "Trial 1 reports the right hand reaches forward open (V0021). Trial 2 reports the left arm extends forward (V0042, V0044)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0046_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0046_01",
+          "event_id": "V0046",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right arm extends forward",
+          "final_observation": "The right arm extends forward during the interval 16.6-17.9.",
+          "evidence": "At local 2.6-2.7s (processing 16.6-16.7s) the right arm is extended forward in the lunge. At local 2.8-3.7s (processing 16.8-17.7s) the left arm is extended forward. Since the disputed interval 16.6-17.9 spans both, the arm that extends forward changes from right to left; the right arm extends forward at the start of the interval.",
+          "evidence_times": [
+            16.6,
+            16.7,
+            16.8,
+            17.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0047",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Left arm thrusts forward while right stays at chest",
+      "final_observation": "The left arm thrusts forward while the right stays at the chest.",
+      "evidence": "At local 3.5-3.7s (processing 17.5-17.7s) the left arm is extended forward with open hand while the right arm is held at the chest.",
+      "evidence_times": [
+        17.5,
+        17.6,
+        17.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 17.5,
+        "end": 17.8
+      },
+      "folder": "V0047_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0047_01",
+          "event_id": "V0047",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Left arm thrusts forward while right stays at chest",
+          "final_observation": "The left arm thrusts forward while the right stays at the chest.",
+          "evidence": "At local 3.5-3.7s (processing 17.5-17.7s) the left arm is extended forward with open hand while the right arm is held at the chest.",
+          "evidence_times": [
+            17.5,
+            17.6,
+            17.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0048",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Both arms fold into an X and remain crossed",
+      "final_observation": "Both arms fold into an X and remain crossed.",
+      "evidence": "At local 3.8-4.4s (processing 17.8-18.4s) the forearms are crossed in an X in front of the chest and held in that position.",
+      "evidence_times": [
+        17.8,
+        18.0,
+        18.2,
+        18.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 17.8,
+        "end": 18.4
+      },
+      "folder": "V0048_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0048_01",
+          "event_id": "V0048",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Both arms fold into an X and remain crossed",
+          "final_observation": "Both arms fold into an X and remain crossed.",
+          "evidence": "At local 3.8-4.4s (processing 17.8-18.4s) the forearms are crossed in an X in front of the chest and held in that position.",
+          "evidence_times": [
+            17.8,
+            18.0,
+            18.2,
+            18.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0049",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm extends down and out while left fist stays at waist",
+      "final_observation": "The right arm extends down and out to the side while the left fist stays at the waist.",
+      "evidence": "At local 4.8-4.9s (processing 18.8-18.9s) the right arm is extended downward and outward while the left hand is at the waist area.",
+      "evidence_times": [
+        18.8,
+        18.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 18.1,
+        "end": 18.9
+      },
+      "folder": "V0049_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0049_01",
+          "event_id": "V0049",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right arm extends down and out while left fist stays at waist",
+          "final_observation": "The right arm extends down and out to the side while the left fist stays at the waist.",
+          "evidence": "At local 4.8-4.9s (processing 18.8-18.9s) the right arm is extended downward and outward while the left hand is at the waist area.",
+          "evidence_times": [
+            18.8,
+            18.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0050",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Left hand at waist",
+      "final_observation": "The left hand rests at the waist during the held stance.",
+      "evidence": "At local 5.1-7.2s (processing 19.1-21.2s) the man holds a wide stance with the right arm extended down and out; the left hand is consistently at the waist/hip area.",
+      "evidence_times": [
+        19.1,
+        19.5,
+        20.0,
+        20.5,
+        21.0,
+        21.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Where is the left hand during the held stance?",
+        "start": 19.1,
+        "end": 21.2,
+        "alternatives": [
+          "Trial 1 reports the left fist at the waist (V0023). Trial 2 reports the left fist at the chest (V0046)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0050_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0050_01",
+          "event_id": "V0050",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Left hand at waist",
+          "final_observation": "The left hand rests at the waist during the held stance.",
+          "evidence": "At local 5.1-7.2s (processing 19.1-21.2s) the man holds a wide stance with the right arm extended down and out; the left hand is consistently at the waist/hip area.",
+          "evidence_times": [
+            19.1,
+            19.5,
+            20.0,
+            20.5,
+            21.0,
+            21.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0051",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Extended arms drop toward the sides",
+      "final_observation": "The extended arms drop toward the sides.",
+      "evidence": "At local 7.2-7.3s (processing 21.2-21.3s) the right arm transitions from the extended down-and-out position toward the body, and the arms begin to move inward, consistent with dropping toward the sides.",
+      "evidence_times": [
+        21.2,
+        21.3,
+        21.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 21.2,
+        "end": 21.5
+      },
+      "folder": "V0051_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0051_01",
+          "event_id": "V0051",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Extended arms drop toward the sides",
+          "final_observation": "The extended arms drop toward the sides.",
+          "evidence": "At local 7.2-7.3s (processing 21.2-21.3s) the right arm transitions from the extended down-and-out position toward the body, and the arms begin to move inward, consistent with dropping toward the sides.",
+          "evidence_times": [
+            21.2,
+            21.3,
+            21.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0053",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hands meet in front of the chest",
+      "final_observation": "The hands meet in front of the chest, not the face.",
+      "evidence": "At local 7.8-8.4s (processing 21.8-22.4s) the arms are crossed/folded in an X in front of the chest area; the hands are at chest level, not at face level.",
+      "evidence_times": [
+        21.8,
+        22.0,
+        22.2,
+        22.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Do the hands meet in front of the face or the chest?",
+        "start": 21.8,
+        "end": 22.4,
+        "alternatives": [
+          "Trial 1 reports the hands come together in front of the face (V0024). Trial 2 reports the hands press together in front of the chest (V0049)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0053_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0053_01",
+          "event_id": "V0053",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Hands meet in front of the chest",
+          "final_observation": "The hands meet in front of the chest, not the face.",
+          "evidence": "At local 7.8-8.4s (processing 21.8-22.4s) the arms are crossed/folded in an X in front of the chest area; the hands are at chest level, not at face level.",
+          "evidence_times": [
+            21.8,
+            22.0,
+            22.2,
+            22.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

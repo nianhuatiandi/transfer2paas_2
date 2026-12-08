@@ -1,0 +1,88 @@
+{
+  "people": [
+    {"id": "P1", "appearance": "Male gymnast wearing a black short-sleeved shirt, white trousers and white shoes, with wristbands and chalked hands"}
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Male gymnast in black shirt and white trousers",
+      "kind": "state",
+      "activity": "Parallel-bars routine in a gym",
+      "label": "Holding body inverted with legs straight up",
+      "brief": "The gymnast holds his body fully upside down, legs together pointing vertically, balanced on straight arms over the two bars.",
+      "detail": "At the start the gymnast is already inverted, head near the bars and legs extended straight up out of frame; over this interval he maintains that vertical upside-down posture with arms locked straight and legs together, while the camera tilts upward to reveal his whole inverted body against the wall mural.",
+      "start": 0.0,
+      "end": 3.0,
+      "sequence_group": 1,
+      "execution_time": 1.5,
+      "body_parts": ["arms", "torso", "legs", "head"],
+      "movement_roles": ["support", "inverted hold"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 0.0, "observation": "inverted body, head down near bars, legs up out of frame"},
+        {"time": 1.0, "observation": "full inverted posture visible, legs straight together pointing up"},
+        {"time": 2.5, "observation": "still holding vertical upside-down position on straight arms"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Male gymnast in black shirt and white trousers",
+      "kind": "motion",
+      "activity": "Parallel-bars routine in a gym",
+      "label": "Lowering out of the inverted hold into a swing",
+      "brief": "The gymnast tilts his body forward and downward from the upside-down hold, swinging his legs around until he passes through an upright arm-support position.",
+      "detail": "Beginning from the held inverted posture, the gymnast lets his body angle forward and down, his legs sweeping around as his arms stay straight on the bars; he ends this phase upright on straight arms with his legs hanging and swinging beneath him.",
+      "start": 3.0,
+      "end": 4.8,
+      "sequence_group": 1,
+      "execution_time": 3.9,
+      "body_parts": ["arms", "torso", "legs"],
+      "movement_roles": ["swing", "transition"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 3.2, "observation": "body tilting forward from vertical, legs still raised"},
+        {"time": 4.7, "observation": "body horizontal with arms straight, legs swinging up"},
+        {"time": 4.8, "observation": "upright on straight arms, legs hanging and swinging"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Male gymnast in black shirt and white trousers",
+      "kind": "motion",
+      "activity": "Parallel-bars routine in a gym",
+      "label": "Continuous swinging between upright support and inverted positions",
+      "brief": "The gymnast repeatedly swings his body up into an upside-down position and back down through an upright arm-support position, the cycles too fast to resolve individually.",
+      "detail": "After the initial descent, the gymnast keeps swinging on the bars: his body rises with legs pointing up into a brief inverted posture, then falls back through a forward-lean and upright support with legs hanging, and rises inverted again, repeating this up-and-down swinging motion several times until the clip ends with him inverted and angled on one extended arm.",
+      "start": 4.8,
+      "end": 6.8,
+      "sequence_group": 1,
+      "execution_time": 5.8,
+      "body_parts": ["arms", "torso", "legs"],
+      "movement_roles": ["repeated swing", "inverted", "support"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 5.2, "observation": "forward lean, body horizontal on straight arms"},
+        {"time": 5.8, "observation": "inverted, legs up, head down on bars"},
+        {"time": 6.3, "observation": "upright support, legs swinging beneath"},
+        {"time": 6.8, "observation": "inverted and angled with one arm extended"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [],
+  "uncertainties": [
+    "The number of individual swing cycles in V0003 cannot be resolved at this frame rate; described as a continuous operation with unresolved repetition.",
+    "The figure painted on the wall mural is background, not a second person, and performs no action."
+  ]
+}

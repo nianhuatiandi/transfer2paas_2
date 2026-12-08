@@ -1,0 +1,54 @@
+{
+  "event_id": "V0013",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Crossed arms open with hands rising beside face",
+  "final_observation": "The crossed arms open with hands rising to either side of the face.",
+  "evidence": "At 4.0s arms are crossed; by 4.2-4.3s the arms open and both hands rise to flank the face, confirming the described action.",
+  "evidence_times": [
+    4.2,
+    4.3
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 4.1,
+    "end": 4.4
+  },
+  "folder": "V0013_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Crossed arms open with hands rising beside face",
+      "final_observation": "The crossed arms open with hands rising to either side of the face.",
+      "evidence": "At 4.0s arms are crossed; by 4.2-4.3s the arms open and both hands rise to flank the face, confirming the described action.",
+      "evidence_times": [
+        4.2,
+        4.3
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

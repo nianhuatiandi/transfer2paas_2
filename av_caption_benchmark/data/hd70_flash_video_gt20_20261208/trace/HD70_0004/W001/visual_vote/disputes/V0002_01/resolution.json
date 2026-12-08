@@ -1,0 +1,60 @@
+{
+  "event_id": "V0002",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Plays a net shot, tilting head upward",
+  "final_observation": "After sending the shuttle, P1 lowers the racket while tilting his head upward to track the shuttle's flight.",
+  "evidence": "At 0.9s-1.1s, P1's chin is raised and his gaze is directed upward while the racket arm drops to his side.",
+  "evidence_times": [
+    0.9,
+    1.0,
+    1.1
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1 tilt his head upward while lowering the racket?",
+    "start": 0.7,
+    "end": 1.12,
+    "alternatives": [
+      "P1 tilts the head upward tracking something above",
+      "No head tilt is reported"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0002_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0002_01",
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Plays a net shot, tilting head upward",
+      "final_observation": "After sending the shuttle, P1 lowers the racket while tilting his head upward to track the shuttle's flight.",
+      "evidence": "At 0.9s-1.1s, P1's chin is raised and his gaze is directed upward while the racket arm drops to his side.",
+      "evidence_times": [
+        0.9,
+        1.0,
+        1.1
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

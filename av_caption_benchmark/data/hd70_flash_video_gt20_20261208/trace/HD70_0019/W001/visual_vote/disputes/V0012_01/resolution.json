@@ -1,0 +1,62 @@
+{
+  "event_id": "V0012",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "second rocking segment begins and ends",
+  "final_observation": "The right man's second rocking segment begins at about 6.0 seconds after the kick and continues until about 9.4 seconds, when he starts turning sideways again.",
+  "evidence": "Rocking resumes at 6.0 and persists through 9.1, with the side pivot beginning at 9.4-9.6.",
+  "evidence_times": [
+    6.0,
+    7.5,
+    9.1,
+    9.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "When does the second rocking segment begin and end?",
+    "start": 5.8,
+    "end": 9.5,
+    "alternatives": [
+      "Begins at 6.0 and ends at 9.5 seconds.",
+      "Begins at 5.8 and ends at 9.3 seconds."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0012_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0012_01",
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second rocking segment begins and ends",
+      "final_observation": "The right man's second rocking segment begins at about 6.0 seconds after the kick and continues until about 9.4 seconds, when he starts turning sideways again.",
+      "evidence": "Rocking resumes at 6.0 and persists through 9.1, with the side pivot beginning at 9.4-9.6.",
+      "evidence_times": [
+        6.0,
+        7.5,
+        9.1,
+        9.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

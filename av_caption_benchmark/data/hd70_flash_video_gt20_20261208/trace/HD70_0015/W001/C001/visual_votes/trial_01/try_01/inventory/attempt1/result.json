@@ -1,0 +1,446 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot"
+    },
+    {
+      "id": "P2",
+      "appearance": "Adult man with short brown hair, wearing a black short-sleeve shirt with white shoulder stripes, red sweatpants and sneakers"
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Young boy in red-and-white top",
+      "kind": "state",
+      "activity": "Hanging from the parallel bars at the start of the drill",
+      "label": "Hangs from the bars with body vertical",
+      "brief": "The boy hangs straight down from the parallel bars with arms fully extended and feet near the mat.",
+      "detail": "At the opening the boy grips the bar with both hands, arms stretched overhead, torso and legs hanging vertically in line, toes pointing down close to the blue mat; the coach stands beside him uncontacted.",
+      "start": 0.0,
+      "end": 0.3,
+      "sequence_group": 1,
+      "execution_time": 0.15,
+      "body_parts": [
+        "arms",
+        "hands",
+        "torso",
+        "legs"
+      ],
+      "movement_roles": [
+        "support"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Boy hanging vertically from the bar, arms extended, feet near mat; coach standing beside"
+        }
+      ],
+      "visible_text": "",
+      "posture": "hanging",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Young boy in red-and-white top",
+      "kind": "motion",
+      "activity": "Lifting the legs from the hang",
+      "label": "Swings legs upward to a vertical position",
+      "brief": "The boy swings his straight legs up from the vertical hang until they point overhead.",
+      "detail": "Starting from the hanging position, the boy raises both straight legs forward and upward while his body tilts back, ending with legs nearly vertical above the bar and torso horizontal, still gripping the bar.",
+      "start": 0.3,
+      "end": 1.3,
+      "sequence_group": 1,
+      "execution_time": 0.8,
+      "body_parts": [
+        "legs",
+        "torso",
+        "arms"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.5,
+          "observation": "Legs swinging up, body tilting back"
+        },
+        {
+          "time": 1.2,
+          "observation": "Legs vertical overhead, torso horizontal, coach holding torso"
+        }
+      ],
+      "visible_text": "",
+      "posture": "hanging",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Young boy in red-and-white top",
+      "kind": "motion",
+      "activity": "Holding a horizontal position",
+      "label": "Lowers legs to a horizontal hold and maintains it",
+      "brief": "The boy lowers his raised legs to a straight horizontal position in front of him and holds it.",
+      "detail": "From the legs-vertical position the boy lowers his extended legs until his body forms a horizontal line with legs stretched forward, holding this position for several seconds while the coach supports his torso.",
+      "start": 1.3,
+      "end": 4.8,
+      "sequence_group": 1,
+      "execution_time": 3.05,
+      "body_parts": [
+        "legs",
+        "torso",
+        "arms"
+      ],
+      "movement_roles": [
+        "agent",
+        "support"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.0,
+          "observation": "Legs lowered toward horizontal"
+        },
+        {
+          "time": 3.5,
+          "observation": "Body and legs held horizontal, coach supporting waist"
+        }
+      ],
+      "visible_text": "",
+      "posture": "hanging",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P1",
+      "actor": "Young boy in red-and-white top",
+      "kind": "motion",
+      "activity": "Re-lifting the legs to begin the rotation",
+      "label": "Swings legs from horizontal up to vertical",
+      "brief": "The boy lifts his extended legs from the horizontal hold back up to a vertical position.",
+      "detail": "From the horizontal hold the boy raises his straight legs upward again until they point overhead, preparing to rotate around the bar while the coach keeps his hands on the torso.",
+      "start": 4.8,
+      "end": 6.2,
+      "sequence_group": 1,
+      "execution_time": 1.4,
+      "body_parts": [
+        "legs",
+        "torso"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 5.5,
+          "observation": "Legs rising from horizontal"
+        },
+        {
+          "time": 6.0,
+          "observation": "Legs vertical overhead, body tucked"
+        }
+      ],
+      "visible_text": "",
+      "posture": "hanging",
+      "evidence": ""
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P1",
+      "actor": "Young boy in red-and-white top",
+      "kind": "motion",
+      "activity": "Repeated swinging/rotation around the bar",
+      "label": "Performs continuous repeated rotations around the bar",
+      "brief": "The boy swings his body in a continuous series of rotations around the bar, cycling legs up and over repeatedly.",
+      "detail": "The boy repeatedly rotates his body around the bar: legs rise vertical, the body inverts and swings over and around the bar, then returns to legs-up, cycling through several similar swings. The cycles are rapid and cannot be resolved into a definite count; the coach keeps his hands on the torso throughout to guide each pass.",
+      "start": 6.2,
+      "end": 13.4,
+      "sequence_group": 1,
+      "execution_time": 7.2,
+      "body_parts": [
+        "legs",
+        "torso",
+        "arms"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [
+        "legs up",
+        "invert and rotate",
+        "return to legs up"
+      ],
+      "evidence_frames": [
+        {
+          "time": 7.5,
+          "observation": "Legs over the bar, body inverted"
+        },
+        {
+          "time": 9.0,
+          "observation": "Legs vertical again after a rotation"
+        },
+        {
+          "time": 11.0,
+          "observation": "Body rotating around the bar"
+        },
+        {
+          "time": 13.0,
+          "observation": "Legs vertical, another cycle"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0006",
+      "actor_id": "P1",
+      "actor": "Young boy in red-and-white top",
+      "kind": "motion",
+      "activity": "Rising onto the top of the bars",
+      "label": "Rotates up onto the bars into a V-sit support",
+      "brief": "The boy finishes a rotation by bringing his body above the bar and pressing into a V-shaped support on top of the bars.",
+      "detail": "After the final swing the boy's body comes up on top of the bar; he presses down with his hands and lifts his legs into a V-shape, sitting on the bars with legs raised, supported upward by the coach's hands on his torso.",
+      "start": 13.4,
+      "end": 15.0,
+      "sequence_group": 1,
+      "execution_time": 1.6,
+      "body_parts": [
+        "arms",
+        "torso",
+        "legs"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 14.0,
+          "observation": "Body above the bar, coach pushing up"
+        },
+        {
+          "time": 14.5,
+          "observation": "V-sit on top of the bars"
+        }
+      ],
+      "visible_text": "",
+      "posture": "seated",
+      "evidence": ""
+    },
+    {
+      "id": "V0007",
+      "actor_id": "P1",
+      "actor": "Young boy in red-and-white top",
+      "kind": "motion",
+      "activity": "Settling into an upright top support",
+      "label": "Lowers legs and rises to an upright support on the bars",
+      "brief": "The boy lowers his raised legs and straightens his body into an upright support position on top of the bars.",
+      "detail": "From the V-sit the boy lowers his extended legs forward and down, pressing through his arms until his torso is upright and he is balanced in a top support on the parallel bars, no longer held by the coach.",
+      "start": 15.0,
+      "end": 16.5,
+      "sequence_group": 1,
+      "execution_time": 1.5,
+      "body_parts": [
+        "arms",
+        "torso",
+        "legs"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 15.5,
+          "observation": "Legs lowering, body rising"
+        },
+        {
+          "time": 16.5,
+          "observation": "Upright support on top of bars, coach stepping away"
+        }
+      ],
+      "visible_text": "",
+      "posture": "seated",
+      "evidence": ""
+    },
+    {
+      "id": "V0008",
+      "actor_id": "P2",
+      "actor": "Adult man in black shirt and red pants",
+      "kind": "motion",
+      "activity": "Moving in to spot",
+      "label": "Steps in and grasps the gymnast's torso",
+      "brief": "The coach steps toward the hanging boy and places his hands around the boy's torso to support him.",
+      "detail": "As the boy begins to lift his legs, the coach shifts closer and wraps his arms around the boy's waist and back, establishing a spotting hold.",
+      "start": 0.2,
+      "end": 1.0,
+      "sequence_group": 2,
+      "execution_time": 0.8,
+      "body_parts": [
+        "arms",
+        "hands",
+        "legs"
+      ],
+      "movement_roles": [
+        "support"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.5,
+          "observation": "Coach moving in, hands reaching to torso"
+        },
+        {
+          "time": 0.8,
+          "observation": "Coach holding boy's torso"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0009",
+      "actor_id": "P2",
+      "actor": "Adult man in black shirt and red pants",
+      "kind": "motion",
+      "activity": "Continuous spotting during the drill",
+      "label": "Supports the gymnast's torso throughout the swings",
+      "brief": "The coach keeps his hands on the boy's torso, moving with each swing and rotation to guide him.",
+      "detail": "Throughout the horizontal hold and the repeated rotations, the coach maintains contact with the boy's torso, adjusting his grip and body position to follow the boy's movement around the bar.",
+      "start": 1.0,
+      "end": 13.4,
+      "sequence_group": 2,
+      "execution_time": 12.4,
+      "body_parts": [
+        "arms",
+        "hands",
+        "torso"
+      ],
+      "movement_roles": [
+        "support"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 3.0,
+          "observation": "Coach holding torso during horizontal hold"
+        },
+        {
+          "time": 9.0,
+          "observation": "Coach supporting during rotation"
+        },
+        {
+          "time": 12.0,
+          "observation": "Coach still holding torso"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0010",
+      "actor_id": "P2",
+      "actor": "Adult man in black shirt and red pants",
+      "kind": "motion",
+      "activity": "Lifting the gymnast onto the bars",
+      "label": "Pushes the gymnast upward onto the bars",
+      "brief": "The coach extends his arms and pushes the boy's torso upward to help him get on top of the bars.",
+      "detail": "At the end of the final rotation the coach raises his arms and pushes up on the boy's back and torso, lifting him into the top support position.",
+      "start": 13.4,
+      "end": 15.2,
+      "sequence_group": 2,
+      "execution_time": 1.8,
+      "body_parts": [
+        "arms",
+        "hands"
+      ],
+      "movement_roles": [
+        "support"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 14.0,
+          "observation": "Coach arms extended, pushing boy up"
+        },
+        {
+          "time": 14.8,
+          "observation": "Boy on top of bars, coach's hands still on torso"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0011",
+      "actor_id": "P2",
+      "actor": "Adult man in black shirt and red pants",
+      "kind": "motion",
+      "activity": "Releasing the spot",
+      "label": "Steps back and lowers his arms",
+      "brief": "The coach releases the boy, steps away and drops his arms to his sides.",
+      "detail": "Once the boy is balanced in the upright top support, the coach lets go, steps back from the bars and lowers his raised arms.",
+      "start": 15.6,
+      "end": 16.5,
+      "sequence_group": 2,
+      "execution_time": 0.9,
+      "body_parts": [
+        "arms",
+        "legs"
+      ],
+      "movement_roles": [
+        "support"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 16.2,
+          "observation": "Coach arms coming down, stepping back"
+        },
+        {
+          "time": 16.5,
+          "observation": "Coach standing away from bars"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0002",
+      "right_id": "V0008",
+      "evidence": "Legs rising while coach steps in and grasps torso"
+    },
+    {
+      "left_id": "V0005",
+      "right_id": "V0009",
+      "evidence": "Repeated rotations occur while coach continuously supports torso"
+    },
+    {
+      "left_id": "V0006",
+      "right_id": "V0010",
+      "evidence": "Boy rises onto bars as coach pushes upward"
+    },
+    {
+      "left_id": "V0007",
+      "right_id": "V0011",
+      "evidence": "Boy settles upright as coach steps back and lowers arms"
+    }
+  ],
+  "uncertainties": [
+    "The exact number of rotation cycles in the middle swing sequence cannot be resolved from the frames."
+  ]
+}

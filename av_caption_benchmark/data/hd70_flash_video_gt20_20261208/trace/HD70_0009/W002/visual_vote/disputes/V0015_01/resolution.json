@@ -1,0 +1,58 @@
+{
+  "event_id": "V0015",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Arms spread to the sides during leg lift",
+  "final_observation": "During the leg lift her arms are spread out to the sides at shoulder height, not simply moving upward.",
+  "evidence": "Local 7.7-7.8s frames show one knee raised with both arms extended outward to the sides.",
+  "evidence_times": [
+    14.7,
+    14.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Are the arms spread to the sides (Trial 2 V0019) or simply moving up (Trial 1 V0008) during the leg lift?",
+    "start": 14.6,
+    "end": 15.15,
+    "alternatives": [
+      "Trial 1: arms are up",
+      "Trial 2: arms open out to the sides at shoulder height"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0015_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0015_01",
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms spread to the sides during leg lift",
+      "final_observation": "During the leg lift her arms are spread out to the sides at shoulder height, not simply moving upward.",
+      "evidence": "Local 7.7-7.8s frames show one knee raised with both arms extended outward to the sides.",
+      "evidence_times": [
+        14.7,
+        14.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

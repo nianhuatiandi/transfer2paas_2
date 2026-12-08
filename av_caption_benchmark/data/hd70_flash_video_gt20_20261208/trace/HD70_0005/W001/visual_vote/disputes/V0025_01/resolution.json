@@ -1,0 +1,58 @@
+{
+  "event_id": "V0025",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P1's return swing begins at approximately 20.3 s.",
+  "final_observation": "P1's return swing begins at approximately 20.3 s, not 20.5 s; by 20.5 the swing is already in full mid-motion.",
+  "evidence": "At local 6.0 (processing 20.0), P1 is still in a static ready stance. At local 6.5 (processing 20.5), P1's racket shows clear motion blur and the arm is fully extended in a mid-swing follow-through, indicating the swing started before 20.5, closer to 20.3.",
+  "evidence_times": [
+    20.014,
+    20.514
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Did P1's return swing begin at 20.3 s or at 20.5 s?",
+    "start": 20.3,
+    "end": 20.5,
+    "alternatives": [
+      "P1 begins the swing at 20.3",
+      "P1 begins the swing at 20.5"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0025_01",
+  "source_window_seconds": [
+    14.0,
+    20.987633
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.987633
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0025_01",
+      "event_id": "V0025",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1's return swing begins at approximately 20.3 s.",
+      "final_observation": "P1's return swing begins at approximately 20.3 s, not 20.5 s; by 20.5 the swing is already in full mid-motion.",
+      "evidence": "At local 6.0 (processing 20.0), P1 is still in a static ready stance. At local 6.5 (processing 20.5), P1's racket shows clear motion blur and the arm is fully extended in a mid-swing follow-through, indicating the swing started before 20.5, closer to 20.3.",
+      "evidence_times": [
+        20.014,
+        20.514
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

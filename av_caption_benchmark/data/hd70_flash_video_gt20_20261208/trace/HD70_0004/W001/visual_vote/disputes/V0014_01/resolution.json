@@ -1,0 +1,60 @@
+{
+  "event_id": "V0014",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Overhead hit",
+  "final_observation": "The shuttle is struck as an overhead hit: the racket is swung from above net height as the lofted feed descends, rather than lifted softly from below the tape.",
+  "evidence": "At 15.9-16.0 the drill player's racket is raised above his head with motion blur while the shuttle is still high near the net tape, and the shuttle then leaves low over the net at 16.1-16.2, indicating an overhead contact point.",
+  "evidence_times": [
+    15.9,
+    16.0,
+    16.1
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the shuttle struck as a low net shot or as an overhead hit?",
+    "start": 15.8,
+    "end": 16.9,
+    "alternatives": [
+      "lunges forward and plays a net shot at the net",
+      "raises the racket overhead and strikes the incoming fed shuttle"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0014_01",
+  "source_window_seconds": [
+    14.0,
+    21.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        21.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0014_01",
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Overhead hit",
+      "final_observation": "The shuttle is struck as an overhead hit: the racket is swung from above net height as the lofted feed descends, rather than lifted softly from below the tape.",
+      "evidence": "At 15.9-16.0 the drill player's racket is raised above his head with motion blur while the shuttle is still high near the net tape, and the shuttle then leaves low over the net at 16.1-16.2, indicating an overhead contact point.",
+      "evidence_times": [
+        15.9,
+        16.0,
+        16.1
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

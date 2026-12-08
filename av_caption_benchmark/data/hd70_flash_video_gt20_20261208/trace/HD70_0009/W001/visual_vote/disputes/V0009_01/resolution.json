@@ -1,0 +1,62 @@
+{
+  "event_id": "V0009",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Step-in-place continues while the right hand drops from the chest to the side and begins to rise",
+  "final_observation": "Within the reviewed 8.4-9.0 s portion the in-place stepping continues, but the hand-to-chest does not persist: the right hand leaves the chest, lowering to the waist/side and then starting to rise into the raised-hand gesture.",
+  "evidence": "At processing ~8.4 s the right hand is held at the chest; by ~8.6 s it has dropped to waist level, at ~8.8 s it is at the side, and at ~9.0 s it is raised with the index finger up, while the feet keep stepping in place.",
+  "evidence_times": [
+    8.4,
+    8.6,
+    8.8,
+    9.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the step-in-place with hand-to-chest continue past 8.4 seconds?",
+    "start": 8.4,
+    "end": 9.0,
+    "alternatives": [
+      "the step-in-place continues through 9.0 with the hand lowering toward the waist",
+      "the step-in-place ends at 8.4 and the next phase begins at 8.5"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0009_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0009_01",
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Step-in-place continues while the right hand drops from the chest to the side and begins to rise",
+      "final_observation": "Within the reviewed 8.4-9.0 s portion the in-place stepping continues, but the hand-to-chest does not persist: the right hand leaves the chest, lowering to the waist/side and then starting to rise into the raised-hand gesture.",
+      "evidence": "At processing ~8.4 s the right hand is held at the chest; by ~8.6 s it has dropped to waist level, at ~8.8 s it is at the side, and at ~9.0 s it is raised with the index finger up, while the feet keep stepping in place.",
+      "evidence_times": [
+        8.4,
+        8.6,
+        8.8,
+        9.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

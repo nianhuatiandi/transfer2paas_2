@@ -1,0 +1,60 @@
+{
+  "event_id": "V0004",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Single continuous angle",
+  "final_observation": "The hold spans a single continuous camera angle; no angle change occurs within 2.4-4.2 s (the viewpoint change happens later at the leap around 6.1 s).",
+  "evidence": "Framing of the bars and background is identical from 2.4 s to 4.2 s.",
+  "evidence_times": [
+    2.4,
+    3.2,
+    4.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the hold span a single continuous camera angle, or does a camera-angle change occur mid-hold?",
+    "start": 2.4,
+    "end": 4.2,
+    "alternatives": [
+      "Trial 1: a brief camera-angle change occurs within the hold",
+      "Trial 2: the hold is shown in a close-up shot (no angle change mentioned)"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0004_02",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0004_02",
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Single continuous angle",
+      "final_observation": "The hold spans a single continuous camera angle; no angle change occurs within 2.4-4.2 s (the viewpoint change happens later at the leap around 6.1 s).",
+      "evidence": "Framing of the bars and background is identical from 2.4 s to 4.2 s.",
+      "evidence_times": [
+        2.4,
+        3.2,
+        4.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

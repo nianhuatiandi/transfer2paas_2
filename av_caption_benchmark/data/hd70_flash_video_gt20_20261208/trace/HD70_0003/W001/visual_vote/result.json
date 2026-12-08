@@ -1,0 +1,351 @@
+{
+  "events": [
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 0.0,
+      "end": 0.2,
+      "label": "Holds racket with both hands in front of body",
+      "brief": "P1 stands facing the far player holding the racket horizontally with both hands at waist height.",
+      "detail": "P1 stands upright on the near court, body turned toward the net, gripping the racket with both hands held out in front of the torso at waist level.",
+      "support": [
+        [
+          1,
+          "V0001"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 0.2,
+      "end": 0.6,
+      "label": "Raises racket to face height",
+      "brief": "P1 lifts the racket until the head is at face level in front of his body.",
+      "detail": "P1 raises his arms so the racket head rises from waist level to about face height while he continues facing the far player.",
+      "support": [
+        [
+          1,
+          "V0002"
+        ],
+        [
+          2,
+          "V0001"
+        ]
+      ],
+      "disputes": [
+        {
+          "question": "Does P1 grip the racket with both hands or primarily the right hand during the raise?",
+          "start": 0.2,
+          "end": 0.6,
+          "alternatives": [
+            "Trial 1: gripping the racket with both hands held out in front of the torso",
+            "Trial 2: holding the racket with his right hand, then bending his elbow to raise it"
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 0.9,
+      "end": 1.0,
+      "label": "Lowers racket from face height",
+      "brief": "P1 brings the racket down from face height toward his torso.",
+      "detail": "After holding the racket at face level, P1 lowers his arms so the racket returns to a position in front of his body.",
+      "support": [
+        [
+          1,
+          "V0003"
+        ],
+        [
+          2,
+          "V0003"
+        ]
+      ],
+      "disputes": [
+        {
+          "question": "Does the racket come to rest at chest height or waist height?",
+          "start": 0.9,
+          "end": 1.0,
+          "alternatives": [
+            "Trial 1: racket returns to about chest height",
+            "Trial 2: racket returns to chest then waist height"
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P2",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 0.8,
+      "end": 1.2,
+      "label": "Swings racket downward",
+      "brief": "P2 moves his racket from chest height down toward the floor.",
+      "detail": "The far player's racket, held near his chest, travels downward to a low position near the floor as he tilts his head down, then holds it forward low.",
+      "support": [
+        [
+          1,
+          "V0004"
+        ],
+        [
+          2,
+          "V0002"
+        ]
+      ],
+      "disputes": [
+        {
+          "question": "Is a shuttlecock visible at P2's hand at the start of the swing?",
+          "start": 0.8,
+          "end": 1.2,
+          "alternatives": [
+            "Trial 2: a shuttle is visible at his hand before the swing begins"
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P3",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 0.0,
+      "end": 0.8,
+      "label": "Stands on far background court",
+      "brief": "The distant person stands on the background court at the right edge of the frame.",
+      "detail": "At the far right background, the person in light clothing is visible standing upright on an adjacent court.",
+      "support": [
+        [
+          1,
+          "V0005"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P3",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 1.0,
+      "end": 1.6,
+      "label": "Bends down low toward the floor",
+      "brief": "The distant background person bends forward and drops into a low posture near the floor.",
+      "detail": "The person at the right background leans forward and descends into a low stretched posture close to the floor.",
+      "support": [
+        [
+          1,
+          "V0006"
+        ],
+        [
+          2,
+          "V0004"
+        ]
+      ],
+      "disputes": [
+        {
+          "question": "After bending low, does P3 begin to rise or remain in the bent position?",
+          "start": 1.0,
+          "end": 1.6,
+          "alternatives": [
+            "Trial 1: then begins to rise",
+            "Trial 2: then remains in that bent position"
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 1.4,
+      "end": 1.8,
+      "label": "Raises racket overhead",
+      "brief": "P1 lifts the racket from chest/waist height up above his head.",
+      "detail": "P1 raises his arm so the racket travels from a lower position to a point extended above his head, with his left hand also rising beside it.",
+      "support": [
+        [
+          1,
+          "V0007"
+        ],
+        [
+          2,
+          "V0005"
+        ]
+      ],
+      "disputes": [
+        {
+          "question": "Does P1 lift the racket with both hands or primarily the right arm?",
+          "start": 1.4,
+          "end": 1.8,
+          "alternatives": [
+            "Trial 1: lifts both arms so the racket travels overhead",
+            "Trial 2: raises his right arm so the racket travels upward, with his left hand also rising beside it"
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 1.4,
+      "end": 1.8,
+      "label": "Tosses shuttlecock upward with left hand",
+      "brief": "P1 releases a shuttlecock upward from his left hand, which then rises above him.",
+      "detail": "As the racket is lifted overhead, a shuttlecock becomes visible rising at the top of the frame and P1's left hand is shown open and raised beside the racket, indicating the object was thrown upward from that hand.",
+      "support": [
+        [
+          1,
+          "V0008"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 2.0,
+      "end": 3.9,
+      "label": "Holds racket overhead looking up",
+      "brief": "P1 keeps the racket raised above his head with his head tilted back, maintaining the posture without swinging.",
+      "detail": "P1 stands with the racket held high overhead, head tilted back, left hand raised open beside his head; this posture is maintained for the duration.",
+      "support": [
+        [
+          1,
+          "V0009"
+        ],
+        [
+          2,
+          "V0006"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P3",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 2.4,
+      "end": 3.6,
+      "label": "Walks along the background court",
+      "brief": "The distant person walks upright across the background area at the right of the frame.",
+      "detail": "After rising from the low bend, the background figure is seen walking along the far court at the right edge, moving out of view as the clip progresses.",
+      "support": [
+        [
+          1,
+          "V0010"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 4.6,
+      "end": 5.2,
+      "label": "Swings racket forward and downward",
+      "brief": "P1 brings the raised racket forward and downward in a swinging arc.",
+      "detail": "From the overhead hold, P1's arm moves the racket forward with visible motion blur, sweeping down across the front of his body, ending with the racket low near his side.",
+      "support": [
+        [
+          1,
+          "V0011"
+        ],
+        [
+          2,
+          "V0007"
+        ]
+      ],
+      "disputes": [
+        {
+          "question": "Does the swing begin at 3.9 s or 4.6 s?",
+          "start": 3.9,
+          "end": 5.2,
+          "alternatives": [
+            "Trial 2: swing starts at 3.9 s",
+            "Trial 1: swing starts at 4.6 s"
+          ]
+        },
+        {
+          "question": "Is the shuttlecock visibly sent toward the far side as a result of this swing?",
+          "start": 4.6,
+          "end": 5.2,
+          "alternatives": [
+            "Trial 1: immediately afterward a shuttlecock is seen traveling across the court toward the far side"
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 5.5,
+      "end": 6.3,
+      "label": "Stands with racket lowered after the swing",
+      "brief": "P1 finishes his follow-through and stands with his back toward the camera, racket lowered.",
+      "detail": "After the swing, P1 remains upright with his back mostly to the camera and the racket hanging at waist height to his side as he stands still.",
+      "support": [
+        [
+          1,
+          "V0012"
+        ],
+        [
+          2,
+          "V0008"
+        ]
+      ],
+      "disputes": [
+        {
+          "question": "Is this period a state of standing still or a motion of lowering the racket to the side?",
+          "start": 5.5,
+          "end": 6.3,
+          "alternatives": [
+            "Trial 1: state – P1 stands watching the far side after the swing",
+            "Trial 2: motion – P1 lowers the racket to the side"
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P2",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 5.4,
+      "end": 6.0,
+      "label": "Raises racket overhead toward incoming shuttlecock",
+      "brief": "P2 lifts his racket above his head as the shuttlecock approaches from the near side.",
+      "detail": "As the shuttlecock arrives near the far court, P2 raises his racket to an overhead position, head tilted up tracking it.",
+      "support": [
+        [
+          1,
+          "V0013"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P2",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 6.0,
+      "end": 6.59,
+      "label": "Lowers racket back to chest height",
+      "brief": "P2 brings the raised racket down from overhead to chest level.",
+      "detail": "After holding the racket overhead, P2 lowers his arm so the racket returns to about chest height as the clip ends.",
+      "support": [
+        [
+          1,
+          "V0014"
+        ]
+      ],
+      "disputes": []
+    }
+  ]
+}

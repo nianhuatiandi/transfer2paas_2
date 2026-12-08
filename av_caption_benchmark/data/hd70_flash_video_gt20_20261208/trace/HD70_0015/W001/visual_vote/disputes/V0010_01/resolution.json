@@ -1,0 +1,60 @@
+{
+  "event_id": "V0010",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Boy lowers legs to horizontal forward support",
+  "final_observation": "During the reviewed portion the boy brings his legs down from vertical to extended forward horizontally over the bars, not into a fully upright torso with legs lowered.",
+  "evidence": "Frames show the boy's legs vertical at the start of the scope, then extended straight forward horizontally over the bar through the middle of the scope.",
+  "evidence_times": [
+    15.214,
+    15.514,
+    15.814
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the boy end in a fully upright torso position or with legs extended forward horizontally?",
+    "start": 15.0,
+    "end": 16.0,
+    "alternatives": [
+      "Upright support with torso vertical and legs lowered down",
+      "Support with legs extended forward horizontally, toes pointed"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0010_01",
+  "source_window_seconds": [
+    14.0,
+    20.887533
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Boy lowers legs to horizontal forward support",
+      "final_observation": "During the reviewed portion the boy brings his legs down from vertical to extended forward horizontally over the bars, not into a fully upright torso with legs lowered.",
+      "evidence": "Frames show the boy's legs vertical at the start of the scope, then extended straight forward horizontally over the bar through the middle of the scope.",
+      "evidence_times": [
+        15.214,
+        15.514,
+        15.814
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

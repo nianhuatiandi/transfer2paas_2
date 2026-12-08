@@ -1,0 +1,59 @@
+{
+  "event_id": "V0016",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "She begins turning away from the audience",
+  "final_observation": "During the one-arm-raised, hand-on-hip pose she rotates from a frontal orientation through a side view and begins facing away from the audience.",
+  "evidence": "At local 6.5 (processing 20.5) she is frontal with one arm raised; at local 7.0 (processing 21.0) she is in side profile; by local 7.5 (processing 21.5) her back is toward the camera, confirming the turn away begins within this interval.",
+  "evidence_times": [
+    20.5,
+    21.0,
+    21.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she begin turning away from the audience during this pose?",
+    "start": 20.5,
+    "end": 21.2,
+    "alternatives": [
+      "Trial 1 reports she shifts her stance and begins to turn away during this pose; Trial 2 reports she holds the pose facing the audience with no mention of turning."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0016_01",
+  "source_window_seconds": [
+    14.0,
+    24.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0016_01",
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "She begins turning away from the audience",
+      "final_observation": "During the one-arm-raised, hand-on-hip pose she rotates from a frontal orientation through a side view and begins facing away from the audience.",
+      "evidence": "At local 6.5 (processing 20.5) she is frontal with one arm raised; at local 7.0 (processing 21.0) she is in side profile; by local 7.5 (processing 21.5) her back is toward the camera, confirming the turn away begins within this interval.",
+      "evidence_times": [
+        20.5,
+        21.0,
+        21.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

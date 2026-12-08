@@ -1,0 +1,58 @@
+{
+  "event_id": "V0040",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Walks left to right behind speaker",
+  "final_observation": "The man in purple walks from left to right behind the speaker.",
+  "evidence": "At local 7.2 (processing 21.214) he is left of the speaker's line and by local 8.5 (22.514) he has progressed to the right side behind him.",
+  "evidence_times": [
+    21.214,
+    21.714,
+    22.214,
+    22.514
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 21.424041666666668,
+    "end": 22.324041666666666
+  },
+  "folder": "V0040_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0040_01",
+      "event_id": "V0040",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Walks left to right behind speaker",
+      "final_observation": "The man in purple walks from left to right behind the speaker.",
+      "evidence": "At local 7.2 (processing 21.214) he is left of the speaker's line and by local 8.5 (22.514) he has progressed to the right side behind him.",
+      "evidence_times": [
+        21.214,
+        21.714,
+        22.214,
+        22.514
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

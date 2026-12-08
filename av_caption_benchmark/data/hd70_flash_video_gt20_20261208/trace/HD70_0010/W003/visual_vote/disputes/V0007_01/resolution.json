@@ -1,0 +1,56 @@
+{
+  "event_id": "V0007",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "one hand",
+  "final_observation": "She places one hand on the floor during the inversion.",
+  "evidence": "From 5.0 to 5.7, she performs a cartwheel-like motion where only one hand touches the floor while the other arm is extended upwards.",
+  "evidence_times": [
+    5.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "How many hands are placed on the floor during the inversion?",
+    "start": 5.0,
+    "end": 5.7,
+    "alternatives": [
+      "reaches one hand then the other to the floor",
+      "plants one hand on the floor"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0007_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0007_01",
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "one hand",
+      "final_observation": "She places one hand on the floor during the inversion.",
+      "evidence": "From 5.0 to 5.7, she performs a cartwheel-like motion where only one hand touches the floor while the other arm is extended upwards.",
+      "evidence_times": [
+        5.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

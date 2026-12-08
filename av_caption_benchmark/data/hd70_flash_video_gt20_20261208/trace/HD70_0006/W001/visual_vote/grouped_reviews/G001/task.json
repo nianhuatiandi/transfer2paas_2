@@ -1,0 +1,178 @@
+{
+  "window_id": "G001",
+  "source_window_start": 0.0,
+  "source_window_end": 10.0,
+  "issues": [
+    {
+      "issue_id": "V0003_01",
+      "event_id": "V0003",
+      "actor_id": "C001-P1",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0003",
+        "actor_id": "C001-P1",
+        "actor": "Man with short dark hair wearing a black long-sleeved shirt, black trousers and black shoes",
+        "kind": "gesture",
+        "start": 1.0,
+        "end": 2.2
+      },
+      "disputed_point": {
+        "question": "During the raised-hand portion of this gesture, is the palm open and flat, or are the fingers curled with a small up-and-down shaking motion?",
+        "start": 1.1,
+        "end": 2.0
+      },
+      "review_scope": {
+        "start": 1.1,
+        "end": 2.0
+      }
+    },
+    {
+      "issue_id": "V0005_01",
+      "event_id": "V0005",
+      "actor_id": "C001-P1",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0005",
+        "actor_id": "C001-P1",
+        "actor": "Man with short dark hair wearing a black long-sleeved shirt, black trousers and black shoes",
+        "kind": "motion",
+        "start": 4.6,
+        "end": 5.5,
+        "proposed_action": "P1 tilts his head sideways so his face comes close to P2's head."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 4.6,
+        "end": 5.5
+      },
+      "review_scope": {
+        "start": 4.6,
+        "end": 5.5
+      }
+    },
+    {
+      "issue_id": "V0006_01",
+      "event_id": "V0006",
+      "actor_id": "unknown",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0006",
+        "actor_id": "unknown",
+        "actor": "unknown",
+        "kind": "motion",
+        "start": 5.5,
+        "end": 8.0
+      },
+      "disputed_point": {
+        "question": "Does the turn begin at 5.2 or 5.5 seconds?",
+        "start": 5.2,
+        "end": 5.5
+      },
+      "review_scope": {
+        "start": 5.2,
+        "end": 5.5
+      }
+    },
+    {
+      "issue_id": "V0006_02",
+      "event_id": "V0006",
+      "actor_id": "unknown",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0006",
+        "actor_id": "unknown",
+        "actor": "unknown",
+        "kind": "motion",
+        "start": 5.5,
+        "end": 8.0
+      },
+      "disputed_point": {
+        "question": "Does the turn end at 8.0 or 9.0 seconds?",
+        "start": 8.0,
+        "end": 9.0
+      },
+      "review_scope": {
+        "start": 8.0,
+        "end": 9.0
+      }
+    }
+  ],
+  "timestamp_basis": "processing_video_seconds",
+  "nearby_actions": [
+    {
+      "id": "V0001",
+      "actor_id": "unknown",
+      "actor": "unknown",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 0.0,
+      "end": 0.6,
+      "label": "Couple holds a stationary closed dance embrace",
+      "brief": "The man and woman stand chest-to-chest in a fixed dance hold against a plain white background.",
+      "detail": "The man faces the camera with his right arm around the woman's back and his left hand clasping her hand; the woman faces him in profile. Neither body shifts position during this interval."
+    },
+    {
+      "id": "V0002",
+      "actor_id": "C001-P1",
+      "actor": "Man with short dark hair wearing a black long-sleeved shirt, black trousers and black shoes",
+      "shot_id": "C001",
+      "kind": "visible_speech",
+      "start": 0.6,
+      "end": 4.6,
+      "label": "Man speaks while holding his partner",
+      "brief": "The man's mouth opens and closes repeatedly throughout the opening embrace, indicating continuous speech.",
+      "detail": "While standing in the dance hold, the man's mouth visibly opens and changes shape across successive frames. He looks toward the camera and his partner. Both trials confirm sustained mouth movement over this interval.",
+      "posture": "standing",
+      "evidence": "mouth visibly open and changing shape across frames"
+    },
+    {
+      "id": "V0004",
+      "actor_id": "C001-P1",
+      "actor": "Man with short dark hair wearing a black long-sleeved shirt, black trousers and black shoes",
+      "shot_id": "C001",
+      "kind": "gesture",
+      "start": 3.0,
+      "end": 4.2,
+      "label": "Man extends right arm sideways with open palm",
+      "brief": "The man frees his right hand and stretches the arm outward to the side with an open palm before returning it to the embrace.",
+      "detail": "From the resting position on the woman's back, the man's right arm moves away and extends horizontally outward with the palm open, holds that gesture briefly, then draws the arm back to the partner. Both trials confirm the outward extension and return.",
+      "posture": "standing",
+      "evidence": "arm visibly extended to the side then withdrawn"
+    },
+    {
+      "id": "V0007",
+      "actor_id": "unknown",
+      "actor": "unknown",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 9.0,
+      "end": 13.5,
+      "label": "Couple holds a stationary turn position",
+      "brief": "The pair stands motionless in the embrace with the man's back to the camera and clasped hands raised.",
+      "detail": "After the turn, the couple remains fixed: man's back to the camera, woman facing the camera over his shoulder, joined hands held up, no visible positional change for several seconds.",
+      "posture": "standing",
+      "evidence": "identical arrangement across frames"
+    },
+    {
+      "id": "V0008",
+      "actor_id": "C001-P2",
+      "actor": "Woman with dark hair in a ponytail wearing a maroon short dress with a black waistband, black capri leggings and black high-heeled sandals",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 9.8,
+      "end": 11.6,
+      "label": "Woman adjusts foot position while in stationary hold",
+      "brief": "P2 shifts her feet, lifting and repositioning one foot slightly while remaining in the hold.",
+      "detail": "While the couple otherwise stands still, P2 raises her right foot and sets it down in a slightly changed position near her left foot, a small weight and foot adjustment.",
+      "posture": "standing"
+    }
+  ],
+  "video_clock": {
+    "video_time_zero_on_processing_clock": 0.0,
+    "video_duration_seconds": 10.0,
+    "evidence_time_bounds": [
+      0.0,
+      10.0
+    ]
+  }
+}

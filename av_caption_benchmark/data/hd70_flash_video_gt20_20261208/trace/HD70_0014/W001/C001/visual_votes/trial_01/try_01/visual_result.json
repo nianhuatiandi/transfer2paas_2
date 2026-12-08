@@ -1,0 +1,165 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "shirtless young man wearing red shorts and white socks, performing on the pommel horse"
+    },
+    {
+      "id": "P2",
+      "appearance": "shirtless young man in blue pants seated on a blue block in the background"
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "shirtless young man in red shorts",
+      "kind": "motion",
+      "activity": "swinging the legs around the pommel horse handles, front camera view",
+      "label": "swings legs in continuous circular motion around the body",
+      "brief": "While supporting himself on the two handles, the man swings both legs together in a repeated circular sweep from one side of his body to the other.",
+      "detail": "Initially the legs are extended out to the man's left side while his hands grip the upright handles and his torso leans over the horse. He then sweeps the joined legs across the front and around to the opposite side, the body rotating slightly to follow, and the legs reappear on the left again; this left-to-right-to-left sweeping of the legs around the supporting arms repeats continuously and the individual cycles are too rapid to count separately. The motion ends with the legs still sweeping as the camera view changes.",
+      "start": 0,
+      "end": 2.27,
+      "sequence_group": 1,
+      "execution_time": 1.1,
+      "body_parts": [
+        "legs",
+        "arms",
+        "hands",
+        "torso"
+      ],
+      "movement_roles": [
+        "supporting",
+        "swinging"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "legs extended to the left, hands on handles, torso leaning right"
+        },
+        {
+          "time": 0.5,
+          "observation": "legs swept to the right side, body rotated"
+        },
+        {
+          "time": 1.0,
+          "observation": "legs back to the left side"
+        },
+        {
+          "time": 1.5,
+          "observation": "legs to the right side again"
+        },
+        {
+          "time": 2.0,
+          "observation": "legs to the left, motion continuing"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P2",
+      "actor": "shirtless young man in blue pants",
+      "kind": "state",
+      "activity": "sitting in the background of the gym",
+      "label": "sits on a blue block holding a small object",
+      "brief": "A second shirtless man remains seated on a padded blue block in the background, knees bent, holding a small light-colored object in both hands.",
+      "detail": "Throughout the first camera view the man is seated on a blue block near a doorway, legs bent with feet on the floor, hands resting together in his lap holding a small pale object; he stays in this seated posture with only minimal movement while the other man swings on the horse.",
+      "start": 0,
+      "end": 2.27,
+      "sequence_group": 1,
+      "execution_time": 1.1,
+      "body_parts": [
+        "legs",
+        "hands",
+        "torso"
+      ],
+      "movement_roles": [
+        "seated"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "seated on blue block, hands together in lap"
+        },
+        {
+          "time": 2.0,
+          "observation": "still seated in same position"
+        }
+      ],
+      "visible_text": "",
+      "posture": "seated",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "shirtless young man in red shorts",
+      "kind": "motion",
+      "activity": "swinging the legs around the pommel horse handles, side camera view",
+      "label": "swings legs in continuous circular motion around the body",
+      "brief": "Seen from the side, the man again supports himself on the handles and sweeps both joined legs in a repeated circular path around his body.",
+      "detail": "After the camera angle changes to a side view, the man's legs are seen extended forward to one side while his hands grip the handles and his torso leans over the horse. He sweeps the legs around behind and back to the front in a continuous circular path, the body rotating with each pass; the repeated cycles are too fast to count individually. The swinging continues through the end of the excerpt.",
+      "start": 2.27,
+      "end": 6.97,
+      "sequence_group": 2,
+      "execution_time": 4.6,
+      "body_parts": [
+        "legs",
+        "arms",
+        "hands",
+        "torso"
+      ],
+      "movement_roles": [
+        "supporting",
+        "swinging"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.5,
+          "observation": "legs extended to the right, hands on handles"
+        },
+        {
+          "time": 3.0,
+          "observation": "legs swept behind to the left"
+        },
+        {
+          "time": 3.5,
+          "observation": "legs forward to the right again"
+        },
+        {
+          "time": 4.5,
+          "observation": "legs forward, body leaning"
+        },
+        {
+          "time": 5.5,
+          "observation": "legs behind on the left"
+        },
+        {
+          "time": 6.5,
+          "observation": "legs forward to the right, motion continuing"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0001",
+      "right_id": "V0002",
+      "evidence": "the seated background man is visible throughout the same front view in which the legs are swinging"
+    }
+  ],
+  "uncertainties": [
+    "The performer in the second shot is assumed to be the same individual as in the first shot based on matching appearance (shirtless, red shorts, white socks); identity across the cut is not independently confirmed.",
+    "The small object held by the seated background man is not clearly identifiable."
+  ]
+}

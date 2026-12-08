@@ -1,0 +1,58 @@
+{
+  "event_id": "V0007",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "bamboo roller",
+  "final_observation": "He holds the bamboo roller vertically in a side stance.",
+  "evidence": "The prop is the same cylindrical bamboo roller.",
+  "evidence_times": [
+    6.0,
+    6.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the prop a bamboo roller or a short wooden staff?",
+    "start": 5.5,
+    "end": 7.0,
+    "alternatives": [
+      "bamboo roller",
+      "short wooden staff"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0007_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0007_01",
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "bamboo roller",
+      "final_observation": "He holds the bamboo roller vertically in a side stance.",
+      "evidence": "The prop is the same cylindrical bamboo roller.",
+      "evidence_times": [
+        6.0,
+        6.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

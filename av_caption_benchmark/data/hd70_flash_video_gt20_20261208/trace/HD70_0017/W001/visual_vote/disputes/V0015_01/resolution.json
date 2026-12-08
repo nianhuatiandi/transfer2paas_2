@@ -1,0 +1,59 @@
+{
+  "event_id": "V0015",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P2 begins raising the sword around 13.2",
+  "final_observation": "P2's blade still points down toward the floor at 12.6 and 12.9 and only becomes horizontal and extended toward P1 by 13.2, so the raise begins around 13.0-13.2 (trial 2), not 12.8.",
+  "evidence": "Processing 12.6 and 12.9 show the sword tip directed downward; processing 13.2 shows the blade level and thrust forward, so the upward motion is underway only in the interval ending at 13.2, ruling out a 12.8 start.",
+  "evidence_times": [
+    12.607,
+    12.907,
+    13.207
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P2 begin raising the sword at 12.8 as trial 1 reports or at 13.2 as trial 2 reports?",
+    "start": 12.8,
+    "end": 13.2,
+    "alternatives": [
+      "Trial 1: raise horizontal 12.8–14.5. Trial 2: extend horizontal 13.2–14.6."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0015_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0015_01",
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P2 begins raising the sword around 13.2",
+      "final_observation": "P2's blade still points down toward the floor at 12.6 and 12.9 and only becomes horizontal and extended toward P1 by 13.2, so the raise begins around 13.0-13.2 (trial 2), not 12.8.",
+      "evidence": "Processing 12.6 and 12.9 show the sword tip directed downward; processing 13.2 shows the blade level and thrust forward, so the upward motion is underway only in the interval ending at 13.2, ruling out a 12.8 start.",
+      "evidence_times": [
+        12.607,
+        12.907,
+        13.207
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

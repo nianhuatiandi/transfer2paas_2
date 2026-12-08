@@ -1,0 +1,60 @@
+{
+  "event_id": "V0012",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Brings bamboo roller down to chest/forehead",
+  "final_observation": "He lowers the segmented bamboo roller from overhead to in front of his face and chest while turning to the left.",
+  "evidence": "From processing 13.0s to 14.5s the object retains its stacked bamboo-node segments, identifying it as a bamboo roller, not a single staff.",
+  "evidence_times": [
+    13.0,
+    13.5,
+    14.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the prop a bamboo roller or a short wooden staff?",
+    "start": 13.0,
+    "end": 14.5,
+    "alternatives": [
+      "bamboo roller",
+      "short wooden staff"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0012_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0012_01",
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Brings bamboo roller down to chest/forehead",
+      "final_observation": "He lowers the segmented bamboo roller from overhead to in front of his face and chest while turning to the left.",
+      "evidence": "From processing 13.0s to 14.5s the object retains its stacked bamboo-node segments, identifying it as a bamboo roller, not a single staff.",
+      "evidence_times": [
+        13.0,
+        13.5,
+        14.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

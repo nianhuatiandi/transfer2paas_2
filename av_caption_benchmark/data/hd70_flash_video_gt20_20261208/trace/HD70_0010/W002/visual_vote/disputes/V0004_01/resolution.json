@@ -1,0 +1,61 @@
+{
+  "event_id": "V0004",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Pivots to her right",
+  "final_observation": "She pivots to her right (clockwise from above), turning from facing the camera to facing the image left and then to facing away from the camera.",
+  "evidence": "At 2.1s she faces the camera, at 2.3-2.5s she is in profile facing the image left, and at 2.7s her back is to the camera, showing a continuous rightward turn.",
+  "evidence_times": [
+    2.1,
+    2.3,
+    2.5,
+    2.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "In which direction does she pivot during the turn?",
+    "start": 2.0,
+    "end": 2.9,
+    "alternatives": [
+      "Trial 2 specifies a pivot to the left; Trial 1 only says she rotates to face sideways without specifying direction."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0004_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0004_01",
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pivots to her right",
+      "final_observation": "She pivots to her right (clockwise from above), turning from facing the camera to facing the image left and then to facing away from the camera.",
+      "evidence": "At 2.1s she faces the camera, at 2.3-2.5s she is in profile facing the image left, and at 2.7s her back is to the camera, showing a continuous rightward turn.",
+      "evidence_times": [
+        2.1,
+        2.3,
+        2.5,
+        2.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,59 @@
+{
+  "event_id": "V0001",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Arms settle into crossed position",
+  "final_observation": "She ends the spin by bringing both arms together across her chest rather than leaving one arm raised.",
+  "evidence": "At 1.0s her forearms cross in front of her torso; by 1.2s both hands are near her face in a settled crossed pose, with no single arm held aloft.",
+  "evidence_times": [
+    1.0,
+    1.1,
+    1.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she end with one arm still raised or with arms settling down?",
+    "start": 1.0,
+    "end": 1.2,
+    "alternatives": [
+      "Trial 2 reports ending with one arm still raised; Trial 1 reports the skirt settling around her legs with no mention of a raised arm."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0001_02",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0001_02",
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms settle into crossed position",
+      "final_observation": "She ends the spin by bringing both arms together across her chest rather than leaving one arm raised.",
+      "evidence": "At 1.0s her forearms cross in front of her torso; by 1.2s both hands are near her face in a settled crossed pose, with no single arm held aloft.",
+      "evidence_times": [
+        1.0,
+        1.1,
+        1.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

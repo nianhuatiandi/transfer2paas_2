@@ -1,0 +1,58 @@
+{
+  "events": [
+    {
+      "id": "A0001",
+      "kind": "music",
+      "actor": "unidentified source",
+      "label": "continuous piano music",
+      "text": "continuous piano music",
+      "english": "continuous piano music",
+      "layer": "background",
+      "start": 0,
+      "end": 23.84,
+      "source_status": "supported",
+      "candidate_id": null,
+      "evidence": "Sustained acoustic piano chords and arpeggios form the harmonic foundation throughout the entire recording.",
+      "whole_source_interval": [
+        0,
+        71.52
+      ],
+      "crosses_window_boundary": true,
+      "source_event_id": "A0001",
+      "source_clip_id": "FULL_SOURCE_AUDIO",
+      "source_local_range": [
+        0,
+        23.84
+      ]
+    },
+    {
+      "id": "A0002",
+      "kind": "speech",
+      "actor": "female singer",
+      "label": "female singing voice",
+      "text": "Come sit down just as you are... Oh my soul it will never be enough... My my my my my my my my... Serenading the sea gulls like orchestra... So I'm not gonna cry no more... Not gonna cry no more... My my my my my my my my... Spread them over to take some of this sorrow... And that's all that you've been saying... That's all that you've been praying... That's all that you've been asking... That's all that you've been craving...",
+      "english": "Female vocal performance singing lyrics including 'Come sit down just as you are', 'Oh my soul it will never be enough', repeating 'My my my', 'Serenading the sea gulls like orchestra', 'So I'm not gonna cry no more', 'Spread them over to take some of this sorrow', and verses about saying, praying, asking, and craving.",
+      "layer": "foreground",
+      "start": 0,
+      "end": 23.84,
+      "source_status": "supported",
+      "candidate_id": null,
+      "evidence": "Clear female lead vocals with melodic phrasing and lyrical content delivered continuously over the accompaniment.",
+      "whole_source_interval": [
+        0.84,
+        69.32
+      ],
+      "crosses_window_boundary": true,
+      "timing_note": "The transcript is for the full utterance spanning a window seam.",
+      "source_event_id": "A0002",
+      "source_clip_id": "FULL_SOURCE_AUDIO",
+      "source_local_range": [
+        0,
+        23.84
+      ]
+    }
+  ],
+  "timing_status": "model_estimates_on_original_clock",
+  "cross_clip_speech_policy": "Audio is observed on the complete source; existing window bounds only project its event table.",
+  "profile": "whole_source_audio_with_waveform_candidates"
+}

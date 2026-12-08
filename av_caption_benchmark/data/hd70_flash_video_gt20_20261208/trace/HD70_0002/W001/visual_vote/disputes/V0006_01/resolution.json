@@ -1,0 +1,58 @@
+{
+  "event_id": "V0006",
+  "status": "unresolved",
+  "keep_event": true,
+  "final_label": "Second overhead swing with arched body",
+  "final_observation": "The man executes a second overhead swing with his torso arched backward; the extreme motion blur at 4.2 and the framing at 4.0 do not allow confirmation that his feet leave the ground.",
+  "evidence": "At 4.0 the body is arched in swing posture with feet not clearly airborne; at 4.2 heavy motion blur obscures the lower body entirely.",
+  "evidence_times": [
+    4.0,
+    4.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the man leave the ground during the second overhead swing?",
+    "start": 4.0,
+    "end": 4.2,
+    "alternatives": [
+      "No jump described; swing performed from standing",
+      "The man rises off the floor during the swing"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0006_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0006_01",
+      "event_id": "V0006",
+      "status": "unresolved",
+      "keep_event": true,
+      "final_label": "Second overhead swing with arched body",
+      "final_observation": "The man executes a second overhead swing with his torso arched backward; the extreme motion blur at 4.2 and the framing at 4.0 do not allow confirmation that his feet leave the ground.",
+      "evidence": "At 4.0 the body is arched in swing posture with feet not clearly airborne; at 4.2 heavy motion blur obscures the lower body entirely.",
+      "evidence_times": [
+        4.0,
+        4.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

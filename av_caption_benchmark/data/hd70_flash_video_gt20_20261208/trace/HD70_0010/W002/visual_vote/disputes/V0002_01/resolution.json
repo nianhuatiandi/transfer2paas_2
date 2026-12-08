@@ -1,0 +1,61 @@
+{
+  "event_id": "V0002",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Raised leg extended away from body",
+  "final_observation": "During the one-hand hold the raised leg is extended away from the body, lifting up and out into a split-like line, rather than being swung backward and upward.",
+  "evidence": "At 0.5s the leg is raised diagonally away from the torso; at 0.7s it is extended straight overhead in line with the supporting arm, then lowers through 0.9-1.3s without a backward kick.",
+  "evidence_times": [
+    0.5,
+    0.7,
+    0.9,
+    1.1
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the raised leg extended apart from the body or swung backward and upward during the one-hand hold?",
+    "start": 0.5,
+    "end": 1.3,
+    "alternatives": [
+      "Trial 1 says both legs are extended apart in the air; Trial 2 says one leg is swung backward and upward."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0002_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0002_01",
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Raised leg extended away from body",
+      "final_observation": "During the one-hand hold the raised leg is extended away from the body, lifting up and out into a split-like line, rather than being swung backward and upward.",
+      "evidence": "At 0.5s the leg is raised diagonally away from the torso; at 0.7s it is extended straight overhead in line with the supporting arm, then lowers through 0.9-1.3s without a backward kick.",
+      "evidence_times": [
+        0.5,
+        0.7,
+        0.9,
+        1.1
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

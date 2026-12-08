@@ -1,0 +1,555 @@
+{
+  "model": "qwen3.8-flash",
+  "source_sha256": "55963348c867a2ffa84e9ca016198a5b5c3def6c81d5c67a4e9e05a8aa7e4a58",
+  "duration": 23.940583333333333,
+  "max_seconds": 10,
+  "fps": 10,
+  "overlap_seconds": 3,
+  "windows": [
+    {
+      "id": "G001",
+      "start": 0.0,
+      "end": 10.0,
+      "issues": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0001",
+            "actor_id": "C001-P1",
+            "actor": "Man with short dark hair wearing a red short-sleeved T-shirt and black pants, in a gym with brick walls, dumbbells and hanging boxing gloves.",
+            "kind": "motion",
+            "start": 0.0,
+            "end": 0.3
+          },
+          "disputed_point": {
+            "question": "Does the event begin with the right arm already fully extended, or does it include the forward extension itself?",
+            "start": 0.0,
+            "end": 0.3
+          },
+          "review_scope": {
+            "start": 0.0,
+            "end": 0.3
+          }
+        },
+        {
+          "issue_id": "V0002_01",
+          "event_id": "V0002",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0002",
+            "actor_id": "C001-P1",
+            "actor": "Man with short dark hair wearing a red short-sleeved T-shirt and black pants, in a gym with brick walls, dumbbells and hanging boxing gloves.",
+            "kind": "state",
+            "start": 0.3,
+            "end": 2.5
+          },
+          "disputed_point": {
+            "question": "Is the guard a static hold, or does the man make small repeated jabbing motions with one fist during this interval?",
+            "start": 0.3,
+            "end": 2.5
+          },
+          "review_scope": {
+            "start": 0.3,
+            "end": 2.5
+          }
+        },
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "actor_id": "C002-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0006",
+            "actor_id": "C002-P1",
+            "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks.",
+            "kind": "motion",
+            "start": 3.403,
+            "end": 4.203
+          },
+          "disputed_point": {
+            "question": "Does the turn to face the camera conclude by 3.903 s, allowing a separate bounce phase before the punch, or does it continue through 4.203 s directly into the punch?",
+            "start": 3.403,
+            "end": 4.203
+          },
+          "review_scope": {
+            "start": 3.403,
+            "end": 4.203
+          }
+        },
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0007",
+            "actor_id": "C002-P1",
+            "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks.",
+            "kind": "motion",
+            "start": 3.903,
+            "end": 4.403,
+            "proposed_action": "Facing the camera, the man rhythmically bounces on his feet with fists at his chin."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 3.903,
+            "end": 4.403
+          },
+          "review_scope": {
+            "start": 3.903,
+            "end": 4.403
+          }
+        },
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "actor_id": "C002-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0008",
+            "actor_id": "C002-P1",
+            "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks.",
+            "kind": "gesture",
+            "start": 4.203,
+            "end": 5.103
+          },
+          "disputed_point": {
+            "question": "Is the punch directed toward the camera or toward screen-left, and is it a single punch or multiple rapid punches?",
+            "start": 4.403,
+            "end": 5.103
+          },
+          "review_scope": {
+            "start": 4.403,
+            "end": 5.103
+          }
+        },
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "actor_id": "C002-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0009",
+            "actor_id": "C002-P1",
+            "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks.",
+            "kind": "motion",
+            "start": 5.103,
+            "end": 5.703
+          },
+          "disputed_point": {
+            "question": "Is the raised knee still up at the end of the interval, or has the leg already begun lowering?",
+            "start": 5.203,
+            "end": 5.803
+          },
+          "review_scope": {
+            "start": 5.203,
+            "end": 5.803
+          }
+        },
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "actor_id": "C002-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0012",
+            "actor_id": "C002-P1",
+            "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks.",
+            "kind": "motion",
+            "start": 6.703,
+            "end": 7.103
+          },
+          "disputed_point": {
+            "question": "Does the turn to the side stance begin at 6.703 s or at 7.103 s?",
+            "start": 6.703,
+            "end": 7.103
+          },
+          "review_scope": {
+            "start": 6.703,
+            "end": 7.103
+          }
+        }
+      ]
+    },
+    {
+      "id": "G002",
+      "start": 7.0,
+      "end": 17.0,
+      "issues": [
+        {
+          "issue_id": "V0015_01",
+          "event_id": "V0015",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0015",
+            "actor_id": "C002-P1",
+            "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks.",
+            "kind": "gesture",
+            "start": 8.403,
+            "end": 8.803,
+            "proposed_action": "From the profile stance, the man thrusts an arm forward toward screen-right and then retracts it."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 8.403,
+            "end": 8.803
+          },
+          "review_scope": {
+            "start": 8.403,
+            "end": 8.803
+          }
+        },
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0016",
+            "actor_id": "C002-P1",
+            "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks.",
+            "kind": "motion",
+            "start": 8.803,
+            "end": 9.403,
+            "proposed_action": "The man bobs and shifts weight in the profile guard without extending an arm."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 8.803,
+            "end": 9.403
+          },
+          "review_scope": {
+            "start": 8.803,
+            "end": 9.403
+          }
+        },
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0018",
+            "actor_id": "C002-P1",
+            "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks.",
+            "kind": "gesture",
+            "start": 9.703,
+            "end": 10.203,
+            "proposed_action": "The man again thrusts an arm toward screen-right from the profile stance."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 9.703,
+            "end": 10.203
+          },
+          "review_scope": {
+            "start": 9.703,
+            "end": 10.203
+          }
+        },
+        {
+          "issue_id": "V0019_01",
+          "event_id": "V0019",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0019",
+            "actor_id": "C002-P1",
+            "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks.",
+            "kind": "gesture",
+            "start": 10.203,
+            "end": 10.703,
+            "proposed_action": "The man extends an arm toward screen-right once more from the profile stance."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 10.203,
+            "end": 10.703
+          },
+          "review_scope": {
+            "start": 10.203,
+            "end": 10.703
+          }
+        },
+        {
+          "issue_id": "V0021_01",
+          "event_id": "V0021",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0021",
+            "actor_id": "C002-P1",
+            "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks.",
+            "kind": "gesture",
+            "start": 12.103,
+            "end": 13.103,
+            "proposed_action": "From the camera-facing guard, the man straightens one arm forward toward the camera and then retracts it."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 12.103,
+            "end": 13.103
+          },
+          "review_scope": {
+            "start": 12.103,
+            "end": 13.103
+          }
+        }
+      ]
+    },
+    {
+      "id": "G003",
+      "start": 14.0,
+      "end": 23.940583,
+      "issues": [
+        {
+          "issue_id": "V0025_01",
+          "event_id": "V0025",
+          "actor_id": "C003-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0025",
+            "actor_id": "C003-P1",
+            "actor": "Barefoot person wearing black athletic shorts; a red shirt with white block lettering reading 'FIGHT' becomes visible when the camera frames the torso.",
+            "kind": "motion",
+            "start": 19.058,
+            "end": 20.358
+          },
+          "disputed_point": {
+            "question": "Is the movement a continuous bounce with alternating foot lifts, or a single sustained right-heel raise with the left foot staying flat?",
+            "start": 19.058,
+            "end": 20.358
+          },
+          "review_scope": {
+            "start": 19.058,
+            "end": 20.358
+          }
+        },
+        {
+          "issue_id": "V0027_01",
+          "event_id": "V0027",
+          "actor_id": "C004-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0027",
+            "actor_id": "C004-P1",
+            "actor": "Barefoot man wearing a red t-shirt printed with 'WORK TRAIN FIGHT' and black athletic shorts, in a gym with red floor mats, exposed brick walls and dumbbell/kettlebell racks.",
+            "kind": "motion",
+            "start": 21.478,
+            "end": 21.978
+          },
+          "disputed_point": {
+            "question": "Is the leg action a knee raise (thigh up, lower leg hanging) or a kick (lower leg extending forward at hip height)?",
+            "start": 21.478,
+            "end": 22.378
+          },
+          "review_scope": {
+            "start": 21.478,
+            "end": 22.378
+          }
+        },
+        {
+          "issue_id": "V0027_02",
+          "event_id": "V0027",
+          "actor_id": "C004-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0027",
+            "actor_id": "C004-P1",
+            "actor": "Barefoot man wearing a red t-shirt printed with 'WORK TRAIN FIGHT' and black athletic shorts, in a gym with red floor mats, exposed brick walls and dumbbell/kettlebell racks.",
+            "kind": "motion",
+            "start": 21.478,
+            "end": 21.978
+          },
+          "disputed_point": {
+            "question": "Are the crossed forearms positioned in front of the chest or in front of the face?",
+            "start": 21.478,
+            "end": 21.978
+          },
+          "review_scope": {
+            "start": 21.478,
+            "end": 21.978
+          }
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "issue_id": "V0001_01",
+      "fragment_id": "V0001_01",
+      "window_id": "G001",
+      "review_scope": [
+        0.0,
+        0.3
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0002_01",
+      "fragment_id": "V0002_01",
+      "window_id": "G001",
+      "review_scope": [
+        0.3,
+        2.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0006_01",
+      "fragment_id": "V0006_01",
+      "window_id": "G001",
+      "review_scope": [
+        3.403,
+        4.203
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0007_01",
+      "fragment_id": "V0007_01",
+      "window_id": "G001",
+      "review_scope": [
+        3.903,
+        4.403
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0008_01",
+      "fragment_id": "V0008_01",
+      "window_id": "G001",
+      "review_scope": [
+        4.403,
+        5.103
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0009_01",
+      "fragment_id": "V0009_01",
+      "window_id": "G001",
+      "review_scope": [
+        5.203,
+        5.803
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0012_01",
+      "fragment_id": "V0012_01",
+      "window_id": "G001",
+      "review_scope": [
+        6.703,
+        7.103
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.10299999999999976
+    },
+    {
+      "issue_id": "V0015_01",
+      "fragment_id": "V0015_01",
+      "window_id": "G002",
+      "review_scope": [
+        8.403,
+        8.803
+      ],
+      "missing_left_context_seconds": 1.5969999999999995,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0016_01",
+      "fragment_id": "V0016_01",
+      "window_id": "G002",
+      "review_scope": [
+        8.803,
+        9.403
+      ],
+      "missing_left_context_seconds": 1.1969999999999992,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0018_01",
+      "fragment_id": "V0018_01",
+      "window_id": "G002",
+      "review_scope": [
+        9.703,
+        10.203
+      ],
+      "missing_left_context_seconds": 0.2970000000000006,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0019_01",
+      "fragment_id": "V0019_01",
+      "window_id": "G002",
+      "review_scope": [
+        10.203,
+        10.703
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0021_01",
+      "fragment_id": "V0021_01",
+      "window_id": "G002",
+      "review_scope": [
+        12.103,
+        13.103
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0025_01",
+      "fragment_id": "V0025_01",
+      "window_id": "G003",
+      "review_scope": [
+        19.058,
+        20.358
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0027_01",
+      "fragment_id": "V0027_01",
+      "window_id": "G003",
+      "review_scope": [
+        21.478,
+        22.378
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    },
+    {
+      "issue_id": "V0027_02",
+      "fragment_id": "V0027_02",
+      "window_id": "G003",
+      "review_scope": [
+        21.478,
+        21.978
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    }
+  ],
+  "issue_count": 15,
+  "request_count": 3,
+  "prior_verdicts_supplied": false,
+  "input": "native_silent_video",
+  "timestamp_basis": "processing_video_seconds",
+  "all_pending_issues_included": true
+}

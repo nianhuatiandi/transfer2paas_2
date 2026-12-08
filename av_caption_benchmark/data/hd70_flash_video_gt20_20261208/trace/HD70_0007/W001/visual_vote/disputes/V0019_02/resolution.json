@@ -1,0 +1,57 @@
+{
+  "event_id": "V0019",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Pose held through the end of the clip",
+  "final_observation": "The clip continues past 23.5 seconds and the arms-over-head pose is still held at the final visible frame near 24.0.",
+  "evidence": "At local 9.5 (processing 23.5) and local 9.9 (processing 23.9) she remains facing away with arms arched over the top of the head, showing the pose is maintained to the end of the excerpt.",
+  "evidence_times": [
+    23.5,
+    23.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the clip continue beyond 23.5 seconds with this pose held?",
+    "start": 23.5,
+    "end": 24.0,
+    "alternatives": [
+      "Trial 1 reports the hand-behind-head pose is held until 24.0; Trial 2's inventory ends at 23.5 with no coverage of 23.5–24.0."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0019_02",
+  "source_window_seconds": [
+    14.0,
+    24.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0019_02",
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pose held through the end of the clip",
+      "final_observation": "The clip continues past 23.5 seconds and the arms-over-head pose is still held at the final visible frame near 24.0.",
+      "evidence": "At local 9.5 (processing 23.5) and local 9.9 (processing 23.9) she remains facing away with arms arched over the top of the head, showing the pose is maintained to the end of the excerpt.",
+      "evidence_times": [
+        23.5,
+        23.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

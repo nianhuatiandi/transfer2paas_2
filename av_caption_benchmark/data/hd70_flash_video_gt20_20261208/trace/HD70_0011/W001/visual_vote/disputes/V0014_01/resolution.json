@@ -1,0 +1,64 @@
+{
+  "event_id": "V0014",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Single swing up into the handstand",
+  "final_observation": "The gymnast performs a single continuous swing: from upright support (local 4.8–6.0s) the legs sweep forward and upward in one cycle into the inverted handstand (local 6.5s), with no repeated up-and-down oscillations.",
+  "evidence": "Frames show one upright-to-inverted transition: upright at 18.8–20.0s, legs rising at 20.2–20.5s, inverted at 20.7s. No second downward swing occurs between these times.",
+  "evidence_times": [
+    18.814,
+    19.514,
+    20.214,
+    20.514,
+    20.714
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the gymnast perform multiple rapid up-and-down swinging cycles or a single swing up into the handstand?",
+    "start": 18.739125,
+    "end": 20.639125,
+    "alternatives": [
+      "Repeated up-and-down swinging cycles too fast to resolve individually, several repetitions (Trial 1)",
+      "A single continuous swing up from support into a handstand (Trial 2)"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0014_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0014_01",
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Single swing up into the handstand",
+      "final_observation": "The gymnast performs a single continuous swing: from upright support (local 4.8–6.0s) the legs sweep forward and upward in one cycle into the inverted handstand (local 6.5s), with no repeated up-and-down oscillations.",
+      "evidence": "Frames show one upright-to-inverted transition: upright at 18.8–20.0s, legs rising at 20.2–20.5s, inverted at 20.7s. No second downward swing occurs between these times.",
+      "evidence_times": [
+        18.814,
+        19.514,
+        20.214,
+        20.514,
+        20.714
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

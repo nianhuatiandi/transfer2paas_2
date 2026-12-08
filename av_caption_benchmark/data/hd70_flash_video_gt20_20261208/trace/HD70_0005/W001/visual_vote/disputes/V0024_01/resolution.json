@@ -1,0 +1,58 @@
+{
+  "event_id": "V0024",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P2's swing is a brief forward/level motion.",
+  "final_observation": "P2's swing is a brief forward/level motion rather than a full overhead swing.",
+  "evidence": "At local 6.0 (processing 20.0), P2 holds the racket near shoulder/head level. At local 6.5 (processing 20.5), the racket is extended forward at chest level and the shuttle travels on a roughly horizontal trajectory toward the near side, consistent with a forward/level swing rather than a downward overhead arc.",
+  "evidence_times": [
+    20.014,
+    20.514
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Was P2's swing an overhead or brief forward motion, or an underhand/level swing?",
+    "start": 19.8,
+    "end": 20.4,
+    "alternatives": [
+      "P2 brings the racket forward in a brief swing, sending the shuttle toward the near side",
+      "P2 brings the racket forward in a swing underhand/level and follows through"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0024_01",
+  "source_window_seconds": [
+    14.0,
+    20.987633
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.987633
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0024_01",
+      "event_id": "V0024",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P2's swing is a brief forward/level motion.",
+      "final_observation": "P2's swing is a brief forward/level motion rather than a full overhead swing.",
+      "evidence": "At local 6.0 (processing 20.0), P2 holds the racket near shoulder/head level. At local 6.5 (processing 20.5), the racket is extended forward at chest level and the shuttle travels on a roughly horizontal trajectory toward the near side, consistent with a forward/level swing rather than a downward overhead arc.",
+      "evidence_times": [
+        20.014,
+        20.514
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

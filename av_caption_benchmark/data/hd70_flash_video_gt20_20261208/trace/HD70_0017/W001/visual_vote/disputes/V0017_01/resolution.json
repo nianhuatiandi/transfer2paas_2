@@ -1,0 +1,61 @@
+{
+  "event_id": "V0017",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "raise blade to high angled position",
+  "final_observation": "P2 raises the blade only to a high angled position with the weapon hand near head height, not fully vertical above the head.",
+  "evidence": "At 15.4-15.9 the gloved hand is at about forehead/top-of-head level and the blade points up at an oblique angle, never straight overhead.",
+  "evidence_times": [
+    15.41,
+    15.51,
+    15.71,
+    15.91
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P2 raise the blade fully above the head as trial 2 describes, or only to a high angled position as trial 1 describes?",
+    "start": 15.3,
+    "end": 16.2,
+    "alternatives": [
+      "Trial 1: 'raises the weapon arm high… blade angles high and crosses over P1's blade.' Trial 2: 'lifts the blade above the head… swings the blade up over the head.'"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0017_01",
+  "source_window_seconds": [
+    12.8,
+    22.8
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G005",
+      "source_window_seconds": [
+        12.8,
+        22.8
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G005/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0017_01",
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "raise blade to high angled position",
+      "final_observation": "P2 raises the blade only to a high angled position with the weapon hand near head height, not fully vertical above the head.",
+      "evidence": "At 15.4-15.9 the gloved hand is at about forehead/top-of-head level and the blade points up at an oblique angle, never straight overhead.",
+      "evidence_times": [
+        15.41,
+        15.51,
+        15.71,
+        15.91
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G005/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

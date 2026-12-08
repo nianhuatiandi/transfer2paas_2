@@ -1,0 +1,634 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Woman with reddish-brown hair in a ponytail, gray t-shirt with a white circular logo on the back, black shorts with pink/white trim, light-colored sneakers, holding a badminton racket; positioned on the near side of the court."
+    },
+    {
+      "id": "P2",
+      "appearance": "Woman with dark hair, white t-shirt, black track pants with a white side stripe, white shoes, holding a badminton racket; positioned on the far side of the court."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Woman in gray shirt (near side)",
+      "kind": "motion",
+      "activity": "Badminton rally exchange",
+      "label": "Racket swing to strike shuttle",
+      "brief": "P1 raises her racket overhead and swings to hit the shuttle.",
+      "detail": "P1 stands at the left edge with her racket raised high and the shuttle near the racket head; she brings the racket down in a swing and then moves out of the left frame, the shuttle traveling away from her.",
+      "start": 0,
+      "end": 1.0,
+      "sequence_group": 1,
+      "execution_time": 0.5,
+      "body_parts": [
+        "right arm",
+        "racket",
+        "torso"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "P1's arm and racket are raised with shuttle near racket head"
+        },
+        {
+          "time": 0.5,
+          "observation": "P1's racket still high, body turning"
+        },
+        {
+          "time": 1.0,
+          "observation": "P1 mostly out of left frame after swing"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P2",
+      "actor": "Woman in white shirt (far side)",
+      "kind": "motion",
+      "activity": "Badminton rally exchange",
+      "label": "Racket swing to return shuttle",
+      "brief": "P2 swings her racket to hit the incoming shuttle.",
+      "detail": "P2 stands in a ready stance near the middle of the far court; she rotates and extends her racket outward to a side swing as the shuttle crosses the net area, then begins turning away.",
+      "start": 1.2,
+      "end": 1.9,
+      "sequence_group": 2,
+      "execution_time": 1.55,
+      "body_parts": [
+        "right arm",
+        "racket",
+        "torso"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.2,
+          "observation": "P2 in ready stance with racket held low"
+        },
+        {
+          "time": 1.5,
+          "observation": "P2's racket extended to the side mid-swing, shuttle near net"
+        },
+        {
+          "time": 1.9,
+          "observation": "P2 turning away after swing"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Woman in gray shirt (near side)",
+      "kind": "motion",
+      "activity": "Badminton rally exchange",
+      "label": "Overhead swing to strike shuttle",
+      "brief": "P1 moves into frame and swings the racket overhead to hit the shuttle.",
+      "detail": "P1 enters from the left, raises the racket above her head as the shuttle appears high on the right, then brings the racket down in a follow-through while the shuttle travels toward the far side.",
+      "start": 1.9,
+      "end": 3.2,
+      "sequence_group": 3,
+      "execution_time": 2.55,
+      "body_parts": [
+        "right arm",
+        "racket",
+        "legs"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.0,
+          "observation": "P1 racket raised, shuttle visible high right"
+        },
+        {
+          "time": 2.5,
+          "observation": "P1 mid overhead swing"
+        },
+        {
+          "time": 3.0,
+          "observation": "P1 racket lowered after follow-through"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P2",
+      "actor": "Woman in white shirt (far side)",
+      "kind": "motion",
+      "activity": "Badminton rally exchange",
+      "label": "Walking away from net",
+      "brief": "P2 turns and walks toward the back of the far court.",
+      "detail": "After her return, P2 pivots so her back is partly to the camera and takes several steps toward the rear of the court while holding her racket at her side.",
+      "start": 2.0,
+      "end": 3.8,
+      "sequence_group": 4,
+      "execution_time": 2.9,
+      "body_parts": [
+        "legs",
+        "torso"
+      ],
+      "movement_roles": [
+        "locomotor"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.5,
+          "observation": "P2 turned, walking back"
+        },
+        {
+          "time": 3.5,
+          "observation": "P2 near back of far court"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P2",
+      "actor": "Woman in white shirt (far side)",
+      "kind": "motion",
+      "activity": "Retrieving shuttle",
+      "label": "Bending to pick up shuttle",
+      "brief": "P2 bends forward at the waist to retrieve the shuttle from the floor.",
+      "detail": "P2 stops at the back of the far court and leans her torso down toward the floor, reaching with the racket hand, then straightens up holding the shuttle.",
+      "start": 3.8,
+      "end": 5.0,
+      "sequence_group": 5,
+      "execution_time": 4.4,
+      "body_parts": [
+        "torso",
+        "arm",
+        "legs"
+      ],
+      "movement_roles": [
+        "retriever"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 4.0,
+          "observation": "P2 bending forward at waist"
+        },
+        {
+          "time": 4.5,
+          "observation": "P2 low, reaching floor"
+        },
+        {
+          "time": 5.0,
+          "observation": "P2 rising with shuttle"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0006",
+      "actor_id": "P1",
+      "actor": "Woman in gray shirt (near side)",
+      "kind": "gesture",
+      "activity": "Between rallies",
+      "label": "Touching face and hair",
+      "brief": "P1 raises a hand to her face and hair while standing.",
+      "detail": "P1 stands on the near court holding the racket low in one hand and lifts the other hand to brush her face and hair.",
+      "start": 4.8,
+      "end": 5.8,
+      "sequence_group": 6,
+      "execution_time": 5.3,
+      "body_parts": [
+        "left arm",
+        "hand",
+        "head"
+      ],
+      "movement_roles": [
+        "self-touch"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 5.0,
+          "observation": "P1 hand at face/hair"
+        },
+        {
+          "time": 5.5,
+          "observation": "P1 hand still near head"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0007",
+      "actor_id": "P1",
+      "actor": "Woman in gray shirt (near side)",
+      "kind": "motion",
+      "activity": "Serving",
+      "label": "Tossing shuttle upward",
+      "brief": "P1 raises an open hand and releases the shuttle upward.",
+      "detail": "P1 stands facing the net with one hand raised high holding the shuttle; she opens the hand so the shuttle rises above her.",
+      "start": 6.0,
+      "end": 6.7,
+      "sequence_group": 7,
+      "execution_time": 6.35,
+      "body_parts": [
+        "left arm",
+        "hand"
+      ],
+      "movement_roles": [
+        "toss"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 6.0,
+          "observation": "P1 hand raised high with shuttle"
+        },
+        {
+          "time": 6.5,
+          "observation": "P1 hand open above head"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0008",
+      "actor_id": "P1",
+      "actor": "Woman in gray shirt (near side)",
+      "kind": "motion",
+      "activity": "Serving",
+      "label": "Swinging racket to serve",
+      "brief": "P1 swings the racket forward to strike the tossed shuttle.",
+      "detail": "Following the toss, P1 brings the racket down and forward across her body, contacting the shuttle so it travels over the net toward P2.",
+      "start": 6.7,
+      "end": 7.6,
+      "sequence_group": 8,
+      "execution_time": 7.15,
+      "body_parts": [
+        "right arm",
+        "racket",
+        "torso"
+      ],
+      "movement_roles": [
+        "server"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 7.0,
+          "observation": "P1 racket swinging forward"
+        },
+        {
+          "time": 7.5,
+          "observation": "shuttle in flight toward far side"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0009",
+      "actor_id": "P2",
+      "actor": "Woman in white shirt (far side)",
+      "kind": "motion",
+      "activity": "Badminton rally exchange",
+      "label": "Stepping in and hitting shuttle",
+      "brief": "P2 moves toward the shuttle and swings her racket to return it.",
+      "detail": "P2 steps forward on the far court and extends the racket to meet the incoming shuttle, sending it back over the net.",
+      "start": 7.6,
+      "end": 8.7,
+      "sequence_group": 9,
+      "execution_time": 8.15,
+      "body_parts": [
+        "legs",
+        "right arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 8.0,
+          "observation": "P2 moving with racket out"
+        },
+        {
+          "time": 8.5,
+          "observation": "P2 completing return swing"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0010",
+      "actor_id": "P1",
+      "actor": "Woman in gray shirt (near side)",
+      "kind": "state",
+      "activity": "Waiting to receive",
+      "label": "Holding racket raised in ready stance",
+      "brief": "P1 stands still with the racket held upright waiting.",
+      "detail": "P1 remains in place on the near court, racket raised vertically in front of her shoulder, watching the far side without moving significantly.",
+      "start": 8.7,
+      "end": 13.4,
+      "sequence_group": 10,
+      "execution_time": 11.0,
+      "body_parts": [
+        "right arm",
+        "racket",
+        "legs"
+      ],
+      "movement_roles": [
+        "ready"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 9.0,
+          "observation": "P1 racket held up, standing"
+        },
+        {
+          "time": 12.0,
+          "observation": "P1 still holding racket upright"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0011",
+      "actor_id": "P2",
+      "actor": "Woman in white shirt (far side)",
+      "kind": "motion",
+      "activity": "Preparing to play",
+      "label": "Walking and adjusting on far court",
+      "brief": "P2 moves around the far court preparing for the next shot.",
+      "detail": "P2 shifts her position across the far court, walking a few steps and adjusting her stance and racket while facing the net.",
+      "start": 8.7,
+      "end": 13.4,
+      "sequence_group": 11,
+      "execution_time": 11.0,
+      "body_parts": [
+        "legs",
+        "torso",
+        "racket"
+      ],
+      "movement_roles": [
+        "locomotor"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 9.5,
+          "observation": "P2 walking on far court"
+        },
+        {
+          "time": 13.0,
+          "observation": "P2 set in stance facing net"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0012",
+      "actor_id": "P1",
+      "actor": "Woman in gray shirt (near side)",
+      "kind": "motion",
+      "activity": "Sending shuttle",
+      "label": "Underhand swing to send shuttle",
+      "brief": "P1 swings the racket underhand to send the shuttle toward P2.",
+      "detail": "P1 lowers the racket behind her and sweeps it forward under waist height, launching the shuttle upward over the net.",
+      "start": 13.4,
+      "end": 14.6,
+      "sequence_group": 12,
+      "execution_time": 14.0,
+      "body_parts": [
+        "right arm",
+        "racket",
+        "torso"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 14.0,
+          "observation": "P1 racket sweeping low forward"
+        },
+        {
+          "time": 14.5,
+          "observation": "shuttle rising above P1"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0013",
+      "actor_id": "P2",
+      "actor": "Woman in white shirt (far side)",
+      "kind": "motion",
+      "activity": "Badminton rally exchange",
+      "label": "Overhead strike of shuttle",
+      "brief": "P2 raises the racket overhead and strikes the shuttle.",
+      "detail": "P2 lifts the racket above her head and swings it down to meet the shuttle, sending it back toward the near court.",
+      "start": 15.0,
+      "end": 16.2,
+      "sequence_group": 13,
+      "execution_time": 15.6,
+      "body_parts": [
+        "right arm",
+        "racket",
+        "torso"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 15.5,
+          "observation": "P2 racket raised overhead"
+        },
+        {
+          "time": 16.0,
+          "observation": "P2 swinging down, shuttle high right"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0014",
+      "actor_id": "P1",
+      "actor": "Woman in gray shirt (near side)",
+      "kind": "motion",
+      "activity": "Badminton rally exchange",
+      "label": "Lunging sideways strike",
+      "brief": "P1 lunges to the side and swings the racket to return the shuttle.",
+      "detail": "P1 drops into a wide stance and lunges leftward, extending the racket to hit the shuttle coming to her side.",
+      "start": 16.2,
+      "end": 17.2,
+      "sequence_group": 14,
+      "execution_time": 16.7,
+      "body_parts": [
+        "legs",
+        "right arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 16.5,
+          "observation": "P1 lunging left with racket out"
+        },
+        {
+          "time": 17.0,
+          "observation": "P1 recovering, shuttle in flight"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0015",
+      "actor_id": "P2",
+      "actor": "Woman in white shirt (far side)",
+      "kind": "motion",
+      "activity": "Badminton rally exchange",
+      "label": "Lunging forward strike",
+      "brief": "P2 lunges forward near the net and swings the racket upward.",
+      "detail": "P2 steps forward and lowers her body into a lunge, sweeping the racket up to lift the shuttle high back over the net.",
+      "start": 17.2,
+      "end": 18.7,
+      "sequence_group": 15,
+      "execution_time": 17.95,
+      "body_parts": [
+        "legs",
+        "right arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 17.5,
+          "observation": "P2 lunging low with racket"
+        },
+        {
+          "time": 18.0,
+          "observation": "P2 rising, shuttle high right"
+        },
+        {
+          "time": 18.5,
+          "observation": "P2 standing after shot"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0016",
+      "actor_id": "P1",
+      "actor": "Woman in gray shirt (near side)",
+      "kind": "motion",
+      "activity": "Retrieving shuttle",
+      "label": "Walking toward shuttle on floor",
+      "brief": "P1 walks toward the shuttle resting on the court floor.",
+      "detail": "After the shuttle lands on the near court, P1 walks forward holding the racket at her side, approaching the shuttle lying on the floor.",
+      "start": 19.0,
+      "end": 21.0,
+      "sequence_group": 16,
+      "execution_time": 20.0,
+      "body_parts": [
+        "legs",
+        "racket"
+      ],
+      "movement_roles": [
+        "locomotor"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 19.5,
+          "observation": "P1 walking, shuttle on floor right"
+        },
+        {
+          "time": 20.5,
+          "observation": "P1 close to shuttle, reaching with racket"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0017",
+      "actor_id": "P2",
+      "actor": "Woman in white shirt (far side)",
+      "kind": "motion",
+      "activity": "Repositioning",
+      "label": "Walking across far court",
+      "brief": "P2 walks toward the net area on the far side.",
+      "detail": "P2 moves laterally and forward across the far court, racket at her side, repositioning after the rally ends.",
+      "start": 19.0,
+      "end": 21.0,
+      "sequence_group": 17,
+      "execution_time": 20.0,
+      "body_parts": [
+        "legs",
+        "racket"
+      ],
+      "movement_roles": [
+        "locomotor"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 19.5,
+          "observation": "P2 walking near far court"
+        },
+        {
+          "time": 20.5,
+          "observation": "P2 moving toward net"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0003",
+      "right_id": "V0004",
+      "evidence": "P1's overhead swing overlaps with P2 turning and walking back"
+    },
+    {
+      "left_id": "V0005",
+      "right_id": "V0006",
+      "evidence": "P2 bending to retrieve while P1 touches her face"
+    },
+    {
+      "left_id": "V0010",
+      "right_id": "V0011",
+      "evidence": "P1 holds racket upright while P2 repositions on the far court"
+    },
+    {
+      "left_id": "V0016",
+      "right_id": "V0017",
+      "evidence": "Both players walk toward the shuttle/net area simultaneously"
+    }
+  ],
+  "uncertainties": [
+    "Exact shuttle contact moments are inferred from racket position and shuttle trajectory; precise frame of contact is not fully resolved.",
+    "Whether P1's 6.0-7.6 sequence is a formal serve or a practice toss-and-hit is not certain, but the visible motion (toss then racket swing) is recorded as described."
+  ]
+}

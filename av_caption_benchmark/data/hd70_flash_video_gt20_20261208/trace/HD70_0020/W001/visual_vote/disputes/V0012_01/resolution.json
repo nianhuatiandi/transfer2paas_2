@@ -1,0 +1,60 @@
+{
+  "event_id": "V0012",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Turn begins at 7.103 s",
+  "final_observation": "The man remains facing the camera through 7.0 s; the turn to the side stance begins at about 7.1–7.2 s, not at 6.703 s.",
+  "evidence": "6.8 s and 7.0 s show a camera-facing guard; only at 7.2 s does the body rotate to the side with an arm extending screen-right.",
+  "evidence_times": [
+    6.8,
+    7.0,
+    7.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the turn to the side stance begin at 6.703 s or at 7.103 s?",
+    "start": 6.703,
+    "end": 7.103,
+    "alternatives": [
+      "Trial 1: the pivot spans 7.103–7.703, overlapping with the subsequent punch.",
+      "Trial 2: the pivot spans 6.703–7.103, completed before the punch begins."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0012_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0012_01",
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Turn begins at 7.103 s",
+      "final_observation": "The man remains facing the camera through 7.0 s; the turn to the side stance begins at about 7.1–7.2 s, not at 6.703 s.",
+      "evidence": "6.8 s and 7.0 s show a camera-facing guard; only at 7.2 s does the body rotate to the side with an arm extending screen-right.",
+      "evidence_times": [
+        6.8,
+        7.0,
+        7.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

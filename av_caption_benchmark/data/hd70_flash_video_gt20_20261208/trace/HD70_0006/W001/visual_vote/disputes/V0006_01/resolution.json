@@ -1,0 +1,58 @@
+{
+  "event_id": "V0006",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "The couple's turn begins at approximately 5.5 seconds",
+  "final_observation": "At 5.2s the couple remains stationary in the close embrace with no rotational movement; by 5.5s the woman's body has started to pivot, marking the beginning of the turn.",
+  "evidence": "At 5.2s (frame 12) the couple is still in the static close embrace with no change in orientation; at 5.5s (frame 13) the woman's back begins rotating away, indicating the turn has started.",
+  "evidence_times": [
+    5.2,
+    5.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the turn begin at 5.2 or 5.5 seconds?",
+    "start": 5.2,
+    "end": 5.5,
+    "alternatives": [
+      "Trial 1: turn starts at 5.2 s.",
+      "Trial 2: turn starts at 5.5 s."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0006_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0006_01",
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The couple's turn begins at approximately 5.5 seconds",
+      "final_observation": "At 5.2s the couple remains stationary in the close embrace with no rotational movement; by 5.5s the woman's body has started to pivot, marking the beginning of the turn.",
+      "evidence": "At 5.2s (frame 12) the couple is still in the static close embrace with no change in orientation; at 5.5s (frame 13) the woman's back begins rotating away, indicating the turn has started.",
+      "evidence_times": [
+        5.2,
+        5.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

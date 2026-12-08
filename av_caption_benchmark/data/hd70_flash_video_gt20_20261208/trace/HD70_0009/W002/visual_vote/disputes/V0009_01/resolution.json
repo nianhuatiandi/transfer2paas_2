@@ -1,0 +1,60 @@
+{
+  "event_id": "V0009",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Discrete side-profile reach with arms raised",
+  "final_observation": "In this interval she holds a side profile facing the sea and performs a discrete reach, extending both arms upward and forward overhead; this specific orientation change is not captured by a generic continuous-waving description.",
+  "evidence": "Frames at local 1.6-2.0s show her in clear side profile with arms raised overhead/forward toward the water, a discrete orientation rather than mere waving.",
+  "evidence_times": [
+    8.6,
+    8.9,
+    9.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does Trial 1's continuous waving operation (V0006, 7.5–12.5) adequately describe the discrete side-profile reach in Trial 2 V0013, or does Trial 1 omit this specific orientation change?",
+    "start": 8.5,
+    "end": 9.35,
+    "alternatives": [
+      "Trial 1: one ongoing repeated waving operation covering all turns",
+      "Trial 2: distinct side-profile turn with arms reaching forward (V0013)"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0009_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0009_01",
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Discrete side-profile reach with arms raised",
+      "final_observation": "In this interval she holds a side profile facing the sea and performs a discrete reach, extending both arms upward and forward overhead; this specific orientation change is not captured by a generic continuous-waving description.",
+      "evidence": "Frames at local 1.6-2.0s show her in clear side profile with arms raised overhead/forward toward the water, a discrete orientation rather than mere waving.",
+      "evidence_times": [
+        8.6,
+        8.9,
+        9.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

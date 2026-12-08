@@ -1,0 +1,103 @@
+{
+  "events": [
+    {
+      "id": "W001_A0001",
+      "start": 0.0,
+      "end": 18.5185,
+      "window_id": "W001",
+      "source_event_id": "A0001",
+      "local_observation": {
+        "id": "A0001",
+        "kind": "music",
+        "actor": "unidentified source",
+        "label": "upbeat pop music playing continuously",
+        "text": "upbeat pop music playing continuously",
+        "english": "upbeat pop music playing continuously",
+        "layer": "background",
+        "start": 0,
+        "end": 18.5185,
+        "source_status": "supported",
+        "candidate_id": null,
+        "evidence": "continuous upbeat electronic dance/pop track with vocals and steady beat throughout the clip",
+        "whole_source_interval": [
+          0,
+          42.0
+        ],
+        "crosses_window_boundary": true,
+        "source_event_id": "A0001",
+        "source_clip_id": "FULL_SOURCE_AUDIO",
+        "source_local_range": [
+          0,
+          18.5185
+        ]
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_A0001",
+      "start": 18.5185,
+      "end": 42.0,
+      "window_id": "W002",
+      "source_event_id": "A0001",
+      "local_observation": {
+        "id": "A0001",
+        "kind": "music",
+        "actor": "unidentified source",
+        "label": "upbeat pop music playing continuously",
+        "text": "upbeat pop music playing continuously",
+        "english": "upbeat pop music playing continuously",
+        "layer": "background",
+        "start": 0,
+        "end": 23.4815,
+        "source_status": "supported",
+        "candidate_id": null,
+        "evidence": "continuous upbeat electronic dance/pop track with vocals and steady beat throughout the clip",
+        "whole_source_interval": [
+          0,
+          42.0
+        ],
+        "crosses_window_boundary": true,
+        "source_event_id": "A0001",
+        "source_clip_id": "FULL_SOURCE_AUDIO",
+        "source_local_range": [
+          0,
+          23.4815
+        ]
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_A0002",
+      "start": 36.58,
+      "end": 36.78,
+      "window_id": "W002",
+      "source_event_id": "A0002",
+      "local_observation": {
+        "id": "A0002",
+        "kind": "sound",
+        "actor": "unidentified source",
+        "label": "sharp mechanical click",
+        "text": "sharp mechanical click",
+        "english": "sharp mechanical click",
+        "layer": "foreground",
+        "start": 18.0615,
+        "end": 18.2615,
+        "source_status": "uncertain",
+        "candidate_id": "P009",
+        "evidence": "single sharp high-frequency transient at 36.58s resembling a small switch or latch snap",
+        "whole_source_interval": [
+          36.58,
+          36.78
+        ],
+        "source_event_id": "A0002",
+        "source_clip_id": "FULL_SOURCE_AUDIO",
+        "source_local_range": [
+          18.0615,
+          18.2615
+        ]
+      },
+      "nested_timestamps_are_window_local": true
+    }
+  ],
+  "cross_window_event_merging": false
+}

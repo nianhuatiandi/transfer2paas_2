@@ -1,0 +1,305 @@
+{
+  "events": [
+    {
+      "id": "W001_V0001",
+      "start": 0.0,
+      "end": 1.7,
+      "window_id": "W001",
+      "source_event_id": "V0001",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 0.0,
+        "end": 1.7,
+        "label": "Inverted swing",
+        "brief": "Within 1.0-1.7 s the gymnast rotates her torso until fully inverted with feet pointing upward (clearly upside-down at 1.1-1.4 s), then descends with the legs sweeping forward; she does not merely rotate her hips down into a support in this window.",
+        "detail": "Within 1.0-1.7 s the gymnast rotates her torso until fully inverted with feet pointing upward (clearly upside-down at 1.1-1.4 s), then descends with the legs sweeping forward; she does not merely rotate her hips down into a support in this window.",
+        "support": [
+          [
+            1,
+            "V0001"
+          ],
+          [
+            2,
+            "V0001"
+          ]
+        ],
+        "id": "V0001",
+        "actor": "Female gymnast with blonde hair tied in a bun, wearing a black long-sleeve leotard with a teal/green curved design and sparkles, white wrist guards; barefoot."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0002",
+      "start": 1.7,
+      "end": 2.2,
+      "window_id": "W001",
+      "source_event_id": "V0002",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 1.7,
+        "end": 2.2,
+        "label": "Legs extended forward",
+        "brief": "At the end of the press (~2.2 s) the legs are extended forward/in front of the bar in a near-horizontal line, not dangling behind it.",
+        "detail": "At the end of the press (~2.2 s) the legs are extended forward/in front of the bar in a near-horizontal line, not dangling behind it.",
+        "support": [
+          [
+            1,
+            "V0001"
+          ],
+          [
+            2,
+            "V0002"
+          ]
+        ],
+        "id": "V0002",
+        "actor": "Female gymnast with blonde hair tied in a bun, wearing a black long-sleeve leotard with a teal/green curved design and sparkles, white wrist guards; barefoot."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0003",
+      "start": 2.2,
+      "end": 2.4,
+      "window_id": "W001",
+      "source_event_id": "V0003",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 2.2,
+        "end": 2.4,
+        "label": "Transition from press to forward-leg hold",
+        "brief": "The gymnast moves from the end of the press into the position with legs extended forward.",
+        "detail": "A brief interval between the press-to-support and the start of the held forward-leg position.",
+        "support": [
+          [
+            1,
+            "V0002"
+          ],
+          [
+            2,
+            "V0003"
+          ]
+        ],
+        "id": "V0003",
+        "actor": "Female gymnast with blonde hair tied in a bun, wearing a black long-sleeve leotard with a teal/green curved design and sparkles, white wrist guards; barefoot."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0004",
+      "start": 2.4,
+      "end": 4.2,
+      "window_id": "W001",
+      "source_event_id": "V0004",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "state",
+        "start": 2.4,
+        "end": 4.2,
+        "label": "Torso leaning forward",
+        "brief": "During the hold (2.4-4.2 s) the torso leans forward over the bar with the legs extended ahead, rather than being upright over the bar.",
+        "detail": "During the hold (2.4-4.2 s) the torso leans forward over the bar with the legs extended ahead, rather than being upright over the bar. The hold spans a single continuous camera angle; no angle change occurs within 2.4-4.2 s (the viewpoint change happens later at the leap around 6.1 s).",
+        "support": [
+          [
+            1,
+            "V0002"
+          ],
+          [
+            2,
+            "V0003"
+          ]
+        ],
+        "id": "V0004",
+        "actor": "Female gymnast with blonde hair tied in a bun, wearing a black long-sleeve leotard with a teal/green curved design and sparkles, white wrist guards; barefoot."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0005",
+      "start": 4.7,
+      "end": 4.8,
+      "window_id": "W001",
+      "source_event_id": "V0005",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 4.7,
+        "end": 4.8,
+        "label": "Backward kip swing",
+        "brief": "After the legs drop they swing backward with the knees bending and the hips drawing close to the bar (a kip-like backward swing), not a straight-hang below the bar.",
+        "detail": "After the legs drop they swing backward with the knees bending and the hips drawing close to the bar (a kip-like backward swing), not a straight-hang below the bar.",
+        "support": [
+          [
+            1,
+            "V0003"
+          ],
+          [
+            2,
+            "V0004"
+          ]
+        ],
+        "id": "V0005",
+        "actor": "Female gymnast with blonde hair tied in a bun, wearing a black long-sleeve leotard with a teal/green curved design and sparkles, white wrist guards; barefoot."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0006",
+      "start": 5.4,
+      "end": 5.5,
+      "window_id": "W001",
+      "source_event_id": "V0006",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 5.4,
+        "end": 5.5,
+        "label": "Remains crouched",
+        "brief": "At the end of this action (5.4-5.5 s) she remains in a deep crouch on the bar; she does not immediately straighten her legs to stand upright.",
+        "detail": "At the end of this action (5.4-5.5 s) she remains in a deep crouch on the bar; she does not immediately straighten her legs to stand upright.",
+        "support": [
+          [
+            1,
+            "V0004"
+          ],
+          [
+            2,
+            "V0005"
+          ]
+        ],
+        "id": "V0006",
+        "actor": "Female gymnast with blonde hair tied in a bun, wearing a black long-sleeve leotard with a teal/green curved design and sparkles, white wrist guards; barefoot."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0007",
+      "start": 5.5,
+      "end": 6.0,
+      "window_id": "W001",
+      "source_event_id": "V0007",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 5.5,
+        "end": 6.0,
+        "label": "Arms reach forward/up",
+        "brief": "While crouched she reaches both arms forward and upward toward the high bar's end and the diagonal support cable; this is a deliberate reach, not simply standing upright without arm action.",
+        "detail": "While crouched she reaches both arms forward and upward toward the high bar's end and the diagonal support cable; this is a deliberate reach, not simply standing upright without arm action.",
+        "support": [
+          [
+            1,
+            "V0005"
+          ],
+          [
+            2,
+            "V0005"
+          ]
+        ],
+        "id": "V0007",
+        "actor": "Female gymnast with blonde hair tied in a bun, wearing a black long-sleeve leotard with a teal/green curved design and sparkles, white wrist guards; barefoot."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0008",
+      "start": 6.0,
+      "end": 6.8,
+      "window_id": "W001",
+      "source_event_id": "V0008",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 6.0,
+        "end": 6.8,
+        "label": "Catches same high bar",
+        "brief": "She catches the same high (cream top) bar she had been standing on, now hanging from it on the opposite side after the forward leap.",
+        "detail": "She catches the same high (cream top) bar she had been standing on, now hanging from it on the opposite side after the forward leap. In the air (6.1-6.7 s) her body is nearly horizontal with arms stretched overhead reaching for the bar (a forward flight), not a backward swing with the body extended.",
+        "support": [
+          [
+            1,
+            "V0006"
+          ],
+          [
+            2,
+            "V0006"
+          ]
+        ],
+        "id": "V0008",
+        "actor": "Female gymnast with blonde hair tied in a bun, wearing a black long-sleeve leotard with a teal/green curved design and sparkles, white wrist guards; barefoot."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0009",
+      "start": 6.8,
+      "end": 7.2,
+      "window_id": "W001",
+      "source_event_id": "V0009",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 6.8,
+        "end": 7.2,
+        "label": "Hangs from the bar and swings",
+        "brief": "After catching the bar, the gymnast hangs with arms fully extended overhead and lets her body swing.",
+        "detail": "Hanging by both hands with arms extended overhead, she swings her body back and forth, legs trailing, as the clip ends.",
+        "support": [
+          [
+            1,
+            "V0007"
+          ],
+          [
+            2,
+            "V0006"
+          ]
+        ],
+        "id": "V0009",
+        "actor": "Female gymnast with blonde hair tied in a bun, wearing a black long-sleeve leotard with a teal/green curved design and sparkles, white wrist guards; barefoot."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0010",
+      "start": 7.233,
+      "end": 14.133,
+      "window_id": "W001",
+      "source_event_id": "V0010",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 7.233,
+        "end": 14.133,
+        "label": "Forward-and-back oscillations (not giant swings)",
+        "brief": "The gymnast's swings are forward-and-back oscillations: from the hang she swings up to a horizontal front position, returns through vertical, then swings back with the legs dropping downward, and the body never rotates over the top of the high bar (no inverted/above-bar phase).",
+        "detail": "The gymnast's swings are forward-and-back oscillations: from the hang she swings up to a horizontal front position, returns through vertical, then swings back with the legs dropping downward, and the body never rotates over the top of the high bar (no inverted/above-bar phase). During the backward swing the gymnast leans her body rightward toward the lower bar, with the legs trailing down and to the right; her torso stays below the high bar and does not pass over it.",
+        "support": [
+          [
+            1,
+            "V0008"
+          ],
+          [
+            2,
+            "V0007"
+          ]
+        ],
+        "id": "V0010",
+        "actor": "Female gymnast with blonde hair in a bun, wearing a black long-sleeved leotard with green and white side panels and white wrist guards, gripping the high bar with both hands."
+      },
+      "nested_timestamps_are_window_local": true
+    }
+  ],
+  "cross_window_event_merging": false
+}

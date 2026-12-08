@@ -1,0 +1,52 @@
+{
+  "event_id": "V0003",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "wide stance with right arm across body",
+  "final_observation": "She spreads into a wide stance and sends her right arm extended across her body toward the camera.",
+  "evidence": "Visible around 1.8 seconds.",
+  "evidence_times": [
+    1.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 1.35,
+    "end": 2.6
+  },
+  "folder": "V0003_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0003_01",
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "wide stance with right arm across body",
+      "final_observation": "She spreads into a wide stance and sends her right arm extended across her body toward the camera.",
+      "evidence": "Visible around 1.8 seconds.",
+      "evidence_times": [
+        1.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

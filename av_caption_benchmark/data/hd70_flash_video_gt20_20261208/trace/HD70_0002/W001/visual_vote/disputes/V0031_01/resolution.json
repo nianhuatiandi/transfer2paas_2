@@ -1,0 +1,60 @@
+{
+  "event_id": "V0031",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "No shuttlecock flies after jump swing",
+  "final_observation": "No shuttlecock is seen flying away after the jump swing; the swing appears to be a practice swing without a shuttle.",
+  "evidence": "Frames local 3.2-4.2 (processing 17.214-18.214) show the jump swing and landing, but no shuttlecock trajectory to the right is visible in any frame.",
+  "evidence_times": [
+    17.214,
+    17.514,
+    17.714
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does a shuttlecock fly away to the right after the jump swing?",
+    "start": 17.124041666666667,
+    "end": 18.224041666666665,
+    "alternatives": [
+      "A shuttlecock travels away to the right after the swing",
+      "No shuttle flight described"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0031_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0031_01",
+      "event_id": "V0031",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "No shuttlecock flies after jump swing",
+      "final_observation": "No shuttlecock is seen flying away after the jump swing; the swing appears to be a practice swing without a shuttle.",
+      "evidence": "Frames local 3.2-4.2 (processing 17.214-18.214) show the jump swing and landing, but no shuttlecock trajectory to the right is visible in any frame.",
+      "evidence_times": [
+        17.214,
+        17.514,
+        17.714
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

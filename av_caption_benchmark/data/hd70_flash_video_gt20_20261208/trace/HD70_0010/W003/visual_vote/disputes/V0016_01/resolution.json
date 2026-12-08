@@ -1,0 +1,58 @@
+{
+  "event_id": "V0016",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "one knee raised during turn",
+  "final_observation": "During the turn she balances on one leg with the other knee bent and raised.",
+  "evidence": "At 12.0-12.5s she stands on one foot with the opposite knee lifted high rather than extended.",
+  "evidence_times": [
+    12.0,
+    12.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What is the leg position during the turn?",
+    "start": 12.0,
+    "end": 12.6,
+    "alternatives": [
+      "one knee bent up, the other leg extends behind",
+      "draws the opposite knee up in front while pivoting"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0016_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0016_01",
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "one knee raised during turn",
+      "final_observation": "During the turn she balances on one leg with the other knee bent and raised.",
+      "evidence": "At 12.0-12.5s she stands on one foot with the opposite knee lifted high rather than extended.",
+      "evidence_times": [
+        12.0,
+        12.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

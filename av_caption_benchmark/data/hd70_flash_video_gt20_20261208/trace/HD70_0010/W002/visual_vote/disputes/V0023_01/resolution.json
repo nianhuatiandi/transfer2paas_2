@@ -1,0 +1,59 @@
+{
+  "event_id": "V0023",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Kneels with hands behind back on lower back",
+  "final_observation": "She kneels upright with her hands placed behind her back on her lower back, turning her head to the side only at the final moment.",
+  "evidence": "At processing 23.0-23.3 her hands are clearly behind her back at the lower back; at 23.5 her head turns to the side.",
+  "evidence_times": [
+    23.0,
+    23.3,
+    23.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she turn her head to the side at the end, or does she place her hands behind her back on her lower back?",
+    "start": 22.5,
+    "end": 23.5,
+    "alternatives": [
+      "Trial 1 says she turns her head to the side as the sequence ends; Trial 2 says she lifts her head to look forward and moves her hands behind her back resting them on her lower back."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0023_01",
+  "source_window_seconds": [
+    14.0,
+    23.84
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0023_01",
+      "event_id": "V0023",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Kneels with hands behind back on lower back",
+      "final_observation": "She kneels upright with her hands placed behind her back on her lower back, turning her head to the side only at the final moment.",
+      "evidence": "At processing 23.0-23.3 her hands are clearly behind her back at the lower back; at 23.5 her head turns to the side.",
+      "evidence_times": [
+        23.0,
+        23.3,
+        23.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

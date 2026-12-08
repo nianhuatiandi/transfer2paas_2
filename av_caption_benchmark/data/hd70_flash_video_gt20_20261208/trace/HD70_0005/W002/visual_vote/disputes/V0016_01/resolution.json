@@ -1,0 +1,58 @@
+{
+  "event_id": "V0016",
+  "status": "unresolved",
+  "keep_event": true,
+  "final_label": "P2 lunges low and reaches the racket toward the floor (sweep direction uncertain)",
+  "final_observation": "P2 bends into a low lunge and extends the racket toward the floor; the sampled frames do not clearly disambiguate a downward sweep versus an upward lift of the shuttle.",
+  "evidence": "At local ~3.5-4.0s (processing ~17.5-18.0s) P2 is in a deep forward lunge with the racket head held low near the floor; no clear upward flick is captured between samples, so the exact sweep direction cannot be confirmed.",
+  "evidence_times": [
+    17.5,
+    18.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P2 sweep the racket downward toward the floor or upward to lift the shuttle?",
+    "start": 17.2,
+    "end": 18.1,
+    "alternatives": [
+      "P2 extends the racket hand low toward the floor to contact the shuttle (trial 1).",
+      "P2 sweeps the racket up to lift the shuttle high back over the net (trial 2)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0016_01",
+  "source_window_seconds": [
+    14.0,
+    21.021
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        21.021
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0016_01",
+      "event_id": "V0016",
+      "status": "unresolved",
+      "keep_event": true,
+      "final_label": "P2 lunges low and reaches the racket toward the floor (sweep direction uncertain)",
+      "final_observation": "P2 bends into a low lunge and extends the racket toward the floor; the sampled frames do not clearly disambiguate a downward sweep versus an upward lift of the shuttle.",
+      "evidence": "At local ~3.5-4.0s (processing ~17.5-18.0s) P2 is in a deep forward lunge with the racket head held low near the floor; no clear upward flick is captured between samples, so the exact sweep direction cannot be confirmed.",
+      "evidence_times": [
+        17.5,
+        18.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

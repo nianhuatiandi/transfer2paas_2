@@ -1,0 +1,58 @@
+{
+  "event_id": "V0014",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "stands still holding the racket",
+  "final_observation": "P1 stands nearly motionless in the foreground holding the racket, only beginning to turn and walk near the end of the interval.",
+  "evidence": "From 11.207 s through 12.207 s P1 remains planted in the center holding the racket, and only at 12.507-13.207 s does she start turning and stepping leftward.",
+  "evidence_times": [
+    11.207,
+    11.807,
+    12.207,
+    12.507
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 11.2,
+    "end": 13.2
+  },
+  "folder": "V0014_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0014_01",
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "stands still holding the racket",
+      "final_observation": "P1 stands nearly motionless in the foreground holding the racket, only beginning to turn and walk near the end of the interval.",
+      "evidence": "From 11.207 s through 12.207 s P1 remains planted in the center holding the racket, and only at 12.507-13.207 s does she start turning and stepping leftward.",
+      "evidence_times": [
+        11.207,
+        11.807,
+        12.207,
+        12.507
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

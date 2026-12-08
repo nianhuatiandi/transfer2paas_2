@@ -1,0 +1,54 @@
+{
+  "event_id": "V0039",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Both arms fold into an X across the chest",
+  "final_observation": "Both arms fold into an X across the chest after the left thrust.",
+  "evidence": "At 14.2s the left arm is extended; by 14.4s the forearms are crossed in an X in front of the chest.",
+  "evidence_times": [
+    14.207,
+    14.407
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 14.5,
+    "end": 14.8
+  },
+  "folder": "V0039_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0039_01",
+      "event_id": "V0039",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Both arms fold into an X across the chest",
+      "final_observation": "Both arms fold into an X across the chest after the left thrust.",
+      "evidence": "At 14.2s the left arm is extended; by 14.4s the forearms are crossed in an X in front of the chest.",
+      "evidence_times": [
+        14.207,
+        14.407
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,54 @@
+{
+  "event_id": "V0017",
+  "status": "resolved",
+  "keep_event": false,
+  "final_label": "",
+  "final_observation": "",
+  "evidence": "In the interval (processing ~18.1-18.4s, local ~4.1-4.4s) P1 simply lowers the racket from a raised position and begins walking; no shuttle is near P1 and no striking swing occurs, so the proposed 'swing to hit again' is not supported.",
+  "evidence_times": [
+    18.1,
+    18.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 18.1,
+    "end": 18.4
+  },
+  "folder": "V0017_01",
+  "source_window_seconds": [
+    14.0,
+    21.021
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        21.021
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0017_01",
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "In the interval (processing ~18.1-18.4s, local ~4.1-4.4s) P1 simply lowers the racket from a raised position and begins walking; no shuttle is near P1 and no striking swing occurs, so the proposed 'swing to hit again' is not supported.",
+      "evidence_times": [
+        18.1,
+        18.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,64 @@
+{
+  "event_id": "V0009",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Hands travel past the waist to rest at the sides",
+  "final_observation": "The hands move down past the waist and come to rest at the sides of her body.",
+  "evidence": "At 4.6-5.0 the hands are raised near the chest; by 5.2-5.6 they travel downward past the waist, and at 5.8-6.0 they hang at the sides as she releases the pose.",
+  "evidence_times": [
+    4.6,
+    5.0,
+    5.4,
+    5.8,
+    6.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Do the hands move outward and downward to hang at the sides, or travel past the waist to rest at the sides?",
+    "start": 4.6,
+    "end": 5.8,
+    "alternatives": [
+      "Trial 1: hands travel from the chest past the waist to rest at her sides",
+      "Trial 2: hands move from the chest outward and downward to hang at her sides"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0009_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0009_01",
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hands travel past the waist to rest at the sides",
+      "final_observation": "The hands move down past the waist and come to rest at the sides of her body.",
+      "evidence": "At 4.6-5.0 the hands are raised near the chest; by 5.2-5.6 they travel downward past the waist, and at 5.8-6.0 they hang at the sides as she releases the pose.",
+      "evidence_times": [
+        4.6,
+        5.0,
+        5.4,
+        5.8,
+        6.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

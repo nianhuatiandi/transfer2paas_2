@@ -1,0 +1,62 @@
+{
+  "event_id": "V0013",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "second pivot",
+  "final_observation": "The center man's second wide-stance pivot/turn begins at about 9.4s and ends at about 10.5s.",
+  "evidence": "At 9.4s the center man opens into a wide stance with both arms extended sideways and the torso rotating; the turn continues through 9.8-10.4s and resolves as he transitions toward the kick.",
+  "evidence_times": [
+    9.4,
+    9.8,
+    10.2,
+    10.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "When does the second pivot begin and end?",
+    "start": 9.3,
+    "end": 10.5,
+    "alternatives": [
+      "Begins at 9.5 and ends at 10.5 seconds.",
+      "Begins at 9.3 and ends at 10.2 seconds."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0013_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second pivot",
+      "final_observation": "The center man's second wide-stance pivot/turn begins at about 9.4s and ends at about 10.5s.",
+      "evidence": "At 9.4s the center man opens into a wide stance with both arms extended sideways and the torso rotating; the turn continues through 9.8-10.4s and resolves as he transitions toward the kick.",
+      "evidence_times": [
+        9.4,
+        9.8,
+        10.2,
+        10.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

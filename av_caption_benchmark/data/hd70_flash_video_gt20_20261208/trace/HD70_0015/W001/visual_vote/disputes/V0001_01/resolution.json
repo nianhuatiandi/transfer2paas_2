@@ -1,0 +1,54 @@
+{
+  "event_id": "V0001",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Boy hangs straight down from the bar with arms extended and feet near the mat",
+  "final_observation": "At the start of the clip the boy grips the parallel bar with fully extended arms, body hanging down and bare feet close to the gray mat below.",
+  "evidence": "Frame at 0.0 shows the boy suspended from the bar with straight arms and feet near the mat; this vertical hang persists into 0.3 before the legs begin to lift.",
+  "evidence_times": [
+    0.0,
+    0.3
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 0.0,
+    "end": 0.3
+  },
+  "folder": "V0001_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0001_01",
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Boy hangs straight down from the bar with arms extended and feet near the mat",
+      "final_observation": "At the start of the clip the boy grips the parallel bar with fully extended arms, body hanging down and bare feet close to the gray mat below.",
+      "evidence": "Frame at 0.0 shows the boy suspended from the bar with straight arms and feet near the mat; this vertical hang persists into 0.3 before the legs begin to lift.",
+      "evidence_times": [
+        0.0,
+        0.3
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

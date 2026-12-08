@@ -1,0 +1,105 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "shirtless male gymnast wearing red shorts with white side stripes"
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "shirtless male gymnast wearing red shorts",
+      "kind": "motion",
+      "activity": "performing on the pommel horse",
+      "label": "swinging legs in circular motion around the horse",
+      "brief": "The gymnast continuously swings his extended legs in circles around the pommel horse.",
+      "detail": "With hands fixed on the pommels, the gymnast's legs, held together and straight, sweep in a continuous circular path around his body and the horse, moving from side to side and around the front and back; the rapid repetition of these cycles remains visually unresolved as a specific count.",
+      "start": 0,
+      "end": 10.4,
+      "sequence_group": 1,
+      "execution_time": 5.2,
+      "body_parts": [
+        "legs",
+        "hips",
+        "torso"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "legs swinging to the left side of the horse"
+        },
+        {
+          "time": 2.5,
+          "observation": "legs swinging around the front"
+        },
+        {
+          "time": 5.0,
+          "observation": "legs swinging to the right side"
+        },
+        {
+          "time": 7.5,
+          "observation": "legs swinging around the back"
+        },
+        {
+          "time": 10.0,
+          "observation": "legs swinging to the left side again"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "shirtless male gymnast wearing red shorts",
+      "kind": "state",
+      "activity": "performing on the pommel horse",
+      "label": "supporting body weight on hands gripping the pommels",
+      "brief": "The gymnast keeps his hands placed on the pommels to support his upper body.",
+      "detail": "Throughout the swinging motion, the gymnast's hands remain positioned on the two pommels of the horse, bearing the weight of his torso and arms.",
+      "start": 0,
+      "end": 10.4,
+      "sequence_group": 1,
+      "execution_time": 5.2,
+      "body_parts": [
+        "hands",
+        "arms"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "hands visible on the pommels"
+        },
+        {
+          "time": 5.0,
+          "observation": "hands still gripping the pommels"
+        },
+        {
+          "time": 10.0,
+          "observation": "hands remain on the pommels"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0001",
+      "right_id": "V0002",
+      "evidence": "The leg swinging occurs while the hands continuously support the body on the pommels."
+    }
+  ],
+  "uncertainties": []
+}

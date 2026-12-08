@@ -1,0 +1,58 @@
+{
+  "event_id": "V0003",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "legs split wide apart",
+  "final_observation": "She is upside down with her legs split wide apart.",
+  "evidence": "Between 1.7 and 2.4, she goes into an inversion where her legs are extended in a wide split position while her hands support her weight.",
+  "evidence_times": [
+    2.0,
+    2.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "How does the inversion look at its peak?",
+    "start": 1.7,
+    "end": 2.4,
+    "alternatives": [
+      "body passes through an inverted split with legs roughly equal",
+      "one leg is stretched straight up while the other trails behind"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0003_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0003_01",
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "legs split wide apart",
+      "final_observation": "She is upside down with her legs split wide apart.",
+      "evidence": "Between 1.7 and 2.4, she goes into an inversion where her legs are extended in a wide split position while her hands support her weight.",
+      "evidence_times": [
+        2.0,
+        2.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

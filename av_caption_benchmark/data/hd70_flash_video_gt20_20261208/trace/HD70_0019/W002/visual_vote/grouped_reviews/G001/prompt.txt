@@ -1,0 +1,54 @@
+Review the listed visual issues using only the attached silent video excerpt.
+The request uses native video input with API fps=10. This review window is at most
+10 seconds. The excerpt player starts at local time zero. The task's video_clock
+specifies video_time_zero_on_processing_clock: add this offset to an excerpt-local
+time to obtain its processing-video time. All task intervals, final evidence_times,
+and times mentioned in your evidence must use the PROCESSING-VIDEO clock.
+For example, if the supplied offset is 7.0, local 2.0 seconds means processing
+9.0 seconds. Use the actual supplied offset, not this example. Do not add any
+parent recording offset. Preserve all issue IDs and stored event intervals.
+
+Answer every supplied issue_id exactly once and independently. Several questions
+share this video excerpt to avoid repeating the same input. Do not invent new issues or
+merge separate occurrences. Actor descriptions and nearby_actions are fallible
+context, not evidence. No previous reviewer verdict is supplied. Inspect the video.
+The draft interval may be imprecise: identify the SAME occurrence, without
+substituting another repetition. Do not change target IDs or stored intervals.
+
+For review_type="presence", confirm whether the proposed action occurs. Use
+keep_event=true and status="resolved" only with visible support. If ruled out use
+keep_event=false and status="resolved". If inconclusive use keep_event=false and
+status="unresolved". For review_type="detail", keep_event=true because the two
+observations share an action; resolve only the questioned detail. If uncertain,
+preserve the shared action, state the uncertainty, and use status="unresolved".
+
+An issue longer than the maximum window can be split into review fragments.
+When fragment_of is present, judge ONLY the supplied review_scope portion of the
+same occurrence. Do not claim that unseen portions occurred. Preserve uncertainty
+when a boundary prevents deciding. Final wording must be restricted to this portion.
+
+A swing alone does not prove racket contact. Track the small object's visible
+positions before and after the action when available. Distinguish a strike, a
+release/drop, a miss, and insufficient evidence. Do not invent contact or a
+trajectory hidden between frames. Do not infer sound, speech, intent or unseen actions.
+Return concise final wording that can replace the disputed observation directly.
+
+Return only an English JSON object:
+{"window_id":"supplied window_id","resolutions":[
+ {"issue_id":"supplied issue_id","event_id":"supplied event_id",
+  "status":"resolved or unresolved","keep_event":true,
+  "final_label":"short replacement label",
+  "final_observation":"replacement wording for this action and reviewed detail",
+  "evidence":"visible cues on the supplied clock",
+  "evidence_times":[0.0]}]}
+When keep_event=false, final_label and final_observation must be empty strings.
+evidence_times must contain at most six approximate times of visible evidence,
+converted to the processing-video clock and inside video_clock.evidence_time_bounds
+(start inclusive, end exclusive). There are no separately supplied image labels;
+do not invent frame numbers or claim exact frame-label alignment. Leave the list
+empty if no relevant visual evidence exists. Every resolution must include evidence,
+including when keep_event=false or status="unresolved".
+Never return Markdown. All final wording and evidence must be English.
+
+SOURCE OBSERVATIONS:
+{"window_id": "G001", "source_window_start": 0.0, "source_window_end": 10.0, "issues": [{"issue_id": "V0004_01", "event_id": "V0004", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0004", "actor_id": "C001-P1", "actor": "center man with short brown hair, white 'Capoeira Luanda' t-shirt, white pants with a maroon belt, a small microphone clipped to his collar", "kind": "gesture", "start": 0.9, "end": 2.0}, "disputed_point": {"question": "What is the starting hand position before the gesture begins?", "start": 0.9, "end": 2.0}, "review_scope": {"start": 0.9, "end": 2.0}}, {"issue_id": "V0006_01", "event_id": "V0006", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0006", "actor_id": "C001-P1", "actor": "center man with short brown hair, white 'Capoeira Luanda' t-shirt, white pants with a maroon belt, a small microphone clipped to his collar", "kind": "gesture", "start": 7.6, "end": 8.5}, "disputed_point": {"question": "In which direction does the right hand extend?", "start": 7.6, "end": 8.5}, "review_scope": {"start": 7.6, "end": 8.5}}], "timestamp_basis": "processing_video_seconds", "nearby_actions": [{"id": "V0001", "actor_id": "C001-P1", "actor": "center man with short brown hair, white 'Capoeira Luanda' t-shirt, white pants with a maroon belt, a small microphone clipped to his collar", "shot_id": "C001", "kind": "visible_speech", "start": 0.0, "end": 12.0, "label": "speaking to camera", "brief": "The center man talks directly to the camera with continuous mouth movement while standing upright.", "detail": "Standing centered in front of a plain light-blue backdrop, the man faces the camera; his mouth moves in a sustained speaking pattern while his body stays mostly upright. A small lapel microphone is clipped to his collar.", "visible_text": null, "posture": "standing", "evidence": "continuous mouth opening and closing oriented toward the lens"}, {"id": "V0002", "actor_id": "C001-P2", "actor": "left man with short dark hair, white 'Capoeira Luanda' t-shirt, white pants with a dark belt", "shot_id": "C001", "kind": "state", "start": 0.0, "end": 10.0, "label": "stands with hands on hips", "brief": "The left man stands facing forward with both hands resting on his hips.", "detail": "Positioned to the left and slightly behind the speaker, the man holds a still upright posture with elbows bent outward and both hands placed on his hips, facing the camera.", "visible_text": null, "posture": "standing", "evidence": "sustained akimbo stance"}, {"id": "V0003", "actor_id": "C001-P3", "actor": "right man with dark hair tied in a topknot, white t-shirt printed with green 'BATIZADO' text, white pants with a maroon belt", "shot_id": "C001", "kind": "state", "start": 0.0, "end": 10.0, "label": "stands at right side with arms at sides", "brief": "The right man stands still at the right side facing forward with arms relaxed at his sides.", "detail": "Positioned to the right of the speaker, the man stands upright with arms hanging at his sides and faces the camera without moving.", "visible_text": null, "posture": "standing", "evidence": "stationary upright stance at frame right"}, {"id": "V0005", "actor_id": "C001-P1", "actor": "center man with short brown hair, white 'Capoeira Luanda' t-shirt, white pants with a maroon belt, a small microphone clipped to his collar", "shot_id": "C001", "kind": "gesture", "start": 4.5, "end": 6.5, "label": "spreads both arms outward palms up", "brief": "The center man opens both arms wide to his sides with palms facing up, holds the position, then brings hands back.", "detail": "With arms at his sides, the man raises and extends both arms outward to roughly shoulder height, elbows bent and palms turned upward, holds the open shrug-like position briefly, then lowers.", "visible_text": null, "posture": "standing", "evidence": "symmetric outward arm extension with supinated palms"}], "video_clock": {"video_time_zero_on_processing_clock": 0.0, "video_duration_seconds": 10.0, "evidence_time_bounds": [0.0, 10.0]}}

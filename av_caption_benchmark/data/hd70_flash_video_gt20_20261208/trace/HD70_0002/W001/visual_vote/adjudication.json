@@ -1,0 +1,1326 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 23,
+  "excluded_event_ids": [],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Man looks upward at the start",
+      "final_observation": "At the start of the clip the man's head is tilted back and his gaze is directed upward, tracking a shuttlecock in the air above him.",
+      "evidence": "Frame at 0.0 shows the man's head tilted back with eyes looking up; the upward gaze continues into 0.2.",
+      "evidence_times": [
+        0.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which direction is the man's gaze at the start?",
+        "start": 0.0,
+        "end": 0.08,
+        "alternatives": [
+          "looking upward",
+          "looking to the right across the court"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Man looks upward at the start",
+          "final_observation": "At the start of the clip the man's head is tilted back and his gaze is directed upward, tracking a shuttlecock in the air above him.",
+          "evidence": "Frame at 0.0 shows the man's head tilted back with eyes looking up; the upward gaze continues into 0.2.",
+          "evidence_times": [
+            0.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0003",
+      "status": "unresolved",
+      "keep_event": true,
+      "final_label": "Overhead swing with arched body",
+      "final_observation": "The man performs an overhead swing with his torso arched backward; however, the motion blur and framing at 1.6-1.8 make it impossible to confirm whether his feet fully leave the ground.",
+      "evidence": "At 1.4 the body is arched and feet appear near the ground; at 1.6 heavy blur obscures foot position; at 1.8 extreme motion blur prevents clear observation of airborne status.",
+      "evidence_times": [
+        1.4,
+        1.6,
+        1.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the man leave the ground during the overhead swing?",
+        "start": 1.4,
+        "end": 1.8,
+        "alternatives": [
+          "No jump described; swing performed from standing",
+          "The man rises off the floor during the swing"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "unresolved",
+          "keep_event": true,
+          "final_label": "Overhead swing with arched body",
+          "final_observation": "The man performs an overhead swing with his torso arched backward; however, the motion blur and framing at 1.6-1.8 make it impossible to confirm whether his feet fully leave the ground.",
+          "evidence": "At 1.4 the body is arched and feet appear near the ground; at 1.6 heavy blur obscures foot position; at 1.8 extreme motion blur prevents clear observation of airborne status.",
+          "evidence_times": [
+            1.4,
+            1.6,
+            1.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Man stands upright with arms lowered, gaze shifting upward",
+      "final_observation": "After the swing the man returns to an upright standing posture with arms lowered at his sides; his gaze moves from a lateral direction to upward by the end of the interval.",
+      "evidence": "At 2.2 the man stands upright looking to his left with arms at sides; at 2.4 still lateral gaze; at 2.6 head tilts upward confirming the tracking gaze.",
+      "evidence_times": [
+        2.2,
+        2.4,
+        2.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 2.1,
+        "end": 2.6
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Man stands upright with arms lowered, gaze shifting upward",
+          "final_observation": "After the swing the man returns to an upright standing posture with arms lowered at his sides; his gaze moves from a lateral direction to upward by the end of the interval.",
+          "evidence": "At 2.2 the man stands upright looking to his left with arms at sides; at 2.4 still lateral gaze; at 2.6 head tilts upward confirming the tracking gaze.",
+          "evidence_times": [
+            2.2,
+            2.4,
+            2.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "unresolved",
+      "keep_event": true,
+      "final_label": "Second overhead swing with arched body",
+      "final_observation": "The man executes a second overhead swing with his torso arched backward; the extreme motion blur at 4.2 and the framing at 4.0 do not allow confirmation that his feet leave the ground.",
+      "evidence": "At 4.0 the body is arched in swing posture with feet not clearly airborne; at 4.2 heavy motion blur obscures the lower body entirely.",
+      "evidence_times": [
+        4.0,
+        4.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the man leave the ground during the second overhead swing?",
+        "start": 4.0,
+        "end": 4.2,
+        "alternatives": [
+          "No jump described; swing performed from standing",
+          "The man rises off the floor during the swing"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "unresolved",
+          "keep_event": true,
+          "final_label": "Second overhead swing with arched body",
+          "final_observation": "The man executes a second overhead swing with his torso arched backward; the extreme motion blur at 4.2 and the framing at 4.0 do not allow confirmation that his feet leave the ground.",
+          "evidence": "At 4.0 the body is arched in swing posture with feet not clearly airborne; at 4.2 heavy motion blur obscures the lower body entirely.",
+          "evidence_times": [
+            4.0,
+            4.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right-side player wears a light-blue shirt",
+      "final_observation": "The player on the right side of the wide shot, standing beside the black shuttle basket, wears a light-blue (cyan) short-sleeve shirt.",
+      "evidence": "Frames at 5.0, 5.2, and 5.4 clearly show the right-side player in a light-blue/cyan shirt while holding a racket.",
+      "evidence_times": [
+        5.0,
+        5.2,
+        5.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What color is the shirt of the right-side player?",
+        "start": 5.0,
+        "end": 5.4,
+        "alternatives": [
+          "light-blue shirt",
+          "teal shirt"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right-side player wears a light-blue shirt",
+          "final_observation": "The player on the right side of the wide shot, standing beside the black shuttle basket, wears a light-blue (cyan) short-sleeve shirt.",
+          "evidence": "Frames at 5.0, 5.2, and 5.4 clearly show the right-side player in a light-blue/cyan shirt while holding a racket.",
+          "evidence_times": [
+            5.0,
+            5.2,
+            5.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Shuttlecock visible high in the air during the jump",
+      "final_observation": "A small white shuttlecock is visible in the upper portion of the frame above and to the left of the jumping player during the swing interval.",
+      "evidence": "At 6.0 a white dot is visible in the upper-left area of the frame; at 6.2 a white object appears above the swinging player's head.",
+      "evidence_times": [
+        6.0,
+        6.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is a shuttlecock visible high in the air nearby during the jump?",
+        "start": 5.8,
+        "end": 6.3,
+        "alternatives": [
+          "A shuttle is visible high in the air nearby",
+          "No shuttle mentioned"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0011_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Shuttlecock visible high in the air during the jump",
+          "final_observation": "A small white shuttlecock is visible in the upper portion of the frame above and to the left of the jumping player during the swing interval.",
+          "evidence": "At 6.0 a white dot is visible in the upper-left area of the frame; at 6.2 a white object appears above the swinging player's head.",
+          "evidence_times": [
+            6.0,
+            6.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Left-side man stands with racket lowered after swing",
+      "final_observation": "The purple-shirted man on the left side of the wide shot stands upright with his racket held low at his side following the completion of his swing.",
+      "evidence": "At 6.7 the left-side man is standing with arms and racket lowered; at 6.9 and 7.0 he remains in a neutral standing posture with racket at his side.",
+      "evidence_times": [
+        6.7,
+        6.9,
+        7.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 6.7,
+        "end": 7.0
+      },
+      "folder": "V0012_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Left-side man stands with racket lowered after swing",
+          "final_observation": "The purple-shirted man on the left side of the wide shot stands upright with his racket held low at his side following the completion of his swing.",
+          "evidence": "At 6.7 the left-side man is standing with arms and racket lowered; at 6.9 and 7.0 he remains in a neutral standing posture with racket at his side.",
+          "evidence_times": [
+            6.7,
+            6.9,
+            7.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0025",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Steps and spreads feet while looking up",
+      "final_observation": "The man in the purple shirt takes small steps and widens his stance while keeping his head tilted upward watching the shuttle.",
+      "evidence": "At local 2.0-2.5 (processing 16.014-16.514) his foot positions change from a narrow stance to a wide split stance while his gaze stays upward.",
+      "evidence_times": [
+        16.024,
+        16.214,
+        16.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.024041666666665,
+        "end": 16.524041666666665
+      },
+      "folder": "V0025_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0025_01",
+          "event_id": "V0025",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Steps and spreads feet while looking up",
+          "final_observation": "The man in the purple shirt takes small steps and widens his stance while keeping his head tilted upward watching the shuttle.",
+          "evidence": "At local 2.0-2.5 (processing 16.014-16.514) his foot positions change from a narrow stance to a wide split stance while his gaze stays upward.",
+          "evidence_times": [
+            16.024,
+            16.214,
+            16.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0027",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Turns head from player to camera",
+      "final_observation": "The speaker turns his head away from the other player and faces the camera.",
+      "evidence": "At local 2.2 (processing 16.214) his head is in profile toward the purple-shirted player; by local 2.5 (16.514) his face is oriented toward the camera.",
+      "evidence_times": [
+        16.214,
+        16.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.524041666666665,
+        "end": 16.824041666666666
+      },
+      "folder": "V0027_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0027_01",
+          "event_id": "V0027",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Turns head from player to camera",
+          "final_observation": "The speaker turns his head away from the other player and faces the camera.",
+          "evidence": "At local 2.2 (processing 16.214) his head is in profile toward the purple-shirted player; by local 2.5 (16.514) his face is oriented toward the camera.",
+          "evidence_times": [
+            16.214,
+            16.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0028",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Raised left hand is empty",
+      "final_observation": "No shuttlecock is visible in his raised left hand during the preparation; the hand appears empty.",
+      "evidence": "In frames local 2.7-3.0 (processing 16.714-17.014) the purple-shirted man's raised left hand shows open fingers with no shuttlecock held.",
+      "evidence_times": [
+        16.714,
+        17.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is a shuttlecock visible in the raised left hand during the preparation?",
+        "start": 16.624041666666667,
+        "end": 17.024041666666665,
+        "alternatives": [
+          "The left hand holds a shuttlecock visible above shoulder level",
+          "The free arm is lifted but no shuttlecock is described in the hand"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0028_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0028_01",
+          "event_id": "V0028",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Raised left hand is empty",
+          "final_observation": "No shuttlecock is visible in his raised left hand during the preparation; the hand appears empty.",
+          "evidence": "In frames local 2.7-3.0 (processing 16.714-17.014) the purple-shirted man's raised left hand shows open fingers with no shuttlecock held.",
+          "evidence_times": [
+            16.714,
+            17.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0030",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Raises and moves free open hand",
+      "final_observation": "The speaker raises his free open hand and moves it while holding the racket.",
+      "evidence": "At local 2.7 (processing 16.714) his right hand is raised with open palm beside his chest; by local 3.0 (17.014) he lowers and moves it, continuing to gesture while talking.",
+      "evidence_times": [
+        16.714,
+        17.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.724041666666665,
+        "end": 17.424041666666668
+      },
+      "folder": "V0030_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0030_01",
+          "event_id": "V0030",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Raises and moves free open hand",
+          "final_observation": "The speaker raises his free open hand and moves it while holding the racket.",
+          "evidence": "At local 2.7 (processing 16.714) his right hand is raised with open palm beside his chest; by local 3.0 (17.014) he lowers and moves it, continuing to gesture while talking.",
+          "evidence_times": [
+            16.714,
+            17.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0031",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "No shuttlecock flies after jump swing",
+      "final_observation": "No shuttlecock is seen flying away after the jump swing; the swing appears to be a practice swing without a shuttle.",
+      "evidence": "Frames local 3.2-4.2 (processing 17.214-18.214) show the jump swing and landing, but no shuttlecock trajectory to the right is visible in any frame.",
+      "evidence_times": [
+        17.214,
+        17.514,
+        17.714
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does a shuttlecock fly away to the right after the jump swing?",
+        "start": 17.124041666666667,
+        "end": 18.224041666666665,
+        "alternatives": [
+          "A shuttlecock travels away to the right after the swing",
+          "No shuttle flight described"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0031_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0031_01",
+          "event_id": "V0031",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "No shuttlecock flies after jump swing",
+          "final_observation": "No shuttlecock is seen flying away after the jump swing; the swing appears to be a practice swing without a shuttle.",
+          "evidence": "Frames local 3.2-4.2 (processing 17.214-18.214) show the jump swing and landing, but no shuttlecock trajectory to the right is visible in any frame.",
+          "evidence_times": [
+            17.214,
+            17.514,
+            17.714
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0031",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "One leg kicks up on landing",
+      "final_observation": "One leg kicks up and extends behind him as he lands from the jump.",
+      "evidence": "At local 3.7 (processing 17.714) his right leg is lifted behind him during the landing, and at local 4.0 (18.014) the leg is still extended outward as he comes down.",
+      "evidence_times": [
+        17.714,
+        18.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does one leg kick up upon landing?",
+        "start": 17.124041666666667,
+        "end": 18.224041666666665,
+        "alternatives": [
+          "One leg is kicked up as he lands",
+          "No leg kick described"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0031_02",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0031_02",
+          "event_id": "V0031",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "One leg kicks up on landing",
+          "final_observation": "One leg kicks up and extends behind him as he lands from the jump.",
+          "evidence": "At local 3.7 (processing 17.714) his right leg is lifted behind him during the landing, and at local 4.0 (18.014) the leg is still extended outward as he comes down.",
+          "evidence_times": [
+            17.714,
+            18.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0032",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Glances down at racket then looks up",
+      "final_observation": "He lowers his head to glance at the racket held in front of him, then looks back up.",
+      "evidence": "At local 3.7-4.0 (processing 17.714-18.014) his head is tilted down toward the racket; by local 4.2 (18.214) he raises his head again.",
+      "evidence_times": [
+        17.714,
+        18.014,
+        18.214
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 17.624041666666667,
+        "end": 18.324041666666666
+      },
+      "folder": "V0032_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0032_01",
+          "event_id": "V0032",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Glances down at racket then looks up",
+          "final_observation": "He lowers his head to glance at the racket held in front of him, then looks back up.",
+          "evidence": "At local 3.7-4.0 (processing 17.714-18.014) his head is tilted down toward the racket; by local 4.2 (18.214) he raises his head again.",
+          "evidence_times": [
+            17.714,
+            18.014,
+            18.214
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0033",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Raises right hand palm outward",
+      "final_observation": "He lifts his right hand with the palm outward again while talking.",
+      "evidence": "At local 4.5 (processing 18.514) his right hand is raised beside his chest with an open palm facing outward while he faces the camera.",
+      "evidence_times": [
+        18.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 18.424041666666668,
+        "end": 18.824041666666666
+      },
+      "folder": "V0033_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0033_01",
+          "event_id": "V0033",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Raises right hand palm outward",
+          "final_observation": "He lifts his right hand with the palm outward again while talking.",
+          "evidence": "At local 4.5 (processing 18.514) his right hand is raised beside his chest with an open palm facing outward while he faces the camera.",
+          "evidence_times": [
+            18.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0034",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Raised left hand empty in second preparation",
+      "final_observation": "No shuttlecock is visible in his raised left hand during the second preparation; the hand appears empty.",
+      "evidence": "At local 4.7-5.0 (processing 18.714-19.014) the purple-shirted man's raised left hand shows open fingers with no shuttlecock held.",
+      "evidence_times": [
+        18.714,
+        19.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is a shuttlecock visible in the raised left hand during the second preparation?",
+        "start": 18.924041666666668,
+        "end": 19.324041666666666,
+        "alternatives": [
+          "The left hand holds a shuttlecock visible while he watches overhead",
+          "The free arm is lifted but no shuttlecock is described in the hand"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0034_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0034_01",
+          "event_id": "V0034",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Raised left hand empty in second preparation",
+          "final_observation": "No shuttlecock is visible in his raised left hand during the second preparation; the hand appears empty.",
+          "evidence": "At local 4.7-5.0 (processing 18.714-19.014) the purple-shirted man's raised left hand shows open fingers with no shuttlecock held.",
+          "evidence_times": [
+            18.714,
+            19.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0036",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "No shuttlecock flies after second jump swing",
+      "final_observation": "No shuttlecock is seen flying off to the right after the second jump swing; the swing again appears shuttle-free.",
+      "evidence": "Frames local 5.5-6.2 (processing 19.514-20.214) show the jump and follow-through, but no shuttlecock in flight appears anywhere in the frames.",
+      "evidence_times": [
+        19.514,
+        19.714,
+        20.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does a shuttlecock fly off to the right after the second jump swing?",
+        "start": 19.424041666666668,
+        "end": 20.224041666666665,
+        "alternatives": [
+          "A shuttlecock flies off to the right after the swing",
+          "No shuttle flight described"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0036_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0036_01",
+          "event_id": "V0036",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "No shuttlecock flies after second jump swing",
+          "final_observation": "No shuttlecock is seen flying off to the right after the second jump swing; the swing again appears shuttle-free.",
+          "evidence": "Frames local 5.5-6.2 (processing 19.514-20.214) show the jump and follow-through, but no shuttlecock in flight appears anywhere in the frames.",
+          "evidence_times": [
+            19.514,
+            19.714,
+            20.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0036",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "One leg extends behind on landing",
+      "final_observation": "One leg extends behind him as he lands from the jump.",
+      "evidence": "At local 6.2 (processing 20.214) his right leg is extended backward/upward behind his body as he lands and turns.",
+      "evidence_times": [
+        20.214
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does one leg extend behind him upon landing?",
+        "start": 19.424041666666668,
+        "end": 20.224041666666665,
+        "alternatives": [
+          "One leg is extended behind him as he lands",
+          "No leg extension described"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0036_02",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0036_02",
+          "event_id": "V0036",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "One leg extends behind on landing",
+          "final_observation": "One leg extends behind him as he lands from the jump.",
+          "evidence": "At local 6.2 (processing 20.214) his right leg is extended backward/upward behind his body as he lands and turns.",
+          "evidence_times": [
+            20.214
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0037",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "One hand raised in gesture",
+      "final_observation": "Only one hand (his right) is raised in the gesture during this interval; the other hand holds the racket low.",
+      "evidence": "At local 6.0-6.2 (processing 20.014-20.214) his right hand is raised with open palm while his left hand keeps the racket held down.",
+      "evidence_times": [
+        20.014,
+        20.214
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "How many hands are raised in the gesture during this interval?",
+        "start": 19.924041666666668,
+        "end": 20.224041666666665,
+        "alternatives": [
+          "Only the left hand is raised with the racket held low in the right",
+          "Both hands are raised in front of the torso with open palms"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0037_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0037_01",
+          "event_id": "V0037",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "One hand raised in gesture",
+          "final_observation": "Only one hand (his right) is raised in the gesture during this interval; the other hand holds the racket low.",
+          "evidence": "At local 6.0-6.2 (processing 20.014-20.214) his right hand is raised with open palm while his left hand keeps the racket held down.",
+          "evidence_times": [
+            20.014,
+            20.214
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0038",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Walks laterally across background",
+      "final_observation": "After turning away, the man walks laterally from left to right across the background.",
+      "evidence": "From local 6.5 (processing 20.514) he has his back turned and progresses rightward through local 8.0 (22.014), crossing behind the speaker.",
+      "evidence_times": [
+        20.514,
+        21.014,
+        21.514,
+        22.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the man walk laterally across the background after turning away?",
+        "start": 20.624041666666667,
+        "end": 22.324041666666666,
+        "alternatives": [
+          "He walks steadily deeper into the hall toward a bench",
+          "He walks laterally from left to right behind the speaker"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0038_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0038_01",
+          "event_id": "V0038",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Walks laterally across background",
+          "final_observation": "After turning away, the man walks laterally from left to right across the background.",
+          "evidence": "From local 6.5 (processing 20.514) he has his back turned and progresses rightward through local 8.0 (22.014), crossing behind the speaker.",
+          "evidence_times": [
+            20.514,
+            21.014,
+            21.514,
+            22.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0039",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Twirls racket by its shaft",
+      "final_observation": "The speaker twirls the racket by its shaft in his hand.",
+      "evidence": "At local 7.0-7.2 (processing 21.014-21.214) the racket head rotates in his grip, pointing down and spinning, consistent with a twirl by the shaft.",
+      "evidence_times": [
+        21.014,
+        21.214
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 20.924041666666668,
+        "end": 21.324041666666666
+      },
+      "folder": "V0039_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0039_01",
+          "event_id": "V0039",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Twirls racket by its shaft",
+          "final_observation": "The speaker twirls the racket by its shaft in his hand.",
+          "evidence": "At local 7.0-7.2 (processing 21.014-21.214) the racket head rotates in his grip, pointing down and spinning, consistent with a twirl by the shaft.",
+          "evidence_times": [
+            21.014,
+            21.214
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0040",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Walks left to right behind speaker",
+      "final_observation": "The man in purple walks from left to right behind the speaker.",
+      "evidence": "At local 7.2 (processing 21.214) he is left of the speaker's line and by local 8.5 (22.514) he has progressed to the right side behind him.",
+      "evidence_times": [
+        21.214,
+        21.714,
+        22.214,
+        22.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 21.424041666666668,
+        "end": 22.324041666666666
+      },
+      "folder": "V0040_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0040_01",
+          "event_id": "V0040",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Walks left to right behind speaker",
+          "final_observation": "The man in purple walks from left to right behind the speaker.",
+          "evidence": "At local 7.2 (processing 21.214) he is left of the speaker's line and by local 8.5 (22.514) he has progressed to the right side behind him.",
+          "evidence_times": [
+            21.214,
+            21.714,
+            22.214,
+            22.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0043",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Straightens back to standing",
+      "final_observation": "The third person straightens back to an upright standing posture after bending.",
+      "evidence": "At local 9.5 (processing 23.514) his torso is bent forward with the racket head lowered toward the floor; by local 9.7 (23.714) he stands upright again.",
+      "evidence_times": [
+        23.514,
+        23.714
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the third person straighten back to standing after bending, or remain bent?",
+        "start": 23.324041666666666,
+        "end": 23.624041666666667,
+        "alternatives": [
+          "He straightens back to standing after reaching down",
+          "He stays bent until the clip ends"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0043_01",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.982292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0043_01",
+          "event_id": "V0043",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Straightens back to standing",
+          "final_observation": "The third person straightens back to an upright standing posture after bending.",
+          "evidence": "At local 9.5 (processing 23.514) his torso is bent forward with the racket head lowered toward the floor; by local 9.7 (23.714) he stands upright again.",
+          "evidence_times": [
+            23.514,
+            23.714
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

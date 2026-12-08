@@ -1,0 +1,54 @@
+{
+  "event_id": "V0020",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "brings arms beneath head",
+  "final_observation": "Lying face down, she brings her arms in beneath her head.",
+  "evidence": "From 14.2 to 14.4, while prone, she retracts her extended arms and tucks them underneath her head and chest.",
+  "evidence_times": [
+    14.2,
+    14.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 14.0,
+    "end": 14.6
+  },
+  "folder": "V0020_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0020_01",
+      "event_id": "V0020",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "brings arms beneath head",
+      "final_observation": "Lying face down, she brings her arms in beneath her head.",
+      "evidence": "From 14.2 to 14.4, while prone, she retracts her extended arms and tucks them underneath her head and chest.",
+      "evidence_times": [
+        14.2,
+        14.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

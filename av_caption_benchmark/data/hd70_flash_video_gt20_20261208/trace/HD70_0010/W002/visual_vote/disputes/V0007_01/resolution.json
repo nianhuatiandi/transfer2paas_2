@@ -1,0 +1,59 @@
+{
+  "event_id": "V0007",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Back leg kicked up behind",
+  "final_observation": "In the lunge the back leg is kicked up behind with the foot off the floor, not extended along the floor.",
+  "evidence": "At 4.1-4.5s the trailing leg is lifted and extended behind the body with the pointed foot clearly above the floor as she moves into the one-leg balance.",
+  "evidence_times": [
+    4.1,
+    4.3,
+    4.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the back leg kicked up behind or extended along the floor in the lunge?",
+    "start": 4.0,
+    "end": 4.5,
+    "alternatives": [
+      "Trial 1 says she tilts her torso forward and swings one leg up behind her; Trial 2 says the back leg extends behind in a lunge with arms reaching forward."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0007_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0007_01",
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Back leg kicked up behind",
+      "final_observation": "In the lunge the back leg is kicked up behind with the foot off the floor, not extended along the floor.",
+      "evidence": "At 4.1-4.5s the trailing leg is lifted and extended behind the body with the pointed foot clearly above the floor as she moves into the one-leg balance.",
+      "evidence_times": [
+        4.1,
+        4.3,
+        4.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,61 @@
+{
+  "event_id": "V0053",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Hands meet in front of the chest",
+  "final_observation": "The hands meet in front of the chest, not the face.",
+  "evidence": "At local 7.8-8.4s (processing 21.8-22.4s) the arms are crossed/folded in an X in front of the chest area; the hands are at chest level, not at face level.",
+  "evidence_times": [
+    21.8,
+    22.0,
+    22.2,
+    22.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Do the hands meet in front of the face or the chest?",
+    "start": 21.8,
+    "end": 22.4,
+    "alternatives": [
+      "Trial 1 reports the hands come together in front of the face (V0024). Trial 2 reports the hands press together in front of the chest (V0049)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0053_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0053_01",
+      "event_id": "V0053",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hands meet in front of the chest",
+      "final_observation": "The hands meet in front of the chest, not the face.",
+      "evidence": "At local 7.8-8.4s (processing 21.8-22.4s) the arms are crossed/folded in an X in front of the chest area; the hands are at chest level, not at face level.",
+      "evidence_times": [
+        21.8,
+        22.0,
+        22.2,
+        22.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,51 @@
+{
+  "passed": false,
+  "errors": [
+    "A0001/V0004: uncertain phase must not assert a named phase",
+    "A0003/V0009: temporal relation contradicts supplied intervals",
+    "A0005/V0013: temporal relation contradicts supplied intervals"
+  ],
+  "warnings": [
+    "A0001/V0003: supported overlap has no coupled Storyline reference",
+    "A0003/V0008: supported overlap has no coupled Storyline reference",
+    "A0005/V0013: supported overlap has no coupled Storyline reference"
+  ],
+  "pairs": [
+    {
+      "audio_id": "A0001",
+      "visual_id": "V0003",
+      "recorded_relation": "overlap",
+      "model_relation": "overlap",
+      "coupled_storyline_reference": false
+    },
+    {
+      "audio_id": "A0001",
+      "visual_id": "V0004",
+      "recorded_relation": "audio_before",
+      "model_relation": "uncertain",
+      "coupled_storyline_reference": false
+    },
+    {
+      "audio_id": "A0003",
+      "visual_id": "V0009",
+      "recorded_relation": "audio_before",
+      "model_relation": "overlap",
+      "coupled_storyline_reference": true
+    },
+    {
+      "audio_id": "A0003",
+      "visual_id": "V0008",
+      "recorded_relation": "overlap",
+      "model_relation": "overlap",
+      "coupled_storyline_reference": false
+    },
+    {
+      "audio_id": "A0005",
+      "visual_id": "V0013",
+      "recorded_relation": "audio_after",
+      "model_relation": "overlap",
+      "coupled_storyline_reference": false
+    }
+  ],
+  "scope": "Schema, recorded interval consistency and coupled references only; prose order, phase and causation require semantic review."
+}

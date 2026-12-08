@@ -1,0 +1,935 @@
+{
+  "model": "qwen3.8-flash",
+  "source_sha256": "d9093f5245e48c89c248bc99a9297531d877b9e7809320e081569fce0411e0ca",
+  "duration": 20.98763333333333,
+  "max_seconds": 10,
+  "fps": 10,
+  "overlap_seconds": 3,
+  "windows": [
+    {
+      "id": "G001",
+      "start": 0.0,
+      "end": 10.0,
+      "issues": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0001",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "motion",
+            "start": 0.0,
+            "end": 0.6
+          },
+          "disputed_point": {
+            "question": "Did P1 begin the swing by raising the racket above her head, or was the racket already lifted at the start?",
+            "start": 0.0,
+            "end": 0.2
+          },
+          "review_scope": {
+            "start": 0.0,
+            "end": 0.2
+          }
+        },
+        {
+          "issue_id": "V0001_02",
+          "event_id": "V0001",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0001",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "motion",
+            "start": 0.0,
+            "end": 0.6
+          },
+          "disputed_point": {
+            "question": "Was P1's posture moving or standing at the start of the swing?",
+            "start": 0.0,
+            "end": 0.6
+          },
+          "review_scope": {
+            "start": 0.0,
+            "end": 0.6
+          }
+        },
+        {
+          "issue_id": "V0002_01",
+          "event_id": "V0002",
+          "actor_id": "C001-P2",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0002",
+            "actor_id": "C001-P2",
+            "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player",
+            "kind": "motion",
+            "start": 0.6,
+            "end": 1.0
+          },
+          "disputed_point": {
+            "question": "Did P2 stop walking at 1.0 s and stand, or continue walking until 3.0 s?",
+            "start": 1.0,
+            "end": 3.0
+          },
+          "review_scope": {
+            "start": 1.0,
+            "end": 3.0
+          }
+        },
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "actor_id": "C001-P2",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0003",
+            "actor_id": "C001-P2",
+            "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player",
+            "kind": "state",
+            "start": 1.0,
+            "end": 4.8,
+            "proposed_action": "P2 remains standing on the far side with small weight shifts."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 1.0,
+            "end": 4.8
+          },
+          "review_scope": {
+            "start": 1.0,
+            "end": 4.8
+          }
+        },
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "actor_id": "C001-P2",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0004",
+            "actor_id": "C001-P2",
+            "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player",
+            "kind": "gesture",
+            "start": 3.3,
+            "end": 3.9,
+            "proposed_action": "P2 lifts a hand toward the face while standing."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 3.3,
+            "end": 3.9
+          },
+          "review_scope": {
+            "start": 3.3,
+            "end": 3.9
+          }
+        },
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "actor_id": "C001-P2",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0005",
+            "actor_id": "C001-P2",
+            "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player",
+            "kind": "motion",
+            "start": 4.9,
+            "end": 5.3
+          },
+          "disputed_point": {
+            "question": "Was P2's swing an overhead motion beside the head, or a lateral swing across the body from a wider stance?",
+            "start": 4.9,
+            "end": 5.3
+          },
+          "review_scope": {
+            "start": 4.9,
+            "end": 5.3
+          }
+        },
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0006",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "motion",
+            "start": 4.9,
+            "end": 5.3,
+            "proposed_action": "P1 lifts her racket upward as she re-enters the left foreground."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 4.9,
+            "end": 5.3
+          },
+          "review_scope": {
+            "start": 4.9,
+            "end": 5.3
+          }
+        },
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "actor_id": "C001-P2",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0007",
+            "actor_id": "C001-P2",
+            "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player",
+            "kind": "motion",
+            "start": 5.8,
+            "end": 7.8,
+            "proposed_action": "P2 advances from the back of the far court toward the net."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 5.8,
+            "end": 7.8
+          },
+          "review_scope": {
+            "start": 5.8,
+            "end": 7.8
+          }
+        },
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0008",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "motion",
+            "start": 6.0,
+            "end": 7.0
+          },
+          "disputed_point": {
+            "question": "Was P1 taking small steps to position herself (moving) or holding a static ready stance (standing)?",
+            "start": 6.0,
+            "end": 7.0
+          },
+          "review_scope": {
+            "start": 6.0,
+            "end": 7.0
+          }
+        },
+        {
+          "issue_id": "V0008_02",
+          "event_id": "V0008",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0008",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "motion",
+            "start": 6.0,
+            "end": 7.0
+          },
+          "disputed_point": {
+            "question": "Did P1's appearance at the right foreground extend to 7.8 s or end at 7.0 s?",
+            "start": 7.0,
+            "end": 7.8
+          },
+          "review_scope": {
+            "start": 7.0,
+            "end": 7.8
+          }
+        },
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "actor_id": "C001-P2",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0009",
+            "actor_id": "C001-P2",
+            "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player",
+            "kind": "motion",
+            "start": 6.8,
+            "end": 7.4,
+            "proposed_action": "P2 swings the racket to send the shuttle over."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 6.8,
+            "end": 7.4
+          },
+          "review_scope": {
+            "start": 6.8,
+            "end": 7.4
+          }
+        },
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0010",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "motion",
+            "start": 8.0,
+            "end": 8.6
+          },
+          "disputed_point": {
+            "question": "Did P1 step into a low lunge during the swing, or was the swing performed without a lunge?",
+            "start": 8.0,
+            "end": 8.6
+          },
+          "review_scope": {
+            "start": 8.0,
+            "end": 8.6
+          }
+        }
+      ]
+    },
+    {
+      "id": "G002",
+      "start": 7.0,
+      "end": 17.0,
+      "issues": [
+        {
+          "issue_id": "V0010_02",
+          "event_id": "V0010",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0010",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "motion",
+            "start": 8.0,
+            "end": 8.6
+          },
+          "disputed_point": {
+            "question": "Did the overhead swing extend to 9.2 s or end at 8.6 s?",
+            "start": 8.6,
+            "end": 9.2
+          },
+          "review_scope": {
+            "start": 8.6,
+            "end": 9.2
+          }
+        },
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0011",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "motion",
+            "start": 9.2,
+            "end": 10.2,
+            "proposed_action": "P1 steps forward and recenters in the foreground."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 9.2,
+            "end": 10.2
+          },
+          "review_scope": {
+            "start": 9.2,
+            "end": 10.2
+          }
+        },
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "actor_id": "C001-P2",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0012",
+            "actor_id": "C001-P2",
+            "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player",
+            "kind": "motion",
+            "start": 9.3,
+            "end": 9.8,
+            "proposed_action": "P2 steps and swings to hit the shuttle."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 9.3,
+            "end": 9.8
+          },
+          "review_scope": {
+            "start": 9.3,
+            "end": 9.8
+          }
+        },
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0013",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "motion",
+            "start": 10.3,
+            "end": 11.1
+          },
+          "disputed_point": {
+            "question": "Did P1 drop into a wide lunge with one leg extended during the sideways swing, or was the swing performed from a standing position?",
+            "start": 10.3,
+            "end": 11.1
+          },
+          "review_scope": {
+            "start": 10.3,
+            "end": 11.1
+          }
+        },
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0014",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "state",
+            "start": 11.2,
+            "end": 13.2,
+            "proposed_action": "P1 stands still in the foreground holding the racket."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 11.2,
+            "end": 13.2
+          },
+          "review_scope": {
+            "start": 11.2,
+            "end": 13.2
+          }
+        },
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0017",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "motion",
+            "start": 14.0,
+            "end": 14.8
+          },
+          "disputed_point": {
+            "question": "Was P1's sideways swing accompanied by a clear shuttle contact, or was it a loose practice swing without contact?",
+            "start": 14.0,
+            "end": 14.8
+          },
+          "review_scope": {
+            "start": 14.0,
+            "end": 14.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "G003",
+      "start": 14.0,
+      "end": 20.987633,
+      "issues": [
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "actor_id": "C001-P2",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0018",
+            "actor_id": "C001-P2",
+            "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player",
+            "kind": "motion",
+            "start": 14.5,
+            "end": 16.5,
+            "proposed_action": "P2 straightens and walks back toward the rear of the far court."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 14.5,
+            "end": 16.5
+          },
+          "review_scope": {
+            "start": 14.5,
+            "end": 16.5
+          }
+        },
+        {
+          "issue_id": "V0020_01",
+          "event_id": "V0020",
+          "actor_id": "C001-P2",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0020",
+            "actor_id": "C001-P2",
+            "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player",
+            "kind": "state",
+            "start": 16.5,
+            "end": 19.5,
+            "proposed_action": "P2 stands on the far side holding the racket and shuttle."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 16.5,
+            "end": 19.5
+          },
+          "review_scope": {
+            "start": 16.5,
+            "end": 19.5
+          }
+        },
+        {
+          "issue_id": "V0021_01",
+          "event_id": "V0021",
+          "actor_id": "C001-P2",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0021",
+            "actor_id": "C001-P2",
+            "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player",
+            "kind": "motion",
+            "start": 16.5,
+            "end": 18.2,
+            "proposed_action": "P2 walks a few steps forward and turns to face the net."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 16.5,
+            "end": 18.2
+          },
+          "review_scope": {
+            "start": 16.5,
+            "end": 18.2
+          }
+        },
+        {
+          "issue_id": "V0022_01",
+          "event_id": "V0022",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0022",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "motion",
+            "start": 17.0,
+            "end": 18.5,
+            "proposed_action": "P1 lifts the racket high at the left edge of the frame."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 17.0,
+            "end": 18.5
+          },
+          "review_scope": {
+            "start": 17.0,
+            "end": 18.5
+          }
+        },
+        {
+          "issue_id": "V0023_01",
+          "event_id": "V0023",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0023",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "state",
+            "start": 18.5,
+            "end": 19.6
+          },
+          "disputed_point": {
+            "question": "Was P1 already in a static ready stance, or was she stepping back into the frame to assume the stance?",
+            "start": 18.5,
+            "end": 19.6
+          },
+          "review_scope": {
+            "start": 18.5,
+            "end": 19.6
+          }
+        },
+        {
+          "issue_id": "V0023_02",
+          "event_id": "V0023",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0023",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "state",
+            "start": 18.5,
+            "end": 19.6
+          },
+          "disputed_point": {
+            "question": "Did P1's ready stance extend to 20.2 s or end at 19.6 s?",
+            "start": 19.6,
+            "end": 20.2
+          },
+          "review_scope": {
+            "start": 19.6,
+            "end": 20.2
+          }
+        },
+        {
+          "issue_id": "V0024_01",
+          "event_id": "V0024",
+          "actor_id": "C001-P2",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0024",
+            "actor_id": "C001-P2",
+            "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player",
+            "kind": "motion",
+            "start": 19.8,
+            "end": 20.4
+          },
+          "disputed_point": {
+            "question": "Was P2's swing an overhead or brief forward motion, or an underhand/level swing?",
+            "start": 19.8,
+            "end": 20.4
+          },
+          "review_scope": {
+            "start": 19.8,
+            "end": 20.4
+          }
+        },
+        {
+          "issue_id": "V0025_01",
+          "event_id": "V0025",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0025",
+            "actor_id": "C001-P1",
+            "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player",
+            "kind": "motion",
+            "start": 20.5,
+            "end": 20.9
+          },
+          "disputed_point": {
+            "question": "Did P1's return swing begin at 20.3 s or at 20.5 s?",
+            "start": 20.3,
+            "end": 20.5
+          },
+          "review_scope": {
+            "start": 20.3,
+            "end": 20.5
+          }
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "issue_id": "V0001_01",
+      "fragment_id": "V0001_01",
+      "window_id": "G001",
+      "review_scope": [
+        0.0,
+        0.2
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0001_02",
+      "fragment_id": "V0001_02",
+      "window_id": "G001",
+      "review_scope": [
+        0.0,
+        0.6
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0002_01",
+      "fragment_id": "V0002_01",
+      "window_id": "G001",
+      "review_scope": [
+        1.0,
+        3.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0003_01",
+      "fragment_id": "V0003_01",
+      "window_id": "G001",
+      "review_scope": [
+        1.0,
+        4.8
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0004_01",
+      "fragment_id": "V0004_01",
+      "window_id": "G001",
+      "review_scope": [
+        3.3,
+        3.9
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0005_01",
+      "fragment_id": "V0005_01",
+      "window_id": "G001",
+      "review_scope": [
+        4.9,
+        5.3
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0006_01",
+      "fragment_id": "V0006_01",
+      "window_id": "G001",
+      "review_scope": [
+        4.9,
+        5.3
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0007_01",
+      "fragment_id": "V0007_01",
+      "window_id": "G001",
+      "review_scope": [
+        5.8,
+        7.8
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.8000000000000007
+    },
+    {
+      "issue_id": "V0008_01",
+      "fragment_id": "V0008_01",
+      "window_id": "G001",
+      "review_scope": [
+        6.0,
+        7.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0008_02",
+      "fragment_id": "V0008_02",
+      "window_id": "G001",
+      "review_scope": [
+        7.0,
+        7.8
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.8000000000000007
+    },
+    {
+      "issue_id": "V0009_01",
+      "fragment_id": "V0009_01",
+      "window_id": "G001",
+      "review_scope": [
+        6.8,
+        7.4
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.40000000000000036
+    },
+    {
+      "issue_id": "V0010_01",
+      "fragment_id": "V0010_01",
+      "window_id": "G001",
+      "review_scope": [
+        8.0,
+        8.6
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 1.5999999999999996
+    },
+    {
+      "issue_id": "V0010_02",
+      "fragment_id": "V0010_02",
+      "window_id": "G002",
+      "review_scope": [
+        8.6,
+        9.2
+      ],
+      "missing_left_context_seconds": 1.4000000000000004,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0011_01",
+      "fragment_id": "V0011_01",
+      "window_id": "G002",
+      "review_scope": [
+        9.2,
+        10.2
+      ],
+      "missing_left_context_seconds": 0.8000000000000007,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0012_01",
+      "fragment_id": "V0012_01",
+      "window_id": "G002",
+      "review_scope": [
+        9.3,
+        9.8
+      ],
+      "missing_left_context_seconds": 0.6999999999999993,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0013_01",
+      "fragment_id": "V0013_01",
+      "window_id": "G002",
+      "review_scope": [
+        10.3,
+        11.1
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0014_01",
+      "fragment_id": "V0014_01",
+      "window_id": "G002",
+      "review_scope": [
+        11.2,
+        13.2
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0017_01",
+      "fragment_id": "V0017_01",
+      "window_id": "G002",
+      "review_scope": [
+        14.0,
+        14.8
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.8000000000000007
+    },
+    {
+      "issue_id": "V0018_01",
+      "fragment_id": "V0018_01",
+      "window_id": "G003",
+      "review_scope": [
+        14.5,
+        16.5
+      ],
+      "missing_left_context_seconds": 2.5,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0020_01",
+      "fragment_id": "V0020_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.5,
+        19.5
+      ],
+      "missing_left_context_seconds": 0.5,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    },
+    {
+      "issue_id": "V0021_01",
+      "fragment_id": "V0021_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.5,
+        18.2
+      ],
+      "missing_left_context_seconds": 0.5,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    },
+    {
+      "issue_id": "V0022_01",
+      "fragment_id": "V0022_01",
+      "window_id": "G003",
+      "review_scope": [
+        17.0,
+        18.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    },
+    {
+      "issue_id": "V0023_01",
+      "fragment_id": "V0023_01",
+      "window_id": "G003",
+      "review_scope": [
+        18.5,
+        19.6
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    },
+    {
+      "issue_id": "V0023_02",
+      "fragment_id": "V0023_02",
+      "window_id": "G003",
+      "review_scope": [
+        19.6,
+        20.2
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    },
+    {
+      "issue_id": "V0024_01",
+      "fragment_id": "V0024_01",
+      "window_id": "G003",
+      "review_scope": [
+        19.8,
+        20.4
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    },
+    {
+      "issue_id": "V0025_01",
+      "fragment_id": "V0025_01",
+      "window_id": "G003",
+      "review_scope": [
+        20.3,
+        20.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    }
+  ],
+  "issue_count": 26,
+  "request_count": 3,
+  "prior_verdicts_supplied": false,
+  "input": "native_silent_video",
+  "timestamp_basis": "processing_video_seconds",
+  "all_pending_issues_included": true
+}

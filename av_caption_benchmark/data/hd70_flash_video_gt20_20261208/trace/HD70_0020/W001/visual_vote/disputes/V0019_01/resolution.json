@@ -1,0 +1,56 @@
+{
+  "event_id": "V0019",
+  "status": "resolved",
+  "keep_event": false,
+  "final_label": "",
+  "final_observation": "",
+  "evidence": "At 10.207s and 10.307s the arm is already fully extended from the previous punch (thrust occurred at 10.007-10.107s within V0018); by 10.407s it retracts to guard. No new extension action begins within this interval; only the retraction of the prior punch is visible.",
+  "evidence_times": [
+    10.207,
+    10.307,
+    10.407
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 10.203,
+    "end": 10.703
+  },
+  "folder": "V0019_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0019_01",
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "At 10.207s and 10.307s the arm is already fully extended from the previous punch (thrust occurred at 10.007-10.107s within V0018); by 10.407s it retracts to guard. No new extension action begins within this interval; only the retraction of the prior punch is visible.",
+      "evidence_times": [
+        10.207,
+        10.307,
+        10.407
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

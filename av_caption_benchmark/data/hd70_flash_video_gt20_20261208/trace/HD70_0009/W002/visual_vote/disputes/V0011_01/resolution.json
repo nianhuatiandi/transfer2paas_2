@@ -1,0 +1,58 @@
+{
+  "event_id": "V0011",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Profile stance with wide forward-to-overhead arm arc",
+  "final_observation": "She shifts into a side profile and sweeps both arms through a wide arc from a forward extension up to an overhead position.",
+  "evidence": "Local 3.2-4.7s frames show her in profile with arms moving from forward-horizontal to overhead.",
+  "evidence_times": [
+    10.2,
+    10.7,
+    11.0,
+    11.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 10.2,
+    "end": 12.15
+  },
+  "folder": "V0011_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0011_01",
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Profile stance with wide forward-to-overhead arm arc",
+      "final_observation": "She shifts into a side profile and sweeps both arms through a wide arc from a forward extension up to an overhead position.",
+      "evidence": "Local 3.2-4.7s frames show her in profile with arms moving from forward-horizontal to overhead.",
+      "evidence_times": [
+        10.2,
+        10.7,
+        11.0,
+        11.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

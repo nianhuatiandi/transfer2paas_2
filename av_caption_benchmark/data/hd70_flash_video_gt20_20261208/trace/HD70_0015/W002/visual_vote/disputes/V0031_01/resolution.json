@@ -1,0 +1,60 @@
+{
+  "event_id": "V0031",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "continuous repeated pointing/tapping pattern",
+  "final_observation": "The right hand performs one continuous repeated pointing/tapping pattern.",
+  "evidence": "The right hand repeatedly moves in a pointing/tapping motion continuously from 4.0s to 6.5s local time.",
+  "evidence_times": [
+    18.082,
+    19.582,
+    20.582
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the right hand performing a single open-palm sweep across the chest (18.08–19.58 s) followed by a separate point (20.08–20.58 s), or one continuous repeated pointing/tapping pattern from 17.58 s onward?",
+    "start": 18.082233333333335,
+    "end": 20.582233333333335,
+    "alternatives": [
+      "Trial 1 describes a sweep across the chest (18.08–19.58 s) then a distinct point at the chest (20.08–20.58 s).",
+      "Trial 2 describes a single unresolved repeated pointing/tapping pattern from 17.58 s to 20.58 s."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0031_01",
+  "source_window_seconds": [
+    14.0,
+    20.887533
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0031_01",
+      "event_id": "V0031",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "continuous repeated pointing/tapping pattern",
+      "final_observation": "The right hand performs one continuous repeated pointing/tapping pattern.",
+      "evidence": "The right hand repeatedly moves in a pointing/tapping motion continuously from 4.0s to 6.5s local time.",
+      "evidence_times": [
+        18.082,
+        19.582,
+        20.582
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

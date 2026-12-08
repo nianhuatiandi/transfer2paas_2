@@ -1,0 +1,60 @@
+{
+  "event_id": "V0013",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Shuttle travels in a high lofted arc",
+  "final_observation": "After the feed, the shuttle follows a high, lofted arc from the right side toward the net, descending as it approaches the drill player.",
+  "evidence": "At 15.6 the shuttle leaves the feeder on the right; at 15.7-16.0 the white shuttle is seen high above the net tape moving left in a descending lofted path.",
+  "evidence_times": [
+    15.6,
+    15.8,
+    16.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What is the shuttle's trajectory after the feed?",
+    "start": 15.6,
+    "end": 16.2,
+    "alternatives": [
+      "travels across the net toward the drill player",
+      "arcs high toward P2"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0013_01",
+  "source_window_seconds": [
+    14.0,
+    21.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        21.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Shuttle travels in a high lofted arc",
+      "final_observation": "After the feed, the shuttle follows a high, lofted arc from the right side toward the net, descending as it approaches the drill player.",
+      "evidence": "At 15.6 the shuttle leaves the feeder on the right; at 15.7-16.0 the white shuttle is seen high above the net tape moving left in a descending lofted path.",
+      "evidence_times": [
+        15.6,
+        15.8,
+        16.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

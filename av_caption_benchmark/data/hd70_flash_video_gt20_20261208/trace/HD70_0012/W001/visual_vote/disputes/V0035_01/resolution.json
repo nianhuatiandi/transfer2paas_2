@@ -1,0 +1,54 @@
+{
+  "event_id": "V0035",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Pink girl lands upright",
+  "final_observation": "P2 lowers her legs from the inverted position and settles into an upright standing stance on both feet.",
+  "evidence": "Bent forward coming down at 13.6 and upright on both feet by 13.8.",
+  "evidence_times": [
+    13.6,
+    13.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 13.610999999999999,
+    "end": 13.811
+  },
+  "folder": "V0035_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0035_01",
+      "event_id": "V0035",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl lands upright",
+      "final_observation": "P2 lowers her legs from the inverted position and settles into an upright standing stance on both feet.",
+      "evidence": "Bent forward coming down at 13.6 and upright on both feet by 13.8.",
+      "evidence_times": [
+        13.6,
+        13.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

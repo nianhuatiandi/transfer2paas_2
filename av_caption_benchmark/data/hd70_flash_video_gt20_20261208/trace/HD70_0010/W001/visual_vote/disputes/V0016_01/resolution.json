@@ -1,0 +1,58 @@
+{
+  "event_id": "V0016",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "ends in low position with leg extended sideways",
+  "final_observation": "She ends in a low position with a leg extended sideways.",
+  "evidence": "At 10.2 and 10.4, her body is lowered close to the floor with one leg stretched out to the side before she begins to roll.",
+  "evidence_times": [
+    10.2,
+    10.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she end in a low position with a leg extended sideways, or does she settle into a prone position with a leg extended?",
+    "start": 10.0,
+    "end": 11.0,
+    "alternatives": [
+      "Trial 1: sweeps her body down until low on the floor with a leg extended sideways",
+      "Trial 2: lowering her torso and head toward the floor into a prone position with a leg extended"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0016_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0016_01",
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "ends in low position with leg extended sideways",
+      "final_observation": "She ends in a low position with a leg extended sideways.",
+      "evidence": "At 10.2 and 10.4, her body is lowered close to the floor with one leg stretched out to the side before she begins to roll.",
+      "evidence_times": [
+        10.2,
+        10.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

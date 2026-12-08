@@ -1,0 +1,52 @@
+{
+  "event_id": "V0001",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Holds racket horizontally at waist with both hands",
+  "final_observation": "At the start of the clip P1 stands facing the far player, holding the racket roughly horizontal at waist height with both hands (right on the grip, left at the throat).",
+  "evidence": "Frame at 0.0 shows racket held horizontal at waist with both hands engaged.",
+  "evidence_times": [
+    0.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 0.0,
+    "end": 0.2
+  },
+  "folder": "V0001_01",
+  "source_window_seconds": [
+    0.0,
+    6.589917
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        6.589917
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0001_01",
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Holds racket horizontally at waist with both hands",
+      "final_observation": "At the start of the clip P1 stands facing the far player, holding the racket roughly horizontal at waist height with both hands (right on the grip, left at the throat).",
+      "evidence": "Frame at 0.0 shows racket held horizontal at waist with both hands engaged.",
+      "evidence_times": [
+        0.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

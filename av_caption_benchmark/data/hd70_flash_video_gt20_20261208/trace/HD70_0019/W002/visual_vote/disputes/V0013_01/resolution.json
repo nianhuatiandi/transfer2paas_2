@@ -1,0 +1,56 @@
+{
+  "event_id": "V0013",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "continues stepping sideways while swinging arms in rhythm",
+  "final_observation": "The left man continues stepping sideways while swinging his arms in rhythm.",
+  "evidence": "The left man repeatedly shifts his weight between legs and swings his arms in a rhythmic stepping motion throughout the interval.",
+  "evidence_times": [
+    18.5,
+    19.5,
+    20.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 18.4,
+    "end": 21.0
+  },
+  "folder": "V0013_01",
+  "source_window_seconds": [
+    14.0,
+    21.021
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        21.021
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "continues stepping sideways while swinging arms in rhythm",
+      "final_observation": "The left man continues stepping sideways while swinging his arms in rhythm.",
+      "evidence": "The left man repeatedly shifts his weight between legs and swings his arms in a rhythmic stepping motion throughout the interval.",
+      "evidence_times": [
+        18.5,
+        19.5,
+        20.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

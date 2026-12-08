@@ -1,0 +1,58 @@
+{
+  "event_id": "V0016",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "arms during kick",
+  "final_observation": "During the kick the center man spreads both arms outward for balance, with one hand raised near the face.",
+  "evidence": "At 10.8-11.0s the center man's arms are extended to the sides, one bent up near the head, while the leg is raised.",
+  "evidence_times": [
+    10.8,
+    11.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What do the arms do during the second kick?",
+    "start": 10.2,
+    "end": 11.5,
+    "alternatives": [
+      "Arms swing for balance with torso leaning back.",
+      "Both arms raised beside the head."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0016_02",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0016_02",
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arms during kick",
+      "final_observation": "During the kick the center man spreads both arms outward for balance, with one hand raised near the face.",
+      "evidence": "At 10.8-11.0s the center man's arms are extended to the sides, one bent up near the head, while the leg is raised.",
+      "evidence_times": [
+        10.8,
+        11.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

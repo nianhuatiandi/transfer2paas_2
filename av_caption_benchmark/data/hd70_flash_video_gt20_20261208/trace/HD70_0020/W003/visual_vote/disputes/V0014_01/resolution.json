@@ -1,0 +1,56 @@
+{
+  "event_id": "V0014",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "motion",
+  "final_observation": "He pulls the right arm back and re-forms the two-fist guard in front of his face and chest.",
+  "evidence": "Following the extended-arm punch, frames show the right hand retracting and both fists returning to the chin/chest guard.",
+  "evidence_times": [
+    9.1,
+    9.2,
+    9.3
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 9.05825,
+    "end": 9.35825
+  },
+  "folder": "V0014_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0014_01",
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "motion",
+      "final_observation": "He pulls the right arm back and re-forms the two-fist guard in front of his face and chest.",
+      "evidence": "Following the extended-arm punch, frames show the right hand retracting and both fists returning to the chin/chest guard.",
+      "evidence_times": [
+        9.1,
+        9.2,
+        9.3
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

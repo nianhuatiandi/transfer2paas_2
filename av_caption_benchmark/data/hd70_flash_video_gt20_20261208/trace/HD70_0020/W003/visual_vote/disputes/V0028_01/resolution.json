@@ -1,0 +1,59 @@
+{
+  "event_id": "V0028",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "motion",
+  "final_observation": "He takes forward steps while holding the side stance, shifting his position on the mat.",
+  "evidence": "Wide side-stance frames show his feet stepping forward and his body translating across the red mat rather than staying fixed.",
+  "evidence_times": [
+    14.0,
+    14.3,
+    14.6
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does he remain static in the side stance or take forward steps?",
+    "start": 13.96275,
+    "end": 14.66275,
+    "alternatives": [
+      "Trial 1 describes holding the side stance with no movement; Trial 2 describes advancing with short alternating steps while in the side profile."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0028_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0028_01",
+      "event_id": "V0028",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "motion",
+      "final_observation": "He takes forward steps while holding the side stance, shifting his position on the mat.",
+      "evidence": "Wide side-stance frames show his feet stepping forward and his body translating across the red mat rather than staying fixed.",
+      "evidence_times": [
+        14.0,
+        14.3,
+        14.6
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

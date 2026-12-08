@@ -1,0 +1,52 @@
+{
+  "event_id": "V0002",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P2 squares up facing the net",
+  "final_observation": "P2 moves her feet to square up facing the net.",
+  "evidence": "P2 takes small adjustment steps, keeping her body oriented toward the net.",
+  "evidence_times": [
+    0.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 0.0,
+    "end": 1.2
+  },
+  "folder": "V0002_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0002_01",
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P2 squares up facing the net",
+      "final_observation": "P2 moves her feet to square up facing the net.",
+      "evidence": "P2 takes small adjustment steps, keeping her body oriented toward the net.",
+      "evidence_times": [
+        0.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,54 @@
+{
+  "event_id": "V0028",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "He lifts the right leg up to a chambered knee while balancing on the left, both hands in guard near the chest",
+  "final_observation": "The right leg rises to a chambered knee while he balances on the left leg, both hands held in guard at the chest.",
+  "evidence": "At 10.6s the right arm punches with both feet down; by 10.8s the right knee is raised and chambered while the left leg supports and the forearms are folded in guard.",
+  "evidence_times": [
+    10.607,
+    10.807
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 10.3,
+    "end": 10.6
+  },
+  "folder": "V0028_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0028_01",
+      "event_id": "V0028",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "He lifts the right leg up to a chambered knee while balancing on the left, both hands in guard near the chest",
+      "final_observation": "The right leg rises to a chambered knee while he balances on the left leg, both hands held in guard at the chest.",
+      "evidence": "At 10.6s the right arm punches with both feet down; by 10.8s the right knee is raised and chambered while the left leg supports and the forearms are folded in guard.",
+      "evidence_times": [
+        10.607,
+        10.807
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

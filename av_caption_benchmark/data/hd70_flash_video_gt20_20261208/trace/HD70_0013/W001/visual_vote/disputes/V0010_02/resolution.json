@@ -1,0 +1,60 @@
+{
+  "event_id": "V0010",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Leans rightward toward the lower bar on the back swing",
+  "final_observation": "During the backward swing the gymnast leans her body rightward toward the lower bar, with the legs trailing down and to the right; her torso stays below the high bar and does not pass over it.",
+  "evidence": "At proc 8.7, 11.2 and 13.7 the body is angled to the right with feet pointing down toward the lower bar while the hands remain on the high bar; the torso is on the right/below side of the bar, never above it.",
+  "evidence_times": [
+    8.7,
+    11.2,
+    13.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the gymnast lean rightward toward the lower bar during the backward swing, or does her torso pass over the bar with legs trailing down behind it?",
+    "start": 7.233,
+    "end": 14.133,
+    "alternatives": [
+      "Trial 1: torso and legs swing back so she leans rightward toward the lower bar",
+      "Trial 2: torso passes over the bar with legs trailing down behind it"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0010_02",
+  "source_window_seconds": [
+    7.0,
+    14.166667
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        14.166667
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0010_02",
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Leans rightward toward the lower bar on the back swing",
+      "final_observation": "During the backward swing the gymnast leans her body rightward toward the lower bar, with the legs trailing down and to the right; her torso stays below the high bar and does not pass over it.",
+      "evidence": "At proc 8.7, 11.2 and 13.7 the body is angled to the right with feet pointing down toward the lower bar while the hands remain on the high bar; the torso is on the right/below side of the bar, never above it.",
+      "evidence_times": [
+        8.7,
+        11.2,
+        13.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

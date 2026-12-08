@@ -1,0 +1,58 @@
+{
+  "event_id": "V0030",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "hanging by the hands",
+  "final_observation": "The gymnast's posture is hanging by the hands during the leg lift.",
+  "evidence": "The gymnast's body is suspended from the bar by her hands while she lifts her legs, not resting her weight on the bar.",
+  "evidence_times": [
+    17.182,
+    18.082
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the gymnast's posture hanging by the hands or seated on the bar during the leg lift?",
+    "start": 17.182233333333333,
+    "end": 18.082233333333335,
+    "alternatives": [
+      "Trial 1 describes the posture as hanging.",
+      "Trial 2 describes the posture as seated."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0030_01",
+  "source_window_seconds": [
+    14.0,
+    20.887533
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0030_01",
+      "event_id": "V0030",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "hanging by the hands",
+      "final_observation": "The gymnast's posture is hanging by the hands during the leg lift.",
+      "evidence": "The gymnast's body is suspended from the bar by her hands while she lifts her legs, not resting her weight on the bar.",
+      "evidence_times": [
+        17.182,
+        18.082
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,122 @@
+{
+  "window_id": "G003",
+  "source_window_start": 14.0,
+  "source_window_end": 24.0,
+  "issues": [
+    {
+      "issue_id": "V0015_01",
+      "event_id": "V0015",
+      "actor_id": "C001-P1",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0015",
+        "actor_id": "C001-P1",
+        "actor": "Young man with short dark hair, wearing a light gray printed t-shirt, dark gray jeans, and gray sneakers, performing floor movements in a mirrored dance studio.",
+        "kind": "motion",
+        "start": 15.2,
+        "end": 16.2
+      },
+      "disputed_point": {
+        "question": "Which side does P1 roll onto?",
+        "start": 15.2,
+        "end": 16.2
+      },
+      "review_scope": {
+        "start": 15.2,
+        "end": 16.2
+      }
+    },
+    {
+      "issue_id": "V0016_01",
+      "event_id": "V0016",
+      "actor_id": "C001-P1",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0016",
+        "actor_id": "C001-P1",
+        "actor": "Young man with short dark hair, wearing a light gray printed t-shirt, dark gray jeans, and gray sneakers, performing floor movements in a mirrored dance studio.",
+        "kind": "state",
+        "start": 16.5,
+        "end": 23.8
+      },
+      "disputed_point": {
+        "question": "Which leg is raised and which is along the floor?",
+        "start": 16.5,
+        "end": 23.8
+      },
+      "review_scope": {
+        "start": 16.5,
+        "end": 23.8
+      }
+    },
+    {
+      "issue_id": "V0017_01",
+      "event_id": "V0017",
+      "actor_id": "C001-P1",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0017",
+        "actor_id": "C001-P1",
+        "actor": "Young man with short dark hair, wearing a light gray printed t-shirt, dark gray jeans, and gray sneakers, performing floor movements in a mirrored dance studio.",
+        "kind": "visible_speech",
+        "start": 16.5,
+        "end": 23.5
+      },
+      "disputed_point": {
+        "question": "Does the speech continue past 23.5 seconds?",
+        "start": 16.5,
+        "end": 24.0
+      },
+      "review_scope": {
+        "start": 16.5,
+        "end": 24.0
+      }
+    },
+    {
+      "issue_id": "V0018_01",
+      "event_id": "V0018",
+      "actor_id": "C001-P1",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0018",
+        "actor_id": "C001-P1",
+        "actor": "Young man with short dark hair, wearing a light gray printed t-shirt, dark gray jeans, and gray sneakers, performing floor movements in a mirrored dance studio.",
+        "kind": "gesture",
+        "start": 16.8,
+        "end": 23.5
+      },
+      "disputed_point": {
+        "question": "Is one hand or both hands gesturing?",
+        "start": 16.8,
+        "end": 23.5
+      },
+      "review_scope": {
+        "start": 16.8,
+        "end": 23.5
+      }
+    }
+  ],
+  "timestamp_basis": "processing_video_seconds",
+  "nearby_actions": [
+    {
+      "id": "V0014",
+      "actor_id": "C001-P1",
+      "actor": "Young man with short dark hair, wearing a light gray printed t-shirt, dark gray jeans, and gray sneakers, performing floor movements in a mirrored dance studio.",
+      "shot_id": "C001",
+      "kind": "gesture",
+      "start": 13.0,
+      "end": 15.0,
+      "label": "Bringing hands down to gesture near the face",
+      "brief": "P1 lowers the arms and gestures with the hands near the face and chest.",
+      "detail": "After the arm raise, P1 brings the hands back down and gestures near the face and chest while the legs remain raised."
+    }
+  ],
+  "video_clock": {
+    "video_time_zero_on_processing_clock": 14.0,
+    "video_duration_seconds": 10.0,
+    "evidence_time_bounds": [
+      14.0,
+      24.0
+    ]
+  }
+}

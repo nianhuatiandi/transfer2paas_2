@@ -1,0 +1,56 @@
+{
+  "event_id": "V0001",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P1 swings racket and strikes shuttle",
+  "final_observation": "P1 swings her racket and strikes the shuttle during this event.",
+  "evidence": "P1 is seen swinging her racket on the left side of the frame, and the shuttle is struck and moves away.",
+  "evidence_times": [
+    0.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1 actually swing the racket and strike the shuttle during this event?",
+    "start": 0.0,
+    "end": 0.9,
+    "alternatives": [
+      "P1 raises her arm holding the racket and then lowers it without striking (trial 1).",
+      "P1 swings the racket down to strike the shuttle, which travels away from her (trial 2)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0001_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0001_01",
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 swings racket and strikes shuttle",
+      "final_observation": "P1 swings her racket and strikes the shuttle during this event.",
+      "evidence": "P1 is seen swinging her racket on the left side of the frame, and the shuttle is struck and moves away.",
+      "evidence_times": [
+        0.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

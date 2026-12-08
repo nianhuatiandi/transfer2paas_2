@@ -1,0 +1,62 @@
+{
+  "event_id": "V0011",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P1 reaches down with his left hand to adjust his shorts/waistband",
+  "final_observation": "P1 lowers his left hand to his hip/waistband area and appears to tug at his shorts before returning to a ready posture.",
+  "evidence": "From processing 17.6s to 18.2s P1's left hand is seen down at his waist/shorts, with the right hand holding the racket low; the left hand then returns to his side.",
+  "evidence_times": [
+    17.6,
+    17.8,
+    18.0,
+    18.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1 reach down with his left hand to adjust his shorts or waistband during this interval?",
+    "start": 17.3,
+    "end": 18.4,
+    "alternatives": [
+      "Trial 1: P1 reaches down with his left hand to his shorts/waistband and adjusts them while walking slightly.",
+      "Trial 2: P1 stands nearly upright with feet together, looking toward the right (no hand-to-waistband action described)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0011_01",
+  "source_window_seconds": [
+    14.0,
+    21.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        21.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0011_01",
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 reaches down with his left hand to adjust his shorts/waistband",
+      "final_observation": "P1 lowers his left hand to his hip/waistband area and appears to tug at his shorts before returning to a ready posture.",
+      "evidence": "From processing 17.6s to 18.2s P1's left hand is seen down at his waist/shorts, with the right hand holding the racket low; the left hand then returns to his side.",
+      "evidence_times": [
+        17.6,
+        17.8,
+        18.0,
+        18.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

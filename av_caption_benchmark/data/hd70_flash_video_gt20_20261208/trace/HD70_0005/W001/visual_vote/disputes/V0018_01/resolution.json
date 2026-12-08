@@ -1,0 +1,58 @@
+{
+  "event_id": "V0018",
+  "status": "resolved",
+  "keep_event": false,
+  "final_label": "",
+  "final_observation": "",
+  "evidence": "P2 straightens from a bent-over position around local 0.5-1.0 (processing 14.5-15.0), but remains standing near the net through local 2.5 (processing 16.5) without walking back toward the rear of the court. The 'walks back' component of the proposed action does not occur.",
+  "evidence_times": [
+    14.514,
+    15.014,
+    16.014,
+    16.514
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 14.5,
+    "end": 16.5
+  },
+  "folder": "V0018_01",
+  "source_window_seconds": [
+    14.0,
+    20.987633
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.987633
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0018_01",
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "P2 straightens from a bent-over position around local 0.5-1.0 (processing 14.5-15.0), but remains standing near the net through local 2.5 (processing 16.5) without walking back toward the rear of the court. The 'walks back' component of the proposed action does not occur.",
+      "evidence_times": [
+        14.514,
+        15.014,
+        16.014,
+        16.514
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

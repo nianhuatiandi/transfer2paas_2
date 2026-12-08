@@ -1,0 +1,54 @@
+Review the listed visual issues using only the attached silent video excerpt.
+The request uses native video input with API fps=10. This review window is at most
+10 seconds. The excerpt player starts at local time zero. The task's video_clock
+specifies video_time_zero_on_processing_clock: add this offset to an excerpt-local
+time to obtain its processing-video time. All task intervals, final evidence_times,
+and times mentioned in your evidence must use the PROCESSING-VIDEO clock.
+For example, if the supplied offset is 7.0, local 2.0 seconds means processing
+9.0 seconds. Use the actual supplied offset, not this example. Do not add any
+parent recording offset. Preserve all issue IDs and stored event intervals.
+
+Answer every supplied issue_id exactly once and independently. Several questions
+share this video excerpt to avoid repeating the same input. Do not invent new issues or
+merge separate occurrences. Actor descriptions and nearby_actions are fallible
+context, not evidence. No previous reviewer verdict is supplied. Inspect the video.
+The draft interval may be imprecise: identify the SAME occurrence, without
+substituting another repetition. Do not change target IDs or stored intervals.
+
+For review_type="presence", confirm whether the proposed action occurs. Use
+keep_event=true and status="resolved" only with visible support. If ruled out use
+keep_event=false and status="resolved". If inconclusive use keep_event=false and
+status="unresolved". For review_type="detail", keep_event=true because the two
+observations share an action; resolve only the questioned detail. If uncertain,
+preserve the shared action, state the uncertainty, and use status="unresolved".
+
+An issue longer than the maximum window can be split into review fragments.
+When fragment_of is present, judge ONLY the supplied review_scope portion of the
+same occurrence. Do not claim that unseen portions occurred. Preserve uncertainty
+when a boundary prevents deciding. Final wording must be restricted to this portion.
+
+A swing alone does not prove racket contact. Track the small object's visible
+positions before and after the action when available. Distinguish a strike, a
+release/drop, a miss, and insufficient evidence. Do not invent contact or a
+trajectory hidden between frames. Do not infer sound, speech, intent or unseen actions.
+Return concise final wording that can replace the disputed observation directly.
+
+Return only an English JSON object:
+{"window_id":"supplied window_id","resolutions":[
+ {"issue_id":"supplied issue_id","event_id":"supplied event_id",
+  "status":"resolved or unresolved","keep_event":true,
+  "final_label":"short replacement label",
+  "final_observation":"replacement wording for this action and reviewed detail",
+  "evidence":"visible cues on the supplied clock",
+  "evidence_times":[0.0]}]}
+When keep_event=false, final_label and final_observation must be empty strings.
+evidence_times must contain at most six approximate times of visible evidence,
+converted to the processing-video clock and inside video_clock.evidence_time_bounds
+(start inclusive, end exclusive). There are no separately supplied image labels;
+do not invent frame numbers or claim exact frame-label alignment. Leave the list
+empty if no relevant visual evidence exists. Every resolution must include evidence,
+including when keep_event=false or status="unresolved".
+Never return Markdown. All final wording and evidence must be English.
+
+SOURCE OBSERVATIONS:
+{"window_id": "G002", "source_window_start": 7.0, "source_window_end": 17.0, "issues": [{"issue_id": "V0010_02", "event_id": "V0010", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0010", "actor_id": "C001-P1", "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player", "kind": "motion", "start": 8.0, "end": 8.6}, "disputed_point": {"question": "Did the overhead swing extend to 9.2 s or end at 8.6 s?", "start": 8.6, "end": 9.2}, "review_scope": {"start": 8.6, "end": 9.2}}, {"issue_id": "V0011_01", "event_id": "V0011", "actor_id": "C001-P1", "review_type": "presence", "target_event": {"id": "V0011", "actor_id": "C001-P1", "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player", "kind": "motion", "start": 9.2, "end": 10.2, "proposed_action": "P1 steps forward and recenters in the foreground."}, "disputed_point": {"question": "Does the proposed visual action occur in this interval?", "start": 9.2, "end": 10.2}, "review_scope": {"start": 9.2, "end": 10.2}}, {"issue_id": "V0012_01", "event_id": "V0012", "actor_id": "C001-P2", "review_type": "presence", "target_event": {"id": "V0012", "actor_id": "C001-P2", "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player", "kind": "motion", "start": 9.3, "end": 9.8, "proposed_action": "P2 steps and swings to hit the shuttle."}, "disputed_point": {"question": "Does the proposed visual action occur in this interval?", "start": 9.3, "end": 9.8}, "review_scope": {"start": 9.3, "end": 9.8}}, {"issue_id": "V0013_01", "event_id": "V0013", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0013", "actor_id": "C001-P1", "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player", "kind": "motion", "start": 10.3, "end": 11.1}, "disputed_point": {"question": "Did P1 drop into a wide lunge with one leg extended during the sideways swing, or was the swing performed from a standing position?", "start": 10.3, "end": 11.1}, "review_scope": {"start": 10.3, "end": 11.1}}, {"issue_id": "V0014_01", "event_id": "V0014", "actor_id": "C001-P1", "review_type": "presence", "target_event": {"id": "V0014", "actor_id": "C001-P1", "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player", "kind": "state", "start": 11.2, "end": 13.2, "proposed_action": "P1 stands still in the foreground holding the racket."}, "disputed_point": {"question": "Does the proposed visual action occur in this interval?", "start": 11.2, "end": 13.2}, "review_scope": {"start": 11.2, "end": 13.2}}, {"issue_id": "V0017_01", "event_id": "V0017", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0017", "actor_id": "C001-P1", "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player", "kind": "motion", "start": 14.0, "end": 14.8}, "disputed_point": {"question": "Was P1's sideways swing accompanied by a clear shuttle contact, or was it a loose practice swing without contact?", "start": 14.0, "end": 14.8}, "review_scope": {"start": 14.0, "end": 14.8}}], "timestamp_basis": "processing_video_seconds", "nearby_actions": [{"id": "V0007", "actor_id": "C001-P2", "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player", "shot_id": "C001", "kind": "motion", "start": 5.8, "end": 7.8, "label": "walks toward the net", "brief": "P2 advances from the back of the far court toward the net.", "detail": "P2 walks forward several steps on the far side, ending near the net in a ready position."}, {"id": "V0009", "actor_id": "C001-P2", "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player", "shot_id": "C001", "kind": "motion", "start": 6.8, "end": 7.4, "label": "swings racket to strike", "brief": "P2 swings the racket to send the shuttle over.", "detail": "P2, standing at the far side, brings the racket forward in a short swing and follows through, then resets stance."}, {"id": "V0015", "actor_id": "C001-P2", "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player", "shot_id": "C001", "kind": "motion", "start": 12.0, "end": 13.2, "label": "walks to the net", "brief": "P2 walks forward across the far court toward the net.", "detail": "P2 moves stepwise from mid-court toward the net area on the far side, racket held down at the side, ending near the center line."}, {"id": "V0016", "actor_id": "C001-P2", "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player", "shot_id": "C001", "kind": "motion", "start": 13.3, "end": 13.9, "label": "bends to pick up shuttle", "brief": "P2 bends at the waist to collect the shuttlecock from the floor.", "detail": "P2 leans forward at the waist, reaching the racket hand down toward the floor near the net, then straightens up holding the shuttle."}, {"id": "V0018", "actor_id": "C001-P2", "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player", "shot_id": "C001", "kind": "motion", "start": 14.5, "end": 16.5, "label": "walks back on far side", "brief": "P2 straightens and walks back toward the rear of the far court.", "detail": "After bending down, P2 stands upright and takes several steps backward on the far side, racket held in front."}, {"id": "V0019", "actor_id": "C001-P1", "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player", "shot_id": "C001", "kind": "motion", "start": 14.8, "end": 16.2, "label": "walks left across court", "brief": "P1 walks laterally to the left side of the foreground.", "detail": "P1 takes several steps leftward across the near court, racket held at the side, until partly out of frame at the left edge."}, {"id": "V0020", "actor_id": "C001-P2", "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player", "shot_id": "C001", "kind": "state", "start": 16.5, "end": 19.5, "label": "stands at far side", "brief": "P2 stands on the far side holding the racket and shuttle.", "detail": "P2 remains standing near the center of the far court, racket held up, looking toward the net."}, {"id": "V0021", "actor_id": "C001-P2", "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player", "shot_id": "C001", "kind": "motion", "start": 16.5, "end": 18.2, "label": "walks forward on far court", "brief": "P2 walks a few steps forward and turns to face the net.", "detail": "P2 moves from the net area back toward mid-court, turning the body to face the camera, racket held up."}], "video_clock": {"video_time_zero_on_processing_clock": 7.007, "video_duration_seconds": 9.993, "evidence_time_bounds": [7.007, 17.0]}}

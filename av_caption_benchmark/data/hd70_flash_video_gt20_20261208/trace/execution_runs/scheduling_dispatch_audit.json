@@ -1,0 +1,21 @@
+{
+  "reason": "Increase scheduling concurrency from 4 to 8; model and prompt policy unchanged",
+  "guard_source": "code/evaluation/run_batch.py:guarded_post",
+  "non_dispatched_requests": [
+    {
+      "metadata": "HD70_0004/W002/visual_vote/grouped_reviews/G003/metadata.json",
+      "original_sha256": "c6b0058d32d7e9e7f1697572a1c5e31a8e401e8a7f80f4bbc6905fd3b2b02aa8",
+      "http_dispatched": false
+    },
+    {
+      "metadata": "HD70_0005/W001/av_event_review/metadata.json",
+      "original_sha256": "2b55c6fc2665123b55258f2228e5580183678ccc4650e6ef0f40e558da17526f",
+      "http_dispatched": false
+    },
+    {
+      "metadata": "HD70_0007/W001/visual_vote/metadata.json",
+      "original_sha256": "8f99cabf94b40875d2018db08c5503210e4bd4ac585b2e7276d030ee53260398",
+      "http_dispatched": false
+    }
+  ]
+}

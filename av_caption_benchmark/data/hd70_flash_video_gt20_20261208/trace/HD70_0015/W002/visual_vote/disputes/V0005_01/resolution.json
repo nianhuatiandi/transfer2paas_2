@@ -1,0 +1,56 @@
+{
+  "event_id": "V0005",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Body rotation with thumb-point near shoulder",
+  "final_observation": "Between 2.5 and 3.5 s the man rotates his torso to face the camera while his right hand points with the thumb toward his shoulder.",
+  "evidence": "At 2.5 s the body is angled away; by 3.0–3.5 s the torso faces the camera and the right hand is raised with the thumb pointing toward the shoulder.",
+  "evidence_times": [
+    2.5,
+    3.0,
+    3.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 2.5,
+    "end": 3.5
+  },
+  "folder": "V0005_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0005_01",
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Body rotation with thumb-point near shoulder",
+      "final_observation": "Between 2.5 and 3.5 s the man rotates his torso to face the camera while his right hand points with the thumb toward his shoulder.",
+      "evidence": "At 2.5 s the body is angled away; by 3.0–3.5 s the torso faces the camera and the right hand is raised with the thumb pointing toward the shoulder.",
+      "evidence_times": [
+        2.5,
+        3.0,
+        3.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

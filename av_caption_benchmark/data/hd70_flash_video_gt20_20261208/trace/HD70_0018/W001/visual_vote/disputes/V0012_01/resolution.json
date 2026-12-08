@@ -1,0 +1,57 @@
+{
+  "event_id": "V0012",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Both hands rise to frame the face",
+  "final_observation": "Both hands rise to frame the face between the cross and the drop to the hips.",
+  "evidence": "At 4.2s and 4.3s, after the arms uncross, both hands are elevated to either side of the face before dropping to the hips at 4.5s.",
+  "evidence_times": [
+    4.2,
+    4.3
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Do both hands rise to frame the face between the cross and the drop to the hips?",
+    "start": 4.1,
+    "end": 4.4,
+    "alternatives": [
+      "Trial 2 reports both hands lift with elbows out to frame the face (V0012). Trial 1 does not mention this intermediate position."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0012_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0012_01",
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Both hands rise to frame the face",
+      "final_observation": "Both hands rise to frame the face between the cross and the drop to the hips.",
+      "evidence": "At 4.2s and 4.3s, after the arms uncross, both hands are elevated to either side of the face before dropping to the hips at 4.5s.",
+      "evidence_times": [
+        4.2,
+        4.3
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

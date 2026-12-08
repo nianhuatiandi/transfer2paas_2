@@ -1,0 +1,3480 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 63,
+  "excluded_event_ids": [
+    "V0003",
+    "V0020",
+    "V0050",
+    "V0051"
+  ],
+  "resolutions": [
+    {
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second back handspring",
+      "final_observation": "The second flip begins at about 1.2 s when she crouches with arms swung back and ends at about 2.2 s when she lands bent forward after the inverted split.",
+      "evidence": "At 1.2 s she crouches preparing; at 1.9 s she is inverted on her hands; at 2.0 s legs in split inversion; at 2.2 s she lands bent forward.",
+      "evidence_times": [
+        1.2,
+        1.9,
+        2.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What are the exact start and end times of the second flip?",
+        "start": 0.95,
+        "end": 2.2,
+        "alternatives": [
+          "Trial 1 reports 0.95–1.7 s; Trial 2 reports 1.2–2.2 s"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0002_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0002_01",
+          "event_id": "V0002",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "second back handspring",
+          "final_observation": "The second flip begins at about 1.2 s when she crouches with arms swung back and ends at about 2.2 s when she lands bent forward after the inverted split.",
+          "evidence": "At 1.2 s she crouches preparing; at 1.9 s she is inverted on her hands; at 2.0 s legs in split inversion; at 2.2 s she lands bent forward.",
+          "evidence_times": [
+            1.2,
+            1.9,
+            2.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "During 1.7-1.95 s she is inverted in a handstand with her arms on the grass, not lifting them overhead.",
+      "evidence_times": [
+        1.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 1.7,
+        "end": 1.95
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "During 1.7-1.95 s she is inverted in a handstand with her arms on the grass, not lifting them overhead.",
+          "evidence_times": [
+            1.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "stands holding arms overhead",
+      "final_observation": "After landing she rises and stands holding both arms overhead through the end of the shot.",
+      "evidence": "At 2.5 s, 2.8 s and 3.0 s she is upright with both arms raised overhead.",
+      "evidence_times": [
+        2.5,
+        2.8,
+        3.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 1.95,
+        "end": 3.0
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "stands holding arms overhead",
+          "final_observation": "After landing she rises and stands holding both arms overhead through the end of the shot.",
+          "evidence": "At 2.5 s, 2.8 s and 3.0 s she is upright with both arms raised overhead.",
+          "evidence_times": [
+            2.5,
+            2.8,
+            3.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "stands upright with arms overhead",
+      "final_observation": "She stands upright and lifts both arms above her head, holding the pose.",
+      "evidence": "From 2.5 s to 3.0 s she is standing with arms extended overhead.",
+      "evidence_times": [
+        2.5,
+        2.8,
+        3.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 2.2,
+        "end": 3.0
+      },
+      "folder": "V0005_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "stands upright with arms overhead",
+          "final_observation": "She stands upright and lifts both arms above her head, holding the pose.",
+          "evidence": "From 2.5 s to 3.0 s she is standing with arms extended overhead.",
+          "evidence_times": [
+            2.5,
+            2.8,
+            3.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "stands holding arms overhead",
+      "final_observation": "A girl stands holding both arms overhead.",
+      "evidence": "At 3.0 s the girl is upright with both arms raised overhead.",
+      "evidence_times": [
+        3.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 3.0,
+        "end": 3.2365666666666666
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "stands holding arms overhead",
+          "final_observation": "A girl stands holding both arms overhead.",
+          "evidence": "At 3.0 s the girl is upright with both arms raised overhead.",
+          "evidence_times": [
+            3.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "new shot, girl stands arms overhead",
+      "final_observation": "In a new shot, a girl stands on the grass with both arms lifted above her head.",
+      "evidence": "At 3.2 s the shot changes to a girl in a pink top standing with arms overhead.",
+      "evidence_times": [
+        3.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 3.1,
+        "end": 3.2365666666666666
+      },
+      "folder": "V0007_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "new shot, girl stands arms overhead",
+          "final_observation": "In a new shot, a girl stands on the grass with both arms lifted above her head.",
+          "evidence": "At 3.2 s the shot changes to a girl in a pink top standing with arms overhead.",
+          "evidence_times": [
+            3.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "lunge with arms overhead",
+      "final_observation": "She stands in a forward lunge with both arms stretched straight up over her head, holding the position.",
+      "evidence": "At 3.4 s, 3.6 s and 3.8 s she holds a stride/lunge stance with arms fully overhead.",
+      "evidence_times": [
+        3.4,
+        3.6,
+        3.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 3.2365666666666666,
+        "end": 4.036566666666666
+      },
+      "folder": "V0008_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "lunge with arms overhead",
+          "final_observation": "She stands in a forward lunge with both arms stretched straight up over her head, holding the position.",
+          "evidence": "At 3.4 s, 3.6 s and 3.8 s she holds a stride/lunge stance with arms fully overhead.",
+          "evidence_times": [
+            3.4,
+            3.6,
+            3.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "back handspring",
+      "final_observation": "The girl arches backward, plants her hands on the grass, swings her legs over into a split inverted position, and lands back on her feet bent forward.",
+      "evidence": "At 4.2 s arching back, 4.5 s inverted split, 5.5 s landing bent forward.",
+      "evidence_times": [
+        4.2,
+        4.5,
+        5.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 3.2365666666666666,
+        "end": 5.836566666666666
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "back handspring",
+          "final_observation": "The girl arches backward, plants her hands on the grass, swings her legs over into a split inverted position, and lands back on her feet bent forward.",
+          "evidence": "At 4.2 s arching back, 4.5 s inverted split, 5.5 s landing bent forward.",
+          "evidence_times": [
+            4.2,
+            4.5,
+            5.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "back handspring",
+      "final_observation": "She leans back, puts both hands on the grass, swings her legs up and over through a split handstand, and lands back on her feet.",
+      "evidence": "At 4.2 s leaning back, 4.5-5.0 s split handstand, 5.5 s landing on feet.",
+      "evidence_times": [
+        4.2,
+        4.5,
+        5.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 4.036566666666666,
+        "end": 6.036566666666666
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "back handspring",
+          "final_observation": "She leans back, puts both hands on the grass, swings her legs up and over through a split handstand, and lands back on her feet.",
+          "evidence": "At 4.2 s leaning back, 4.5-5.0 s split handstand, 5.5 s landing on feet.",
+          "evidence_times": [
+            4.2,
+            4.5,
+            5.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "straightens and lifts arms overhead",
+      "final_observation": "She straightens up from the bent position and lifts both arms from forward-down to overhead.",
+      "evidence": "At 6.0 s upright, 6.2 s arms rising, 6.5 s arms overhead.",
+      "evidence_times": [
+        6.0,
+        6.2,
+        6.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 5.936566666666667,
+        "end": 6.436566666666667
+      },
+      "folder": "V0011_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "straightens and lifts arms overhead",
+          "final_observation": "She straightens up from the bent position and lifts both arms from forward-down to overhead.",
+          "evidence": "At 6.0 s upright, 6.2 s arms rising, 6.5 s arms overhead.",
+          "evidence_times": [
+            6.0,
+            6.2,
+            6.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "stands with arms overhead",
+      "final_observation": "She straightens to standing and then lifts both arms straight up over her head.",
+      "evidence": "At 6.0 s standing, 6.2-6.5 s arms raised overhead.",
+      "evidence_times": [
+        6.0,
+        6.2,
+        6.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 6.036566666666666,
+        "end": 6.636566666666667
+      },
+      "folder": "V0012_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "stands with arms overhead",
+          "final_observation": "She straightens to standing and then lifts both arms straight up over her head.",
+          "evidence": "At 6.0 s standing, 6.2-6.5 s arms raised overhead.",
+          "evidence_times": [
+            6.0,
+            6.2,
+            6.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "back handspring",
+      "final_observation": "She bends her knees and swings her arms back, arches her torso backward to place her hands on the grass, kicks her legs overhead into an inverted position, and pushes back down to land on her feet.",
+      "evidence": "At 7.0 s crouch, 7.5 s inverted, 7.7 s split inversion, 8.1 s landing.",
+      "evidence_times": [
+        7.0,
+        7.5,
+        8.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 6.636566666666667,
+        "end": 8.436566666666668
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "back handspring",
+          "final_observation": "She bends her knees and swings her arms back, arches her torso backward to place her hands on the grass, kicks her legs overhead into an inverted position, and pushes back down to land on her feet.",
+          "evidence": "At 7.0 s crouch, 7.5 s inverted, 7.7 s split inversion, 8.1 s landing.",
+          "evidence_times": [
+            7.0,
+            7.5,
+            8.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "back handspring",
+      "final_observation": "She lowers her arms, bends into a crouch with arms swung back, arches backward onto her hands, rotates her legs through a split inversion, and lands bent forward.",
+      "evidence": "At 6.8 s crouch arms back, 7.5 s hands down inverted, 7.7 s split, 8.1 s bent landing.",
+      "evidence_times": [
+        6.8,
+        7.5,
+        8.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 6.636566666666667,
+        "end": 8.136566666666667
+      },
+      "folder": "V0014_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "back handspring",
+          "final_observation": "She lowers her arms, bends into a crouch with arms swung back, arches backward onto her hands, rotates her legs through a split inversion, and lands bent forward.",
+          "evidence": "At 6.8 s crouch arms back, 7.5 s hands down inverted, 7.7 s split, 8.1 s bent landing.",
+          "evidence_times": [
+            6.8,
+            7.5,
+            8.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "straightens and lifts arms overhead",
+      "final_observation": "She straightens up and lifts both arms from hanging down to overhead.",
+      "evidence": "At 8.4 s she is upright with both arms raised overhead.",
+      "evidence_times": [
+        8.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 8.236566666666667,
+        "end": 8.436566666666668
+      },
+      "folder": "V0015_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0015_01",
+          "event_id": "V0015",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "straightens and lifts arms overhead",
+          "final_observation": "She straightens up and lifts both arms from hanging down to overhead.",
+          "evidence": "At 8.4 s she is upright with both arms raised overhead.",
+          "evidence_times": [
+            8.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms overhead, begins backward lean",
+      "final_observation": "She stands with arms lowered, lifts both arms overhead, and begins to tilt her torso backward.",
+      "evidence": "At 8.4 the girl in pink stands with arms forward/down; by 8.6 both arms are extended overhead and her torso starts leaning back.",
+      "evidence_times": [
+        8.4,
+        8.6,
+        8.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 8.436566666666668,
+        "end": 8.836566666666666
+      },
+      "folder": "V0016_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Arms overhead, begins backward lean",
+          "final_observation": "She stands with arms lowered, lifts both arms overhead, and begins to tilt her torso backward.",
+          "evidence": "At 8.4 the girl in pink stands with arms forward/down; by 8.6 both arms are extended overhead and her torso starts leaning back.",
+          "evidence_times": [
+            8.4,
+            8.6,
+            8.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Back handspring with split inversion",
+      "final_observation": "She arches backward from the standing arms-overhead pose, plants her hands on the grass, rotates her legs through a split inversion, and lands bent forward.",
+      "evidence": "Arches back at 8.9, hands on grass with legs swinging at 9.1-9.4, split handstand at 9.6, comes down bent forward by 10.1.",
+      "evidence_times": [
+        8.9,
+        9.4,
+        9.6,
+        10.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 8.636566666666667,
+        "end": 10.136566666666667
+      },
+      "folder": "V0017_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Back handspring with split inversion",
+          "final_observation": "She arches backward from the standing arms-overhead pose, plants her hands on the grass, rotates her legs through a split inversion, and lands bent forward.",
+          "evidence": "Arches back at 8.9, hands on grass with legs swinging at 9.1-9.4, split handstand at 9.6, comes down bent forward by 10.1.",
+          "evidence_times": [
+            8.9,
+            9.4,
+            9.6,
+            10.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Back handspring landing on feet",
+      "final_observation": "She leans backward, places her hands on the grass, swings her legs up and over through a split handstand, and brings them down to land on her feet.",
+      "evidence": "Lean at 8.9, hands down at 9.1, split handstand 9.4-9.6, feet return to grass bent forward at 10.1, upright by 10.3.",
+      "evidence_times": [
+        8.9,
+        9.4,
+        9.9,
+        10.3
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 8.836566666666666,
+        "end": 10.436566666666668
+      },
+      "folder": "V0018_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Back handspring landing on feet",
+          "final_observation": "She leans backward, places her hands on the grass, swings her legs up and over through a split handstand, and brings them down to land on her feet.",
+          "evidence": "Lean at 8.9, hands down at 9.1, split handstand 9.4-9.6, feet return to grass bent forward at 10.1, upright by 10.3.",
+          "evidence_times": [
+            8.9,
+            9.4,
+            9.9,
+            10.3
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms lifted into wide V",
+      "final_observation": "She straightens from the bent position and lifts both arms out and up into a wide V overhead.",
+      "evidence": "Upright with arms down at 10.3, arms swept out and up into a wide V at 10.6, approaching overhead at 10.8.",
+      "evidence_times": [
+        10.3,
+        10.6,
+        10.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 10.336566666666666,
+        "end": 10.836566666666666
+      },
+      "folder": "V0019_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0019_01",
+          "event_id": "V0019",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Arms lifted into wide V",
+          "final_observation": "She straightens from the bent position and lifts both arms out and up into a wide V overhead.",
+          "evidence": "Upright with arms down at 10.3, arms swept out and up into a wide V at 10.6, approaching overhead at 10.8.",
+          "evidence_times": [
+            10.3,
+            10.6,
+            10.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0020",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "In this interval she raises both arms symmetrically into a wide V (10.6) and then both overhead (10.9); no frame shows one arm overhead with the other extended to the side.",
+      "evidence_times": [
+        10.6,
+        10.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 10.436566666666668,
+        "end": 10.936566666666668
+      },
+      "folder": "V0020_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0020_01",
+          "event_id": "V0020",
+          "status": "resolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "In this interval she raises both arms symmetrically into a wide V (10.6) and then both overhead (10.9); no frame shows one arm overhead with the other extended to the side.",
+          "evidence_times": [
+            10.6,
+            10.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0021",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Purple girl standing arms overhead",
+      "final_observation": "P1 stands upright facing P2 with both arms stretched straight above her head.",
+      "evidence": "From 11.1 through 12.0 the girl in purple stands facing the pink girl with both arms extended vertically overhead.",
+      "evidence_times": [
+        11.1,
+        11.6,
+        12.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 11.011,
+        "end": 12.011
+      },
+      "folder": "V0021_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0021_01",
+          "event_id": "V0021",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Purple girl standing arms overhead",
+          "final_observation": "P1 stands upright facing P2 with both arms stretched straight above her head.",
+          "evidence": "From 11.1 through 12.0 the girl in purple stands facing the pink girl with both arms extended vertically overhead.",
+          "evidence_times": [
+            11.1,
+            11.6,
+            12.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0022",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl standing arms overhead",
+      "final_observation": "P2 stands upright facing P1 with both arms stretched straight above her head.",
+      "evidence": "From 11.1 through 12.0 the girl in pink stands facing the purple girl with both arms extended vertically overhead.",
+      "evidence_times": [
+        11.1,
+        11.6,
+        12.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 11.011,
+        "end": 12.011
+      },
+      "folder": "V0022_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0022_01",
+          "event_id": "V0022",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pink girl standing arms overhead",
+          "final_observation": "P2 stands upright facing P1 with both arms stretched straight above her head.",
+          "evidence": "From 11.1 through 12.0 the girl in pink stands facing the purple girl with both arms extended vertically overhead.",
+          "evidence_times": [
+            11.1,
+            11.6,
+            12.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0023",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Purple girl arms overhead",
+      "final_observation": "P1 stands upright facing P2 with both arms extended vertically above her head.",
+      "evidence": "Arms are held vertically overhead from 11.1 to about 12.0; lowering begins only at the interval's end near 12.1.",
+      "evidence_times": [
+        11.1,
+        11.6,
+        12.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 11.011,
+        "end": 12.210999999999999
+      },
+      "folder": "V0023_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0023_01",
+          "event_id": "V0023",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Purple girl arms overhead",
+          "final_observation": "P1 stands upright facing P2 with both arms extended vertically above her head.",
+          "evidence": "Arms are held vertically overhead from 11.1 to about 12.0; lowering begins only at the interval's end near 12.1.",
+          "evidence_times": [
+            11.1,
+            11.6,
+            12.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0024",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl arms overhead",
+      "final_observation": "P2 stands upright facing P1 with both arms extended vertically above her head.",
+      "evidence": "Arms are held vertically overhead from 11.1 to about 12.0; lowering begins only at the interval's end near 12.1.",
+      "evidence_times": [
+        11.1,
+        11.6,
+        12.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 11.011,
+        "end": 12.210999999999999
+      },
+      "folder": "V0024_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0024_01",
+          "event_id": "V0024",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pink girl arms overhead",
+          "final_observation": "P2 stands upright facing P1 with both arms extended vertically above her head.",
+          "evidence": "Arms are held vertically overhead from 11.1 to about 12.0; lowering begins only at the interval's end near 12.1.",
+          "evidence_times": [
+            11.1,
+            11.6,
+            12.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0025",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Purple girl lowers arms into squat",
+      "final_observation": "P1 brings her arms down in front of her and bends her knees to lower into a squat.",
+      "evidence": "At 12.1 her arms come down in front and knees bend; by 12.4 she is in a deep squat preparing to flip.",
+      "evidence_times": [
+        12.1,
+        12.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 12.011,
+        "end": 12.511
+      },
+      "folder": "V0025_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0025_01",
+          "event_id": "V0025",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Purple girl lowers arms into squat",
+          "final_observation": "P1 brings her arms down in front of her and bends her knees to lower into a squat.",
+          "evidence": "At 12.1 her arms come down in front and knees bend; by 12.4 she is in a deep squat preparing to flip.",
+          "evidence_times": [
+            12.1,
+            12.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0026",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl lowers arms into squat",
+      "final_observation": "P2 brings her arms down in front of her and bends her knees to lower into a squat.",
+      "evidence": "At 12.1 her arms come down in front and knees bend; by 12.4 she is in a deep squat preparing to flip.",
+      "evidence_times": [
+        12.1,
+        12.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 12.011,
+        "end": 12.511
+      },
+      "folder": "V0026_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0026_01",
+          "event_id": "V0026",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pink girl lowers arms into squat",
+          "final_observation": "P2 brings her arms down in front of her and bends her knees to lower into a squat.",
+          "evidence": "At 12.1 her arms come down in front and knees bend; by 12.4 she is in a deep squat preparing to flip.",
+          "evidence_times": [
+            12.1,
+            12.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0027",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Purple girl squatting, arms down",
+      "final_observation": "P1 drops into a squat while bringing her raised arms down and forward.",
+      "evidence": "Arms pass down and forward at 12.2-12.4 as she drops into the squat before arching back at 12.7.",
+      "evidence_times": [
+        12.2,
+        12.4,
+        12.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 12.210999999999999,
+        "end": 12.710999999999999
+      },
+      "folder": "V0027_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0027_01",
+          "event_id": "V0027",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Purple girl squatting, arms down",
+          "final_observation": "P1 drops into a squat while bringing her raised arms down and forward.",
+          "evidence": "Arms pass down and forward at 12.2-12.4 as she drops into the squat before arching back at 12.7.",
+          "evidence_times": [
+            12.2,
+            12.4,
+            12.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0028",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl squatting, arms down",
+      "final_observation": "P2 drops into a squat while bringing her raised arms down and forward.",
+      "evidence": "Arms pass down and forward at 12.2-12.4 as she drops into the squat before arching back at 12.7.",
+      "evidence_times": [
+        12.2,
+        12.4,
+        12.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 12.210999999999999,
+        "end": 12.710999999999999
+      },
+      "folder": "V0028_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0028_01",
+          "event_id": "V0028",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pink girl squatting, arms down",
+          "final_observation": "P2 drops into a squat while bringing her raised arms down and forward.",
+          "evidence": "Arms pass down and forward at 12.2-12.4 as she drops into the squat before arching back at 12.7.",
+          "evidence_times": [
+            12.2,
+            12.4,
+            12.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0029",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Purple girl back handspring",
+      "final_observation": "P1 throws her body backward, arches over, and places her hands on the grass while her legs swing up and over.",
+      "evidence": "Arching back at 12.6, hands on grass with legs swinging at 12.9, inverted split position by 13.1.",
+      "evidence_times": [
+        12.6,
+        12.9,
+        13.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 12.511,
+        "end": 13.210999999999999
+      },
+      "folder": "V0029_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0029_01",
+          "event_id": "V0029",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Purple girl back handspring",
+          "final_observation": "P1 throws her body backward, arches over, and places her hands on the grass while her legs swing up and over.",
+          "evidence": "Arching back at 12.6, hands on grass with legs swinging at 12.9, inverted split position by 13.1.",
+          "evidence_times": [
+            12.6,
+            12.9,
+            13.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0030",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl back handspring",
+      "final_observation": "P2 throws her body backward, arches over, and places her hands on the grass while her legs swing up and over.",
+      "evidence": "Arching at 12.6, hands down inverted at 12.9-13.1, coming down bent forward by 13.4-13.6.",
+      "evidence_times": [
+        12.6,
+        12.9,
+        13.4,
+        13.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 12.511,
+        "end": 13.610999999999999
+      },
+      "folder": "V0030_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0030_01",
+          "event_id": "V0030",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pink girl back handspring",
+          "final_observation": "P2 throws her body backward, arches over, and places her hands on the grass while her legs swing up and over.",
+          "evidence": "Arching at 12.6, hands down inverted at 12.9-13.1, coming down bent forward by 13.4-13.6.",
+          "evidence_times": [
+            12.6,
+            12.9,
+            13.4,
+            13.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0031",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Purple girl arches into inversion",
+      "final_observation": "P1 arches backward, places her hands on the grass, and swings her legs up and over her head.",
+      "evidence": "Hands on grass inverted at 12.9, split handstand at 13.1, descending at 13.4.",
+      "evidence_times": [
+        12.9,
+        13.1,
+        13.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 12.710999999999999,
+        "end": 13.511
+      },
+      "folder": "V0031_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0031_01",
+          "event_id": "V0031",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Purple girl arches into inversion",
+          "final_observation": "P1 arches backward, places her hands on the grass, and swings her legs up and over her head.",
+          "evidence": "Hands on grass inverted at 12.9, split handstand at 13.1, descending at 13.4.",
+          "evidence_times": [
+            12.9,
+            13.1,
+            13.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0032",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl arches into inversion",
+      "final_observation": "P2 arches backward, places her hands on the grass, and swings her legs up and over her head.",
+      "evidence": "Hands on grass inverted at 12.9, split handstand at 13.1, descending bent forward by 13.6.",
+      "evidence_times": [
+        12.9,
+        13.1,
+        13.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 12.710999999999999,
+        "end": 13.610999999999999
+      },
+      "folder": "V0032_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0032_01",
+          "event_id": "V0032",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pink girl arches into inversion",
+          "final_observation": "P2 arches backward, places her hands on the grass, and swings her legs up and over her head.",
+          "evidence": "Hands on grass inverted at 12.9, split handstand at 13.1, descending bent forward by 13.6.",
+          "evidence_times": [
+            12.9,
+            13.1,
+            13.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0033",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Purple girl descends moving left",
+      "final_observation": "P1 comes down from the inverted position and continues moving leftward toward the frame edge.",
+      "evidence": "At 13.4 she is descending at the left edge and shifting leftward, nearly leaving the frame by the interval end.",
+      "evidence_times": [
+        13.4,
+        13.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 13.210999999999999,
+        "end": 13.511
+      },
+      "folder": "V0033_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0033_01",
+          "event_id": "V0033",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Purple girl descends moving left",
+          "final_observation": "P1 comes down from the inverted position and continues moving leftward toward the frame edge.",
+          "evidence": "At 13.4 she is descending at the left edge and shifting leftward, nearly leaving the frame by the interval end.",
+          "evidence_times": [
+            13.4,
+            13.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0034",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Purple girl exits frame left",
+      "final_observation": "P1 descends from the inverted position and travels leftward until she leaves the frame.",
+      "evidence": "Partially visible at the left edge at 13.6 and gone from the frame by 13.9.",
+      "evidence_times": [
+        13.6,
+        13.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 13.511,
+        "end": 14.110999999999999
+      },
+      "folder": "V0034_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0034_01",
+          "event_id": "V0034",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Purple girl exits frame left",
+          "final_observation": "P1 descends from the inverted position and travels leftward until she leaves the frame.",
+          "evidence": "Partially visible at the left edge at 13.6 and gone from the frame by 13.9.",
+          "evidence_times": [
+            13.6,
+            13.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0035",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl lands upright",
+      "final_observation": "P2 lowers her legs from the inverted position and settles into an upright standing stance on both feet.",
+      "evidence": "Bent forward coming down at 13.6 and upright on both feet by 13.8.",
+      "evidence_times": [
+        13.6,
+        13.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 13.610999999999999,
+        "end": 13.811
+      },
+      "folder": "V0035_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0035_01",
+          "event_id": "V0035",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pink girl lands upright",
+          "final_observation": "P2 lowers her legs from the inverted position and settles into an upright standing stance on both feet.",
+          "evidence": "Bent forward coming down at 13.6 and upright on both feet by 13.8.",
+          "evidence_times": [
+            13.6,
+            13.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0036",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl stands arms out",
+      "final_observation": "P2 comes down from the flip to a standing position with both arms extended out to the sides.",
+      "evidence": "Standing with both arms extended outward at 13.9, holding the pose through 14.1.",
+      "evidence_times": [
+        13.9,
+        14.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 13.610999999999999,
+        "end": 14.110999999999999
+      },
+      "folder": "V0036_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0036_01",
+          "event_id": "V0036",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pink girl stands arms out",
+          "final_observation": "P2 comes down from the flip to a standing position with both arms extended out to the sides.",
+          "evidence": "Standing with both arms extended outward at 13.9, holding the pose through 14.1.",
+          "evidence_times": [
+            13.9,
+            14.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0037",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl smiles arms up",
+      "final_observation": "P2 stands upright and lifts both arms outward and upward to the sides, facing the camera with a smile.",
+      "evidence": "At 13.9 she faces the camera smiling with arms lifted outward and upward.",
+      "evidence_times": [
+        13.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 13.811,
+        "end": 14.110999999999999
+      },
+      "folder": "V0037_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0037_01",
+          "event_id": "V0037",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pink girl smiles arms up",
+          "final_observation": "P2 stands upright and lifts both arms outward and upward to the sides, facing the camera with a smile.",
+          "evidence": "At 13.9 she faces the camera smiling with arms lifted outward and upward.",
+          "evidence_times": [
+            13.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0038",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Purple girl back handspring crouch",
+      "final_observation": "The girl in purple jumps backward into a handspring and lands crouched.",
+      "evidence": "Squat at 15.4, inverted hands on grass at 15.9, crouched landing at the left by 16.1.",
+      "evidence_times": [
+        15.4,
+        15.9,
+        16.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.147466666666666,
+        "end": 16.147466666666666
+      },
+      "folder": "V0038_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0038_01",
+          "event_id": "V0038",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Purple girl back handspring crouch",
+          "final_observation": "The girl in purple jumps backward into a handspring and lands crouched.",
+          "evidence": "Squat at 15.4, inverted hands on grass at 15.9, crouched landing at the left by 16.1.",
+          "evidence_times": [
+            15.4,
+            15.9,
+            16.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0039",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl back handspring crouch",
+      "final_observation": "The girl in pink jumps backward into a handspring and lands crouched.",
+      "evidence": "Squat at 15.4, inverted at 15.9, crouched landing at the right by 16.1.",
+      "evidence_times": [
+        15.4,
+        15.9,
+        16.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.147466666666666,
+        "end": 16.147466666666666
+      },
+      "folder": "V0039_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0039_01",
+          "event_id": "V0039",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pink girl back handspring crouch",
+          "final_observation": "The girl in pink jumps backward into a handspring and lands crouched.",
+          "evidence": "Squat at 15.4, inverted at 15.9, crouched landing at the right by 16.1.",
+          "evidence_times": [
+            15.4,
+            15.9,
+            16.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0040",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Purple girl arms overhead",
+      "final_observation": "The purple-shirted girl stands upright with both arms stretched straight above her head.",
+      "evidence": "Standing facing the pink girl with arms vertical overhead at 14.4-14.8.",
+      "evidence_times": [
+        14.4,
+        14.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.147466666666666,
+        "end": 14.847466666666666
+      },
+      "folder": "V0040_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0040_01",
+          "event_id": "V0040",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Purple girl arms overhead",
+          "final_observation": "The purple-shirted girl stands upright with both arms stretched straight above her head.",
+          "evidence": "Standing facing the pink girl with arms vertical overhead at 14.4-14.8.",
+          "evidence_times": [
+            14.4,
+            14.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0041",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl arms overhead",
+      "final_observation": "The pink-tank-top girl stands upright with both arms stretched straight above her head.",
+      "evidence": "Standing facing the purple girl with arms vertical overhead at 14.4-14.8.",
+      "evidence_times": [
+        14.4,
+        14.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.147466666666666,
+        "end": 14.847466666666666
+      },
+      "folder": "V0041_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0041_01",
+          "event_id": "V0041",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pink girl arms overhead",
+          "final_observation": "The pink-tank-top girl stands upright with both arms stretched straight above her head.",
+          "evidence": "Standing facing the purple girl with arms vertical overhead at 14.4-14.8.",
+          "evidence_times": [
+            14.4,
+            14.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0042",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "small child stands by pole facing lawn",
+      "final_observation": "The small child in pink and turquoise stands beside the wooden pole facing the lawn throughout the interval.",
+      "evidence": "At 14.514 and 15.514 the child is stationary by the pole facing the girls; at 16.514 she remains by the pole; at 17.014 she is still beside the pole.",
+      "evidence_times": [
+        14.514,
+        15.514,
+        16.514,
+        17.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.147466666666666,
+        "end": 17.247466666666668
+      },
+      "folder": "V0042_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0042_01",
+          "event_id": "V0042",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "small child stands by pole facing lawn",
+          "final_observation": "The small child in pink and turquoise stands beside the wooden pole facing the lawn throughout the interval.",
+          "evidence": "At 14.514 and 15.514 the child is stationary by the pole facing the girls; at 16.514 she remains by the pole; at 17.014 she is still beside the pole.",
+          "evidence_times": [
+            14.514,
+            15.514,
+            16.514,
+            17.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0043",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Purple girl backward flip",
+      "final_observation": "The purple-shirted girl bends, places her hands on the grass and kicks her legs over her head to flip backward.",
+      "evidence": "Bending at 15.1, squat at 15.4, hands on grass inverted at 15.9.",
+      "evidence_times": [
+        15.1,
+        15.6,
+        15.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.947466666666667,
+        "end": 16.047466666666665
+      },
+      "folder": "V0043_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0043_01",
+          "event_id": "V0043",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Purple girl backward flip",
+          "final_observation": "The purple-shirted girl bends, places her hands on the grass and kicks her legs over her head to flip backward.",
+          "evidence": "Bending at 15.1, squat at 15.4, hands on grass inverted at 15.9.",
+          "evidence_times": [
+            15.1,
+            15.6,
+            15.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0044",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl backward flip",
+      "final_observation": "The pink-tank-top girl bends, places her hands on the grass and kicks her legs over her head to flip backward.",
+      "evidence": "Bending at 15.1, squat at 15.4, hands on grass inverted at 15.9.",
+      "evidence_times": [
+        15.1,
+        15.6,
+        15.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.947466666666667,
+        "end": 16.047466666666665
+      },
+      "folder": "V0044_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0044_01",
+          "event_id": "V0044",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pink girl backward flip",
+          "final_observation": "The pink-tank-top girl bends, places her hands on the grass and kicks her legs over her head to flip backward.",
+          "evidence": "Bending at 15.1, squat at 15.4, hands on grass inverted at 15.9.",
+          "evidence_times": [
+            15.1,
+            15.6,
+            15.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0045",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "purple girl launches second back handspring",
+      "final_observation": "The girl in purple immediately launches into a second backward handspring.",
+      "evidence": "At 16.514 she is crouched with arms raised preparing; at 17.014 she is inverted with hand on ground and leg kicked up.",
+      "evidence_times": [
+        16.514,
+        17.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.147466666666666,
+        "end": 17.247466666666668
+      },
+      "folder": "V0045_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0045_01",
+          "event_id": "V0045",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "purple girl launches second back handspring",
+          "final_observation": "The girl in purple immediately launches into a second backward handspring.",
+          "evidence": "At 16.514 she is crouched with arms raised preparing; at 17.014 she is inverted with hand on ground and leg kicked up.",
+          "evidence_times": [
+            16.514,
+            17.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0046",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "pink girl second back handspring",
+      "final_observation": "The girl in pink performs a second backward handspring.",
+      "evidence": "At 16.514 she is bent forward preparing; at 17.014 and 17.514 she is inverted on her hands with legs overhead.",
+      "evidence_times": [
+        16.514,
+        17.014,
+        17.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.147466666666666,
+        "end": 17.647466666666666
+      },
+      "folder": "V0046_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0046_01",
+          "event_id": "V0046",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "pink girl second back handspring",
+          "final_observation": "The girl in pink performs a second backward handspring.",
+          "evidence": "At 16.514 she is bent forward preparing; at 17.014 and 17.514 she is inverted on her hands with legs overhead.",
+          "evidence_times": [
+            16.514,
+            17.014,
+            17.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0047",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "purple girl bends and kicks over for second flip",
+      "final_observation": "The purple-shirted girl again bends and kicks her legs over her head into a backward flip.",
+      "evidence": "At 16.514 she is crouched with arms overhead (bend); at 17.014 she is inverted with leg kicked overhead, same continuous occurrence.",
+      "evidence_times": [
+        16.514,
+        17.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.247466666666668,
+        "end": 16.847466666666666
+      },
+      "folder": "V0047_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0047_01",
+          "event_id": "V0047",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "purple girl bends and kicks over for second flip",
+          "final_observation": "The purple-shirted girl again bends and kicks her legs over her head into a backward flip.",
+          "evidence": "At 16.514 she is crouched with arms overhead (bend); at 17.014 she is inverted with leg kicked overhead, same continuous occurrence.",
+          "evidence_times": [
+            16.514,
+            17.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0048",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "pink girl bends and kicks over for flip",
+      "final_observation": "The pink-tank-top girl bends and kicks her legs over her head into a backward flip.",
+      "evidence": "At 16.514 she is bent forward (bend); at 17.014 she is inverted on hands with legs overhead.",
+      "evidence_times": [
+        16.514,
+        17.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.547466666666665,
+        "end": 17.247466666666668
+      },
+      "folder": "V0048_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0048_01",
+          "event_id": "V0048",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "pink girl bends and kicks over for flip",
+          "final_observation": "The pink-tank-top girl bends and kicks her legs over her head into a backward flip.",
+          "evidence": "At 16.514 she is bent forward (bend); at 17.014 she is inverted on hands with legs overhead.",
+          "evidence_times": [
+            16.514,
+            17.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0049",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "small child raises arms near pole",
+      "final_observation": "The small child raises her arms while standing near the pole.",
+      "evidence": "At 18.014 the child by the pole has both arms lifted upward; earlier frames show arms lowered.",
+      "evidence_times": [
+        18.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 17.247466666666668,
+        "end": 18.047466666666665
+      },
+      "folder": "V0049_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0049_01",
+          "event_id": "V0049",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "small child raises arms near pole",
+          "final_observation": "The small child raises her arms while standing near the pole.",
+          "evidence": "At 18.014 the child by the pole has both arms lifted upward; earlier frames show arms lowered.",
+          "evidence_times": [
+            18.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0050",
+      "status": "unresolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "At 17.514 the pink girl is inverted on her hands but from the same wide angle (no new angle), and the upright landing occurs after the window at 18.014; the composite action as described cannot be confirmed within the interval.",
+      "evidence_times": [
+        17.514,
+        18.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 17.247466666666668,
+        "end": 17.647466666666666
+      },
+      "folder": "V0050_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0050_01",
+          "event_id": "V0050",
+          "status": "unresolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "At 17.514 the pink girl is inverted on her hands but from the same wide angle (no new angle), and the upright landing occurs after the window at 18.014; the composite action as described cannot be confirmed within the interval.",
+          "evidence_times": [
+            17.514,
+            18.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0051",
+      "status": "unresolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "At 18.014 the child stands by the pole with arms raised; no clear stepping across the grass is visible within the short window.",
+      "evidence_times": [
+        18.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 17.747466666666668,
+        "end": 18.047466666666665
+      },
+      "folder": "V0051_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0051_01",
+          "event_id": "V0051",
+          "status": "unresolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "At 18.014 the child stands by the pole with arms raised; no clear stepping across the grass is visible within the short window.",
+          "evidence_times": [
+            18.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0052",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "purple girl back handspring in new shot",
+      "final_observation": "The girl in purple does a backward handspring in a new camera shot.",
+      "evidence": "New angle at 18.514 shows her standing arms overhead; 19.014 squat/bend; 19.514 inverted on hands.",
+      "evidence_times": [
+        18.514,
+        19.014,
+        19.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 18.047466666666665,
+        "end": 19.847466666666666
+      },
+      "folder": "V0052_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0052_01",
+          "event_id": "V0052",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "purple girl back handspring in new shot",
+          "final_observation": "The girl in purple does a backward handspring in a new camera shot.",
+          "evidence": "New angle at 18.514 shows her standing arms overhead; 19.014 squat/bend; 19.514 inverted on hands.",
+          "evidence_times": [
+            18.514,
+            19.014,
+            19.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0053",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "pink girl back handspring alongside",
+      "final_observation": "The girl in pink does a backward handspring alongside the other girl.",
+      "evidence": "At 18.514 she stands arms overhead behind the purple girl; 19.014 arching back; 19.514 inverted on hands.",
+      "evidence_times": [
+        18.514,
+        19.014,
+        19.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 18.047466666666665,
+        "end": 19.847466666666666
+      },
+      "folder": "V0053_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0053_01",
+          "event_id": "V0053",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "pink girl back handspring alongside",
+          "final_observation": "The girl in pink does a backward handspring alongside the other girl.",
+          "evidence": "At 18.514 she stands arms overhead behind the purple girl; 19.014 arching back; 19.514 inverted on hands.",
+          "evidence_times": [
+            18.514,
+            19.014,
+            19.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0054",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "purple girl stands arms overhead",
+      "final_observation": "The purple-shirted girl stands upright with both arms stretched above her head at the start of the new shot.",
+      "evidence": "At 18.514 (immediately after the window, same occurrence) she stands arms overhead in the new angle.",
+      "evidence_times": [
+        18.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 18.047466666666665,
+        "end": 18.447466666666667
+      },
+      "folder": "V0054_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0054_01",
+          "event_id": "V0054",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "purple girl stands arms overhead",
+          "final_observation": "The purple-shirted girl stands upright with both arms stretched above her head at the start of the new shot.",
+          "evidence": "At 18.514 (immediately after the window, same occurrence) she stands arms overhead in the new angle.",
+          "evidence_times": [
+            18.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0055",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "pink girl stands arms overhead",
+      "final_observation": "The pink-tank-top girl stands upright with both arms stretched above her head at the start of the new shot.",
+      "evidence": "At 18.514 she stands arms overhead behind the purple girl in the new angle.",
+      "evidence_times": [
+        18.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 18.047466666666665,
+        "end": 18.447466666666667
+      },
+      "folder": "V0055_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0055_01",
+          "event_id": "V0055",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "pink girl stands arms overhead",
+          "final_observation": "The pink-tank-top girl stands upright with both arms stretched above her head at the start of the new shot.",
+          "evidence": "At 18.514 she stands arms overhead behind the purple girl in the new angle.",
+          "evidence_times": [
+            18.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0056",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "purple girl bends and kicks over for flip",
+      "final_observation": "The purple-shirted girl bends and kicks her legs over her head into a backward flip.",
+      "evidence": "At 19.014 she is in a squat with arms forward; at 19.514 she is inverted with legs overhead.",
+      "evidence_times": [
+        19.014,
+        19.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 18.547466666666665,
+        "end": 19.847466666666666
+      },
+      "folder": "V0056_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0056_01",
+          "event_id": "V0056",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "purple girl bends and kicks over for flip",
+          "final_observation": "The purple-shirted girl bends and kicks her legs over her head into a backward flip.",
+          "evidence": "At 19.014 she is in a squat with arms forward; at 19.514 she is inverted with legs overhead.",
+          "evidence_times": [
+            19.014,
+            19.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0057",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "pink girl bends and kicks over for flip",
+      "final_observation": "The pink-tank-top girl bends and kicks her legs over her head into a backward flip.",
+      "evidence": "At 19.014 she arches backward; at 19.514 she is inverted with legs overhead.",
+      "evidence_times": [
+        19.014,
+        19.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 18.547466666666665,
+        "end": 19.847466666666666
+      },
+      "folder": "V0057_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0057_01",
+          "event_id": "V0057",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "pink girl bends and kicks over for flip",
+          "final_observation": "The pink-tank-top girl bends and kicks her legs over her head into a backward flip.",
+          "evidence": "At 19.014 she arches backward; at 19.514 she is inverted with legs overhead.",
+          "evidence_times": [
+            19.014,
+            19.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0058",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "purple girl back handspring close shot",
+      "final_observation": "In a close shot the girl in purple performs a backward handspring.",
+      "evidence": "Close angle at 20.014 arms overhead; 21.014 arching back; 21.514 inverted on hands; 22.014 landing.",
+      "evidence_times": [
+        20.014,
+        21.014,
+        21.514,
+        22.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 19.947466666666667,
+        "end": 22.347466666666666
+      },
+      "folder": "V0058_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0058_01",
+          "event_id": "V0058",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "purple girl back handspring close shot",
+          "final_observation": "In a close shot the girl in purple performs a backward handspring.",
+          "evidence": "Close angle at 20.014 arms overhead; 21.014 arching back; 21.514 inverted on hands; 22.014 landing.",
+          "evidence_times": [
+            20.014,
+            21.014,
+            21.514,
+            22.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0059",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "purple girl stands arms overhead close",
+      "final_observation": "In a closer view the purple-shirted girl stands with both arms stretched above her head.",
+      "evidence": "At 20.014 and 20.514 she stands with arms extended vertically overhead.",
+      "evidence_times": [
+        20.014,
+        20.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 19.947466666666667,
+        "end": 20.747466666666668
+      },
+      "folder": "V0059_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0059_01",
+          "event_id": "V0059",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "purple girl stands arms overhead close",
+          "final_observation": "In a closer view the purple-shirted girl stands with both arms stretched above her head.",
+          "evidence": "At 20.014 and 20.514 she stands with arms extended vertically overhead.",
+          "evidence_times": [
+            20.014,
+            20.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0060",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "purple girl arches and kicks over",
+      "final_observation": "The purple-shirted girl arches backward, places her hands on the grass and kicks her legs overhead into a flip.",
+      "evidence": "At 21.014 she arches back with hands reaching down; at 21.514 hands on grass and legs overhead.",
+      "evidence_times": [
+        21.014,
+        21.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 20.747466666666668,
+        "end": 21.847466666666666
+      },
+      "folder": "V0060_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0060_01",
+          "event_id": "V0060",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "purple girl arches and kicks over",
+          "final_observation": "The purple-shirted girl arches backward, places her hands on the grass and kicks her legs overhead into a flip.",
+          "evidence": "At 21.014 she arches back with hands reaching down; at 21.514 hands on grass and legs overhead.",
+          "evidence_times": [
+            21.014,
+            21.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0061",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "purple girl raises arms and begins another flip",
+      "final_observation": "The purple-shirted girl raises her arms, arches backward and begins another flip.",
+      "evidence": "At 22.514 she stands arms overhead; at 23.014 she arches backward beginning the flip.",
+      "evidence_times": [
+        22.514,
+        23.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 22.147466666666666,
+        "end": 22.447466666666667
+      },
+      "folder": "V0061_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0061_01",
+          "event_id": "V0061",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "purple girl raises arms and begins another flip",
+          "final_observation": "The purple-shirted girl raises her arms, arches backward and begins another flip.",
+          "evidence": "At 22.514 she stands arms overhead; at 23.014 she arches backward beginning the flip.",
+          "evidence_times": [
+            22.514,
+            23.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0062",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "purple girl stands arms overhead new view",
+      "final_observation": "In the new view the purple-shirted girl stands with both arms stretched above her head.",
+      "evidence": "At 22.514 she stands with arms extended vertically overhead.",
+      "evidence_times": [
+        22.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 22.447466666666667,
+        "end": 22.647466666666666
+      },
+      "folder": "V0062_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0062_01",
+          "event_id": "V0062",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "purple girl stands arms overhead new view",
+          "final_observation": "In the new view the purple-shirted girl stands with both arms stretched above her head.",
+          "evidence": "At 22.514 she stands with arms extended vertically overhead.",
+          "evidence_times": [
+            22.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0063",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "purple girl another back handspring",
+      "final_observation": "The girl in purple executes another backward handspring.",
+      "evidence": "At 22.514 arms overhead; 23.014 arching back; 23.514 inverted on hands; 23.914 landing.",
+      "evidence_times": [
+        22.514,
+        23.014,
+        23.514,
+        23.914
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 22.547466666666665,
+        "end": 23.947466666666667
+      },
+      "folder": "V0063_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0063_01",
+          "event_id": "V0063",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "purple girl another back handspring",
+          "final_observation": "The girl in purple executes another backward handspring.",
+          "evidence": "At 22.514 arms overhead; 23.014 arching back; 23.514 inverted on hands; 23.914 landing.",
+          "evidence_times": [
+            22.514,
+            23.014,
+            23.514,
+            23.914
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0064",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "purple girl arches and kicks over",
+      "final_observation": "The purple-shirted girl arches backward, places her hands on the grass and kicks her legs overhead into a flip.",
+      "evidence": "At 23.014 she arches back with hands reaching down; at 23.514 hands on grass and legs overhead.",
+      "evidence_times": [
+        23.014,
+        23.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 22.647466666666666,
+        "end": 23.747466666666668
+      },
+      "folder": "V0064_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0064_01",
+          "event_id": "V0064",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "purple girl arches and kicks over",
+          "final_observation": "The purple-shirted girl arches backward, places her hands on the grass and kicks her legs overhead into a flip.",
+          "evidence": "At 23.014 she arches back with hands reaching down; at 23.514 hands on grass and legs overhead.",
+          "evidence_times": [
+            23.014,
+            23.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

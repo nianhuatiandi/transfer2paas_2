@@ -1,0 +1,64 @@
+{
+  "event_id": "V0010",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Forward-and-back oscillations (not giant swings)",
+  "final_observation": "The gymnast's swings are forward-and-back oscillations: from the hang she swings up to a horizontal front position, returns through vertical, then swings back with the legs dropping downward, and the body never rotates over the top of the high bar (no inverted/above-bar phase).",
+  "evidence": "At proc 7.5 and 10.0 the body is horizontal in front of the bar (feet forward, never above the bar); at proc 8.2 and 10.7 she returns to a vertical hang; at proc 8.7 and 11.2 the legs swing down-right, not up over the bar. No frame shows the body inverted above the bar, so this is oscillation, not a full circular giant.",
+  "evidence_times": [
+    7.5,
+    8.2,
+    8.7,
+    10.0,
+    11.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Are the swings forward-and-back oscillations, or full circular rotations (giant swings) carrying the body over the bar?",
+    "start": 7.233,
+    "end": 14.133,
+    "alternatives": [
+      "Trial 1: forward-and-back oscillating swings (legs drive forward to near-horizontal, pass through vertical, swing back the other way)",
+      "Trial 2: full circular rotations around the bar (body rises to horizontal, carries over the bar with legs trailing behind, swings back down through vertical)"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0010_01",
+  "source_window_seconds": [
+    7.0,
+    14.166667
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        14.166667
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Forward-and-back oscillations (not giant swings)",
+      "final_observation": "The gymnast's swings are forward-and-back oscillations: from the hang she swings up to a horizontal front position, returns through vertical, then swings back with the legs dropping downward, and the body never rotates over the top of the high bar (no inverted/above-bar phase).",
+      "evidence": "At proc 7.5 and 10.0 the body is horizontal in front of the bar (feet forward, never above the bar); at proc 8.2 and 10.7 she returns to a vertical hang; at proc 8.7 and 11.2 the legs swing down-right, not up over the bar. No frame shows the body inverted above the bar, so this is oscillation, not a full circular giant.",
+      "evidence_times": [
+        7.5,
+        8.2,
+        8.7,
+        10.0,
+        11.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

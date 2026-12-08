@@ -1,0 +1,56 @@
+{
+  "event_id": "V0033",
+  "status": "unresolved",
+  "keep_event": true,
+  "final_label": "hand-lowering before clip end not visible",
+  "final_observation": "The last visible frame at processing 20.514s still shows both hands extended outward; no frames are available in the 20.8145–20.9145s window to confirm whether the hands lower before the clip ends.",
+  "evidence": "Hands fully outward at local 6.5s (20.514s); no subsequent frame before clip end at 20.979s.",
+  "evidence_times": [
+    20.514
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the center man lower his hands before the clip ends?",
+    "start": 20.8145,
+    "end": 20.9145,
+    "alternatives": [
+      "The hands are beginning to come back in at the clip end.",
+      "The hands remain spread as the excerpt ends before they are lowered."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0033_02",
+  "source_window_seconds": [
+    14.0,
+    20.979292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.979292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0033_02",
+      "event_id": "V0033",
+      "status": "unresolved",
+      "keep_event": true,
+      "final_label": "hand-lowering before clip end not visible",
+      "final_observation": "The last visible frame at processing 20.514s still shows both hands extended outward; no frames are available in the 20.8145–20.9145s window to confirm whether the hands lower before the clip ends.",
+      "evidence": "Hands fully outward at local 6.5s (20.514s); no subsequent frame before clip end at 20.979s.",
+      "evidence_times": [
+        20.514
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

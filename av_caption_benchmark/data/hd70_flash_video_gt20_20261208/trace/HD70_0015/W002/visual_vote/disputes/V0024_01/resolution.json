@@ -1,0 +1,56 @@
+{
+  "event_id": "V0024",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "left hand is placed onto the bar",
+  "final_observation": "The left hand is being placed onto the bar during the interval.",
+  "evidence": "The left hand moves upward and makes contact with the bar around 1.7s local time.",
+  "evidence_times": [
+    15.714
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the left hand already gripping the bar at 15.58 s, or is it being placed onto the bar during 15.58–16.08 s?",
+    "start": 15.582233333333333,
+    "end": 16.082233333333335,
+    "alternatives": [
+      "Trial 1 reports the left hand is not touching the bar at the start and closes onto it by 16.08 s.",
+      "Trial 2 reports the left hand is already in contact with the bar throughout the entire excerpt."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0024_01",
+  "source_window_seconds": [
+    14.0,
+    20.887533
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0024_01",
+      "event_id": "V0024",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "left hand is placed onto the bar",
+      "final_observation": "The left hand is being placed onto the bar during the interval.",
+      "evidence": "The left hand moves upward and makes contact with the bar around 1.7s local time.",
+      "evidence_times": [
+        15.714
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

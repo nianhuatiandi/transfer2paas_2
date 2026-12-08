@@ -1,0 +1,64 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Gymnast wearing a dark short-sleeved shirt, white long pants and white shoes, with a blue band on one wrist, inverted on parallel bars"
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Gymnast in dark shirt and white pants inverted on parallel bars",
+      "kind": "motion",
+      "activity": "Transitioning an inverted balance from a narrow to a wide base on the parallel bars",
+      "label": "Moves one hand from the first bar across to the second parallel bar",
+      "brief": "While upside down, the gymnast releases one hand from the bar he is gripping and places it on the other parallel bar, ending with his hands separated.",
+      "detail": "At the start the inverted gymnast holds his body vertical with both hands gripping the same near bar side by side. The hand on the wrist with the blue band lets go and travels horizontally across the gap toward the other parallel bar, as the torso rotates slightly so his head turns more toward the camera. That hand then grips the far bar, leaving the body inverted with the two hands now on separate bars.",
+      "start": 0.4,
+      "end": 1.0,
+      "sequence_group": 1,
+      "execution_time": 0.3,
+      "body_parts": ["right arm", "left arm", "torso", "head"],
+      "movement_roles": ["agent", "support"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 0.0, "observation": "Inverted, both hands together on the near bar, body vertical"},
+        {"time": 0.5, "observation": "One hand (blue wristband) lifts off and moves toward the far bar while the torso tilts"},
+        {"time": 0.9, "observation": "The moved hand reaches the far bar, hands now apart on the two bars"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Gymnast in dark shirt and white pants inverted on parallel bars",
+      "kind": "state",
+      "activity": "Holding an inverted balance with hands on separate parallel bars",
+      "label": "Holds the inverted posture with hands on the two bars",
+      "brief": "The gymnast keeps his body vertical and steady, upside down with one hand on each parallel bar, for the rest of the clip.",
+      "detail": "After the hand has been placed on the far bar, the gymnast maintains an inverted vertical posture, legs extended straight up and held together, one hand gripping each parallel bar, with little visible movement through the remaining frames.",
+      "start": 1.0,
+      "end": 2.8,
+      "sequence_group": 2,
+      "execution_time": 1.8,
+      "body_parts": ["arms", "torso", "legs"],
+      "movement_roles": ["support"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 1.4, "observation": "Inverted, hands separated on the two bars, body vertical and steady"},
+        {"time": 2.2, "observation": "Same inverted posture held, legs extended upward"},
+        {"time": 2.8, "observation": "Posture still held with hands on separate bars"}
+      ],
+      "visible_text": "",
+      "posture": "lying",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [],
+  "uncertainties": [
+    "At the very first frame both hands appear to grip the same near bar, but the exact initial hand spacing is slightly unclear due to resolution."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "event_id": "V0001",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Spin with arms extended outward",
+  "final_observation": "During the spin, her arms are extended outward to the sides while her hair and skirt flare.",
+  "evidence": "Frames at 0.0-0.5s show her mid-rotation with both arms stretched out laterally, skirt and hair flaring from the centrifugal motion.",
+  "evidence_times": [
+    0.0,
+    0.2,
+    0.4,
+    0.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Are her arms extended outward during the spin or not specifically noted?",
+    "start": 0.0,
+    "end": 1.2,
+    "alternatives": [
+      "Trial 2 reports arms stretched out to the sides during the rotation; Trial 1 does not mention arm position during the spin."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0001_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0001_01",
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Spin with arms extended outward",
+      "final_observation": "During the spin, her arms are extended outward to the sides while her hair and skirt flare.",
+      "evidence": "Frames at 0.0-0.5s show her mid-rotation with both arms stretched out laterally, skirt and hair flaring from the centrifugal motion.",
+      "evidence_times": [
+        0.0,
+        0.2,
+        0.4,
+        0.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

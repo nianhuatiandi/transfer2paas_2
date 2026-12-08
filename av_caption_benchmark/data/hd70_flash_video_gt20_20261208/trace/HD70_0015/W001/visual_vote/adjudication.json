@@ -1,0 +1,702 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 12,
+  "excluded_event_ids": [],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Boy hangs straight down from the bar with arms extended and feet near the mat",
+      "final_observation": "At the start of the clip the boy grips the parallel bar with fully extended arms, body hanging down and bare feet close to the gray mat below.",
+      "evidence": "Frame at 0.0 shows the boy suspended from the bar with straight arms and feet near the mat; this vertical hang persists into 0.3 before the legs begin to lift.",
+      "evidence_times": [
+        0.0,
+        0.3
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 0.0,
+        "end": 0.3
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Boy hangs straight down from the bar with arms extended and feet near the mat",
+          "final_observation": "At the start of the clip the boy grips the parallel bar with fully extended arms, body hanging down and bare feet close to the gray mat below.",
+          "evidence": "Frame at 0.0 shows the boy suspended from the bar with straight arms and feet near the mat; this vertical hang persists into 0.3 before the legs begin to lift.",
+          "evidence_times": [
+            0.0,
+            0.3
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Boy swings his straight legs up from the vertical hang until they point overhead",
+      "final_observation": "The boy lifts his straight legs from the hanging position, raising them until they point vertically overhead by the end of the interval.",
+      "evidence": "At 0.3 the legs are still down; at 0.6 they begin rising as the coach grasps the torso; at 1.0 the legs are swinging up past horizontal; at 1.3 the legs are extended straight overhead.",
+      "evidence_times": [
+        0.3,
+        0.6,
+        1.0,
+        1.3
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 0.3,
+        "end": 1.3
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Boy swings his straight legs up from the vertical hang until they point overhead",
+          "final_observation": "The boy lifts his straight legs from the hanging position, raising them until they point vertically overhead by the end of the interval.",
+          "evidence": "At 0.3 the legs are still down; at 0.6 they begin rising as the coach grasps the torso; at 1.0 the legs are swinging up past horizontal; at 1.3 the legs are extended straight overhead.",
+          "evidence_times": [
+            0.3,
+            0.6,
+            1.0,
+            1.3
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Fully vertical leg position on top of the bars",
+      "final_observation": "Within the reviewed window the boy, lifted onto the top of the parallel bars, holds his legs fully vertical (straight up); the V-shaped leg lowering occurs only after the window ends.",
+      "evidence": "Frames at processing ~14.2-14.8 s show the boy seated on top of the bars with both legs extended straight vertically upward, body upright and supported, with no V-shape present during the reviewed interval.",
+      "evidence_times": [
+        14.2,
+        14.5,
+        14.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the boy achieve a V-shaped leg position or a fully vertical leg position on top of the bars?",
+        "start": 13.5,
+        "end": 15.0,
+        "alternatives": [
+          "V-shaped support with legs raised at an angle",
+          "Support position with legs extended straight upward"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0008_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Fully vertical leg position on top of the bars",
+          "final_observation": "Within the reviewed window the boy, lifted onto the top of the parallel bars, holds his legs fully vertical (straight up); the V-shaped leg lowering occurs only after the window ends.",
+          "evidence": "Frames at processing ~14.2-14.8 s show the boy seated on top of the bars with both legs extended straight vertically upward, body upright and supported, with no V-shape present during the reviewed interval.",
+          "evidence_times": [
+            14.2,
+            14.5,
+            14.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Boy lowers legs to horizontal forward support",
+      "final_observation": "During the reviewed portion the boy brings his legs down from vertical to extended forward horizontally over the bars, not into a fully upright torso with legs lowered.",
+      "evidence": "Frames show the boy's legs vertical at the start of the scope, then extended straight forward horizontally over the bar through the middle of the scope.",
+      "evidence_times": [
+        15.214,
+        15.514,
+        15.814
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the boy end in a fully upright torso position or with legs extended forward horizontally?",
+        "start": 15.0,
+        "end": 16.0,
+        "alternatives": [
+          "Upright support with torso vertical and legs lowered down",
+          "Support with legs extended forward horizontally, toes pointed"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Boy lowers legs to horizontal forward support",
+          "final_observation": "During the reviewed portion the boy brings his legs down from vertical to extended forward horizontally over the bars, not into a fully upright torso with legs lowered.",
+          "evidence": "Frames show the boy's legs vertical at the start of the scope, then extended straight forward horizontally over the bar through the middle of the scope.",
+          "evidence_times": [
+            15.214,
+            15.514,
+            15.814
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Girl lowers her right arm from forward",
+      "final_observation": "The lowered arm is the girl's right arm, which was extended forward toward the coach and then brought down to her side; it is not a generally raised arm.",
+      "evidence": "At the left edge the visible right arm is extended forward just before the scope and is seen dropping to the side within the scope.",
+      "evidence_times": [
+        16.514,
+        16.814
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the lowered arm the right arm extended forward or a generally raised arm?",
+        "start": 16.549866666666667,
+        "end": 16.849866666666667,
+        "alternatives": [
+          "A raised arm blurred in motion is lowered to the side",
+          "The right arm extended forward at shoulder height is lowered to the side"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0012_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Girl lowers her right arm from forward",
+          "final_observation": "The lowered arm is the girl's right arm, which was extended forward toward the coach and then brought down to her side; it is not a generally raised arm.",
+          "evidence": "At the left edge the visible right arm is extended forward just before the scope and is seen dropping to the side within the scope.",
+          "evidence_times": [
+            16.514,
+            16.814
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Coach leans with right palm on blue mat",
+      "final_observation": "The coach holds a leaning posture with his right palm resting on the blue mat behind him throughout most of the interval.",
+      "evidence": "Frames show the coach standing by the mat with his right hand placed on its top surface and his body leaning against it.",
+      "evidence_times": [
+        16.814,
+        17.514,
+        18.214
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.549866666666667,
+        "end": 19.049866666666667
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Coach leans with right palm on blue mat",
+          "final_observation": "The coach holds a leaning posture with his right palm resting on the blue mat behind him throughout most of the interval.",
+          "evidence": "Frames show the coach standing by the mat with his right hand placed on its top surface and his body leaning against it.",
+          "evidence_times": [
+            16.814,
+            17.514,
+            18.214
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Coach lifts gaze to forward while right hand on mat",
+      "final_observation": "Within the interval the coach raises his head from a downward look to face forward while his right hand remains on the blue mat.",
+      "evidence": "The coach's head tilts down at the start of the scope and is upright facing forward by the end, with the right hand still on the mat.",
+      "evidence_times": [
+        16.814,
+        17.014,
+        17.214
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.549866666666667,
+        "end": 17.349866666666667
+      },
+      "folder": "V0014_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Coach lifts gaze to forward while right hand on mat",
+          "final_observation": "Within the interval the coach raises his head from a downward look to face forward while his right hand remains on the blue mat.",
+          "evidence": "The coach's head tilts down at the start of the scope and is upright facing forward by the end, with the right hand still on the mat.",
+          "evidence_times": [
+            16.814,
+            17.014,
+            17.214
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Mouth movement begins at 16.95 s",
+      "final_observation": "No visible mouth movement occurs during the reviewed 16.55–16.95 s portion; the coach's mouth is closed, so visible speech does not begin until 16.95 s.",
+      "evidence": "The only in-scope frame shows the coach's face neutral with the mouth closed, indicating speech had not yet started.",
+      "evidence_times": [
+        16.814
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does visible mouth movement begin at 16.55 s or not until 16.95 s?",
+        "start": 16.549866666666667,
+        "end": 16.949866666666665,
+        "alternatives": [
+          "Mouth movement is visible from 16.55 s onward",
+          "Mouth movement is first reported at 16.95 s"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0016_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Mouth movement begins at 16.95 s",
+          "final_observation": "No visible mouth movement occurs during the reviewed 16.55–16.95 s portion; the coach's mouth is closed, so visible speech does not begin until 16.95 s.",
+          "evidence": "The only in-scope frame shows the coach's face neutral with the mouth closed, indicating speech had not yet started.",
+          "evidence_times": [
+            16.814
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right hand lifted in thumb-up gesture",
+      "final_observation": "When the right hand is lifted off the mat it is held in a thumb-up configuration (closed fist with thumb extended), not open-palmed.",
+      "evidence": "Frames at the end of the scope show the raised right hand formed as a fist with the thumb pointing up.",
+      "evidence_times": [
+        18.814,
+        19.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the right hand held open-palmed or in a thumb-up configuration when lifted off the mat?",
+        "start": 18.549866666666667,
+        "end": 19.149866666666668,
+        "alternatives": [
+          "Right hand raised open with fingers spread in a small gesture",
+          "Right hand raised near chest level with the thumb sticking up"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0018_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right hand lifted in thumb-up gesture",
+          "final_observation": "When the right hand is lifted off the mat it is held in a thumb-up configuration (closed fist with thumb extended), not open-palmed.",
+          "evidence": "Frames at the end of the scope show the raised right hand formed as a fist with the thumb pointing up.",
+          "evidence_times": [
+            18.814,
+            19.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm extended horizontally forward",
+      "final_observation": "During the body rotation the coach extends his right arm horizontally forward; the left arm remains at his side.",
+      "evidence": "Frames show the right arm stretched straight out horizontally while the left hand stays down.",
+      "evidence_times": [
+        19.514,
+        19.814,
+        20.214
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which arm is extended horizontally forward during the body rotation?",
+        "start": 19.149866666666668,
+        "end": 20.749866666666666,
+        "alternatives": [
+          "Left arm extended straight out horizontally at shoulder height",
+          "Right arm extended straight out horizontally across the frame with palm facing down"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0019_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0019_01",
+          "event_id": "V0019",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right arm extended horizontally forward",
+          "final_observation": "During the body rotation the coach extends his right arm horizontally forward; the left arm remains at his side.",
+          "evidence": "Frames show the right arm stretched straight out horizontally while the left hand stays down.",
+          "evidence_times": [
+            19.514,
+            19.814,
+            20.214
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Upper body rotates to his right",
+      "final_observation": "The coach rotates his upper body to his own right (toward the gymnast at the left of the frame) as he extends the right arm.",
+      "evidence": "The torso turns from facing the camera to facing the viewer's left while the right arm points across.",
+      "evidence_times": [
+        19.514,
+        19.814,
+        20.214
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "In which direction does P1 rotate his upper body?",
+        "start": 19.149866666666668,
+        "end": 20.749866666666666,
+        "alternatives": [
+          "Pivots to face toward the right side of the frame",
+          "Turns his upper body toward his left side"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0019_02",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0019_02",
+          "event_id": "V0019",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Upper body rotates to his right",
+          "final_observation": "The coach rotates his upper body to his own right (toward the gymnast at the left of the frame) as he extends the right arm.",
+          "evidence": "The torso turns from facing the camera to facing the viewer's left while the right arm points across.",
+          "evidence_times": [
+            19.514,
+            19.814,
+            20.214
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0020",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Left hand points downward while right arm extended",
+      "final_observation": "While the right arm stays extended horizontally, the coach moves his left hand from his side to a downward-pointing position.",
+      "evidence": "Frames show the left hand transitioning from the side to an extended finger pointing down, with the right arm still horizontal.",
+      "evidence_times": [
+        20.214,
+        20.514,
+        20.714
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 20.049866666666667,
+        "end": 20.749866666666666
+      },
+      "folder": "V0020_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0020_01",
+          "event_id": "V0020",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Left hand points downward while right arm extended",
+          "final_observation": "While the right arm stays extended horizontally, the coach moves his left hand from his side to a downward-pointing position.",
+          "evidence": "Frames show the left hand transitioning from the side to an extended finger pointing down, with the right arm still horizontal.",
+          "evidence_times": [
+            20.214,
+            20.514,
+            20.714
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

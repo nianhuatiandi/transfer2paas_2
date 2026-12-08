@@ -1,0 +1,493 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Man with short dark hair, wearing a red t-shirt printed with the white words 'WORK TRAIN FIGHT' on the front, black shorts, and no shoes."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Man in red t-shirt and black shorts",
+      "kind": "motion",
+      "activity": "Shadow boxing routine in a gym",
+      "label": "Punches forward with one arm",
+      "brief": "He extends one arm straight forward in a punch while the other fist stays drawn back.",
+      "detail": "Standing in profile with both fists raised near the face, he thrusts his right arm forward to full extension at head height while the left fist remains pulled back beside his chin; the arm is then drawn back toward the guard.",
+      "start": 0,
+      "end": 0.2,
+      "sequence_group": 1,
+      "execution_time": 0.1,
+      "body_parts": [
+        "right arm",
+        "left arm",
+        "torso"
+      ],
+      "movement_roles": [
+        "punching arm",
+        "guarding arm"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Right arm extended forward, left fist back, fists at face level."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Man in red t-shirt and black shorts",
+      "kind": "motion",
+      "activity": "Shadow boxing routine in a gym",
+      "label": "Raises knee in a kick",
+      "brief": "He lifts one leg, bending the knee upward, then lowers it back to the floor.",
+      "detail": "From the standing guard position he drives one knee up in front of his chest with the foot off the ground and the leg bent, holds it briefly at the peak, then extends the foot forward and lowers the leg back down to standing.",
+      "start": 0.2,
+      "end": 0.85,
+      "sequence_group": 2,
+      "execution_time": 0.5,
+      "body_parts": [
+        "right leg",
+        "left leg",
+        "arms"
+      ],
+      "movement_roles": [
+        "kicking leg",
+        "supporting leg",
+        "guarding arms"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.5,
+          "observation": "Knee raised high, bare foot off the ground, fists up."
+        },
+        {
+          "time": 0.7,
+          "observation": "Leg lowering back toward the floor."
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Man in red t-shirt and black shorts",
+      "kind": "state",
+      "activity": "Shadow boxing routine in a gym",
+      "label": "Holds a two-fist guard stance",
+      "brief": "He stands still with both fists held up in front of his face.",
+      "detail": "After the kick returns to the floor, he stands in profile with elbows bent and both fists raised protecting the face, holding this position without striking.",
+      "start": 0.9,
+      "end": 1.6,
+      "sequence_group": 3,
+      "execution_time": 1.25,
+      "body_parts": [
+        "arms",
+        "torso",
+        "legs"
+      ],
+      "movement_roles": [
+        "guarding arms"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.1,
+          "observation": "Both fists up at face level, body still in side stance."
+        },
+        {
+          "time": 1.4,
+          "observation": "Same raised-fist posture maintained."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P1",
+      "actor": "Man in red t-shirt and black shorts",
+      "kind": "motion",
+      "activity": "Shadow boxing routine in a gym",
+      "label": "Throws two punches in succession",
+      "brief": "He extends first one arm and then the other forward in two separate punch motions.",
+      "detail": "From the guard he pushes the left arm out to full extension, draws it back, then pushes the right arm out to full extension at head height, each arm returning toward the face afterward.",
+      "start": 1.7,
+      "end": 2.6,
+      "sequence_group": 4,
+      "execution_time": 2.15,
+      "body_parts": [
+        "left arm",
+        "right arm",
+        "torso"
+      ],
+      "movement_roles": [
+        "punching arm 1",
+        "punching arm 2"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.9,
+          "observation": "Left arm extended forward, right fist back."
+        },
+        {
+          "time": 2.5,
+          "observation": "Right arm extended forward, left fist back."
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P1",
+      "actor": "Man in red t-shirt and black shorts",
+      "kind": "motion",
+      "activity": "Shadow boxing routine in a gym",
+      "label": "Raises knee in a kick",
+      "brief": "He lifts one knee up in front of his body while pulling his arms in, then sets the leg down.",
+      "detail": "He bends one knee and raises the thigh until the foot is off the ground at waist-to-chest height, drawing both arms back toward the torso, then lowers the foot and returns the fists to the guard.",
+      "start": 2.7,
+      "end": 3.25,
+      "sequence_group": 5,
+      "execution_time": 2.95,
+      "body_parts": [
+        "left leg",
+        "arms",
+        "torso"
+      ],
+      "movement_roles": [
+        "kicking leg",
+        "retracting arms"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.9,
+          "observation": "Knee raised high, arms pulled back across the chest."
+        },
+        {
+          "time": 3.2,
+          "observation": "Leg coming down, fists rising to guard."
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0006",
+      "actor_id": "P1",
+      "actor": "Man in red t-shirt and black shorts",
+      "kind": "state",
+      "activity": "Shadow boxing routine in a gym",
+      "label": "Holds a two-fist guard stance",
+      "brief": "He stands with both fists raised in front of his face without striking.",
+      "detail": "With the leg back on the floor he holds a side stance, elbows bent and both fists up protecting the face, remaining still.",
+      "start": 3.3,
+      "end": 3.8,
+      "sequence_group": 6,
+      "execution_time": 3.55,
+      "body_parts": [
+        "arms",
+        "torso",
+        "legs"
+      ],
+      "movement_roles": [
+        "guarding arms"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 3.4,
+          "observation": "Fists up at face level, body still."
+        },
+        {
+          "time": 3.7,
+          "observation": "Same raised-fist guard held."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0007",
+      "actor_id": "P1",
+      "actor": "Man in red t-shirt and black shorts",
+      "kind": "motion",
+      "activity": "Shadow boxing routine in a gym",
+      "label": "Punches across the body while rotating",
+      "brief": "He extends an arm forward across his chest and turns his torso as he strikes.",
+      "detail": "From the guard he drives one arm out across the front of his body to full extension, rotating his shoulders and hips toward the direction of the punch, then begins to turn his whole body around.",
+      "start": 3.9,
+      "end": 4.4,
+      "sequence_group": 7,
+      "execution_time": 4.15,
+      "body_parts": [
+        "right arm",
+        "torso",
+        "shoulders"
+      ],
+      "movement_roles": [
+        "punching arm",
+        "rotating torso"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 3.9,
+          "observation": "Arm crossing in front of chest, torso starting to turn."
+        },
+        {
+          "time": 4.2,
+          "observation": "Arm extended, body rotating, shirt text becoming visible."
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0008",
+      "actor_id": "P1",
+      "actor": "Man in red t-shirt and black shorts",
+      "kind": "motion",
+      "activity": "Shadow boxing routine in a gym",
+      "label": "Turns to face the camera",
+      "brief": "He rotates his body from a side stance to a front-facing stance with fists raised.",
+      "detail": "Continuing the rotation, he swings around until his chest and the front of his shirt face the camera, ending in a square stance with both fists held up in front of his face.",
+      "start": 4.4,
+      "end": 4.9,
+      "sequence_group": 8,
+      "execution_time": 4.65,
+      "body_parts": [
+        "torso",
+        "feet",
+        "arms"
+      ],
+      "movement_roles": [
+        "rotating body",
+        "guarding arms"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 4.5,
+          "observation": "Now facing forward, 'WORK TRAIN FIGHT' text on chest visible, fists up."
+        },
+        {
+          "time": 4.7,
+          "observation": "Square front stance with raised fists."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0009",
+      "actor_id": "P1",
+      "actor": "Man in red t-shirt and black shorts",
+      "kind": "gesture",
+      "activity": "Resetting hands between strikes",
+      "label": "Brings open palms together",
+      "brief": "He opens both hands and presses the palms facing each other in front of his chest.",
+      "detail": "He lowers his fists, opens both hands with the palms turned toward one another, and brings them together in front of his chest until the palms nearly touch.",
+      "start": 5.0,
+      "end": 5.4,
+      "sequence_group": 9,
+      "execution_time": 5.2,
+      "body_parts": [
+        "hands",
+        "arms"
+      ],
+      "movement_roles": [
+        "both hands"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 5.0,
+          "observation": "Hands open, palms facing each other."
+        },
+        {
+          "time": 5.2,
+          "observation": "Palms pressed close together in front of chest."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0010",
+      "actor_id": "P1",
+      "actor": "Man in red t-shirt and black shorts",
+      "kind": "gesture",
+      "activity": "Resetting hands between strikes",
+      "label": "Closes hands into fists",
+      "brief": "He curls both open hands into fists in front of his chest.",
+      "detail": "From the palms-together position he draws the hands apart slightly and curls the fingers of each hand into a closed fist, raising them back toward guard level.",
+      "start": 5.5,
+      "end": 5.9,
+      "sequence_group": 10,
+      "execution_time": 5.7,
+      "body_parts": [
+        "hands",
+        "arms"
+      ],
+      "movement_roles": [
+        "both hands"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 5.5,
+          "observation": "Fingers curling, hands transitioning to fists."
+        },
+        {
+          "time": 5.7,
+          "observation": "Both hands now closed into fists."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0011",
+      "actor_id": "P1",
+      "actor": "Man in red t-shirt and black shorts",
+      "kind": "motion",
+      "activity": "Shadow boxing routine in a gym",
+      "label": "Extends both arms forward in a punch",
+      "brief": "He thrusts both fists straight out in front of his body at the same time.",
+      "detail": "From the front-facing guard he pushes both arms forward to near full extension with fists leading, the shoulders rolling slightly forward, then begins to bend the legs as he prepares to lift a knee.",
+      "start": 6.0,
+      "end": 6.4,
+      "sequence_group": 11,
+      "execution_time": 6.2,
+      "body_parts": [
+        "both arms",
+        "shoulders",
+        "torso"
+      ],
+      "movement_roles": [
+        "punching arms"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 6.0,
+          "observation": "Both arms extending forward."
+        },
+        {
+          "time": 6.2,
+          "observation": "Both fists extended straight ahead."
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0012",
+      "actor_id": "P1",
+      "actor": "Man in red t-shirt and black shorts",
+      "kind": "motion",
+      "activity": "Shadow boxing routine in a gym",
+      "label": "Raises knee in a kick",
+      "brief": "He lifts one leg, bending the knee high, then extends the foot forward.",
+      "detail": "He raises one knee up toward his chest with the foot off the ground, arms drawn in, then kicks the lower leg outward so the foot extends forward, and starts to bring the leg down.",
+      "start": 6.5,
+      "end": 7.1,
+      "sequence_group": 12,
+      "execution_time": 6.8,
+      "body_parts": [
+        "left leg",
+        "arms",
+        "torso"
+      ],
+      "movement_roles": [
+        "kicking leg",
+        "retracting arms"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 6.7,
+          "observation": "Knee raised high, foot off ground."
+        },
+        {
+          "time": 7.0,
+          "observation": "Lower leg extended forward in the kick."
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0013",
+      "actor_id": "P1",
+      "actor": "Man in red t-shirt and black shorts",
+      "kind": "motion",
+      "activity": "Shadow boxing routine in a gym",
+      "label": "Raises knee in a kick",
+      "brief": "After the camera shifts, he again lifts a knee and extends the foot forward before lowering it.",
+      "detail": "With the view now panned to the brick wall behind him, he is seen lifting one knee high with the bare foot off the floor, extending the leg forward, and then lowering the foot back toward the ground.",
+      "start": 7.2,
+      "end": 8.1,
+      "sequence_group": 13,
+      "execution_time": 7.65,
+      "body_parts": [
+        "right leg",
+        "arms",
+        "torso"
+      ],
+      "movement_roles": [
+        "kicking leg",
+        "supporting leg"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 7.5,
+          "observation": "Knee raised high against the brick-wall background."
+        },
+        {
+          "time": 7.7,
+          "observation": "Leg extended forward, foot off ground."
+        },
+        {
+          "time": 8.0,
+          "observation": "Lowering the leg back down."
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": "",
+      "model_ordinal_claims": {
+        "label": "Raises knee in a second kick"
+      }
+    }
+  ],
+  "concurrent_pairs": [],
+  "uncertainties": [
+    "The two kicks around 6.5-7.1 and 7.2-8.1 may be a single held/extended kick interrupted by the camera pan rather than two separate strikes; the pan makes the boundary ambiguous.",
+    "Exact count of punch extensions within the 1.7-2.6 segment is approximate; two distinct arm extensions are visible."
+  ]
+}

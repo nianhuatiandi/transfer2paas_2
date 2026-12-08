@@ -1,0 +1,60 @@
+{
+  "event_id": "V0009",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Legs sweep around the body in a general arc",
+  "final_observation": "The legs sweep in a rotational arc around the body as the dancer transitions from plank to supine, rather than a simple lateral sweep to the left.",
+  "evidence": "From 4.5s to 5.1s the legs travel in a curving arc over the body as the torso rotates from face-down to face-up.",
+  "evidence_times": [
+    4.5,
+    4.8,
+    5.1
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Do the legs sweep laterally to the left or around the body in a general arc?",
+    "start": 4.2,
+    "end": 5.2,
+    "alternatives": [
+      "Trial 1: whips both legs around the body",
+      "Trial 2: lifts and sweeps the legs laterally to the left"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0009_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0009_01",
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Legs sweep around the body in a general arc",
+      "final_observation": "The legs sweep in a rotational arc around the body as the dancer transitions from plank to supine, rather than a simple lateral sweep to the left.",
+      "evidence": "From 4.5s to 5.1s the legs travel in a curving arc over the body as the torso rotates from face-down to face-up.",
+      "evidence_times": [
+        4.5,
+        4.8,
+        5.1
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

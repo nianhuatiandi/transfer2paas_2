@@ -1,0 +1,27 @@
+{
+  "signature": "139bccfb67f869eb650ce7b1b6ca2e4591d20c1f5b8cab58f67add270e251afc",
+  "status": "complete",
+  "api_call_made": true,
+  "http_status": 200,
+  "response_id": "chatcmpl-5bffb09f-11a8-9a5c-8e7d-4d20153a7719",
+  "returned_model": "qwen3.8-flash",
+  "usage": {
+    "prompt_tokens": 32905,
+    "total_tokens": 38026,
+    "completion_tokens": 5121,
+    "prompt_tokens_details": {
+      "cached_tokens": 32768,
+      "video_tokens": 30100,
+      "text_tokens": 2805
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4072,
+      "text_tokens": 1048
+    }
+  },
+  "finish_reason": "stop",
+  "elapsed_seconds": 84.625,
+  "recovered_error": "Evidence must use the processing clock inside the supplied video",
+  "result_sha256": "6519f3b58a8324622c0c6fdb506508c2c7b753cc464c7d5dac0e362ddb4f07f3",
+  "format_recovery": "video_boundary_rounding_recovery.json"
+}

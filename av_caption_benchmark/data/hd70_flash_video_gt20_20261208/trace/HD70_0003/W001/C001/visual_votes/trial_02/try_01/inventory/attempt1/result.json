@@ -1,0 +1,337 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Man in the foreground wearing a white t-shirt with a small red logo and black trousers, holding a badminton racket"
+    },
+    {
+      "id": "P2",
+      "appearance": "Man on the far side of the net wearing a white t-shirt and dark trousers, holding a racket"
+    },
+    {
+      "id": "P3",
+      "appearance": "Distant person at the far right edge of the court in light-colored clothing, partly cut off by the frame"
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Man in white shirt and black trousers in the foreground",
+      "kind": "motion",
+      "activity": "Preparing to receive and play a point",
+      "label": "Raises racket to face height",
+      "brief": "P1 lifts the racket from waist level to vertical in front of his face.",
+      "detail": "At the start P1 stands in profile holding the racket roughly horizontal at waist height with his right hand; he then bends his elbow and raises the racket until the head is vertical at about face height in front of his chest.",
+      "start": 0.0,
+      "end": 0.6,
+      "sequence_group": 1,
+      "execution_time": 0.3,
+      "body_parts": [
+        "right arm",
+        "hand",
+        "racket"
+      ],
+      "movement_roles": [
+        "object manipulation"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Racket held horizontally at waist height in front of the body"
+        },
+        {
+          "time": 0.5,
+          "observation": "Racket held vertically at face height"
+        }
+      ],
+      "posture": "standing"
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P2",
+      "actor": "Man in white shirt across the net",
+      "kind": "motion",
+      "activity": "Returning the shuttle toward P1",
+      "label": "Swings racket downward",
+      "brief": "P2 brings his racket down across his body in a swinging motion.",
+      "detail": "P2 stands near the net with his racket raised near his chest and a shuttle visible at his hand; he then swings the racket downward past his body, the head blurring in motion, and finishes with the racket low beside his legs.",
+      "start": 0.8,
+      "end": 1.3,
+      "sequence_group": 2,
+      "execution_time": 1.05,
+      "body_parts": [
+        "right arm",
+        "racket",
+        "torso"
+      ],
+      "movement_roles": [
+        "striking motion"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.5,
+          "observation": "Racket held up near chest with shuttle at hand"
+        },
+        {
+          "time": 0.9,
+          "observation": "Racket blurred in a downward swing"
+        },
+        {
+          "time": 1.1,
+          "observation": "Follow-through with racket low beside the body"
+        }
+      ],
+      "posture": "standing"
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Man in white shirt and black trousers in the foreground",
+      "kind": "motion",
+      "activity": "Adjusting racket position between shots",
+      "label": "Lowers racket to waist",
+      "brief": "P1 drops the racket from face height back down toward his waist.",
+      "detail": "After holding the racket up at face height, P1 lowers his elbow so the racket returns to a position at chest then waist height in front of his body.",
+      "start": 0.9,
+      "end": 1.3,
+      "sequence_group": 3,
+      "execution_time": 1.1,
+      "body_parts": [
+        "right arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "object manipulation"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.9,
+          "observation": "Racket at chest height"
+        },
+        {
+          "time": 1.1,
+          "observation": "Racket lowered to waist height"
+        }
+      ],
+      "posture": "standing"
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P3",
+      "actor": "Distant person at the far right edge",
+      "kind": "motion",
+      "activity": "Background activity on another court",
+      "label": "Bends down low",
+      "brief": "The distant figure at the right edge crouches downward.",
+      "detail": "The partly visible person standing at the far right of the frame bends his upper body and legs downward until he is low near the floor, then remains in that bent position.",
+      "start": 1.0,
+      "end": 1.7,
+      "sequence_group": 4,
+      "execution_time": 1.35,
+      "body_parts": [
+        "legs",
+        "torso"
+      ],
+      "movement_roles": [
+        "locomotion/posture change"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.1,
+          "observation": "Figure upright at right edge"
+        },
+        {
+          "time": 1.4,
+          "observation": "Figure bent low toward the floor"
+        }
+      ],
+      "posture": "moving"
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P1",
+      "actor": "Man in white shirt and black trousers in the foreground",
+      "kind": "motion",
+      "activity": "Preparing an overhead stroke",
+      "label": "Raises racket overhead",
+      "brief": "P1 lifts the racket from waist height up above his head.",
+      "detail": "Starting with the racket at waist height, P1 raises his right arm so the racket travels upward past his face and comes to rest extended above his head, with his left hand also rising beside it.",
+      "start": 1.4,
+      "end": 2.0,
+      "sequence_group": 5,
+      "execution_time": 1.7,
+      "body_parts": [
+        "right arm",
+        "left arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "object manipulation",
+        "preparatory raise"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.4,
+          "observation": "Racket at chest, arms beginning to rise"
+        },
+        {
+          "time": 1.6,
+          "observation": "Racket blurred moving upward past the head"
+        },
+        {
+          "time": 1.9,
+          "observation": "Racket extended fully overhead"
+        }
+      ],
+      "posture": "standing"
+    },
+    {
+      "id": "V0006",
+      "actor_id": "P1",
+      "actor": "Man in white shirt and black trousers in the foreground",
+      "kind": "state",
+      "activity": "Holding the racket up while tracking the shuttle",
+      "label": "Holds racket overhead looking up",
+      "brief": "P1 keeps the racket raised above his head with his head tilted back.",
+      "detail": "P1 stands with his right arm extended straight up holding the racket overhead, his left hand raised open beside his head, and his face turned upward; this posture is maintained without a swing for the duration.",
+      "start": 2.0,
+      "end": 3.9,
+      "sequence_group": 6,
+      "execution_time": 2.95,
+      "body_parts": [
+        "right arm",
+        "left arm",
+        "head",
+        "racket"
+      ],
+      "movement_roles": [
+        "held posture"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.2,
+          "observation": "Racket overhead, left hand raised, head tilted up"
+        },
+        {
+          "time": 3.0,
+          "observation": "Same overhead hold maintained"
+        },
+        {
+          "time": 3.8,
+          "observation": "Still holding racket high looking upward"
+        }
+      ],
+      "posture": "standing"
+    },
+    {
+      "id": "V0007",
+      "actor_id": "P1",
+      "actor": "Man in white shirt and black trousers in the foreground",
+      "kind": "motion",
+      "activity": "Executing the overhead stroke",
+      "label": "Swings racket forward and down",
+      "brief": "P1 brings the raised racket forward and downward in a swinging arc.",
+      "detail": "From the overhead hold, P1's right arm moves the racket forward, the head blurring in motion, and the arm extends and sweeps down across the front of his body, ending with the racket low near his left side.",
+      "start": 3.9,
+      "end": 5.2,
+      "sequence_group": 7,
+      "execution_time": 4.55,
+      "body_parts": [
+        "right arm",
+        "racket",
+        "torso"
+      ],
+      "movement_roles": [
+        "striking motion",
+        "follow-through"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 4.0,
+          "observation": "Racket blurred moving forward from overhead"
+        },
+        {
+          "time": 4.5,
+          "observation": "Arm extended forward in the swing"
+        },
+        {
+          "time": 5.0,
+          "observation": "Racket sweeping down across the body"
+        },
+        {
+          "time": 5.2,
+          "observation": "Follow-through completed with arm across body"
+        }
+      ],
+      "posture": "standing"
+    },
+    {
+      "id": "V0008",
+      "actor_id": "P1",
+      "actor": "Man in white shirt and black trousers in the foreground",
+      "kind": "motion",
+      "activity": "Returning to a resting stance",
+      "label": "Lowers racket to the side",
+      "brief": "P1 drops the racket down beside his body and stands facing away from the camera.",
+      "detail": "After the swing, P1's arms come down; he turns slightly so his back is toward the camera and the racket hangs horizontally at waist height to his left side as he stands still.",
+      "start": 5.5,
+      "end": 6.3,
+      "sequence_group": 8,
+      "execution_time": 5.9,
+      "body_parts": [
+        "right arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "object manipulation",
+        "posture change"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 5.5,
+          "observation": "Arms lowered, back partly to camera"
+        },
+        {
+          "time": 6.0,
+          "observation": "Racket held horizontally low at the side"
+        },
+        {
+          "time": 6.5,
+          "observation": "Standing still with racket down"
+        }
+      ],
+      "posture": "standing"
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0002",
+      "right_id": "V0003",
+      "evidence": "P2's downward swing and P1 lowering his racket occur in the same interval around 0.9-1.3"
+    },
+    {
+      "left_id": "V0004",
+      "right_id": "V0003",
+      "evidence": "The distant figure's bend overlaps with P1 lowering the racket around 1.0-1.3"
+    },
+    {
+      "left_id": "V0004",
+      "right_id": "V0005",
+      "evidence": "The distant bend continues while P1 raises his racket overhead around 1.4-1.7"
+    }
+  ],
+  "uncertainties": [
+    "Whether P1's overhead swing actually contacts a shuttle is not clearly visible; the shuttle's flight appears only as a brief small blur near the top of the frame.",
+    "P2's position shifts slightly closer to the net between about 1.9 and 3.0, but the movement is too small to resolve as a definite step.",
+    "P3's action at the far right is partly cut off by the frame edge, so the bend is recorded only as a coarse observation."
+  ]
+}

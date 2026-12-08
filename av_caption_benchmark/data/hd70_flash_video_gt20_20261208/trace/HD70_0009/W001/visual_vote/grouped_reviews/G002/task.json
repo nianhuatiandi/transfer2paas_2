@@ -1,0 +1,65 @@
+{
+  "window_id": "G002",
+  "source_window_start": 7.0,
+  "source_window_end": 17.0,
+  "issues": [
+    {
+      "issue_id": "V0009_01",
+      "event_id": "V0009",
+      "actor_id": "C001-P1",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0009",
+        "actor_id": "C001-P1",
+        "actor": "A woman with long dark hair, wearing a loose white off-the-shoulder knit top and short denim cutoffs, barefoot on a sandy beach.",
+        "kind": "motion",
+        "start": 7.6,
+        "end": 8.4
+      },
+      "disputed_point": {
+        "question": "Does the step-in-place with hand-to-chest continue past 8.4 seconds?",
+        "start": 8.4,
+        "end": 9.0
+      },
+      "review_scope": {
+        "start": 8.4,
+        "end": 9.0
+      }
+    }
+  ],
+  "timestamp_basis": "processing_video_seconds",
+  "nearby_actions": [
+    {
+      "id": "V0008",
+      "actor_id": "C001-P1",
+      "actor": "A woman with long dark hair, wearing a loose white off-the-shoulder knit top and short denim cutoffs, barefoot on a sandy beach.",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 6.5,
+      "end": 7.4,
+      "label": "Right arm moves while stepping wide, then an arm extends out to the side",
+      "brief": "She steps out wide while moving the right arm, then transitions to an arm extended out to the side in a wide stance.",
+      "detail": "From feet together she kicks the left leg out and moves the right arm, then transitions to a second arm extension out to the side, leaning the torso through the motion with both feet planted wide."
+    },
+    {
+      "id": "V0010",
+      "actor_id": "C001-P1",
+      "actor": "A woman with long dark hair, wearing a loose white off-the-shoulder knit top and short denim cutoffs, barefoot on a sandy beach.",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 9.0,
+      "end": 17.8,
+      "label": "Continuous rhythmic stepping with right hand raised",
+      "brief": "She performs a continuous rhythmic stepping sequence, lifting one leg and raising her right hand, cycling repeatedly without a fixed count.",
+      "detail": "From a feet-together position she repeatedly lifts one foot off the sand while raising the right hand upward, then sets the foot down and returns the hand toward the waist, cycling this step-and-hand-raise continuously across the span; the individual repetitions recur quickly and are not resolved into a fixed count."
+    }
+  ],
+  "video_clock": {
+    "video_time_zero_on_processing_clock": 7.003925099920064,
+    "video_duration_seconds": 9.996074,
+    "evidence_time_bounds": [
+      7.003925099920064,
+      16.999999099920064
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "event_id": "V0048",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Both arms fold into an X and remain crossed",
+  "final_observation": "Both arms fold into an X and remain crossed.",
+  "evidence": "At local 3.8-4.4s (processing 17.8-18.4s) the forearms are crossed in an X in front of the chest and held in that position.",
+  "evidence_times": [
+    17.8,
+    18.0,
+    18.2,
+    18.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 17.8,
+    "end": 18.4
+  },
+  "folder": "V0048_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0048_01",
+      "event_id": "V0048",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Both arms fold into an X and remain crossed",
+      "final_observation": "Both arms fold into an X and remain crossed.",
+      "evidence": "At local 3.8-4.4s (processing 17.8-18.4s) the forearms are crossed in an X in front of the chest and held in that position.",
+      "evidence_times": [
+        17.8,
+        18.0,
+        18.2,
+        18.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

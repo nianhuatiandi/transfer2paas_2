@@ -1,0 +1,56 @@
+{
+  "event_id": "V0009",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P1 makes contact with shuttle",
+  "final_observation": "P1 makes contact with the shuttle during this swing.",
+  "evidence": "P1 swings the racket forward, and the shuttle is seen moving away after contact.",
+  "evidence_times": [
+    6.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1 make contact with the shuttle during this swing?",
+    "start": 6.7,
+    "end": 6.9,
+    "alternatives": [
+      "P1 completes the swing and then steps back; shuttle contact is not described (trial 1).",
+      "P1 contacts the shuttle so it travels over the net toward P2 (trial 2)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0009_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0009_01",
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 makes contact with shuttle",
+      "final_observation": "P1 makes contact with the shuttle during this swing.",
+      "evidence": "P1 swings the racket forward, and the shuttle is seen moving away after contact.",
+      "evidence_times": [
+        6.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

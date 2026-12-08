@@ -1,0 +1,62 @@
+{
+  "event_id": "V0006",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Right arm moves outward to her right",
+  "final_observation": "In the first part (4.3–4.7 s) the right arm transitions from a crossed position at the chest to full extension outward to her right side (viewer's left).",
+  "evidence": "Frames 4.3–4.5 show the right arm crossing the body; 4.6–4.7 show it fully extended to the viewer's left.",
+  "evidence_times": [
+    4.3,
+    4.5,
+    4.6,
+    4.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What is the direction of the right arm movement in the first part?",
+    "start": 4.3,
+    "end": 4.7,
+    "alternatives": [
+      "thrusts forward",
+      "sweeps across her torso toward her left"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0006_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0006_01",
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm moves outward to her right",
+      "final_observation": "In the first part (4.3–4.7 s) the right arm transitions from a crossed position at the chest to full extension outward to her right side (viewer's left).",
+      "evidence": "Frames 4.3–4.5 show the right arm crossing the body; 4.6–4.7 show it fully extended to the viewer's left.",
+      "evidence_times": [
+        4.3,
+        4.5,
+        4.6,
+        4.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

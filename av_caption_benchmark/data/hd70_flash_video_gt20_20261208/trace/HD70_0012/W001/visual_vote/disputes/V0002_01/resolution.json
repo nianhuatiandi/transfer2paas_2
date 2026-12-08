@@ -1,0 +1,59 @@
+{
+  "event_id": "V0002",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "second back handspring",
+  "final_observation": "The second flip begins at about 1.2 s when she crouches with arms swung back and ends at about 2.2 s when she lands bent forward after the inverted split.",
+  "evidence": "At 1.2 s she crouches preparing; at 1.9 s she is inverted on her hands; at 2.0 s legs in split inversion; at 2.2 s she lands bent forward.",
+  "evidence_times": [
+    1.2,
+    1.9,
+    2.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What are the exact start and end times of the second flip?",
+    "start": 0.95,
+    "end": 2.2,
+    "alternatives": [
+      "Trial 1 reports 0.95–1.7 s; Trial 2 reports 1.2–2.2 s"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0002_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0002_01",
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second back handspring",
+      "final_observation": "The second flip begins at about 1.2 s when she crouches with arms swung back and ends at about 2.2 s when she lands bent forward after the inverted split.",
+      "evidence": "At 1.2 s she crouches preparing; at 1.9 s she is inverted on her hands; at 2.0 s legs in split inversion; at 2.2 s she lands bent forward.",
+      "evidence_times": [
+        1.2,
+        1.9,
+        2.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

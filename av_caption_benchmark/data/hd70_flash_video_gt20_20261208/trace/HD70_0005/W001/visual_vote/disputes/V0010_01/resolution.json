@@ -1,0 +1,58 @@
+{
+  "event_id": "V0010",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "steps into a forward lunge",
+  "final_observation": "P1 stepped into a forward lunge (front knee bent, back leg extended, torso leaning) during the swing.",
+  "evidence": "At 8.5-8.6 s her legs are in a wide stride with a bent front leg and extended back leg as she swings.",
+  "evidence_times": [
+    8.5,
+    8.6
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Did P1 step into a low lunge during the swing, or was the swing performed without a lunge?",
+    "start": 8.0,
+    "end": 8.6,
+    "alternatives": [
+      "P1 swings down while lunging forward, stepping into a low lunge as her body rotates",
+      "P1 arches back and whips the arm down in a full overhead swing with hair swinging, no lunge mentioned"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0010_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "steps into a forward lunge",
+      "final_observation": "P1 stepped into a forward lunge (front knee bent, back leg extended, torso leaning) during the swing.",
+      "evidence": "At 8.5-8.6 s her legs are in a wide stride with a bent front leg and extended back leg as she swings.",
+      "evidence_times": [
+        8.5,
+        8.6
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,59 @@
+{
+  "event_id": "V0010",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P2 begins raising the sword at 7.6 s",
+  "final_observation": "P2's sword is already fully raised and held steady before 7.3 s; no raising motion begins at 7.3 s. The onset of the raising motion that precedes his 7.6–8.2 s arm extension is best placed at ~7.6 s.",
+  "evidence": "Frames at 7.3–7.5 s show the blade already vertical and static; the next visible arm/blade motion aligns with ~7.6 s onward.",
+  "evidence_times": [
+    7.3,
+    7.6,
+    7.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P2 begin raising the sword at 7.3 as trial 1 reports or at 7.6 as trial 2 reports?",
+    "start": 7.3,
+    "end": 7.6,
+    "alternatives": [
+      "Trial 1: raise sword 7.3–8.2. Trial 2: raise sword 7.6–8.2."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0010_01",
+  "source_window_seconds": [
+    2.8,
+    12.8
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G004",
+      "source_window_seconds": [
+        2.8,
+        12.8
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G004/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P2 begins raising the sword at 7.6 s",
+      "final_observation": "P2's sword is already fully raised and held steady before 7.3 s; no raising motion begins at 7.3 s. The onset of the raising motion that precedes his 7.6–8.2 s arm extension is best placed at ~7.6 s.",
+      "evidence": "Frames at 7.3–7.5 s show the blade already vertical and static; the next visible arm/blade motion aligns with ~7.6 s onward.",
+      "evidence_times": [
+        7.3,
+        7.6,
+        7.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G004/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,45 @@
+{
+ "window_id": "G002",
+ "resolutions": [
+  {
+   "issue_id": "V0012_01",
+   "event_id": "V0012",
+   "status": "unresolved",
+   "keep_event": true,
+   "final_label": "blade extension ends between 10.3 and 10.5 (exact end indeterminate)",
+   "final_observation": "P2's blade is still fully extended and in contact with P1's at 10.2, and the arm is already raised with the blade pointing up by 10.5; because no frames fall inside the 10.3-10.4 review scope, the precise end of the extension within that 0.1 s window cannot be decided.",
+   "evidence": "At processing 10.2 P2's weapon arm is straight forward with blades crossed; at processing 10.5 P2's arm is raised and the extension has clearly ended. The sampled frame spacing (0.3 s) leaves the 10.3-10.4 interval unsampled.",
+   "evidence_times": [10.207, 10.507]
+  },
+  {
+   "issue_id": "V0013_01",
+   "event_id": "V0013",
+   "status": "resolved",
+   "keep_event": true,
+   "final_label": "P1 begins recovery from the lunge around 10.6",
+   "final_observation": "P1 is still in the deep lunge with the sword extended at 10.5 and only pulls the front leg back into the bent-knee stance by 10.8, so the recovery begins around 10.6 (trial 2), not 10.3.",
+   "evidence": "Processing 10.2 and 10.5 both show P1 in the full lunge with blade extended toward P2; processing 10.8 shows P1 back in the upright stance with the blade raised, so the pull-back starts between 10.5 and 10.8.",
+   "evidence_times": [10.207, 10.507, 10.807]
+  },
+  {
+   "issue_id": "V0014_01",
+   "event_id": "V0014",
+   "status": "resolved",
+   "keep_event": true,
+   "final_label": "P2 begins lowering the sword around 11.6",
+   "final_observation": "P2's blade stays vertical in the raised guard through 11.4 and is angled downward toward the floor by 11.7, so the lowering begins around 11.6 (trial 2), not 11.3.",
+   "evidence": "Processing 11.1 and 11.4 show P2's sword held upright with the tip high; processing 11.7 shows the blade sweeping down to a low diagonal, placing the start of the descent just before 11.6-11.7.",
+   "evidence_times": [11.107, 11.407, 11.707]
+  },
+  {
+   "issue_id": "V0015_01",
+   "event_id": "V0015",
+   "status": "resolved",
+   "keep_event": true,
+   "final_label": "P2 begins raising the sword around 13.2",
+   "final_observation": "P2's blade still points down toward the floor at 12.6 and 12.9 and only becomes horizontal and extended toward P1 by 13.2, so the raise begins around 13.0-13.2 (trial 2), not 12.8.",
+   "evidence": "Processing 12.6 and 12.9 show the sword tip directed downward; processing 13.2 shows the blade level and thrust forward, so the upward motion is underway only in the interval ending at 13.2, ruling out a 12.8 start.",
+   "evidence_times": [12.607, 12.907, 13.207]
+  }
+ ]
+}

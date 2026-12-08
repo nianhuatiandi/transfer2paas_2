@@ -1,0 +1,1253 @@
+{
+  "model": "qwen3.8-flash",
+  "source_sha256": "4b2988ea4424ed6b0d1b026f4b6d264dfbd174d2f0bdb2b6e876335d1c47e250",
+  "duration": 23.982291666666665,
+  "max_seconds": 10,
+  "fps": 10,
+  "overlap_seconds": 3,
+  "windows": [
+    {
+      "id": "G001",
+      "start": 0.0,
+      "end": 10.0,
+      "issues": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0003",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 1.1,
+            "end": 1.2,
+            "proposed_action": "He bends his knees, drops his weight, and turns his head to one side."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 1.1,
+            "end": 1.2
+          },
+          "review_scope": {
+            "start": 1.1,
+            "end": 1.2
+          }
+        },
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0004",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "gesture",
+            "start": 1.1,
+            "end": 1.3,
+            "proposed_action": "The left arm thrusts forward as the right bends up beside the head."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 1.1,
+            "end": 1.3
+          },
+          "review_scope": {
+            "start": 1.1,
+            "end": 1.3
+          }
+        },
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0009",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "gesture",
+            "start": 2.7,
+            "end": 3.0,
+            "proposed_action": "Both arms fold into an X across the chest."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 2.7,
+            "end": 3.0
+          },
+          "review_scope": {
+            "start": 2.7,
+            "end": 3.0
+          }
+        },
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0012",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 3.7,
+            "end": 4.8
+          },
+          "disputed_point": {
+            "question": "Do both hands rise to frame the face between the cross and the drop to the hips?",
+            "start": 4.1,
+            "end": 4.4
+          },
+          "review_scope": {
+            "start": 4.1,
+            "end": 4.4
+          }
+        },
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "actor_id": "unknown",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0013",
+            "actor_id": "unknown",
+            "actor": "Shirtless man with black headband",
+            "kind": "gesture",
+            "start": 4.1,
+            "end": 4.4,
+            "proposed_action": "The crossed arms open with hands rising to either side of the face."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 4.1,
+            "end": 4.4
+          },
+          "review_scope": {
+            "start": 4.1,
+            "end": 4.4
+          }
+        },
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0016",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "state",
+            "start": 6.2,
+            "end": 7.0
+          },
+          "disputed_point": {
+            "question": "Does the head rotate to look over one shoulder during the hold?",
+            "start": 6.2,
+            "end": 7.0
+          },
+          "review_scope": {
+            "start": 6.2,
+            "end": 7.0
+          }
+        },
+        {
+          "issue_id": "V0019_01",
+          "event_id": "V0019",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0019",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 8.1,
+            "end": 8.4,
+            "proposed_action": "The left arm thrusts forward while the right fist retracts to the chest."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 8.1,
+            "end": 8.4
+          },
+          "review_scope": {
+            "start": 8.1,
+            "end": 8.4
+          }
+        },
+        {
+          "issue_id": "V0021_01",
+          "event_id": "V0021",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0021",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 8.7,
+            "end": 8.9
+          },
+          "disputed_point": {
+            "question": "Does the sequence between the first cross and the right punch include a left-arm extension and a second cross?",
+            "start": 7.7,
+            "end": 8.9
+          },
+          "review_scope": {
+            "start": 7.7,
+            "end": 8.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "G002",
+      "start": 7.0,
+      "end": 17.0,
+      "issues": [
+        {
+          "issue_id": "V0020_01",
+          "event_id": "V0020",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0020",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 8.4,
+            "end": 8.7,
+            "proposed_action": "Both arms fold into an X across the chest."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 8.4,
+            "end": 8.7
+          },
+          "review_scope": {
+            "start": 8.4,
+            "end": 8.7
+          }
+        },
+        {
+          "issue_id": "V0022_01",
+          "event_id": "V0022",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0022",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 9.0,
+            "end": 9.3
+          },
+          "disputed_point": {
+            "question": "Does the right arm extend forward before or after the cross in this interval?",
+            "start": 9.1,
+            "end": 9.6
+          },
+          "review_scope": {
+            "start": 9.1,
+            "end": 9.6
+          }
+        },
+        {
+          "issue_id": "V0024_01",
+          "event_id": "V0024",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0024",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 9.6,
+            "end": 9.9,
+            "proposed_action": "Both arms lift up above the head."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 9.6,
+            "end": 9.9
+          },
+          "review_scope": {
+            "start": 9.6,
+            "end": 9.9
+          }
+        },
+        {
+          "issue_id": "V0025_01",
+          "event_id": "V0025",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0025",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 9.8,
+            "end": 10.1,
+            "proposed_action": "The left arm rises above the head while the right hand stays at the waist."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 9.8,
+            "end": 10.1
+          },
+          "review_scope": {
+            "start": 9.8,
+            "end": 10.1
+          }
+        },
+        {
+          "issue_id": "V0026_01",
+          "event_id": "V0026",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0026",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 9.9,
+            "end": 10.2,
+            "proposed_action": "He lifts the right leg forward and up while the arms drop to a chest guard."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 9.9,
+            "end": 10.2
+          },
+          "review_scope": {
+            "start": 9.9,
+            "end": 10.2
+          }
+        },
+        {
+          "issue_id": "V0027_01",
+          "event_id": "V0027",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0027",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 10.2,
+            "end": 10.5,
+            "proposed_action": "The right leg returns to the ground as the forearms fold into an X."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 10.2,
+            "end": 10.5
+          },
+          "review_scope": {
+            "start": 10.2,
+            "end": 10.5
+          }
+        },
+        {
+          "issue_id": "V0028_01",
+          "event_id": "V0028",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0028",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 10.3,
+            "end": 10.6,
+            "proposed_action": "He lifts the right leg up to a chambered knee while balancing on the left, both hands in guard near the chest."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 10.3,
+            "end": 10.6
+          },
+          "review_scope": {
+            "start": 10.3,
+            "end": 10.6
+          }
+        },
+        {
+          "issue_id": "V0029_01",
+          "event_id": "V0029",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0029",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 10.5,
+            "end": 10.8,
+            "proposed_action": "The right arm thrusts forward while the left fist retracts to the chest."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 10.5,
+            "end": 10.8
+          },
+          "review_scope": {
+            "start": 10.5,
+            "end": 10.8
+          }
+        },
+        {
+          "issue_id": "V0031_01",
+          "event_id": "V0031",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0031",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 11.1,
+            "end": 11.4
+          },
+          "disputed_point": {
+            "question": "Does the right leg step down into a forward stance simultaneously with the arm extension?",
+            "start": 10.8,
+            "end": 11.6
+          },
+          "review_scope": {
+            "start": 10.8,
+            "end": 11.6
+          }
+        },
+        {
+          "issue_id": "V0033_01",
+          "event_id": "V0033",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0033",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 12.4,
+            "end": 12.7,
+            "proposed_action": "The body shifts as the left leg lifts off the ground with the knee bent."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 12.4,
+            "end": 12.7
+          },
+          "review_scope": {
+            "start": 12.4,
+            "end": 12.7
+          }
+        },
+        {
+          "issue_id": "V0034_01",
+          "event_id": "V0034",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0034",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 12.9,
+            "end": 13.3
+          },
+          "disputed_point": {
+            "question": "Which leg executes the side kick?",
+            "start": 12.7,
+            "end": 13.6
+          },
+          "review_scope": {
+            "start": 12.7,
+            "end": 13.6
+          }
+        },
+        {
+          "issue_id": "V0036_01",
+          "event_id": "V0036",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0036",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 13.6,
+            "end": 13.9,
+            "proposed_action": "The left arm thrusts forward while the right fist retracts."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 13.6,
+            "end": 13.9
+          },
+          "review_scope": {
+            "start": 13.6,
+            "end": 13.9
+          }
+        },
+        {
+          "issue_id": "V0037_01",
+          "event_id": "V0037",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0037",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 13.9,
+            "end": 14.2
+          },
+          "disputed_point": {
+            "question": "Which arm extends forward in the interval 13.9–14.9?",
+            "start": 13.9,
+            "end": 14.9
+          },
+          "review_scope": {
+            "start": 13.9,
+            "end": 14.9
+          }
+        },
+        {
+          "issue_id": "V0038_01",
+          "event_id": "V0038",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0038",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 14.2,
+            "end": 14.5,
+            "proposed_action": "The left arm thrusts forward again while the right stays at the chest."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 14.2,
+            "end": 14.5
+          },
+          "review_scope": {
+            "start": 14.2,
+            "end": 14.5
+          }
+        },
+        {
+          "issue_id": "V0039_01",
+          "event_id": "V0039",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0039",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 14.5,
+            "end": 14.8,
+            "proposed_action": "Both arms fold into an X across the chest."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 14.5,
+            "end": 14.8
+          },
+          "review_scope": {
+            "start": 14.5,
+            "end": 14.8
+          }
+        },
+        {
+          "issue_id": "V0040_01",
+          "event_id": "V0040",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0040",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 14.8,
+            "end": 15.1,
+            "proposed_action": "The left arm thrusts forward once more while the right stays at the chest."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 14.8,
+            "end": 15.1
+          },
+          "review_scope": {
+            "start": 14.8,
+            "end": 15.1
+          }
+        },
+        {
+          "issue_id": "V0041_01",
+          "event_id": "V0041",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0041",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 15.1,
+            "end": 15.7,
+            "proposed_action": "Both arms fold into an X and remain crossed."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 15.1,
+            "end": 15.7
+          },
+          "review_scope": {
+            "start": 15.1,
+            "end": 15.7
+          }
+        },
+        {
+          "issue_id": "V0042_01",
+          "event_id": "V0042",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0042",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 15.1,
+            "end": 15.9,
+            "proposed_action": "The right hand extends forward in an open strike while the left fist chambers, then both arms sweep into a cross."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 15.1,
+            "end": 15.9
+          },
+          "review_scope": {
+            "start": 15.1,
+            "end": 15.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "G003",
+      "start": 14.0,
+      "end": 23.982292,
+      "issues": [
+        {
+          "issue_id": "V0043_01",
+          "event_id": "V0043",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0043",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 15.7,
+            "end": 16.3
+          },
+          "disputed_point": {
+            "question": "Does the right arm extend with an open hand or a closed fist during the lunge?",
+            "start": 16.1,
+            "end": 16.9
+          },
+          "review_scope": {
+            "start": 16.1,
+            "end": 16.9
+          }
+        },
+        {
+          "issue_id": "V0045_01",
+          "event_id": "V0045",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0045",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 16.6,
+            "end": 17.2,
+            "proposed_action": "The left arm reaches out while the right hand rises to guard near the face."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 16.6,
+            "end": 17.2
+          },
+          "review_scope": {
+            "start": 16.6,
+            "end": 17.2
+          }
+        },
+        {
+          "issue_id": "V0046_01",
+          "event_id": "V0046",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0046",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 17.1,
+            "end": 17.5
+          },
+          "disputed_point": {
+            "question": "Which arm extends forward in the interval 16.6–17.9?",
+            "start": 16.6,
+            "end": 17.9
+          },
+          "review_scope": {
+            "start": 16.6,
+            "end": 17.9
+          }
+        },
+        {
+          "issue_id": "V0047_01",
+          "event_id": "V0047",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0047",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 17.5,
+            "end": 17.8,
+            "proposed_action": "The left arm thrusts forward again while the right stays at the chest."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 17.5,
+            "end": 17.8
+          },
+          "review_scope": {
+            "start": 17.5,
+            "end": 17.8
+          }
+        },
+        {
+          "issue_id": "V0048_01",
+          "event_id": "V0048",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0048",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 17.8,
+            "end": 18.4,
+            "proposed_action": "Both arms fold into an X and remain crossed."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 17.8,
+            "end": 18.4
+          },
+          "review_scope": {
+            "start": 17.8,
+            "end": 18.4
+          }
+        },
+        {
+          "issue_id": "V0049_01",
+          "event_id": "V0049",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0049",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 18.1,
+            "end": 18.9,
+            "proposed_action": "The right arm extends down and out to the side while the left fist stays at the waist."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 18.1,
+            "end": 18.9
+          },
+          "review_scope": {
+            "start": 18.1,
+            "end": 18.9
+          }
+        },
+        {
+          "issue_id": "V0050_01",
+          "event_id": "V0050",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0050",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "state",
+            "start": 18.4,
+            "end": 21.2
+          },
+          "disputed_point": {
+            "question": "Where is the left hand during the held stance?",
+            "start": 19.1,
+            "end": 21.2
+          },
+          "review_scope": {
+            "start": 19.1,
+            "end": 21.2
+          }
+        },
+        {
+          "issue_id": "V0051_01",
+          "event_id": "V0051",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0051",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "gesture",
+            "start": 21.2,
+            "end": 21.5,
+            "proposed_action": "The extended arms drop toward the sides."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 21.2,
+            "end": 21.5
+          },
+          "review_scope": {
+            "start": 21.2,
+            "end": 21.5
+          }
+        },
+        {
+          "issue_id": "V0053_01",
+          "event_id": "V0053",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0053",
+            "actor_id": "C001-P1",
+            "actor": "Shirtless muscular man wearing a black headband/cap, black loose pants, blue sneakers, a necklace, and a blue cloth with a chain hanging at his waist.",
+            "kind": "motion",
+            "start": 21.8,
+            "end": 22.4
+          },
+          "disputed_point": {
+            "question": "Do the hands meet in front of the face or the chest?",
+            "start": 21.8,
+            "end": 22.4
+          },
+          "review_scope": {
+            "start": 21.8,
+            "end": 22.4
+          }
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "issue_id": "V0003_01",
+      "fragment_id": "V0003_01",
+      "window_id": "G001",
+      "review_scope": [
+        1.1,
+        1.2
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0004_01",
+      "fragment_id": "V0004_01",
+      "window_id": "G001",
+      "review_scope": [
+        1.1,
+        1.3
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0009_01",
+      "fragment_id": "V0009_01",
+      "window_id": "G001",
+      "review_scope": [
+        2.7,
+        3.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0012_01",
+      "fragment_id": "V0012_01",
+      "window_id": "G001",
+      "review_scope": [
+        4.1,
+        4.4
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0013_01",
+      "fragment_id": "V0013_01",
+      "window_id": "G001",
+      "review_scope": [
+        4.1,
+        4.4
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0016_01",
+      "fragment_id": "V0016_01",
+      "window_id": "G001",
+      "review_scope": [
+        6.2,
+        7.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0019_01",
+      "fragment_id": "V0019_01",
+      "window_id": "G001",
+      "review_scope": [
+        8.1,
+        8.4
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 1.4000000000000004
+    },
+    {
+      "issue_id": "V0020_01",
+      "fragment_id": "V0020_01",
+      "window_id": "G002",
+      "review_scope": [
+        8.4,
+        8.7
+      ],
+      "missing_left_context_seconds": 1.5999999999999996,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0021_01",
+      "fragment_id": "V0021_01",
+      "window_id": "G001",
+      "review_scope": [
+        7.7,
+        8.9
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 1.9000000000000004
+    },
+    {
+      "issue_id": "V0022_01",
+      "fragment_id": "V0022_01",
+      "window_id": "G002",
+      "review_scope": [
+        9.1,
+        9.6
+      ],
+      "missing_left_context_seconds": 0.9000000000000004,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0024_01",
+      "fragment_id": "V0024_01",
+      "window_id": "G002",
+      "review_scope": [
+        9.6,
+        9.9
+      ],
+      "missing_left_context_seconds": 0.40000000000000036,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0025_01",
+      "fragment_id": "V0025_01",
+      "window_id": "G002",
+      "review_scope": [
+        9.8,
+        10.1
+      ],
+      "missing_left_context_seconds": 0.1999999999999993,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0026_01",
+      "fragment_id": "V0026_01",
+      "window_id": "G002",
+      "review_scope": [
+        9.9,
+        10.2
+      ],
+      "missing_left_context_seconds": 0.09999999999999964,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0027_01",
+      "fragment_id": "V0027_01",
+      "window_id": "G002",
+      "review_scope": [
+        10.2,
+        10.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0028_01",
+      "fragment_id": "V0028_01",
+      "window_id": "G002",
+      "review_scope": [
+        10.3,
+        10.6
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0029_01",
+      "fragment_id": "V0029_01",
+      "window_id": "G002",
+      "review_scope": [
+        10.5,
+        10.8
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0031_01",
+      "fragment_id": "V0031_01",
+      "window_id": "G002",
+      "review_scope": [
+        10.8,
+        11.6
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0033_01",
+      "fragment_id": "V0033_01",
+      "window_id": "G002",
+      "review_scope": [
+        12.4,
+        12.7
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0034_01",
+      "fragment_id": "V0034_01",
+      "window_id": "G002",
+      "review_scope": [
+        12.7,
+        13.6
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0036_01",
+      "fragment_id": "V0036_01",
+      "window_id": "G002",
+      "review_scope": [
+        13.6,
+        13.9
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0037_01",
+      "fragment_id": "V0037_01",
+      "window_id": "G002",
+      "review_scope": [
+        13.9,
+        14.9
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.8999999999999986
+    },
+    {
+      "issue_id": "V0038_01",
+      "fragment_id": "V0038_01",
+      "window_id": "G002",
+      "review_scope": [
+        14.2,
+        14.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.5
+    },
+    {
+      "issue_id": "V0039_01",
+      "fragment_id": "V0039_01",
+      "window_id": "G002",
+      "review_scope": [
+        14.5,
+        14.8
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.8000000000000007
+    },
+    {
+      "issue_id": "V0040_01",
+      "fragment_id": "V0040_01",
+      "window_id": "G002",
+      "review_scope": [
+        14.8,
+        15.1
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 1.1000000000000014
+    },
+    {
+      "issue_id": "V0041_01",
+      "fragment_id": "V0041_01",
+      "window_id": "G002",
+      "review_scope": [
+        15.1,
+        15.7
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 1.6999999999999993
+    },
+    {
+      "issue_id": "V0042_01",
+      "fragment_id": "V0042_01",
+      "window_id": "G002",
+      "review_scope": [
+        15.1,
+        15.9
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 1.8999999999999986
+    },
+    {
+      "issue_id": "V0043_01",
+      "fragment_id": "V0043_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.1,
+        16.9
+      ],
+      "missing_left_context_seconds": 0.8999999999999986,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0045_01",
+      "fragment_id": "V0045_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.6,
+        17.2
+      ],
+      "missing_left_context_seconds": 0.3999999999999986,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0046_01",
+      "fragment_id": "V0046_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.6,
+        17.9
+      ],
+      "missing_left_context_seconds": 0.3999999999999986,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0047_01",
+      "fragment_id": "V0047_01",
+      "window_id": "G003",
+      "review_scope": [
+        17.5,
+        17.8
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0048_01",
+      "fragment_id": "V0048_01",
+      "window_id": "G003",
+      "review_scope": [
+        17.8,
+        18.4
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0049_01",
+      "fragment_id": "V0049_01",
+      "window_id": "G003",
+      "review_scope": [
+        18.1,
+        18.9
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0050_01",
+      "fragment_id": "V0050_01",
+      "window_id": "G003",
+      "review_scope": [
+        19.1,
+        21.2
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0051_01",
+      "fragment_id": "V0051_01",
+      "window_id": "G003",
+      "review_scope": [
+        21.2,
+        21.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0053_01",
+      "fragment_id": "V0053_01",
+      "window_id": "G003",
+      "review_scope": [
+        21.8,
+        22.4
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    }
+  ],
+  "issue_count": 35,
+  "request_count": 3,
+  "prior_verdicts_supplied": false,
+  "input": "native_silent_video",
+  "timestamp_basis": "processing_video_seconds",
+  "all_pending_issues_included": true
+}

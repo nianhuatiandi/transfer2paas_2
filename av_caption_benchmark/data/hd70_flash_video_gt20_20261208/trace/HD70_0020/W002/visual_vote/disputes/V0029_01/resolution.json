@@ -1,0 +1,60 @@
+{
+  "event_id": "V0029",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Hands swing outward during the kick",
+  "final_observation": "During the kick the hands do not stay together; they swing outward and apart, with one arm raised high and the other bent near the chest, before coming back together at the end of the motion.",
+  "evidence": "At processing ~24.0s and ~24.2s the man's leg is extended forward in a kick while his arms are clearly separated (one palm raised high, the other held low near the torso); the palms only reunite near his face around ~24.4s, showing an outward swing rather than a sustained together position.",
+  "evidence_times": [
+    24.0,
+    24.2,
+    24.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Do the hands stay together or swing outward during the kick?",
+    "start": 24.029,
+    "end": 24.429,
+    "alternatives": [
+      "Trial 1: hands raised (position not further specified)",
+      "Trial 2: hands open and swing outward to the sides during the kick"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0029_01",
+  "source_window_seconds": [
+    21.0,
+    26.151125
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G004",
+      "source_window_seconds": [
+        21.0,
+        26.151125
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G004/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0029_01",
+      "event_id": "V0029",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hands swing outward during the kick",
+      "final_observation": "During the kick the hands do not stay together; they swing outward and apart, with one arm raised high and the other bent near the chest, before coming back together at the end of the motion.",
+      "evidence": "At processing ~24.0s and ~24.2s the man's leg is extended forward in a kick while his arms are clearly separated (one palm raised high, the other held low near the torso); the palms only reunite near his face around ~24.4s, showing an outward swing rather than a sustained together position.",
+      "evidence_times": [
+        24.0,
+        24.2,
+        24.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G004/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

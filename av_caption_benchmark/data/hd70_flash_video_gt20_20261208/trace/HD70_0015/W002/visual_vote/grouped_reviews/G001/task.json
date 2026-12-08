@@ -1,0 +1,248 @@
+{
+  "window_id": "G001",
+  "source_window_start": 0.0,
+  "source_window_end": 10.0,
+  "issues": [
+    {
+      "issue_id": "V0001_01",
+      "event_id": "V0001",
+      "actor_id": "C001-P1",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0001",
+        "actor_id": "C001-P1",
+        "actor": "Man in a black short-sleeved shirt with white shoulder stripes and red sweatpants, standing beside the parallel bars apparatus.",
+        "kind": "visible_speech",
+        "start": 0.0,
+        "end": 6.5
+      },
+      "disputed_point": {
+        "question": "Does the man's speech continue past 6.5 s to the end of the clip at 8.2 s?",
+        "start": 6.5,
+        "end": 8.2
+      },
+      "review_scope": {
+        "start": 6.5,
+        "end": 8.2
+      }
+    },
+    {
+      "issue_id": "V0005_01",
+      "event_id": "V0005",
+      "actor_id": "C001-P1",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0005",
+        "actor_id": "C001-P1",
+        "actor": "Man in a black short-sleeved shirt with white shoulder stripes and red sweatpants, standing beside the parallel bars apparatus.",
+        "kind": "gesture",
+        "start": 2.5,
+        "end": 3.5,
+        "proposed_action": "He rotates his body toward the camera while the right hand points with the thumb near the shoulder."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 2.5,
+        "end": 3.5
+      },
+      "review_scope": {
+        "start": 2.5,
+        "end": 3.5
+      }
+    },
+    {
+      "issue_id": "V0008_01",
+      "event_id": "V0008",
+      "actor_id": "C001-P1",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0008",
+        "actor_id": "C001-P1",
+        "actor": "Man in a black short-sleeved shirt with white shoulder stripes and red sweatpants, standing beside the parallel bars apparatus.",
+        "kind": "motion",
+        "start": 7.0,
+        "end": 7.2
+      },
+      "disputed_point": {
+        "question": "Does the lowering of the right arm begin before 7.0 s?",
+        "start": 6.7,
+        "end": 7.0
+      },
+      "review_scope": {
+        "start": 6.7,
+        "end": 7.0
+      }
+    },
+    {
+      "issue_id": "V0009_01",
+      "event_id": "V0009",
+      "actor_id": "unknown",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0009",
+        "actor_id": "unknown",
+        "actor": "Man in black shirt and red pants",
+        "kind": "state",
+        "start": 7.2,
+        "end": 8.2,
+        "proposed_action": "The man remains standing beside the bars with both arms down."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 7.2,
+        "end": 8.2
+      },
+      "review_scope": {
+        "start": 7.2,
+        "end": 8.2
+      }
+    },
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "actor_id": "C001-P1",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0010",
+        "actor_id": "C001-P1",
+        "actor": "Man in a black short-sleeved shirt with white shoulder stripes and red sweatpants, standing beside the parallel bars apparatus.",
+        "kind": "motion",
+        "start": 8.0,
+        "end": 8.2,
+        "proposed_action": "He begins walking toward the camera/left from his standing spot."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 8.0,
+        "end": 8.2
+      },
+      "review_scope": {
+        "start": 8.0,
+        "end": 8.2
+      }
+    }
+  ],
+  "timestamp_basis": "processing_video_seconds",
+  "nearby_actions": [
+    {
+      "id": "V0002",
+      "actor_id": "C001-P1",
+      "actor": "Man in a black short-sleeved shirt with white shoulder stripes and red sweatpants, standing beside the parallel bars apparatus.",
+      "shot_id": "C001",
+      "kind": "gesture",
+      "start": 0.0,
+      "end": 0.3,
+      "label": "Extending right arm forward with open palm",
+      "brief": "He holds his right arm straight out horizontally with the palm open.",
+      "detail": "At the opening frame the man's right arm is extended forward at about shoulder height with the hand open and palm facing down, while his left arm hangs at his side; this horizontal open-palm position is held briefly before the elbow bends.",
+      "posture": "standing",
+      "evidence": "Right arm horizontal and open in the first frames."
+    },
+    {
+      "id": "V0003",
+      "actor_id": "C001-P2",
+      "actor": "Person on the left in a white tank top with black stripes and red shorts, seen mostly from the back/side, standing still.",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 0.0,
+      "end": 8.2,
+      "label": "Standing still at the left",
+      "brief": "The person remains standing in place at the left, watching the instructor.",
+      "detail": "Throughout the clip the person on the left stays in the same spot, body angled toward the instructor, with arms largely at her sides and only minimal postural shifts; she does not move across the floor or interact with the apparatus.",
+      "posture": "standing",
+      "evidence": "No change in location or major posture across the frames."
+    },
+    {
+      "id": "V0004",
+      "actor_id": "C001-P1",
+      "actor": "Man in a black short-sleeved shirt with white shoulder stripes and red sweatpants, standing beside the parallel bars apparatus.",
+      "shot_id": "C001",
+      "kind": "gesture",
+      "start": 0.5,
+      "end": 2.0,
+      "label": "Bending right elbow to raise hand in a hooked shape",
+      "brief": "He pulls the right arm back so the hand rises to shoulder height with fingers curled.",
+      "detail": "The extended open palm is replaced by a bent elbow; the right hand comes up beside the shoulder with the fingers curled into a hook-like shape, while the left arm stays down at the side.",
+      "posture": "standing",
+      "evidence": "Right hand curled and raised to shoulder across these frames."
+    },
+    {
+      "id": "V0006",
+      "actor_id": "C001-P1",
+      "actor": "Man in a black short-sleeved shirt with white shoulder stripes and red sweatpants, standing beside the parallel bars apparatus.",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 4.0,
+      "end": 4.5,
+      "label": "Raising right arm straight overhead with a fist",
+      "brief": "He lifts the right arm from shoulder height to full extension above his head, hand closed into a fist.",
+      "detail": "Starting with the hand at shoulder level, the man drives the right arm upward until it is fully extended above his head, the hand clenched into a fist that reaches the height of the parallel bar; the left arm remains at the side.",
+      "posture": "standing",
+      "evidence": "Visible upward travel of the right arm to full extension."
+    },
+    {
+      "id": "V0007",
+      "actor_id": "C001-P1",
+      "actor": "Man in a black short-sleeved shirt with white shoulder stripes and red sweatpants, standing beside the parallel bars apparatus.",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 4.6,
+      "end": 6.5,
+      "label": "Holding right arm extended overhead with fist",
+      "brief": "He keeps the right arm raised straight up with the fist near the bar for several seconds.",
+      "detail": "After the arm reaches full extension, the man holds it motionless overhead, fist closed, at the level of the parallel bar, while his body faces the camera and the left arm stays down; this raised-arm posture is sustained without further change.",
+      "posture": "standing",
+      "evidence": "Unchanged raised right arm across these frames."
+    },
+    {
+      "id": "V0011",
+      "actor_id": "C002-P1",
+      "actor": "Adult coach with short hair, wearing a black short-sleeved shirt and red track pants, standing between the bars.",
+      "shot_id": "C002",
+      "kind": "gesture",
+      "start": 8.241566666666667,
+      "end": 9.241566666666667,
+      "label": "Gestures with arms while standing between the bars",
+      "brief": "The coach stands between the bars and moves his arms in small instructive motions.",
+      "detail": "The coach is positioned between the uprights of the bar; he shifts his weight and extends and lowers his arms in small instructive motions while facing the gymnast.",
+      "posture": "standing",
+      "evidence": "Arm movements consistent with speaking/explaining."
+    },
+    {
+      "id": "V0012",
+      "actor_id": "C002-P2",
+      "actor": "Young gymnast with short brown hair, wearing a red and white sleeveless leotard.",
+      "shot_id": "C002",
+      "kind": "state",
+      "start": 8.241566666666667,
+      "end": 9.241566666666667,
+      "label": "Standing still at the left watching the coach",
+      "brief": "The gymnast stands upright on the mat at the left side, facing the coach and the bar.",
+      "detail": "The gymnast is upright and motionless at the left edge of the frame, body turned toward the coach and the bar, arms hanging at her sides.",
+      "posture": "standing",
+      "evidence": "No displacement across these frames."
+    },
+    {
+      "id": "V0013",
+      "actor_id": "C002-P2",
+      "actor": "Young gymnast with short brown hair, wearing a red and white sleeveless leotard.",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 9.241566666666667,
+      "end": 10.041566666666668,
+      "label": "Running toward the bars",
+      "brief": "The gymnast moves from the left across the mat toward the parallel bars.",
+      "detail": "From her standing position the gymnast steps and runs toward the bar, leaning the torso forward and pumping the legs as she closes the distance.",
+      "posture": "moving",
+      "evidence": "Approach visible across these frames."
+    }
+  ],
+  "video_clock": {
+    "video_time_zero_on_processing_clock": 0.0,
+    "video_duration_seconds": 10.0,
+    "evidence_time_bounds": [
+      0.0,
+      10.0
+    ]
+  }
+}

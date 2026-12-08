@@ -1,0 +1,58 @@
+{
+  "event_id": "V0017",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Speech continues past 23.5s",
+  "final_observation": "His mouth remains open and moving in speech past 23.5 seconds, continuing through the end of the excerpt.",
+  "evidence": "At local 9.5 (23.5s) and 9.9 (23.9s) his mouth is open in a talking configuration, indicating visible speech persists beyond the 23.5s boundary.",
+  "evidence_times": [
+    23.5,
+    23.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the speech continue past 23.5 seconds?",
+    "start": 16.5,
+    "end": 24.0,
+    "alternatives": [
+      "Trial 1: speech through 23.5",
+      "Trial 2: speech through 24.0"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0017_01",
+  "source_window_seconds": [
+    14.0,
+    24.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0017_01",
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Speech continues past 23.5s",
+      "final_observation": "His mouth remains open and moving in speech past 23.5 seconds, continuing through the end of the excerpt.",
+      "evidence": "At local 9.5 (23.5s) and 9.9 (23.9s) his mouth is open in a talking configuration, indicating visible speech persists beyond the 23.5s boundary.",
+      "evidence_times": [
+        23.5,
+        23.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

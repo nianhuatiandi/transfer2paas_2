@@ -1,0 +1,55 @@
+{
+  "event_id": "V0011",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Curls open hands into fists",
+  "final_observation": "He closes both open palms into fists in front of his chest.",
+  "evidence": "At 5.6 the hands are partly open and at 5.9 both are clenched into fists at chest height.",
+  "evidence_times": [
+    5.6,
+    5.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 5.5,
+    "end": 5.9
+  },
+  "folder": "V0011_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0011_01",
+      "event_id": "V0011",
+      "actor_id": "C001-P1",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Curls open hands into fists",
+      "final_observation": "He closes both open palms into fists in front of his chest.",
+      "evidence": "At 5.6 the hands are partly open and at 5.9 both are clenched into fists at chest height.",
+      "evidence_times": [
+        5.6,
+        5.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

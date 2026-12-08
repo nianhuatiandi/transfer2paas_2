@@ -1,0 +1,91 @@
+{
+  "people": [
+    {"id": "P1", "appearance": "shirtless young man wearing red shorts and white socks"},
+    {"id": "P2", "appearance": "shirtless young man wearing dark blue pants and white socks, seated on a blue block"}
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "shirtless young man wearing red shorts and white socks",
+      "kind": "motion",
+      "activity": "gymnastics practice on a pommel horse, front camera view",
+      "label": "continuously swinging legs around the pommel horse",
+      "brief": "The man supports himself on the horse handles while his straight legs sweep around the body of the horse in an unbroken circular motion.",
+      "detail": "From the front, the man's hands grip the two upright handles on the horse and his torso stays roughly horizontal above them; his together-strapped legs swing from one side of the horse to the other, passing blurred in front of the horse between side positions, repeating this sweeping motion throughout the shot without the individual sweeps being separable at this frame rate.",
+      "start": 0.0,
+      "end": 2.27,
+      "sequence_group": 1,
+      "execution_time": 1.1,
+      "body_parts": ["legs", "hands", "arms", "torso"],
+      "movement_roles": ["legs: moving in circular sweep", "hands: supporting on handles"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 0.0, "observation": "legs extended to viewer-left, hands on handles"},
+        {"time": 0.5, "observation": "legs extended to viewer-right, hands on handles"},
+        {"time": 1.4, "observation": "legs extended to viewer-right"},
+        {"time": 1.9, "observation": "legs extended to viewer-left"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P2",
+      "actor": "shirtless young man wearing dark blue pants and white socks",
+      "kind": "state",
+      "activity": "waiting in the gym background",
+      "label": "sitting still on a blue block",
+      "brief": "A second shirtless man remains seated on a padded blue block in the background, hands resting in his lap.",
+      "detail": "In the background near an open doorway, the man sits on a tall blue block with knees bent and feet on the floor, hands together in his lap, holding this seated posture without visible movement for the duration of the front-view shot.",
+      "start": 0.0,
+      "end": 2.27,
+      "sequence_group": 1,
+      "execution_time": 1.1,
+      "body_parts": ["legs", "arms", "torso"],
+      "movement_roles": ["body: held seated"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 0.0, "observation": "seated on blue block, hands in lap"},
+        {"time": 1.9, "observation": "still seated in same position"}
+      ],
+      "visible_text": "",
+      "posture": "seated",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "shirtless young man wearing red shorts and white socks",
+      "kind": "motion",
+      "activity": "gymnastics practice on a pommel horse, side camera view",
+      "label": "continuously swinging legs around the pommel horse",
+      "brief": "Seen from the side, the man supports himself on the horse body while his straight legs sweep around it in an unbroken circular motion.",
+      "detail": "From the side, the man's hands press on the smooth top of the horse (no upright handles in view) and his torso leans forward; his together-strapped legs swing from the far side of the horse to the near side, passing blurred around the front between side positions, repeating this sweeping motion throughout the shot without the individual sweeps being separable at this frame rate.",
+      "start": 2.27,
+      "end": 6.97,
+      "sequence_group": 2,
+      "execution_time": 4.6,
+      "body_parts": ["legs", "hands", "arms", "torso"],
+      "movement_roles": ["legs: moving in circular sweep", "hands: supporting on horse"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 2.4, "observation": "legs extended to one side of horse, hands on top"},
+        {"time": 3.2, "observation": "legs extended to opposite side"},
+        {"time": 4.2, "observation": "legs extended to first side again"},
+        {"time": 6.2, "observation": "legs extended to first side"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [
+    {"left_id": "V0001", "right_id": "V0002", "evidence": "the seated man is visible in the background while the gymnast swings his legs in the foreground during the front-view shot"}
+  ],
+  "uncertainties": [
+    "Whether the gymnast in the front view and the side view is the same individual is assumed but not confirmed across the cut; records are kept separate per shot.",
+    "The exact number of leg sweeps is unresolved due to motion blur and frame rate; described as continuous unresolved repetition."
+  ]
+}

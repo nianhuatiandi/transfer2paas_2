@@ -1,0 +1,61 @@
+{
+  "event_id": "V0003",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Palms-together hold",
+  "final_observation": "She joins her palms together and holds the prayer-like position briefly before extending her arms.",
+  "evidence": "From 2.0s through 2.7s her palms remain pressed together in front of her chest; the position is maintained until approximately 2.8s when she begins to open her arms outward.",
+  "evidence_times": [
+    2.4,
+    2.5,
+    2.6,
+    2.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she hold the palms-together position briefly after joining them?",
+    "start": 2.4,
+    "end": 2.8,
+    "alternatives": [
+      "Trial 1 reports she holds the palms-together position briefly (until 2.8); Trial 2's event ends at 2.6 with no mention of a hold."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0003_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0003_01",
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Palms-together hold",
+      "final_observation": "She joins her palms together and holds the prayer-like position briefly before extending her arms.",
+      "evidence": "From 2.0s through 2.7s her palms remain pressed together in front of her chest; the position is maintained until approximately 2.8s when she begins to open her arms outward.",
+      "evidence_times": [
+        2.4,
+        2.5,
+        2.6,
+        2.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,56 @@
+{
+  "event_id": "V0052",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "purple girl back handspring in new shot",
+  "final_observation": "The girl in purple does a backward handspring in a new camera shot.",
+  "evidence": "New angle at 18.514 shows her standing arms overhead; 19.014 squat/bend; 19.514 inverted on hands.",
+  "evidence_times": [
+    18.514,
+    19.014,
+    19.514
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 18.047466666666665,
+    "end": 19.847466666666666
+  },
+  "folder": "V0052_01",
+  "source_window_seconds": [
+    14.0,
+    23.990633
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0052_01",
+      "event_id": "V0052",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "purple girl back handspring in new shot",
+      "final_observation": "The girl in purple does a backward handspring in a new camera shot.",
+      "evidence": "New angle at 18.514 shows her standing arms overhead; 19.014 squat/bend; 19.514 inverted on hands.",
+      "evidence_times": [
+        18.514,
+        19.014,
+        19.514
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

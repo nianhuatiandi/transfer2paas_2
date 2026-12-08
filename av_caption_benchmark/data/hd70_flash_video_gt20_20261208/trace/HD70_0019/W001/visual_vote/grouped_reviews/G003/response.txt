@@ -1,0 +1,75 @@
+{
+  "window_id": "G003",
+  "resolutions": [
+    {
+      "issue_id": "V0028_01",
+      "event_id": "V0028",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "speech continues through the end of the clip",
+      "final_observation": "The center man's mouth remains open and moving at the last visible frame (processing 20.514s), and the clip ends at 20.979s, so the speech event runs to its stated end of 20.9145s.",
+      "evidence": "Mouth visibly open and changing shape at local 6.5s (processing 20.514s); no frame shows the mouth closed before the clip ends.",
+      "evidence_times": [20.514]
+    },
+    {
+      "issue_id": "V0028_02",
+      "event_id": "V0028",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "lavalier microphone clipped to collar",
+      "final_observation": "A small black clip-on microphone is visible attached to the center man's collar throughout the clip.",
+      "evidence": "Dark clip-on mic visible at the neckline in frames at processing 14.514s, 16.514s, 18.514s, and 20.514s.",
+      "evidence_times": [14.514, 16.514, 18.514, 20.514]
+    },
+    {
+      "issue_id": "V0029_01",
+      "event_id": "V0029",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "right man remains standing until clip end",
+      "final_observation": "The right man stays upright with arms at his sides through the last visible frame, so the standing state persists to the event end of 20.9145s.",
+      "evidence": "Right man standing with arms at sides in frames at processing 14.514s, 17.014s, and 20.514s.",
+      "evidence_times": [14.514, 17.014, 20.514]
+    },
+    {
+      "issue_id": "V0030_01",
+      "event_id": "V0030",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "left man holds hands-on-hips stance throughout",
+      "final_observation": "The left man keeps both hands on his hips from the start of the interval through the last visible frame, confirming the proposed state.",
+      "evidence": "Hands on hips visible in frames at processing 15.014s, 17.514s, 20.014s, and 20.514s.",
+      "evidence_times": [15.014, 17.514, 20.014, 20.514]
+    },
+    {
+      "issue_id": "V0032_01",
+      "event_id": "V0032",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second hand gesture returns to side by 18.9145s",
+      "final_observation": "The raised hand is still extended at processing 18.514s and back at the side by 19.014s, placing the gesture's end within the disputed 18.6145–18.9145s window.",
+      "evidence": "Hand out at local 4.5s (18.514s); hand lowered at local 5.0s (19.014s).",
+      "evidence_times": [18.514, 19.014]
+    },
+    {
+      "issue_id": "V0033_01",
+      "event_id": "V0033",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "both-hands-outward gesture begins around 19.8–20.1s",
+      "final_observation": "Hands are at the sides at processing 19.514s and begin moving outward by 20.014s, matching the disputed start window of 19.8145–20.1145s.",
+      "evidence": "Hands at sides at local 5.5s (19.514s); hands rising outward at local 6.0s (20.014s).",
+      "evidence_times": [19.514, 20.014]
+    },
+    {
+      "issue_id": "V0033_02",
+      "event_id": "V0033",
+      "status": "unresolved",
+      "keep_event": true,
+      "final_label": "hand-lowering before clip end not visible",
+      "final_observation": "The last visible frame at processing 20.514s still shows both hands extended outward; no frames are available in the 20.8145–20.9145s window to confirm whether the hands lower before the clip ends.",
+      "evidence": "Hands fully outward at local 6.5s (20.514s); no subsequent frame before clip end at 20.979s.",
+      "evidence_times": [20.514]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "event_id": "V0011",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Right arm driven straight out, left fist at chin",
+  "final_observation": "He drives his right arm straight out in front while the left fist stays raised at his chin.",
+  "evidence": "In the close-up at ~8.5s the right arm is fully extended forward in a punch and the left closed fist remains held at the chin.",
+  "evidence_times": [
+    8.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 8.35825,
+    "end": 8.55825
+  },
+  "folder": "V0011_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0011_01",
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm driven straight out, left fist at chin",
+      "final_observation": "He drives his right arm straight out in front while the left fist stays raised at his chin.",
+      "evidence": "In the close-up at ~8.5s the right arm is fully extended forward in a punch and the left closed fist remains held at the chin.",
+      "evidence_times": [
+        8.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

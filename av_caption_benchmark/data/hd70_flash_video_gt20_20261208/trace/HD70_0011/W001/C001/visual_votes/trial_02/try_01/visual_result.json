@@ -1,0 +1,367 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Young man with short brown hair, wearing a black t-shirt with a flag graphic and white trousers, with wrist guards, on a pair of parallel bars in a gym."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white trousers",
+      "kind": "state",
+      "activity": "Gymnast positioned on parallel bars (side-view shot)",
+      "label": "sits on bars with one leg extended",
+      "brief": "In a side view, the man rests on the parallel bars with one leg stretched out to the side and the other bent.",
+      "detail": "Seen from the side, P1 supports his weight on his arms on the bars, hips on the rail, one leg extended straight out sideways with the foot pointed and the other leg bent under him; he holds this seated position without moving.",
+      "start": 0,
+      "end": 0.3,
+      "sequence_group": 1,
+      "execution_time": 0.15,
+      "body_parts": [
+        "arms",
+        "hips",
+        "legs"
+      ],
+      "movement_roles": [
+        "support",
+        "held posture"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "side view: man seated on bars, one leg extended sideways"
+        },
+        {
+          "time": 0.2,
+          "observation": "same seated side-view posture held"
+        }
+      ],
+      "posture": "seated",
+      "evidence": "no audio; static held pose"
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white trousers",
+      "kind": "state",
+      "activity": "Gymnast positioned on parallel bars (front-view shot)",
+      "label": "sits on bars with knees tucked",
+      "brief": "From the front, the man holds a seated position on the bars with both knees drawn up toward his chest.",
+      "detail": "After the camera angle changes to a front view, P1 grips both rails with straight arms, torso upright, and both legs bent with the feet tucked in front of his body; he maintains this tucked seat steadily.",
+      "start": 0.5,
+      "end": 1.7,
+      "sequence_group": 2,
+      "execution_time": 1.1,
+      "body_parts": [
+        "arms",
+        "torso",
+        "legs"
+      ],
+      "movement_roles": [
+        "support",
+        "held posture"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.5,
+          "observation": "front view: seated on bars, knees tucked, feet in front"
+        },
+        {
+          "time": 1.2,
+          "observation": "tucked seat held with straight arms"
+        },
+        {
+          "time": 1.7,
+          "observation": "still in tucked seat, beginning to relax"
+        }
+      ],
+      "posture": "seated",
+      "evidence": "no audio; static held pose"
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white trousers",
+      "kind": "motion",
+      "activity": "Initiating a swing on parallel bars",
+      "label": "lowers legs and leans torso forward",
+      "brief": "The man drops his tucked legs straight down and pitches his upper body forward over the bars.",
+      "detail": "Starting from the tucked seat, P1 extends both legs downward toward the mat while his torso folds forward and his head lowers, arms staying straight on the rails, ending in a forward-leaning position with legs hanging beneath him.",
+      "start": 1.9,
+      "end": 2.7,
+      "sequence_group": 3,
+      "execution_time": 2.3,
+      "body_parts": [
+        "legs",
+        "torso",
+        "arms"
+      ],
+      "movement_roles": [
+        "leg lowering",
+        "torso lean"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.9,
+          "observation": "legs begin to extend downward from tuck"
+        },
+        {
+          "time": 2.3,
+          "observation": "legs straight down, torso leaning forward"
+        },
+        {
+          "time": 2.7,
+          "observation": "deep forward lean, legs hanging beneath bars"
+        }
+      ],
+      "posture": "moving",
+      "evidence": "no audio"
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white trousers",
+      "kind": "motion",
+      "activity": "Swinging up on parallel bars",
+      "label": "swings legs up and inverts body upside-down",
+      "brief": "The man drives his legs upward so that his body rotates until he is upside-down supported on his hands.",
+      "detail": "From the forward-leaning position, P1 swings his legs up and over, his hips rising above his head until his body is inverted with legs trailing up behind him, hands pressing the rails and arms straight, completing the turn into an upside-down posture.",
+      "start": 2.9,
+      "end": 3.7,
+      "sequence_group": 4,
+      "execution_time": 3.3,
+      "body_parts": [
+        "legs",
+        "hips",
+        "torso",
+        "arms"
+      ],
+      "movement_roles": [
+        "leg swing",
+        "body inversion"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.9,
+          "observation": "legs swinging up, body tilting inverted"
+        },
+        {
+          "time": 3.3,
+          "observation": "body upside-down, legs rising behind"
+        },
+        {
+          "time": 3.7,
+          "observation": "inverted with legs still ascending"
+        }
+      ],
+      "posture": "moving",
+      "evidence": "no audio"
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white trousers",
+      "kind": "motion",
+      "activity": "Upside-down position on parallel bars",
+      "label": "splits legs apart then closes them while upside-down",
+      "brief": "While inverted, the man opens his legs wide into a V-shape and then brings them back together vertical.",
+      "detail": "In the upside-down posture, P1 spreads his legs apart to the sides forming a wide V, then draws them back together until both legs point straight up in line with his body, all while his hands remain on the rails.",
+      "start": 3.9,
+      "end": 4.7,
+      "sequence_group": 5,
+      "execution_time": 4.3,
+      "body_parts": [
+        "legs",
+        "hips"
+      ],
+      "movement_roles": [
+        "leg split",
+        "leg close"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 3.9,
+          "observation": "inverted, legs splitting into a wide V"
+        },
+        {
+          "time": 4.3,
+          "observation": "legs closing toward vertical"
+        },
+        {
+          "time": 4.7,
+          "observation": "legs together pointing straight up"
+        }
+      ],
+      "posture": "moving",
+      "evidence": "no audio"
+    },
+    {
+      "id": "V0006",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white trousers",
+      "kind": "state",
+      "activity": "Holding an upside-down position on parallel bars",
+      "label": "holds upside-down vertical position",
+      "brief": "The man remains inverted with body and legs perfectly vertical, balanced on his straight arms.",
+      "detail": "P1 holds a steady upside-down posture on the parallel bars, head down, arms straight, torso and legs aligned in a single vertical line with feet together at the top; the position is maintained without visible movement.",
+      "start": 4.9,
+      "end": 7.7,
+      "sequence_group": 6,
+      "execution_time": 6.3,
+      "body_parts": [
+        "arms",
+        "torso",
+        "legs"
+      ],
+      "movement_roles": [
+        "support",
+        "held posture"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 4.9,
+          "observation": "vertical inverted hold, legs together up"
+        },
+        {
+          "time": 6.0,
+          "observation": "same vertical upside-down posture held"
+        },
+        {
+          "time": 7.5,
+          "observation": "still holding inverted vertical position"
+        }
+      ],
+      "posture": "lying",
+      "evidence": "no audio; static held pose"
+    },
+    {
+      "id": "V0007",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white trousers",
+      "kind": "motion",
+      "activity": "Swinging down from upside-down position",
+      "label": "swings body down to tucked seated position",
+      "brief": "The man lowers from the inverted hold, bending his legs and returning to an upright seated posture on the bars.",
+      "detail": "Breaking the vertical hold, P1 lets his body rotate back down, his legs tuck in front of his torso and his hips settle onto the rails, ending in the upright tucked seat seen earlier.",
+      "start": 7.9,
+      "end": 8.1,
+      "sequence_group": 7,
+      "execution_time": 8.0,
+      "body_parts": [
+        "legs",
+        "torso",
+        "hips"
+      ],
+      "movement_roles": [
+        "body descent",
+        "leg tuck"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 7.9,
+          "observation": "body rotating down, legs dropping forward"
+        },
+        {
+          "time": 8.1,
+          "observation": "returned to upright tucked seat on bars"
+        }
+      ],
+      "posture": "moving",
+      "evidence": "no audio"
+    },
+    {
+      "id": "V0008",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white trousers",
+      "kind": "motion",
+      "activity": "Swinging up on parallel bars",
+      "label": "swings legs up to upside-down position again",
+      "brief": "From the seat, the man again drives his legs upward and inverts his body until his legs point straight up.",
+      "detail": "Starting from the tucked seat, P1 swings his legs up and over, rotating his body until it is inverted with legs rising and then coming together vertical above his head, hands pressing the rails with straight arms.",
+      "start": 8.3,
+      "end": 9.1,
+      "sequence_group": 8,
+      "execution_time": 8.7,
+      "body_parts": [
+        "legs",
+        "torso",
+        "arms"
+      ],
+      "movement_roles": [
+        "leg swing",
+        "body inversion"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 8.3,
+          "observation": "legs swinging up, body tilting inverted"
+        },
+        {
+          "time": 8.7,
+          "observation": "inverted, legs splitting then rising"
+        },
+        {
+          "time": 9.1,
+          "observation": "legs vertical in inverted position"
+        }
+      ],
+      "posture": "moving",
+      "evidence": "no audio"
+    },
+    {
+      "id": "V0009",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white trousers",
+      "kind": "motion",
+      "activity": "Swinging down from upside-down position",
+      "label": "swings body down to forward-leaning position",
+      "brief": "The man lowers from the inverted position, his legs trailing behind as his torso pitches forward over the bars.",
+      "detail": "From the vertical inverted posture, P1 brings his legs down behind him while his torso leans forward over the rails, arms straight, ending in a forward-leaning position with the body angled down toward the mat.",
+      "start": 9.3,
+      "end": 9.7,
+      "sequence_group": 9,
+      "execution_time": 9.5,
+      "body_parts": [
+        "legs",
+        "torso",
+        "arms"
+      ],
+      "movement_roles": [
+        "body descent",
+        "torso lean"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 9.3,
+          "observation": "legs coming down, body rotating forward"
+        },
+        {
+          "time": 9.5,
+          "observation": "forward lean, legs trailing behind"
+        },
+        {
+          "time": 9.7,
+          "observation": "deep forward-leaning position on bars"
+        }
+      ],
+      "posture": "moving",
+      "evidence": "no audio"
+    }
+  ],
+  "concurrent_pairs": [],
+  "uncertainties": [
+    "The brief middle shot between the side view and the front view is a transition/crossfade; identity of the person is assumed continuous (P1) but the cut prevents direct frame-by-frame confirmation.",
+    "The shirt graphic text ('United States Gymnastics Development Center') is a static attribute, not an action, and is not transcribed as a title card."
+  ]
+}

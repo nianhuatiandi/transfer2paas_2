@@ -1,0 +1,60 @@
+{
+  "event_id": "V0008",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Struck as a low net shot",
+  "final_observation": "The player lunges forward with the racket extended low toward the net and pushes the shuttle just over the tape, a low net shot rather than an overhead hit.",
+  "evidence": "At the lunge the racket arm is extended forward at chest/net height (not raised overhead), and the shuttle's white blur descends to net level and clears the tape low, consistent with a net shot.",
+  "evidence_times": [
+    10.7,
+    11.0,
+    11.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the shuttle struck as a low net shot or as an overhead hit?",
+    "start": 10.2,
+    "end": 11.9,
+    "alternatives": [
+      "lunges forward and plays a net shot at the net",
+      "steps forward into a lunge while striking the shuttle overhead"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0008_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0008_01",
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Struck as a low net shot",
+      "final_observation": "The player lunges forward with the racket extended low toward the net and pushes the shuttle just over the tape, a low net shot rather than an overhead hit.",
+      "evidence": "At the lunge the racket arm is extended forward at chest/net height (not raised overhead), and the shuttle's white blur descends to net level and clears the tape low, consistent with a net shot.",
+      "evidence_times": [
+        10.7,
+        11.0,
+        11.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

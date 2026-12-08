@@ -1,0 +1,59 @@
+{
+  "event_id": "V0020",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Sits up then immediately rolls onto back",
+  "final_observation": "After sitting up she does not remain seated; she immediately rolls onto her back and lifts her legs.",
+  "evidence": "At processing 18.8 she is seated with hands behind, and by 19.0-19.3 she is already rolling onto her back with legs raised.",
+  "evidence_times": [
+    18.8,
+    19.0,
+    19.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she immediately roll onto her back after sitting up, or does she remain seated before the next movement?",
+    "start": 19.0,
+    "end": 19.4,
+    "alternatives": [
+      "Trial 2 says she transitions to sitting then leans back onto her upper back and shoulders as legs begin to rise; Trial 1 says she comes up to a seated position with knees drawn toward her without mentioning an immediate roll back."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0020_01",
+  "source_window_seconds": [
+    14.0,
+    23.84
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0020_01",
+      "event_id": "V0020",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Sits up then immediately rolls onto back",
+      "final_observation": "After sitting up she does not remain seated; she immediately rolls onto her back and lifts her legs.",
+      "evidence": "At processing 18.8 she is seated with hands behind, and by 19.0-19.3 she is already rolling onto her back with legs raised.",
+      "evidence_times": [
+        18.8,
+        19.0,
+        19.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

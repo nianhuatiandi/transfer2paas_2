@@ -1,0 +1,59 @@
+{
+  "event_id": "V0004",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Arms extended outward with slight backward angle",
+  "final_observation": "She extends both arms outward to the sides with a slight backward sweep as her body begins to turn.",
+  "evidence": "At 2.8-3.2s her arms open laterally; the wall shadow and her torso rotation indicate the arms trail slightly behind her frontal plane rather than being purely perpendicular to her body.",
+  "evidence_times": [
+    2.8,
+    3.0,
+    3.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Are the arms extended slightly backward or purely horizontally outward?",
+    "start": 2.8,
+    "end": 3.2,
+    "alternatives": [
+      "Trial 1 reports arms extending outward and slightly back; Trial 2 reports arms extending horizontally outward."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0004_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0004_01",
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms extended outward with slight backward angle",
+      "final_observation": "She extends both arms outward to the sides with a slight backward sweep as her body begins to turn.",
+      "evidence": "At 2.8-3.2s her arms open laterally; the wall shadow and her torso rotation indicate the arms trail slightly behind her frontal plane rather than being purely perpendicular to her body.",
+      "evidence_times": [
+        2.8,
+        3.0,
+        3.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

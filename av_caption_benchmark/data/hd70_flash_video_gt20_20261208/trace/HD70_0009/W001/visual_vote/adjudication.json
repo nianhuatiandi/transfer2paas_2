@@ -1,0 +1,578 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 9,
+  "excluded_event_ids": [],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm extends to her right side (viewer's left)",
+      "final_observation": "During 0.0–0.3 s the right arm sweeps outward to her right side (toward the viewer's left), reaching full extension before the left arm takes over at 0.3 s.",
+      "evidence": "Frames at 0.0, 0.1, 0.2 show the right arm fully extended toward the viewer's left; at 0.3 the extension transfers to the left arm.",
+      "evidence_times": [
+        0.0,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which direction does the right arm extend during the sweep?",
+        "start": 0.0,
+        "end": 0.3,
+        "alternatives": [
+          "out to her right side",
+          "across her body to her left side"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right arm extends to her right side (viewer's left)",
+          "final_observation": "During 0.0–0.3 s the right arm sweeps outward to her right side (toward the viewer's left), reaching full extension before the left arm takes over at 0.3 s.",
+          "evidence": "Frames at 0.0, 0.1, 0.2 show the right arm fully extended toward the viewer's left; at 0.3 the extension transfers to the left arm.",
+          "evidence_times": [
+            0.0,
+            0.1,
+            0.2,
+            0.3
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm extended to her right side",
+      "final_observation": "In the second part (2.8–3.3 s) the right arm remains extended out to her right side (viewer's left) while the left hand rests on her thigh; the right arm begins lowering only near 3.2–3.3 s.",
+      "evidence": "Frames 2.8–3.1 clearly show the right arm extended to the viewer's left; 3.2–3.3 show it lowering.",
+      "evidence_times": [
+        2.8,
+        2.9,
+        3.0,
+        3.1,
+        3.2,
+        3.3
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which arm is extended out to the side in the second part of this motion?",
+        "start": 2.8,
+        "end": 3.3,
+        "alternatives": [
+          "the right arm raised up and out to the side",
+          "the left arm extended out to her left at shoulder height"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right arm extended to her right side",
+          "final_observation": "In the second part (2.8–3.3 s) the right arm remains extended out to her right side (viewer's left) while the left hand rests on her thigh; the right arm begins lowering only near 3.2–3.3 s.",
+          "evidence": "Frames 2.8–3.1 clearly show the right arm extended to the viewer's left; 3.2–3.3 show it lowering.",
+          "evidence_times": [
+            2.8,
+            2.9,
+            3.0,
+            3.1,
+            3.2,
+            3.3
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm moves outward to her right",
+      "final_observation": "In the first part (4.3–4.7 s) the right arm transitions from a crossed position at the chest to full extension outward to her right side (viewer's left).",
+      "evidence": "Frames 4.3–4.5 show the right arm crossing the body; 4.6–4.7 show it fully extended to the viewer's left.",
+      "evidence_times": [
+        4.3,
+        4.5,
+        4.6,
+        4.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What is the direction of the right arm movement in the first part?",
+        "start": 4.3,
+        "end": 4.7,
+        "alternatives": [
+          "thrusts forward",
+          "sweeps across her torso toward her left"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right arm moves outward to her right",
+          "final_observation": "In the first part (4.3–4.7 s) the right arm transitions from a crossed position at the chest to full extension outward to her right side (viewer's left).",
+          "evidence": "Frames 4.3–4.5 show the right arm crossing the body; 4.6–4.7 show it fully extended to the viewer's left.",
+          "evidence_times": [
+            4.3,
+            4.5,
+            4.6,
+            4.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Left leg steps out to her left, widening the stance",
+      "final_observation": "During 4.3–4.7 s the left leg moves from a feet-together position outward to her left side (viewer's right), creating the wide stance that accompanies the right-arm extension.",
+      "evidence": "At 4.3–4.5 feet are together; at 4.6–4.7 the left leg is clearly extended to the viewer's right in a wide stance.",
+      "evidence_times": [
+        4.3,
+        4.5,
+        4.6,
+        4.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What does the left leg do during the step-out?",
+        "start": 4.3,
+        "end": 4.7,
+        "alternatives": [
+          "kicks the left leg out into a wide stance",
+          "raises the left foot behind her"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0006_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_02",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Left leg steps out to her left, widening the stance",
+          "final_observation": "During 4.3–4.7 s the left leg moves from a feet-together position outward to her left side (viewer's right), creating the wide stance that accompanies the right-arm extension.",
+          "evidence": "At 4.3–4.5 feet are together; at 4.6–4.7 the left leg is clearly extended to the viewer's right in a wide stance.",
+          "evidence_times": [
+            4.3,
+            4.5,
+            4.6,
+            4.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm moves outward to her right",
+      "final_observation": "In the first part (6.5–6.7 s) the right arm sweeps from a crossed/chest position outward to her right side (viewer's left).",
+      "evidence": "Frames 6.5–6.6 show the right arm crossing the body; 6.7 shows it extended to the viewer's left.",
+      "evidence_times": [
+        6.5,
+        6.6,
+        6.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What is the direction of the right arm in the first part?",
+        "start": 6.5,
+        "end": 6.7,
+        "alternatives": [
+          "extends the right arm forward",
+          "sweeps the right arm across her torso to the left"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0008_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right arm moves outward to her right",
+          "final_observation": "In the first part (6.5–6.7 s) the right arm sweeps from a crossed/chest position outward to her right side (viewer's left).",
+          "evidence": "Frames 6.5–6.6 show the right arm crossing the body; 6.7 shows it extended to the viewer's left.",
+          "evidence_times": [
+            6.5,
+            6.6,
+            6.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm extended to her right side",
+      "final_observation": "In the second part (6.8–7.4 s) the right arm remains extended out to her right side (viewer's left) while the left hand rests on her thigh; it begins lowering near 7.3–7.4 s.",
+      "evidence": "Frames 6.8–7.2 show the right arm fully extended to the viewer's left; 7.3–7.4 show it lowering.",
+      "evidence_times": [
+        6.8,
+        7.0,
+        7.2,
+        7.3,
+        7.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which arm is extended out to the side in the second part?",
+        "start": 6.8,
+        "end": 7.4,
+        "alternatives": [
+          "the right arm raised up and out to the side",
+          "the left arm lifted out to her left at shoulder height"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0008_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_02",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right arm extended to her right side",
+          "final_observation": "In the second part (6.8–7.4 s) the right arm remains extended out to her right side (viewer's left) while the left hand rests on her thigh; it begins lowering near 7.3–7.4 s.",
+          "evidence": "Frames 6.8–7.2 show the right arm fully extended to the viewer's left; 7.3–7.4 show it lowering.",
+          "evidence_times": [
+            6.8,
+            7.0,
+            7.2,
+            7.3,
+            7.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Step-in-place continues while the right hand drops from the chest to the side and begins to rise",
+      "final_observation": "Within the reviewed 8.4-9.0 s portion the in-place stepping continues, but the hand-to-chest does not persist: the right hand leaves the chest, lowering to the waist/side and then starting to rise into the raised-hand gesture.",
+      "evidence": "At processing ~8.4 s the right hand is held at the chest; by ~8.6 s it has dropped to waist level, at ~8.8 s it is at the side, and at ~9.0 s it is raised with the index finger up, while the feet keep stepping in place.",
+      "evidence_times": [
+        8.4,
+        8.6,
+        8.8,
+        9.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the step-in-place with hand-to-chest continue past 8.4 seconds?",
+        "start": 8.4,
+        "end": 9.0,
+        "alternatives": [
+          "the step-in-place continues through 9.0 with the hand lowering toward the waist",
+          "the step-in-place ends at 8.4 and the next phase begins at 8.5"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Step-in-place continues while the right hand drops from the chest to the side and begins to rise",
+          "final_observation": "Within the reviewed 8.4-9.0 s portion the in-place stepping continues, but the hand-to-chest does not persist: the right hand leaves the chest, lowering to the waist/side and then starting to rise into the raised-hand gesture.",
+          "evidence": "At processing ~8.4 s the right hand is held at the chest; by ~8.6 s it has dropped to waist level, at ~8.8 s it is at the side, and at ~9.0 s it is raised with the index finger up, while the feet keep stepping in place.",
+          "evidence_times": [
+            8.4,
+            8.6,
+            8.8,
+            9.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right hand raised at chest/shoulder height in a call-me/shaka gesture",
+      "final_observation": "Throughout the segment the woman repeatedly raises her right hand to about chest-to-shoulder height in front of her torso, forming a gesture with the thumb and little finger extended while the middle fingers are curled (a 'call-me'/shaka-style sign), rather than an open palm or a fist.",
+      "evidence": "In the supplied frames the right hand (her right, image-left) is lifted in front of the chest/shoulder with thumb and pinky out and other fingers curled at multiple moments (e.g., local ~1.0s, ~2.0s, ~4.5s, ~6.5s, ~9.0s), confirming the raised position and shaka/call-me hand form.",
+      "evidence_times": [
+        9.41,
+        10.41,
+        12.91,
+        14.91,
+        17.41
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What is the position and form of the raised right hand?",
+        "start": 9.0,
+        "end": 17.8,
+        "alternatives": [
+          "hand raised up toward the face/cheek",
+          "index finger pointing upward near shoulder height, held steadily"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        8.4,
+        18.4
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G004",
+          "source_window_seconds": [
+            8.4,
+            18.4
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G004/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right hand raised at chest/shoulder height in a call-me/shaka gesture",
+          "final_observation": "Throughout the segment the woman repeatedly raises her right hand to about chest-to-shoulder height in front of her torso, forming a gesture with the thumb and little finger extended while the middle fingers are curled (a 'call-me'/shaka-style sign), rather than an open palm or a fist.",
+          "evidence": "In the supplied frames the right hand (her right, image-left) is lifted in front of the chest/shoulder with thumb and pinky out and other fingers curled at multiple moments (e.g., local ~1.0s, ~2.0s, ~4.5s, ~6.5s, ~9.0s), confirming the raised position and shaka/call-me hand form.",
+          "evidence_times": [
+            9.41,
+            10.41,
+            12.91,
+            14.91,
+            17.41
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G004/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right hand raised in repeated cycles",
+      "final_observation": "Within the span the right-hand-forward motion (hand lifted with index finger raised) is repeated in cycles, alternating with the hand dropping back to the waist, rather than being held as a single static pose.",
+      "evidence": "On the processing clock the hand is up at ~18.0, returns to the waist at ~18.2, is up again at ~18.4, drops to the waist at ~18.7, is up at ~19.0, and drops again at ~19.2; this up/down alternation continues through ~20.8, showing repeated cycles rather than one held pose.",
+      "evidence_times": [
+        18.0,
+        18.2,
+        18.4,
+        18.7,
+        19.0,
+        19.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the right-arm-forward motion repeated in cycles or held as a single pose?",
+        "start": 18.0,
+        "end": 20.8,
+        "alternatives": [
+          "repeatedly thrusts the right arm forward with a wide step-out, cycling continuously",
+          "thrusts the right arm forward once and holds the extended-arm wide stance until the clip ends"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0011_01",
+      "source_window_seconds": [
+        14.0,
+        21.011775
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            21.011775
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right hand raised in repeated cycles",
+          "final_observation": "Within the span the right-hand-forward motion (hand lifted with index finger raised) is repeated in cycles, alternating with the hand dropping back to the waist, rather than being held as a single static pose.",
+          "evidence": "On the processing clock the hand is up at ~18.0, returns to the waist at ~18.2, is up again at ~18.4, drops to the waist at ~18.7, is up at ~19.0, and drops again at ~19.2; this up/down alternation continues through ~20.8, showing repeated cycles rather than one held pose.",
+          "evidence_times": [
+            18.0,
+            18.2,
+            18.4,
+            18.7,
+            19.0,
+            19.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

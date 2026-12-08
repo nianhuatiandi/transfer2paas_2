@@ -1,0 +1,58 @@
+{
+  "event_id": "V0043",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Straightens back to standing",
+  "final_observation": "The third person straightens back to an upright standing posture after bending.",
+  "evidence": "At local 9.5 (processing 23.514) his torso is bent forward with the racket head lowered toward the floor; by local 9.7 (23.714) he stands upright again.",
+  "evidence_times": [
+    23.514,
+    23.714
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the third person straighten back to standing after bending, or remain bent?",
+    "start": 23.324041666666666,
+    "end": 23.624041666666667,
+    "alternatives": [
+      "He straightens back to standing after reaching down",
+      "He stays bent until the clip ends"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0043_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0043_01",
+      "event_id": "V0043",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Straightens back to standing",
+      "final_observation": "The third person straightens back to an upright standing posture after bending.",
+      "evidence": "At local 9.5 (processing 23.514) his torso is bent forward with the racket head lowered toward the floor; by local 9.7 (23.714) he stands upright again.",
+      "evidence_times": [
+        23.514,
+        23.714
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

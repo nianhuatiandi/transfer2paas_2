@@ -1,0 +1,32 @@
+{
+  "stage": "grouped_visual_dispute",
+  "signature": "62c76f1d9a35d017ad7a028f7872592d77d5c733119985a3e94061e7eea26b3e",
+  "inference": {
+    "base_url": "https://token-plan.maas.qianwenaiapi.com/compatible-mode/v1",
+    "model": "qwen3.8-flash",
+    "max_tokens": 16384,
+    "extra_body": {
+      "enable_thinking": true,
+      "thinking_budget": 8192,
+      "temperature": 0.15
+    },
+    "api_style": "qwen_chat",
+    "image_detail": "auto",
+    "transport": "requests"
+  },
+  "prompt_sha256": "9e789dd4a0f719e0a7d4c10f98ecec8fa3d59f5eaa5b0d72b84be9da652079e0",
+  "attachments": [
+    {
+      "kind": "video",
+      "sha256": "3be69d3962004025a9765fbce9555ef08f10b17a16ed82ebdd7b1290c2f6f926",
+      "fps": 10
+    }
+  ],
+  "image_count": 0,
+  "audio_count": 0,
+  "estimated_media_base64_bytes": 8412780,
+  "provenance": {
+    "task_sha256": "acd69081cadd08a1109a8ecd48c3fd9b2af8303d38fe0f4da1a1d11cc357c440"
+  },
+  "api_call_made": false
+}

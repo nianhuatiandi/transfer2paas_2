@@ -1,0 +1,57 @@
+{
+  "event_id": "V0003",
+  "status": "unresolved",
+  "keep_event": true,
+  "final_label": "First kick (leg side uncertain)",
+  "final_observation": "He performs a kick with the knee raised and leg extended forward in left profile; the side-on view does not allow confident identification of which leg (left vs right) is used.",
+  "evidence": "At ~1.9s the leg lifts with knee up and at ~2.1s extends forward while the opposite foot stays planted; near/far leg occlusion in the profile makes the kicking leg's side ambiguous.",
+  "evidence_times": [
+    1.9,
+    2.1
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Which leg is used for this first kick?",
+    "start": 1.7,
+    "end": 2.5,
+    "alternatives": [
+      "Trial 2 specifies the right leg; Trial 1 says 'one leg' without specifying."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0003_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0003_01",
+      "event_id": "V0003",
+      "status": "unresolved",
+      "keep_event": true,
+      "final_label": "First kick (leg side uncertain)",
+      "final_observation": "He performs a kick with the knee raised and leg extended forward in left profile; the side-on view does not allow confident identification of which leg (left vs right) is used.",
+      "evidence": "At ~1.9s the leg lifts with knee up and at ~2.1s extends forward while the opposite foot stays planted; near/far leg occlusion in the profile makes the kicking leg's side ambiguous.",
+      "evidence_times": [
+        1.9,
+        2.1
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

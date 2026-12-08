@@ -1,0 +1,431 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "young gymnast in a red and white sleeveless leotard/outfit, short hair"
+    },
+    {
+      "id": "P2",
+      "appearance": "coach in a black short-sleeve shirt and red track pants, standing between the parallel bars"
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "young gymnast in red and white",
+      "kind": "state",
+      "activity": "preparing to mount the parallel bars",
+      "label": "standing still facing the coach",
+      "brief": "The gymnast stands upright on the mat to the left, facing the coach.",
+      "detail": "At the start the gymnast is motionless on the left side of the frame, body upright and oriented toward the coach between the bars, arms relaxed at the sides.",
+      "start": 0.0,
+      "end": 1.0,
+      "sequence_group": 1,
+      "execution_time": 0.5,
+      "body_parts": [
+        "legs",
+        "torso",
+        "arms"
+      ],
+      "movement_roles": [
+        "standing"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "gymnast standing upright on left facing coach"
+        },
+        {
+          "time": 0.5,
+          "observation": "gymnast still standing in same place"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P2",
+      "actor": "coach in black shirt and red pants",
+      "kind": "gesture",
+      "activity": "instructing the gymnast before the mount",
+      "label": "moving arms while standing between the bars",
+      "brief": "The coach stands between the bars and shifts his arms outward in a gesturing motion.",
+      "detail": "The coach remains planted between the parallel bars while his arms move slightly away from his body and then back, a small instructive gesture.",
+      "start": 0.0,
+      "end": 1.6,
+      "sequence_group": 1,
+      "execution_time": 0.8,
+      "body_parts": [
+        "arms",
+        "hands"
+      ],
+      "movement_roles": [
+        "gesturing"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "coach arms slightly out"
+        },
+        {
+          "time": 0.5,
+          "observation": "coach arms extended a bit more outward"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "young gymnast in red and white",
+      "kind": "motion",
+      "activity": "approaching the parallel bars",
+      "label": "running toward the bars",
+      "brief": "The gymnast moves from the left across the mat toward the parallel bars.",
+      "detail": "The gymnast begins stepping and then running to the right, leaning the torso forward and pumping the legs as she closes the distance to the bars.",
+      "start": 1.0,
+      "end": 1.8,
+      "sequence_group": 2,
+      "execution_time": 1.4,
+      "body_parts": [
+        "legs",
+        "torso"
+      ],
+      "movement_roles": [
+        "running"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.2,
+          "observation": "gymnast in motion moving right"
+        },
+        {
+          "time": 1.5,
+          "observation": "gymnast bent forward running toward bars"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P1",
+      "actor": "young gymnast in red and white",
+      "kind": "motion",
+      "activity": "mounting the parallel bars",
+      "label": "leaping up to grasp the bar",
+      "brief": "The gymnast jumps upward and places her hands on the bar.",
+      "detail": "From the run the gymnast springs upward, arms reaching overhead, and catches the bar with both hands while her body rises and her legs swing beneath.",
+      "start": 1.8,
+      "end": 2.5,
+      "sequence_group": 3,
+      "execution_time": 2.1,
+      "body_parts": [
+        "arms",
+        "hands",
+        "legs"
+      ],
+      "movement_roles": [
+        "jumping",
+        "grasping"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.0,
+          "observation": "gymnast airborne reaching bar"
+        },
+        {
+          "time": 2.2,
+          "observation": "gymnast hanging from bar with hands"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P2",
+      "actor": "coach in black shirt and red pants",
+      "kind": "gesture",
+      "activity": "directing the gymnast during the mount",
+      "label": "pointing with an extended arm",
+      "brief": "The coach extends one arm and points toward the gymnast as she swings.",
+      "detail": "While the gymnast hangs and swings on the bar, the coach stretches his right arm out to the side with a pointing finger, then brings it back.",
+      "start": 2.2,
+      "end": 2.7,
+      "sequence_group": 3,
+      "execution_time": 2.4,
+      "body_parts": [
+        "arm",
+        "hand"
+      ],
+      "movement_roles": [
+        "pointing"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.2,
+          "observation": "coach arm extended pointing right"
+        },
+        {
+          "time": 2.5,
+          "observation": "coach still pointing as gymnast swings"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0006",
+      "actor_id": "P1",
+      "actor": "young gymnast in red and white",
+      "kind": "motion",
+      "activity": "swinging on the parallel bars",
+      "label": "swinging the body through the bar",
+      "brief": "The gymnast swings her hanging body forward and upward around the bar.",
+      "detail": "Holding the bar with both hands, the gymnast lets her body and legs arc from a hanging position up toward horizontal and then toward vertical, a continuous swinging motion.",
+      "start": 2.5,
+      "end": 4.0,
+      "sequence_group": 4,
+      "execution_time": 3.2,
+      "body_parts": [
+        "torso",
+        "legs",
+        "hands"
+      ],
+      "movement_roles": [
+        "swinging"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.7,
+          "observation": "body near horizontal swinging"
+        },
+        {
+          "time": 3.5,
+          "observation": "legs rising toward vertical"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0007",
+      "actor_id": "P2",
+      "actor": "coach in black shirt and red pants",
+      "kind": "motion",
+      "activity": "spotting the gymnast on the bars",
+      "label": "placing hands on the gymnast to support her",
+      "brief": "The coach reaches up and holds the gymnast's body to support her swing.",
+      "detail": "The coach moves his hands onto the gymnast's torso and hips and keeps them there, lifting and steadying her as she swings up, with his arms raised overhead.",
+      "start": 2.7,
+      "end": 5.5,
+      "sequence_group": 4,
+      "execution_time": 4.1,
+      "body_parts": [
+        "arms",
+        "hands"
+      ],
+      "movement_roles": [
+        "supporting",
+        "spotting"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 3.0,
+          "observation": "coach hands on gymnast torso"
+        },
+        {
+          "time": 4.5,
+          "observation": "coach arms raised holding gymnast"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0008",
+      "actor_id": "P1",
+      "actor": "young gymnast in red and white",
+      "kind": "motion",
+      "activity": "holding a vertical position on the bars",
+      "label": "raising the legs to vertical",
+      "brief": "The gymnast brings her legs up to a straight vertical line above the bar.",
+      "detail": "With hands on the bar and the coach's support, the gymnast's body rises so that her legs extend upward in a vertical line, holding this inverted support position.",
+      "start": 4.0,
+      "end": 5.0,
+      "sequence_group": 5,
+      "execution_time": 4.5,
+      "body_parts": [
+        "legs",
+        "torso",
+        "hands"
+      ],
+      "movement_roles": [
+        "raising",
+        "holding"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 4.2,
+          "observation": "legs vertical above bar"
+        },
+        {
+          "time": 4.7,
+          "observation": "vertical leg position held"
+        }
+      ],
+      "visible_text": "",
+      "posture": "lying",
+      "evidence": ""
+    },
+    {
+      "id": "V0009",
+      "actor_id": "P1",
+      "actor": "young gymnast in red and white",
+      "kind": "motion",
+      "activity": "moving into a support position on the bars",
+      "label": "lowering the legs forward into a horizontal support",
+      "brief": "The gymnast brings her legs down from vertical to a horizontal position in front of her while supporting on her arms.",
+      "detail": "From the vertical position the gymnast lowers her legs forward until her body is supported on straight arms with the legs extended horizontally ahead, an L-shaped support on the bar.",
+      "start": 5.0,
+      "end": 6.2,
+      "sequence_group": 6,
+      "execution_time": 5.6,
+      "body_parts": [
+        "legs",
+        "arms",
+        "torso"
+      ],
+      "movement_roles": [
+        "lowering",
+        "supporting"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 5.5,
+          "observation": "legs horizontal forward, arms supporting"
+        },
+        {
+          "time": 6.0,
+          "observation": "horizontal support held"
+        }
+      ],
+      "visible_text": "",
+      "posture": "lying",
+      "evidence": ""
+    },
+    {
+      "id": "V0010",
+      "actor_id": "P2",
+      "actor": "coach in black shirt and red pants",
+      "kind": "motion",
+      "activity": "releasing the spot",
+      "label": "withdrawing the hands and standing back",
+      "brief": "The coach takes his hands off the gymnast and lowers his arms.",
+      "detail": "As the gymnast holds the support position, the coach removes his hands from her body, lowers his raised arms, and steps slightly back to watch.",
+      "start": 5.5,
+      "end": 6.5,
+      "sequence_group": 6,
+      "execution_time": 6.0,
+      "body_parts": [
+        "arms",
+        "hands"
+      ],
+      "movement_roles": [
+        "releasing"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 6.0,
+          "observation": "coach hands off, arms lowering"
+        },
+        {
+          "time": 6.2,
+          "observation": "coach arms down watching"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0011",
+      "actor_id": "P1",
+      "actor": "young gymnast in red and white",
+      "kind": "motion",
+      "activity": "continuing the routine on the bars",
+      "label": "swinging the legs around the bar",
+      "brief": "The gymnast swings her legs from the horizontal support around and back toward the bar.",
+      "detail": "From the horizontal support the gymnast rotates her body and swings her legs around, ending seated on the bar with the legs extended, while the coach stands watching.",
+      "start": 6.5,
+      "end": 7.3,
+      "sequence_group": 7,
+      "execution_time": 6.9,
+      "body_parts": [
+        "legs",
+        "torso",
+        "hands"
+      ],
+      "movement_roles": [
+        "swinging",
+        "rotating"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 6.7,
+          "observation": "legs swinging around"
+        },
+        {
+          "time": 7.2,
+          "observation": "gymnast on bar legs extended"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0001",
+      "right_id": "V0002",
+      "evidence": "gymnast standing while coach gestures at the same time"
+    },
+    {
+      "left_id": "V0006",
+      "right_id": "V0007",
+      "evidence": "gymnast swings while coach supports her"
+    },
+    {
+      "left_id": "V0009",
+      "right_id": "V0010",
+      "evidence": "gymnast moves into support as coach withdraws hands"
+    }
+  ],
+  "uncertainties": [
+    "The exact number of swing cycles is not resolvable at this frame rate; the swing is described as a continuous motion.",
+    "Whether the gymnast's feet ever contact the bar or a springboard during the mount is not clearly visible."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "event_id": "V0012",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Girl lowers her right arm from forward",
+  "final_observation": "The lowered arm is the girl's right arm, which was extended forward toward the coach and then brought down to her side; it is not a generally raised arm.",
+  "evidence": "At the left edge the visible right arm is extended forward just before the scope and is seen dropping to the side within the scope.",
+  "evidence_times": [
+    16.514,
+    16.814
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the lowered arm the right arm extended forward or a generally raised arm?",
+    "start": 16.549866666666667,
+    "end": 16.849866666666667,
+    "alternatives": [
+      "A raised arm blurred in motion is lowered to the side",
+      "The right arm extended forward at shoulder height is lowered to the side"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0012_01",
+  "source_window_seconds": [
+    14.0,
+    20.887533
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0012_01",
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Girl lowers her right arm from forward",
+      "final_observation": "The lowered arm is the girl's right arm, which was extended forward toward the coach and then brought down to her side; it is not a generally raised arm.",
+      "evidence": "At the left edge the visible right arm is extended forward just before the scope and is seen dropping to the side within the scope.",
+      "evidence_times": [
+        16.514,
+        16.814
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

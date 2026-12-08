@@ -1,0 +1,59 @@
+{
+  "event_id": "V0011",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Shuttle sent toward far side",
+  "final_observation": "The swing visibly sends the shuttlecock toward the far side.",
+  "evidence": "A white streak travels rightward near the top of the frame at 4.8-5.2 after contact.",
+  "evidence_times": [
+    4.8,
+    5.0,
+    5.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the shuttlecock visibly sent toward the far side as a result of this swing?",
+    "start": 4.6,
+    "end": 5.2,
+    "alternatives": [
+      "Trial 1: immediately afterward a shuttlecock is seen traveling across the court toward the far side"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0011_02",
+  "source_window_seconds": [
+    0.0,
+    6.589917
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        6.589917
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0011_02",
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Shuttle sent toward far side",
+      "final_observation": "The swing visibly sends the shuttlecock toward the far side.",
+      "evidence": "A white streak travels rightward near the top of the frame at 4.8-5.2 after contact.",
+      "evidence_times": [
+        4.8,
+        5.0,
+        5.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

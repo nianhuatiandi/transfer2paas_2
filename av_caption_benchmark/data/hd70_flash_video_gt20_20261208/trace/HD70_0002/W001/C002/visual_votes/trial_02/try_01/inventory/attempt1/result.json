@@ -1,0 +1,257 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Man with short dark hair and a mustache, wearing a purple t-shirt and black shorts, holding a red-and-white badminton racket in his right hand."
+    },
+    {
+      "id": "P2",
+      "appearance": "Man with dark hair in a light blue shirt with a dark collar, positioned in the right foreground, partly out of focus."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Man in purple shirt",
+      "kind": "motion",
+      "activity": "Practicing overhead badminton strokes on an indoor court",
+      "label": "First overhead racket swing",
+      "brief": "P1 raises his left hand and swings the racket overhead once, then lowers it.",
+      "detail": "P1 stands with the racket held low in his right hand and his gaze upward; he lifts his empty left hand, draws the racket up beside his head, then arcs it over and down past his right side in a single swing, ending with the racket lowered and his arms coming down.",
+      "start": 0.5,
+      "end": 2.0,
+      "sequence_group": 1,
+      "execution_time": 1.5,
+      "body_parts": [
+        "right arm",
+        "left arm",
+        "racket",
+        "head"
+      ],
+      "movement_roles": [
+        "agent",
+        "tool"
+      ],
+      "phases": [
+        "left-hand raise",
+        "racket backswing",
+        "overhead swing",
+        "follow-through"
+      ],
+      "evidence_frames": [
+        {
+          "time": 0.5,
+          "observation": "left hand raised, racket low in right hand, looking up"
+        },
+        {
+          "time": 1.5,
+          "observation": "racket arcing overhead, body tilted back"
+        },
+        {
+          "time": 2.0,
+          "observation": "racket lowered at side after swing"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Man in purple shirt",
+      "kind": "motion",
+      "activity": "Practicing overhead badminton strokes on an indoor court",
+      "label": "Second overhead racket swing",
+      "brief": "P1 again raises his left hand and swings the racket overhead once.",
+      "detail": "From a standing position with the racket low, P1 lifts his left hand and brings the racket up near his face, then swings it over his head and down to his side, finishing with the racket lowered and arms down.",
+      "start": 3.0,
+      "end": 4.2,
+      "sequence_group": 2,
+      "execution_time": 3.6,
+      "body_parts": [
+        "right arm",
+        "left arm",
+        "racket",
+        "head"
+      ],
+      "movement_roles": [
+        "agent",
+        "tool"
+      ],
+      "phases": [
+        "left-hand raise",
+        "racket backswing",
+        "overhead swing",
+        "follow-through"
+      ],
+      "evidence_frames": [
+        {
+          "time": 3.0,
+          "observation": "left hand up, racket raised near face"
+        },
+        {
+          "time": 3.5,
+          "observation": "racket swinging overhead"
+        },
+        {
+          "time": 4.0,
+          "observation": "racket down at side"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Man in purple shirt",
+      "kind": "motion",
+      "activity": "Practicing overhead badminton strokes on an indoor court",
+      "label": "Third overhead racket swing",
+      "brief": "P1 raises his left hand and swings the racket overhead once more.",
+      "detail": "P1 lifts his empty left hand and brings the racket up beside his head, then arcs it over and down past his right side in one swing, ending with the racket lowered.",
+      "start": 5.0,
+      "end": 6.5,
+      "sequence_group": 3,
+      "execution_time": 5.8,
+      "body_parts": [
+        "right arm",
+        "left arm",
+        "racket",
+        "head"
+      ],
+      "movement_roles": [
+        "agent",
+        "tool"
+      ],
+      "phases": [
+        "left-hand raise",
+        "racket backswing",
+        "overhead swing",
+        "follow-through"
+      ],
+      "evidence_frames": [
+        {
+          "time": 5.0,
+          "observation": "left hand raised, racket up"
+        },
+        {
+          "time": 6.0,
+          "observation": "racket overhead mid-swing"
+        },
+        {
+          "time": 6.5,
+          "observation": "racket lowered after swing"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P1",
+      "actor": "Man in purple shirt",
+      "kind": "motion",
+      "activity": "Practicing overhead badminton strokes on an indoor court",
+      "label": "Fourth overhead racket swing",
+      "brief": "P1 raises his left hand and swings the racket overhead again.",
+      "detail": "P1 lifts his left hand and brings the racket up near his face, then swings it over his head and down to his side, finishing with the racket lowered and arms coming down.",
+      "start": 7.5,
+      "end": 8.5,
+      "sequence_group": 4,
+      "execution_time": 8.0,
+      "body_parts": [
+        "right arm",
+        "left arm",
+        "racket",
+        "head"
+      ],
+      "movement_roles": [
+        "agent",
+        "tool"
+      ],
+      "phases": [
+        "left-hand raise",
+        "racket backswing",
+        "overhead swing",
+        "follow-through"
+      ],
+      "evidence_frames": [
+        {
+          "time": 7.5,
+          "observation": "left hand up, racket raised near face"
+        },
+        {
+          "time": 8.0,
+          "observation": "racket swinging overhead"
+        },
+        {
+          "time": 8.5,
+          "observation": "racket down at side"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P2",
+      "actor": "Man in light blue shirt",
+      "kind": "visible_speech",
+      "activity": "Observing and talking while P1 practices",
+      "label": "Speaking",
+      "brief": "P2, in the foreground, moves his mouth as if speaking.",
+      "detail": "P2 stands in the right foreground facing toward P1; his mouth opens and closes across several frames, indicating continuous speech while he watches.",
+      "start": 2.0,
+      "end": 8.5,
+      "sequence_group": 1,
+      "execution_time": 5.0,
+      "body_parts": [
+        "head",
+        "mouth"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.5,
+          "observation": "P2 mouth slightly open in profile"
+        },
+        {
+          "time": 5.5,
+          "observation": "P2 mouth open"
+        },
+        {
+          "time": 7.0,
+          "observation": "P2 mouth open mid-speech"
+        }
+      ],
+      "posture": "standing",
+      "evidence": "mouth opening and closing across frames"
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0002",
+      "right_id": "V0005",
+      "evidence": "P2 visible and speaking in foreground while P1 swings"
+    },
+    {
+      "left_id": "V0003",
+      "right_id": "V0005",
+      "evidence": "P2 mouth open in foreground during P1's swing"
+    },
+    {
+      "left_id": "V0004",
+      "right_id": "V0005",
+      "evidence": "P2 speaking in foreground during P1's swing"
+    }
+  ],
+  "uncertainties": [
+    "Whether P1 actually strikes a shuttlecock is not visible; only the empty-hand raise and racket swing are observable.",
+    "P2's exact words and whether he is instructing are not determinable from visuals alone."
+  ]
+}

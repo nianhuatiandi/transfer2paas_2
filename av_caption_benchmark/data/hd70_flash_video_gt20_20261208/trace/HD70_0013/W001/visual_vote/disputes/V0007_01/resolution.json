@@ -1,0 +1,60 @@
+{
+  "event_id": "V0007",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Arms reach forward/up",
+  "final_observation": "While crouched she reaches both arms forward and upward toward the high bar's end and the diagonal support cable; this is a deliberate reach, not simply standing upright without arm action.",
+  "evidence": "Frames 5.6-6.0 s show both arms extended forward/up toward the support structure.",
+  "evidence_times": [
+    5.6,
+    5.8,
+    6.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the gymnast reach both arms forward and upward toward the bar's end and the diagonal support cable while standing, or does she simply stand upright without a specific arm reach?",
+    "start": 5.5,
+    "end": 6.0,
+    "alternatives": [
+      "Trial 1: extends arms forward and upward toward the bar's end and the overhead cable, preparing to leave the bar",
+      "Trial 2: stands upright on the bar (no arm reach described)"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0007_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0007_01",
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms reach forward/up",
+      "final_observation": "While crouched she reaches both arms forward and upward toward the high bar's end and the diagonal support cable; this is a deliberate reach, not simply standing upright without arm action.",
+      "evidence": "Frames 5.6-6.0 s show both arms extended forward/up toward the support structure.",
+      "evidence_times": [
+        5.6,
+        5.8,
+        6.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

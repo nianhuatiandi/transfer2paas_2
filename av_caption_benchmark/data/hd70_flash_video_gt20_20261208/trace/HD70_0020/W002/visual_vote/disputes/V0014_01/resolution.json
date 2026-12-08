@@ -1,0 +1,55 @@
+{
+  "event_id": "V0014",
+  "status": "resolved",
+  "keep_event": false,
+  "final_label": "",
+  "final_observation": "",
+  "evidence": "The wide-angle camera shift occurs only at 8.3, after this interval; within 7.2-8.1 the shot is still close-up and the knee at 7.7 is merely chambered, not extended forward, so the described post-shift kick does not occur here.",
+  "evidence_times": [
+    7.7,
+    8.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 7.2,
+    "end": 8.1
+  },
+  "folder": "V0014_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0014_01",
+      "event_id": "V0014",
+      "actor_id": "C001-P1",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "The wide-angle camera shift occurs only at 8.3, after this interval; within 7.2-8.1 the shot is still close-up and the knee at 7.7 is merely chambered, not extended forward, so the described post-shift kick does not occur here.",
+      "evidence_times": [
+        7.7,
+        8.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

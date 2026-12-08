@@ -1,0 +1,60 @@
+{
+  "event_id": "V0003",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Man raises right hand with curled fingers in a small up-and-down shaking gesture",
+  "final_observation": "During the raised-hand portion, the man's fingers are curled into a loose hand shape with a small up-and-down shaking motion, not an open flat palm.",
+  "evidence": "At 1.3s the raised right hand shows curled fingers; at 1.6s the hand is in a similar curled position slightly higher; at 1.9s the curled hand persists with minor vertical displacement indicating a shaking motion.",
+  "evidence_times": [
+    1.3,
+    1.6,
+    1.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "During the raised-hand portion of this gesture, is the palm open and flat, or are the fingers curled with a small up-and-down shaking motion?",
+    "start": 1.1,
+    "end": 2.0,
+    "alternatives": [
+      "Trial 1: palm open and held still at chest level.",
+      "Trial 2: fingers curled with a small up-and-down shake at shoulder height."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0003_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0003_01",
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Man raises right hand with curled fingers in a small up-and-down shaking gesture",
+      "final_observation": "During the raised-hand portion, the man's fingers are curled into a loose hand shape with a small up-and-down shaking motion, not an open flat palm.",
+      "evidence": "At 1.3s the raised right hand shows curled fingers; at 1.6s the hand is in a similar curled position slightly higher; at 1.9s the curled hand persists with minor vertical displacement indicating a shaking motion.",
+      "evidence_times": [
+        1.3,
+        1.6,
+        1.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,56 @@
+{
+  "event_id": "V0015",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Extends an arm toward the right side of the frame in a punch",
+  "final_observation": "From the profile stance facing right, the man thrusts his right arm forward toward screen-right in a fully extended punch and then retracts it to the guard.",
+  "evidence": "At 8.507s the right arm begins extending; at 8.607s the arm is fully extended horizontally toward screen-right; at 8.707s the hand returns to guard.",
+  "evidence_times": [
+    8.507,
+    8.607,
+    8.707
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 8.403,
+    "end": 8.803
+  },
+  "folder": "V0015_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0015_01",
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Extends an arm toward the right side of the frame in a punch",
+      "final_observation": "From the profile stance facing right, the man thrusts his right arm forward toward screen-right in a fully extended punch and then retracts it to the guard.",
+      "evidence": "At 8.507s the right arm begins extending; at 8.607s the arm is fully extended horizontally toward screen-right; at 8.707s the hand returns to guard.",
+      "evidence_times": [
+        8.507,
+        8.607,
+        8.707
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,54 @@
+{
+  "event_id": "V0026",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Pink girl lowers arms into squat",
+  "final_observation": "P2 brings her arms down in front of her and bends her knees to lower into a squat.",
+  "evidence": "At 12.1 her arms come down in front and knees bend; by 12.4 she is in a deep squat preparing to flip.",
+  "evidence_times": [
+    12.1,
+    12.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 12.011,
+    "end": 12.511
+  },
+  "folder": "V0026_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0026_01",
+      "event_id": "V0026",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl lowers arms into squat",
+      "final_observation": "P2 brings her arms down in front of her and bends her knees to lower into a squat.",
+      "evidence": "At 12.1 her arms come down in front and knees bend; by 12.4 she is in a deep squat preparing to flip.",
+      "evidence_times": [
+        12.1,
+        12.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

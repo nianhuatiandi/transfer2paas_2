@@ -1,0 +1,58 @@
+{
+  "event_id": "V0001",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "standing/planted at swing start",
+  "final_observation": "At the start of the swing P1's feet were planted in a standing swing posture; she only shifted and stepped out of frame afterward.",
+  "evidence": "Frames 0.0-0.2 s show feet apart and planted during the overhead swing; movement out of frame appears by 0.5 s.",
+  "evidence_times": [
+    0.0,
+    0.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Was P1's posture moving or standing at the start of the swing?",
+    "start": 0.0,
+    "end": 0.6,
+    "alternatives": [
+      "moving",
+      "standing"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0001_02",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0001_02",
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "standing/planted at swing start",
+      "final_observation": "At the start of the swing P1's feet were planted in a standing swing posture; she only shifted and stepped out of frame afterward.",
+      "evidence": "Frames 0.0-0.2 s show feet apart and planted during the overhead swing; movement out of frame appears by 0.5 s.",
+      "evidence_times": [
+        0.0,
+        0.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

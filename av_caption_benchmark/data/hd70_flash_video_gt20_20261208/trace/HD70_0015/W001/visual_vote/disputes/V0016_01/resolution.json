@@ -1,0 +1,56 @@
+{
+  "event_id": "V0016",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Mouth movement begins at 16.95 s",
+  "final_observation": "No visible mouth movement occurs during the reviewed 16.55–16.95 s portion; the coach's mouth is closed, so visible speech does not begin until 16.95 s.",
+  "evidence": "The only in-scope frame shows the coach's face neutral with the mouth closed, indicating speech had not yet started.",
+  "evidence_times": [
+    16.814
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does visible mouth movement begin at 16.55 s or not until 16.95 s?",
+    "start": 16.549866666666667,
+    "end": 16.949866666666665,
+    "alternatives": [
+      "Mouth movement is visible from 16.55 s onward",
+      "Mouth movement is first reported at 16.95 s"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0016_01",
+  "source_window_seconds": [
+    14.0,
+    20.887533
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0016_01",
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Mouth movement begins at 16.95 s",
+      "final_observation": "No visible mouth movement occurs during the reviewed 16.55–16.95 s portion; the coach's mouth is closed, so visible speech does not begin until 16.95 s.",
+      "evidence": "The only in-scope frame shows the coach's face neutral with the mouth closed, indicating speech had not yet started.",
+      "evidence_times": [
+        16.814
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

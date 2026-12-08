@@ -1,0 +1,62 @@
+{
+  "event_id": "V0008",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "high kick begins and ends",
+  "final_observation": "The left man's high kick begins at about 5.0 seconds, reaches its peak around 5.2-5.5 seconds, and ends by about 5.7 seconds as the leg returns to the stance.",
+  "evidence": "Leg rises at 5.0, fully extended high at 5.2-5.5, descending at 5.7, back in stance at 5.8.",
+  "evidence_times": [
+    5.0,
+    5.2,
+    5.5,
+    5.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "When does the high kick begin and end?",
+    "start": 4.8,
+    "end": 6.0,
+    "alternatives": [
+      "Begins at 5.0 and ends at 6.0 seconds.",
+      "Begins at 4.8 and ends at 5.8 seconds."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0008_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0008_01",
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "high kick begins and ends",
+      "final_observation": "The left man's high kick begins at about 5.0 seconds, reaches its peak around 5.2-5.5 seconds, and ends by about 5.7 seconds as the leg returns to the stance.",
+      "evidence": "Leg rises at 5.0, fully extended high at 5.2-5.5, descending at 5.7, back in stance at 5.8.",
+      "evidence_times": [
+        5.0,
+        5.2,
+        5.5,
+        5.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

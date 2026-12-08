@@ -1,0 +1,59 @@
+{
+  "event_id": "V0016",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "motion",
+  "final_observation": "He raises his right leg for the knee lift.",
+  "evidence": "In the knee-lift close-up the bent knee that comes up is on the viewer's left side, i.e. his right leg.",
+  "evidence_times": [
+    9.6,
+    9.7,
+    9.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Which leg is raised for the knee lift?",
+    "start": 9.55825,
+    "end": 9.95825,
+    "alternatives": [
+      "Trial 2 specifies the right leg; Trial 1 says 'one leg' without specifying."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0016_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0016_01",
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "motion",
+      "final_observation": "He raises his right leg for the knee lift.",
+      "evidence": "In the knee-lift close-up the bent knee that comes up is on the viewer's left side, i.e. his right leg.",
+      "evidence_times": [
+        9.6,
+        9.7,
+        9.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

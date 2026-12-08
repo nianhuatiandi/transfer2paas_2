@@ -1,0 +1,58 @@
+{
+  "event_id": "V0009",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "gathers momentum for a jump",
+  "final_observation": "She takes transition steps to gather momentum and prepare for a jump.",
+  "evidence": "Between 6.6 and 7.2, she takes a few steps, swinging her arms slightly, and then bends her knees to prepare for the next jump.",
+  "evidence_times": [
+    6.8,
+    7.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What does she do during the transition steps?",
+    "start": 6.6,
+    "end": 7.2,
+    "alternatives": [
+      "takes a couple of upright walking steps, swinging arms",
+      "places one foot ahead, clasps hands in front of thighs, and arches her spine backward looking up"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0009_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0009_01",
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "gathers momentum for a jump",
+      "final_observation": "She takes transition steps to gather momentum and prepare for a jump.",
+      "evidence": "Between 6.6 and 7.2, she takes a few steps, swinging her arms slightly, and then bends her knees to prepare for the next jump.",
+      "evidence_times": [
+        6.8,
+        7.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

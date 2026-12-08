@@ -1,0 +1,182 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Barefoot man with short dark hair, wearing a red t-shirt printed with 'WORK TRAIN FIGHT' and black shorts, in a gym with red floor mats, brick walls, dumbbell racks, medicine balls and kettlebells."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Barefoot man in red shirt and black shorts",
+      "kind": "state",
+      "activity": "Shadow-boxing warm-up in a gym",
+      "label": "Holding a two-fist guard while shifting weight",
+      "brief": "The man keeps both fists raised in front of his chest and face, bouncing lightly on the balls of his feet.",
+      "detail": "He begins facing the camera with fists at chest height and one heel lifted off the mat; over this interval the fists come together and part in front of the torso while his feet alternate pressure, ending with both fists drawn up close to his face.",
+      "start": 0,
+      "end": 1.0,
+      "sequence_group": 1,
+      "execution_time": 0.5,
+      "body_parts": [
+        "hands",
+        "arms",
+        "feet",
+        "torso"
+      ],
+      "movement_roles": [
+        "guard-holding",
+        "weight-shifting"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Fists held at chest, right heel raised off the mat, facing camera."
+        },
+        {
+          "time": 0.6,
+          "observation": "Forearms crossed in front of the chest, knees slightly bent."
+        },
+        {
+          "time": 0.8,
+          "observation": "Both fists raised near the face, feet planted apart."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Barefoot man in red shirt and black shorts",
+      "kind": "motion",
+      "activity": "Shadow-boxing warm-up in a gym",
+      "label": "Raising the right leg into a kick",
+      "brief": "He lifts his right knee and extends the lower leg forward while keeping both forearms crossed in front of his face.",
+      "detail": "Starting from the guard with fists crossed, the right knee rises and the foot extends out in front at roughly hip height, then the leg bends back down and he settles onto both feet with fists still up.",
+      "start": 1.0,
+      "end": 1.9,
+      "sequence_group": 2,
+      "execution_time": 1.45,
+      "body_parts": [
+        "right leg",
+        "knee",
+        "foot",
+        "arms"
+      ],
+      "movement_roles": [
+        "kicking",
+        "arm-guarding"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.0,
+          "observation": "Forearms crossed at the face, right knee beginning to lift."
+        },
+        {
+          "time": 1.4,
+          "observation": "Right lower leg extended forward at hip height, arms still crossed."
+        },
+        {
+          "time": 1.8,
+          "observation": "Right leg bending back down toward the mat, fists raised again."
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Barefoot man in red shirt and black shorts",
+      "kind": "motion",
+      "activity": "Shadow-boxing warm-up in a gym",
+      "label": "Pivoting to a side-facing stance",
+      "brief": "He rotates his body to his left so that he ends in profile facing the right side of the frame.",
+      "detail": "From facing the camera with fists up, he turns his shoulders and feet sideways until his left side faces the camera, hands still held raised in front of the chest.",
+      "start": 1.9,
+      "end": 2.5,
+      "sequence_group": 3,
+      "execution_time": 2.2,
+      "body_parts": [
+        "torso",
+        "shoulders",
+        "feet",
+        "hands"
+      ],
+      "movement_roles": [
+        "pivoting"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.0,
+          "observation": "Still largely facing forward with fists raised."
+        },
+        {
+          "time": 2.2,
+          "observation": "Body rotating, profile emerging, hands kept up."
+        },
+        {
+          "time": 2.4,
+          "observation": "Left side toward the camera in a side stance."
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P1",
+      "actor": "Barefoot man in red shirt and black shorts",
+      "kind": "motion",
+      "activity": "Shadow-boxing warm-up in a gym",
+      "label": "Stepping forward in profile",
+      "brief": "He advances by taking repeated steps toward the right side of the frame while keeping his hands raised.",
+      "detail": "From the side stance he moves with alternating foot placements across the mat, arms held up in guard, ending mid-step with one forearm raised higher than the other.",
+      "start": 2.5,
+      "end": 3.46,
+      "sequence_group": 4,
+      "execution_time": 3.0,
+      "body_parts": [
+        "legs",
+        "feet",
+        "arms",
+        "hands"
+      ],
+      "movement_roles": [
+        "walking",
+        "arm-guarding"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.6,
+          "observation": "Side profile, one foot stepping forward, fists at chest."
+        },
+        {
+          "time": 3.0,
+          "observation": "Continuing to step, hands still raised in guard."
+        },
+        {
+          "time": 3.4,
+          "observation": "Mid-stride with one forearm lifted higher near the face."
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [],
+  "uncertainties": [
+    "The small hand and weight adjustments during the initial guard (V0001) are coordinated guard maintenance rather than separately resolvable atomic actions.",
+    "The repeated foot placements in the profile walk (V0004) form a continuous stepping cycle that is not counted individually."
+  ]
+}

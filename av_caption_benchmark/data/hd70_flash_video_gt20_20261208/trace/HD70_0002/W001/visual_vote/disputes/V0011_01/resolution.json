@@ -1,0 +1,58 @@
+{
+  "event_id": "V0011",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Shuttlecock visible high in the air during the jump",
+  "final_observation": "A small white shuttlecock is visible in the upper portion of the frame above and to the left of the jumping player during the swing interval.",
+  "evidence": "At 6.0 a white dot is visible in the upper-left area of the frame; at 6.2 a white object appears above the swinging player's head.",
+  "evidence_times": [
+    6.0,
+    6.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is a shuttlecock visible high in the air nearby during the jump?",
+    "start": 5.8,
+    "end": 6.3,
+    "alternatives": [
+      "A shuttle is visible high in the air nearby",
+      "No shuttle mentioned"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0011_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0011_01",
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Shuttlecock visible high in the air during the jump",
+      "final_observation": "A small white shuttlecock is visible in the upper portion of the frame above and to the left of the jumping player during the swing interval.",
+      "evidence": "At 6.0 a white dot is visible in the upper-left area of the frame; at 6.2 a white object appears above the swinging player's head.",
+      "evidence_times": [
+        6.0,
+        6.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

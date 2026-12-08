@@ -1,0 +1,113 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Shirtless male gymnast with short dark hair, wearing bright blue long pants and dark socks/shoes"
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Shirtless male gymnast in blue pants",
+      "kind": "state",
+      "activity": "Pommel horse routine in a gym",
+      "label": "Gripping the pommel handles with both hands",
+      "brief": "The gymnast maintains his two-hand grip on the handles of the pommel horse throughout the excerpt.",
+      "detail": "From the opening frame the gymnast's straight arms press down on the two upright handles of the tan 'CONTINENTAL' pommel horse, and this support posture is held continuously while his legs move around him.",
+      "start": 0,
+      "end": 13.0,
+      "sequence_group": 1,
+      "execution_time": 6.5,
+      "body_parts": [
+        "hands",
+        "arms",
+        "torso"
+      ],
+      "movement_roles": [
+        "support"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Both hands visible on the handles, arms straight, torso leaning forward"
+        },
+        {
+          "time": 6.0,
+          "observation": "Hands still fixed on the two pommels while legs swing upward"
+        },
+        {
+          "time": 12.5,
+          "observation": "Hands remain on the pommels as the legs rise into a split position"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Shirtless male gymnast in blue pants",
+      "kind": "motion",
+      "activity": "Pommel horse routine in a gym",
+      "label": "Swinging both legs in continuous circles around the pommel horse",
+      "brief": "The gymnast sweeps his joined legs repeatedly around the horse in one unbroken circular swinging motion.",
+      "detail": "With his hands fixed on the pommels and torso tilted forward, the gymnast's legs travel in a continuous circular path around his body: the legs rise to one side into a split with one leg pointing up and the other extended sideways, then sweep down past the horse and rise again on the opposite side, sometimes extending both legs out horizontally to the side. This cycle repeats throughout the excerpt; the individual passes are visible but form a single continuous, unresolved repeating swinging operation rather than separate discrete actions.",
+      "start": 0,
+      "end": 13.0,
+      "sequence_group": 2,
+      "execution_time": 6.5,
+      "body_parts": [
+        "legs",
+        "hips",
+        "torso"
+      ],
+      "movement_roles": [
+        "swinging"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Legs raised high on the left side, body leaning forward"
+        },
+        {
+          "time": 1.0,
+          "observation": "Legs in a split to the right, one leg up and one extended sideways"
+        },
+        {
+          "time": 3.5,
+          "observation": "Legs extended horizontally to the left, body tilted over the horse"
+        },
+        {
+          "time": 6.0,
+          "observation": "Legs raised in a split on the right side"
+        },
+        {
+          "time": 8.5,
+          "observation": "Legs up in a split, one pointing overhead"
+        },
+        {
+          "time": 12.5,
+          "observation": "Legs again raised in a split to the right"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0001",
+      "right_id": "V0002",
+      "evidence": "The two-hand grip on the pommels is held throughout the entire excerpt while the legs swing continuously around the horse."
+    }
+  ],
+  "uncertainties": [
+    "A possibly distant person appears near the apparatus on the right side of the background around 2.5-3.0 seconds, but is too indistinct to confirm identity or action.",
+    "The exact number of leg-swing cycles is not counted because the motion is a continuous repeating operation."
+  ]
+}

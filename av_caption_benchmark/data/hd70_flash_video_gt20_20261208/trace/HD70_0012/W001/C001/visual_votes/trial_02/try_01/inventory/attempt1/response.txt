@@ -1,0 +1,115 @@
+{
+  "people": [
+    {"id": "P1", "appearance": "young barefoot girl with brown hair in a ponytail, wearing a purple short-sleeve shirt with a pink graphic and black leggings"},
+    {"id": "P2", "appearance": "barefoot girl with reddish-brown hair, wearing a pink/red tank top and grey leggings"}
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "young barefoot girl in purple shirt and black leggings",
+      "kind": "motion",
+      "activity": "performing acrobatic rotations on a grassy lawn",
+      "label": "first hands-over-feet rotation",
+      "brief": "The girl rotates her body through an inverted handstand position and returns to her feet.",
+      "detail": "At the start she is already bent forward with both hands reaching toward the grass and hair swinging upward; her torso then arches and lifts so that her legs rise into the air and her hands support her in an inverted position with legs spread apart; afterward her feet come back down and she ends bent forward with one hand near the ground.",
+      "start": 0.0,
+      "end": 0.9,
+      "sequence_group": 1,
+      "execution_time": 0.45,
+      "body_parts": ["hands", "arms", "legs", "torso", "head"],
+      "movement_roles": ["supporting surface contact", "inversion", "rotation"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 0.0, "observation": "bent forward, hands low near grass, hair flung up"},
+        {"time": 0.3, "observation": "body inverted, legs raised in the air, hands on ground"},
+        {"time": 0.6, "observation": "handstand-like pose with legs spread apart"},
+        {"time": 0.8, "observation": "feet back on ground, torso bent forward, one hand down"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "young barefoot girl in purple shirt and black leggings",
+      "kind": "motion",
+      "activity": "performing acrobatic rotations on a grassy lawn",
+      "label": "second hands-over-feet rotation",
+      "brief": "After a crouch, the girl again rotates through an inverted position and lands on her feet.",
+      "detail": "She is seen crouching with knees bent and arms swung back, then her body arches backward with arms overhead; she moves into an inverted hand-support position with legs lifted and spread, and finally her feet return to the grass as she bends forward with one hand reaching down.",
+      "start": 1.2,
+      "end": 2.2,
+      "sequence_group": 1,
+      "execution_time": 1.7,
+      "body_parts": ["hands", "arms", "legs", "torso", "head"],
+      "movement_roles": ["crouch preparation", "inversion", "rotation"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 1.3, "observation": "crouched, knees bent, arms swung back"},
+        {"time": 1.5, "observation": "torso arched backward, arms raised overhead"},
+        {"time": 1.7, "observation": "inverted, legs up, hands on ground"},
+        {"time": 1.9, "observation": "legs spread in hand-support position"},
+        {"time": 2.1, "observation": "feet on ground, bent forward, one hand down"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "young barefoot girl in purple shirt and black leggings",
+      "kind": "gesture",
+      "activity": "finishing her routine on the lawn",
+      "label": "straightening up and raising arms overhead",
+      "brief": "The girl stands upright and lifts both arms above her head, holding the pose.",
+      "detail": "From the bent landing position she rises to a full standing posture with legs apart and both arms extended straight up over her head, and she keeps this raised-arm stance for the remainder of the shot.",
+      "start": 2.2,
+      "end": 3.0,
+      "sequence_group": 1,
+      "execution_time": 2.6,
+      "body_parts": ["arms", "legs", "torso"],
+      "movement_roles": ["standing", "arm raise"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 2.4, "observation": "standing upright, both arms overhead"},
+        {"time": 2.8, "observation": "holding standing pose with arms raised"},
+        {"time": 3.0, "observation": "still standing with arms overhead"}
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P2",
+      "actor": "barefoot girl in pink tank top and grey leggings",
+      "kind": "state",
+      "activity": "standing on a lawn in a different shot",
+      "label": "standing with arms raised overhead",
+      "brief": "In a new shot, a girl stands on the grass with both arms lifted above her head.",
+      "detail": "The girl is upright on the grass with feet apart and both arms extended overhead; only this held stance is visible within the short final shot.",
+      "start": 3.1,
+      "end": 3.24,
+      "sequence_group": 2,
+      "execution_time": 3.2,
+      "body_parts": ["arms", "legs", "torso"],
+      "movement_roles": ["standing", "arm raise"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 3.2, "observation": "girl in pink tank top standing on grass with arms raised overhead, different background"}
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [],
+  "uncertainties": [
+    "Whether P1 (purple shirt) and P2 (pink tank top) are the same person is not determinable because the two appear in separate shots with different clothing and backgrounds.",
+    "The first rotation (V0001) begins already in progress at the excerpt start, so its initiation is truncated and not visible.",
+    "An internal cut is listed near 0.033s, but the adjacent frames show the same continuous purple-shirt shot, so no separate action is distinguishable there."
+  ]
+}

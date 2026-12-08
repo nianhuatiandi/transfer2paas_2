@@ -1,0 +1,59 @@
+{
+  "event_id": "V0008",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Right arm lowering begins before 7.0 s",
+  "final_observation": "The right arm, previously held overhead, begins descending at approximately 6.8 s, before the 7.0 s mark.",
+  "evidence": "At 6.7 s the arm is still fully raised; at 6.8 s the elbow is bending and the fist is dropping; by 7.0 s the arm is at the side.",
+  "evidence_times": [
+    6.7,
+    6.8,
+    7.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the lowering of the right arm begin before 7.0 s?",
+    "start": 6.7,
+    "end": 7.0,
+    "alternatives": [
+      "Trial 2 reports the arm begins lowering at 6.7 s; Trial 1 places the start at 7.0 s."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0008_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0008_01",
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm lowering begins before 7.0 s",
+      "final_observation": "The right arm, previously held overhead, begins descending at approximately 6.8 s, before the 7.0 s mark.",
+      "evidence": "At 6.7 s the arm is still fully raised; at 6.8 s the elbow is bending and the fist is dropping; by 7.0 s the arm is at the side.",
+      "evidence_times": [
+        6.7,
+        6.8,
+        7.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

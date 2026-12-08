@@ -1,0 +1,60 @@
+{
+  "event_id": "V0005",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "overhead motion beside the head",
+  "final_observation": "P2's swing was an overhead motion with the racket arm raised beside/above the head, not a lateral cross-body swing.",
+  "evidence": "At 5.0-5.2 s the racket arm is raised upward beside the head in an overhead motion.",
+  "evidence_times": [
+    4.9,
+    5.0,
+    5.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Was P2's swing an overhead motion beside the head, or a lateral swing across the body from a wider stance?",
+    "start": 4.9,
+    "end": 5.3,
+    "alternatives": [
+      "P2 raises her racket arm up beside her head and swings",
+      "P2 spreads her legs into a wider stance and brings the racket up and across the body, ending with the arm extended toward the net"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0005_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0005_01",
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "overhead motion beside the head",
+      "final_observation": "P2's swing was an overhead motion with the racket arm raised beside/above the head, not a lateral cross-body swing.",
+      "evidence": "At 5.0-5.2 s the racket arm is raised upward beside the head in an overhead motion.",
+      "evidence_times": [
+        4.9,
+        5.0,
+        5.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

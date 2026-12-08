@@ -1,0 +1,1161 @@
+{
+  "events": [
+    {
+      "id": "W001_V0001",
+      "start": 0.0,
+      "end": 0.6,
+      "window_id": "W001",
+      "source_event_id": "V0001",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 0.0,
+        "end": 0.6,
+        "label": "racket already lifted at swing start",
+        "brief": "At the start of the swing the racket was already raised above P1's head (visible at the top of the frame at 0.0 s), not lifted during 0.0-0.2 s.",
+        "detail": "At the start of the swing the racket was already raised above P1's head (visible at the top of the frame at 0.0 s), not lifted during 0.0-0.2 s. At the start of the swing P1's feet were planted in a standing swing posture; she only shifted and stepped out of frame afterward.",
+        "support": [
+          [
+            1,
+            "V0001"
+          ],
+          [
+            2,
+            "V0001"
+          ]
+        ],
+        "id": "V0001",
+        "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0002",
+      "start": 0.6,
+      "end": 1.0,
+      "window_id": "W001",
+      "source_event_id": "V0002",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 0.6,
+        "end": 1.0,
+        "label": "continues walking until ~3.0 s",
+        "brief": "P2 did not stop at 1.0 s; she continued walking forward across the far court until about 3.0 s.",
+        "detail": "P2 did not stop at 1.0 s; she continued walking forward across the far court until about 3.0 s.",
+        "support": [
+          [
+            1,
+            "V0002"
+          ],
+          [
+            2,
+            "V0002"
+          ]
+        ],
+        "id": "V0002",
+        "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0003",
+      "start": 1.0,
+      "end": 4.8,
+      "window_id": "W001",
+      "source_event_id": "V0003",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "state",
+        "start": 1.0,
+        "end": 4.8,
+        "label": "walks then stands with small weight shifts",
+        "brief": "P2 walks forward until about 3.0 s, then stands on the far side with small weight shifts through 4.8 s; she does not remain standing for the whole interval.",
+        "detail": "P2 walks forward until about 3.0 s, then stands on the far side with small weight shifts through 4.8 s; she does not remain standing for the whole interval.",
+        "support": [
+          [
+            1,
+            "V0003"
+          ]
+        ],
+        "id": "V0003",
+        "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0004",
+      "start": 3.3,
+      "end": 3.9,
+      "window_id": "W001",
+      "source_event_id": "V0004",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "gesture",
+        "start": 3.3,
+        "end": 3.9,
+        "label": "lifts hand toward face while standing",
+        "brief": "P2 lifts one hand toward her face/shoulder while standing on the far side.",
+        "detail": "P2 lifts one hand toward her face/shoulder while standing on the far side.",
+        "support": [
+          [
+            2,
+            "V0003"
+          ]
+        ],
+        "id": "V0004",
+        "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0005",
+      "start": 4.9,
+      "end": 5.3,
+      "window_id": "W001",
+      "source_event_id": "V0005",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 4.9,
+        "end": 5.3,
+        "label": "overhead motion beside the head",
+        "brief": "P2's swing was an overhead motion with the racket arm raised beside/above the head, not a lateral cross-body swing.",
+        "detail": "P2's swing was an overhead motion with the racket arm raised beside/above the head, not a lateral cross-body swing.",
+        "support": [
+          [
+            1,
+            "V0005"
+          ],
+          [
+            2,
+            "V0004"
+          ]
+        ],
+        "id": "V0005",
+        "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0006",
+      "start": 4.9,
+      "end": 5.3,
+      "window_id": "W001",
+      "source_event_id": "V0006",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 4.9,
+        "end": 5.3,
+        "label": "P1 lifts racket upward re-entering left foreground",
+        "brief": "P1 re-enters the left foreground with her racket lifted upward.",
+        "detail": "P1 re-enters the left foreground with her racket lifted upward.",
+        "support": [
+          [
+            1,
+            "V0004"
+          ]
+        ],
+        "id": "V0006",
+        "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0007",
+      "start": 5.8,
+      "end": 7.8,
+      "window_id": "W001",
+      "source_event_id": "V0007",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 5.8,
+        "end": 7.8,
+        "label": "advances from back toward net",
+        "brief": "P2 advances from the back of the far court toward the net across this interval.",
+        "detail": "P2 advances from the back of the far court toward the net across this interval.",
+        "support": [
+          [
+            1,
+            "V0007"
+          ]
+        ],
+        "id": "V0007",
+        "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0008",
+      "start": 6.0,
+      "end": 7.0,
+      "window_id": "W001",
+      "source_event_id": "V0008",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 6.0,
+        "end": 7.0,
+        "label": "static ready stance",
+        "brief": "P1 held a static ready stance with racket up in the right foreground rather than taking positioning steps.",
+        "detail": "P1 held a static ready stance with racket up in the right foreground rather than taking positioning steps. P1 remained visible in the right foreground through 7.8 s, not only until 7.0 s.",
+        "support": [
+          [
+            1,
+            "V0006"
+          ],
+          [
+            2,
+            "V0005"
+          ]
+        ],
+        "id": "V0008",
+        "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0009",
+      "start": 6.8,
+      "end": 7.4,
+      "window_id": "W001",
+      "source_event_id": "V0009",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 6.8,
+        "end": 7.4,
+        "label": "forward racket swing (contact not visible)",
+        "brief": "P2 performs a forward racket swing; the shuttle itself is not clearly visible, so actual contact/sending is not confirmed.",
+        "detail": "P2 performs a forward racket swing; the shuttle itself is not clearly visible, so actual contact/sending is not confirmed.",
+        "support": [
+          [
+            2,
+            "V0006"
+          ]
+        ],
+        "id": "V0009",
+        "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0010",
+      "start": 8.0,
+      "end": 8.6,
+      "window_id": "W001",
+      "source_event_id": "V0010",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 8.0,
+        "end": 8.6,
+        "label": "steps into a forward lunge",
+        "brief": "P1 stepped into a forward lunge (front knee bent, back leg extended, torso leaning) during the swing.",
+        "detail": "P1 stepped into a forward lunge (front knee bent, back leg extended, torso leaning) during the swing. The overhead swing's follow-through completes by about 8.9 s; by 9.2 s P1 has lowered the racket and is stepping forward, so the overhead swing did not extend to 9.2 s but ended around 8.6-8.9 s.",
+        "support": [
+          [
+            1,
+            "V0008"
+          ],
+          [
+            2,
+            "V0007"
+          ]
+        ],
+        "id": "V0010",
+        "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0011",
+      "start": 9.2,
+      "end": 10.2,
+      "window_id": "W001",
+      "source_event_id": "V0011",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 9.2,
+        "end": 10.2,
+        "label": "P1 steps forward and recenters in the foreground",
+        "brief": "P1 moves forward from the right side and settles into a centered, wide stance in the foreground.",
+        "detail": "P1 moves forward from the right side and settles into a centered, wide stance in the foreground.",
+        "support": [
+          [
+            1,
+            "V0009"
+          ]
+        ],
+        "id": "V0011",
+        "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0013",
+      "start": 10.3,
+      "end": 11.1,
+      "window_id": "W001",
+      "source_event_id": "V0013",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 10.3,
+        "end": 11.1,
+        "label": "wide lunge with one leg extended",
+        "brief": "During the sideways swing P1 drops into a low wide lunge with the front leg bent and the back leg extended behind her.",
+        "detail": "During the sideways swing P1 drops into a low wide lunge with the front leg bent and the back leg extended behind her.",
+        "support": [
+          [
+            1,
+            "V0010"
+          ],
+          [
+            2,
+            "V0009"
+          ]
+        ],
+        "id": "V0013",
+        "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0014",
+      "start": 11.2,
+      "end": 13.2,
+      "window_id": "W001",
+      "source_event_id": "V0014",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "state",
+        "start": 11.2,
+        "end": 13.2,
+        "label": "stands still holding the racket",
+        "brief": "P1 stands nearly motionless in the foreground holding the racket, only beginning to turn and walk near the end of the interval.",
+        "detail": "P1 stands nearly motionless in the foreground holding the racket, only beginning to turn and walk near the end of the interval.",
+        "support": [
+          [
+            1,
+            "V0011"
+          ]
+        ],
+        "id": "V0014",
+        "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0015",
+      "start": 12.0,
+      "end": 13.2,
+      "window_id": "W001",
+      "source_event_id": "V0015",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 12.0,
+        "end": 13.2,
+        "label": "walks to the net",
+        "brief": "P2 walks forward across the far court toward the net.",
+        "detail": "P2 moves stepwise from mid-court toward the net area on the far side, racket held down at the side, ending near the center line.",
+        "support": [
+          [
+            1,
+            "V0012"
+          ],
+          [
+            2,
+            "V0010"
+          ]
+        ],
+        "id": "V0015",
+        "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0016",
+      "start": 13.3,
+      "end": 13.9,
+      "window_id": "W001",
+      "source_event_id": "V0016",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 13.3,
+        "end": 13.9,
+        "label": "bends to pick up shuttle",
+        "brief": "P2 bends at the waist to collect the shuttlecock from the floor.",
+        "detail": "P2 leans forward at the waist, reaching the racket hand down toward the floor near the net, then straightens up holding the shuttle.",
+        "support": [
+          [
+            1,
+            "V0012"
+          ],
+          [
+            2,
+            "V0011"
+          ]
+        ],
+        "id": "V0016",
+        "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0017",
+      "start": 14.0,
+      "end": 14.8,
+      "window_id": "W001",
+      "source_event_id": "V0017",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 14.0,
+        "end": 14.8,
+        "label": "practice swing without shuttle contact",
+        "brief": "P1's sideways swing shows no shuttle near the racket; the shuttle is with P2 on the far side, indicating a loose practice swing without contact.",
+        "detail": "P1's sideways swing shows no shuttle near the racket; the shuttle is with P2 on the far side, indicating a loose practice swing without contact.",
+        "support": [
+          [
+            1,
+            "V0013"
+          ],
+          [
+            2,
+            "V0012"
+          ]
+        ],
+        "id": "V0017",
+        "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0019",
+      "start": 14.8,
+      "end": 16.2,
+      "window_id": "W001",
+      "source_event_id": "V0019",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 14.8,
+        "end": 16.2,
+        "label": "walks left across court",
+        "brief": "P1 walks laterally to the left side of the foreground.",
+        "detail": "P1 takes several steps leftward across the near court, racket held at the side, until partly out of frame at the left edge.",
+        "support": [
+          [
+            1,
+            "V0013"
+          ],
+          [
+            2,
+            "V0013"
+          ]
+        ],
+        "id": "V0019",
+        "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0020",
+      "start": 16.5,
+      "end": 19.5,
+      "window_id": "W001",
+      "source_event_id": "V0020",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "state",
+        "start": 16.5,
+        "end": 19.5,
+        "label": "P2 stands on the far side holding the racket and shuttle.",
+        "brief": "P2 stands on the far side holding the racket and shuttle.",
+        "detail": "P2 stands on the far side holding the racket and shuttle.",
+        "support": [
+          [
+            1,
+            "V0016"
+          ]
+        ],
+        "id": "V0020",
+        "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0022",
+      "start": 17.0,
+      "end": 18.5,
+      "window_id": "W001",
+      "source_event_id": "V0022",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 17.0,
+        "end": 18.5,
+        "label": "P1 lifts the racket high at the left edge of the frame.",
+        "brief": "P1 lifts the racket high at the left edge of the frame.",
+        "detail": "P1 lifts the racket high at the left edge of the frame.",
+        "support": [
+          [
+            1,
+            "V0015"
+          ]
+        ],
+        "id": "V0022",
+        "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0023",
+      "start": 18.5,
+      "end": 19.6,
+      "window_id": "W001",
+      "source_event_id": "V0023",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "state",
+        "start": 18.5,
+        "end": 19.6,
+        "label": "P1 steps into the frame from the left to assume a ready stance.",
+        "brief": "P1 was stepping back into the frame from the left edge to assume the ready stance, rather than already being static.",
+        "detail": "P1 was stepping back into the frame from the left edge to assume the ready stance, rather than already being static. P1's ready stance extends past 19.6 s to approximately 20.2 s, ending just before the return swing begins.",
+        "support": [
+          [
+            1,
+            "V0017"
+          ],
+          [
+            2,
+            "V0015"
+          ]
+        ],
+        "id": "V0023",
+        "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0024",
+      "start": 19.8,
+      "end": 20.4,
+      "window_id": "W001",
+      "source_event_id": "V0024",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 19.8,
+        "end": 20.4,
+        "label": "P2's swing is a brief forward/level motion.",
+        "brief": "P2's swing is a brief forward/level motion rather than a full overhead swing.",
+        "detail": "P2's swing is a brief forward/level motion rather than a full overhead swing.",
+        "support": [
+          [
+            1,
+            "V0018"
+          ],
+          [
+            2,
+            "V0016"
+          ]
+        ],
+        "id": "V0024",
+        "actor": "woman with dark hair, white t-shirt, dark track pants, white shoes; far-side player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0025",
+      "start": 20.5,
+      "end": 20.9,
+      "window_id": "W001",
+      "source_event_id": "V0025",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 20.5,
+        "end": 20.9,
+        "label": "P1's return swing begins at approximately 20.3 s.",
+        "brief": "P1's return swing begins at approximately 20.3 s, not 20.5 s; by 20.5 the swing is already in full mid-motion.",
+        "detail": "P1's return swing begins at approximately 20.3 s, not 20.5 s; by 20.5 the swing is already in full mid-motion.",
+        "support": [
+          [
+            1,
+            "V0019"
+          ],
+          [
+            2,
+            "V0017"
+          ]
+        ],
+        "id": "V0025",
+        "actor": "woman with reddish-brown ponytail, gray t-shirt, black shorts with pink trim, light sneakers; foreground player"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0001",
+      "start": 20.987633,
+      "end": 21.887633,
+      "window_id": "W002",
+      "source_event_id": "V0001",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 0.0,
+        "end": 0.9,
+        "label": "P1 swings racket and strikes shuttle",
+        "brief": "P1 swings her racket and strikes the shuttle during this event.",
+        "detail": "P1 swings her racket and strikes the shuttle during this event.",
+        "support": [
+          [
+            1,
+            "V0001"
+          ],
+          [
+            2,
+            "V0001"
+          ]
+        ],
+        "id": "V0001",
+        "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0002",
+      "start": 20.987633,
+      "end": 22.187633,
+      "window_id": "W002",
+      "source_event_id": "V0002",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 0.0,
+        "end": 1.2,
+        "label": "P2 squares up facing the net",
+        "brief": "P2 moves her feet to square up facing the net.",
+        "detail": "P2 moves her feet to square up facing the net.",
+        "support": [
+          [
+            1,
+            "V0002"
+          ]
+        ],
+        "id": "V0002",
+        "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0003",
+      "start": 22.187633,
+      "end": 22.887633,
+      "window_id": "W002",
+      "source_event_id": "V0003",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 1.2,
+        "end": 1.9,
+        "label": "P2 swings racket to hit shuttle",
+        "brief": "P2 swings her racket to hit the incoming shuttle.",
+        "detail": "P2 swings her racket to hit the incoming shuttle.",
+        "support": [
+          [
+            2,
+            "V0002"
+          ]
+        ],
+        "id": "V0003",
+        "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0004",
+      "start": 22.887633,
+      "end": 23.987633,
+      "window_id": "W002",
+      "source_event_id": "V0004",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 1.9,
+        "end": 3.0,
+        "label": "P1 swings overhead and strikes shuttle",
+        "brief": "P1 swings the racket overhead to strike the shuttle while entering the frame.",
+        "detail": "P1 swings the racket overhead to strike the shuttle while entering the frame.",
+        "support": [
+          [
+            1,
+            "V0003"
+          ],
+          [
+            2,
+            "V0003"
+          ]
+        ],
+        "id": "V0004",
+        "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0005",
+      "start": 22.987633,
+      "end": 24.287633,
+      "window_id": "W002",
+      "source_event_id": "V0005",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 2.0,
+        "end": 3.3,
+        "label": "Walks away from net toward back",
+        "brief": "P2 pivots and walks toward the rear of her court.",
+        "detail": "P2 turns so her back is partly to the camera and takes several steps toward the back wall, racket carried at her side, ending near the rear line.",
+        "support": [
+          [
+            1,
+            "V0004"
+          ],
+          [
+            2,
+            "V0004"
+          ]
+        ],
+        "id": "V0005",
+        "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0006",
+      "start": 24.787633,
+      "end": 25.487633,
+      "window_id": "W002",
+      "source_event_id": "V0006",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 3.8,
+        "end": 4.5,
+        "label": "Bends down to pick up shuttle",
+        "brief": "P2 stoops to lift the shuttlecock off the floor.",
+        "detail": "P2 bends at the waist, reaching the racket hand toward the floor near the rear of the court, then begins to straighten up.",
+        "support": [
+          [
+            1,
+            "V0005"
+          ],
+          [
+            2,
+            "V0005"
+          ]
+        ],
+        "id": "V0006",
+        "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0007",
+      "start": 25.787633,
+      "end": 26.687633,
+      "window_id": "W002",
+      "source_event_id": "V0007",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "gesture",
+        "start": 4.8,
+        "end": 5.7,
+        "label": "P1 is walking while raising hand",
+        "brief": "P1 is walking while raising her hand.",
+        "detail": "P1 is walking while raising her hand.",
+        "support": [
+          [
+            1,
+            "V0006"
+          ],
+          [
+            2,
+            "V0006"
+          ]
+        ],
+        "id": "V0007",
+        "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0008",
+      "start": 26.987633,
+      "end": 27.287633,
+      "window_id": "W002",
+      "source_event_id": "V0008",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 6.0,
+        "end": 6.3,
+        "label": "P1 releases shuttle upward",
+        "brief": "P1 is holding a shuttlecock in the raised hand and releasing it upward.",
+        "detail": "P1 is holding a shuttlecock in the raised hand and releasing it upward.",
+        "support": [
+          [
+            1,
+            "V0007"
+          ],
+          [
+            2,
+            "V0007"
+          ]
+        ],
+        "id": "V0008",
+        "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0009",
+      "start": 27.687633,
+      "end": 27.887633,
+      "window_id": "W002",
+      "source_event_id": "V0009",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 6.7,
+        "end": 6.9,
+        "label": "P1 makes contact with shuttle",
+        "brief": "P1 makes contact with the shuttle during this swing.",
+        "detail": "P1 makes contact with the shuttle during this swing.",
+        "support": [
+          [
+            1,
+            "V0008"
+          ],
+          [
+            2,
+            "V0008"
+          ]
+        ],
+        "id": "V0009",
+        "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0010",
+      "start": 28.587633,
+      "end": 29.687633,
+      "window_id": "W002",
+      "source_event_id": "V0010",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 7.6,
+        "end": 8.7,
+        "label": "P2 moves and swings to return shuttle",
+        "brief": "P2 moves toward the shuttle and swings her racket to return it.",
+        "detail": "P2 moves toward the shuttle and swings her racket to return it.",
+        "support": [
+          [
+            2,
+            "V0009"
+          ]
+        ],
+        "id": "V0010",
+        "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0011",
+      "start": 29.687633,
+      "end": 33.387633,
+      "window_id": "W002",
+      "source_event_id": "V0011",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "state",
+        "start": 8.7,
+        "end": 12.4,
+        "label": "Holds racket raised in ready position",
+        "brief": "P1 stands in place with the racket held up in front of her.",
+        "detail": "P1 remains roughly in position on the near court, one arm bent holding the racket head up at shoulder height, facing the net.",
+        "support": [
+          [
+            1,
+            "V0009"
+          ],
+          [
+            2,
+            "V0010"
+          ]
+        ],
+        "id": "V0011",
+        "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0012",
+      "start": 29.687633,
+      "end": 33.387633,
+      "window_id": "W002",
+      "source_event_id": "V0012",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 8.7,
+        "end": 12.4,
+        "label": "Shifts and adjusts on far court",
+        "brief": "P2 takes short steps and repositions on the far side.",
+        "detail": "P2 moves her feet, taking short steps and adjusting her stance and racket while staying on the far court facing the net.",
+        "support": [
+          [
+            1,
+            "V0010"
+          ],
+          [
+            2,
+            "V0011"
+          ]
+        ],
+        "id": "V0012",
+        "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0013",
+      "start": 34.387633,
+      "end": 35.187633,
+      "window_id": "W002",
+      "source_event_id": "V0013",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 13.4,
+        "end": 14.2,
+        "label": "Holds white shuttlecock in hand before serve swing",
+        "brief": "Before swinging to serve, P1 is seen holding a white shuttlecock pinched in her hand at chest height while bringing the racket down and forward; the shuttle then appears just off her hand as the swing begins.",
+        "detail": "Before swinging to serve, P1 is seen holding a white shuttlecock pinched in her hand at chest height while bringing the racket down and forward; the shuttle then appears just off her hand as the swing begins.",
+        "support": [
+          [
+            1,
+            "V0011"
+          ],
+          [
+            1,
+            "V0012"
+          ],
+          [
+            2,
+            "V0012"
+          ]
+        ],
+        "id": "V0013",
+        "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0014",
+      "start": 35.987633,
+      "end": 36.687633,
+      "window_id": "W002",
+      "source_event_id": "V0014",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 15.0,
+        "end": 15.7,
+        "label": "Overhead strike to return shuttle",
+        "brief": "P2 raises the racket above her head and swings down to hit the shuttle.",
+        "detail": "P2 lifts the racket overhead, swings the arm through, and follows through with the racket high after contacting the shuttle.",
+        "support": [
+          [
+            1,
+            "V0013"
+          ],
+          [
+            2,
+            "V0013"
+          ]
+        ],
+        "id": "V0014",
+        "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0015",
+      "start": 37.187633,
+      "end": 37.287633,
+      "window_id": "W002",
+      "source_event_id": "V0015",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 16.2,
+        "end": 16.3,
+        "label": "Lunges sideways to return shuttle",
+        "brief": "P1 drops into a lunge and swings the racket out to her side to hit the shuttle.",
+        "detail": "P1 bends into a wide lunge, extending the racket to meet the incoming shuttle at her side.",
+        "support": [
+          [
+            1,
+            "V0014"
+          ],
+          [
+            2,
+            "V0014"
+          ]
+        ],
+        "id": "V0015",
+        "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0016",
+      "start": 38.187633,
+      "end": 39.087633,
+      "window_id": "W002",
+      "source_event_id": "V0016",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 17.2,
+        "end": 18.1,
+        "label": "P2 lunges low and reaches the racket toward the floor (sweep direction uncertain)",
+        "brief": "P2 bends into a low lunge and extends the racket toward the floor; the sampled frames do not clearly disambiguate a downward sweep versus an upward lift of the shuttle.",
+        "detail": "P2 bends into a low lunge and extends the racket toward the floor; the sampled frames do not clearly disambiguate a downward sweep versus an upward lift of the shuttle.",
+        "support": [
+          [
+            1,
+            "V0015"
+          ],
+          [
+            2,
+            "V0015"
+          ]
+        ],
+        "id": "V0016",
+        "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0018",
+      "start": 39.987633,
+      "end": 41.787633,
+      "window_id": "W002",
+      "source_event_id": "V0018",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 19.0,
+        "end": 20.8,
+        "label": "P1 walks toward the shuttle resting on the floor",
+        "brief": "P1 walks forward on her own side of the court toward the shuttle that has come to rest on the floor.",
+        "detail": "P1 walks forward on her own side of the court toward the shuttle that has come to rest on the floor.",
+        "support": [
+          [
+            1,
+            "V0017"
+          ],
+          [
+            2,
+            "V0016"
+          ]
+        ],
+        "id": "V0018",
+        "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0019",
+      "start": 39.987633,
+      "end": 41.787633,
+      "window_id": "W002",
+      "source_event_id": "V0019",
+      "local_observation": {
+        "actor_id": "C001-P2",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 19.0,
+        "end": 20.8,
+        "label": "Walks across far court after rally",
+        "brief": "P2 takes easy steps across the far side of the court after the rally concludes.",
+        "detail": "P2 moves laterally and forward across the background court, racket carried low, repositioning after the rally ends.",
+        "support": [
+          [
+            1,
+            "V0018"
+          ],
+          [
+            2,
+            "V0017"
+          ]
+        ],
+        "id": "V0019",
+        "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes"
+      },
+      "nested_timestamps_are_window_local": true
+    }
+  ],
+  "cross_window_event_merging": false
+}

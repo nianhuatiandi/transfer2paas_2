@@ -1,0 +1,1590 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 27,
+  "excluded_event_ids": [],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Stands upright with one foot stretched forward and hand on hip",
+      "final_observation": "She stands upright with one foot stretched forward touching the floor and one hand resting on her hip.",
+      "evidence": "Frames 0.0-0.2 show her upright with the left foot extended forward, toe touching the floor, and the right hand on her hip before the arms open.",
+      "evidence_times": [
+        0.0,
+        0.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 0.0,
+        "end": 0.4
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Stands upright with one foot stretched forward and hand on hip",
+          "final_observation": "She stands upright with one foot stretched forward touching the floor and one hand resting on her hip.",
+          "evidence": "Frames 0.0-0.2 show her upright with the left foot extended forward, toe touching the floor, and the right hand on her hip before the arms open.",
+          "evidence_times": [
+            0.0,
+            0.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Extended leg trails during the turn",
+      "final_observation": "As she turns from a side profile to face forward, the extended leg simply trails behind with the toe pointed rather than settling into a held wide stance.",
+      "evidence": "At 0.6 the right leg is out to the side toe-pointed; by 0.8-0.9 her body has rotated to face front while the right leg trails behind, toe pointed, confirming the trailing motion.",
+      "evidence_times": [
+        0.6,
+        0.8,
+        0.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she end the arm sweep in a wide stance with the opposite toe pointed, or does the extended leg simply trail during the turn?",
+        "start": 0.6,
+        "end": 0.9,
+        "alternatives": [
+          "Trial 1: ends in a wide stance with the opposite toe pointed",
+          "Trial 2: the extended leg trails as she rotates"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0002_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0002_01",
+          "event_id": "V0002",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Extended leg trails during the turn",
+          "final_observation": "As she turns from a side profile to face forward, the extended leg simply trails behind with the toe pointed rather than settling into a held wide stance.",
+          "evidence": "At 0.6 the right leg is out to the side toe-pointed; by 0.8-0.9 her body has rotated to face front while the right leg trails behind, toe pointed, confirming the trailing motion.",
+          "evidence_times": [
+            0.6,
+            0.8,
+            0.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Raises free leg behind with bent knee while arms extended",
+      "final_observation": "While the arms remain extended to the sides, she lifts the free leg behind her, the knee bending as the heel draws up.",
+      "evidence": "Arms stay wide through 0.6-0.9 with the right leg lifted off the floor behind her; by 1.1 the knee is clearly bent with the heel drawn up behind.",
+      "evidence_times": [
+        0.6,
+        0.8,
+        0.9,
+        1.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 0.6,
+        "end": 1.1
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Raises free leg behind with bent knee while arms extended",
+          "final_observation": "While the arms remain extended to the sides, she lifts the free leg behind her, the knee bending as the heel draws up.",
+          "evidence": "Arms stay wide through 0.6-0.9 with the right leg lifted off the floor behind her; by 1.1 the knee is clearly bent with the heel drawn up behind.",
+          "evidence_times": [
+            0.6,
+            0.8,
+            0.9,
+            1.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hops and lands with feet apart",
+      "final_observation": "She completes the turn hopping on one foot and lands with the feet apart into a wide stance.",
+      "evidence": "At 1.1-1.2 she is balanced on the left foot with the right knee bent behind; at 1.4-1.6 she lands with both feet apart in a wide squat, not feet together.",
+      "evidence_times": [
+        1.1,
+        1.2,
+        1.4,
+        1.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she hop and land with feet apart, or does she complete the turn with feet coming together?",
+        "start": 1.1,
+        "end": 1.6,
+        "alternatives": [
+          "Trial 1: hops and lands with both feet apart on the floor",
+          "Trial 2: feet come together as she completes the turn"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Hops and lands with feet apart",
+          "final_observation": "She completes the turn hopping on one foot and lands with the feet apart into a wide stance.",
+          "evidence": "At 1.1-1.2 she is balanced on the left foot with the right knee bent behind; at 1.4-1.6 she lands with both feet apart in a wide squat, not feet together.",
+          "evidence_times": [
+            1.1,
+            1.2,
+            1.4,
+            1.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Palms facing outward at shoulder height",
+      "final_observation": "Her palms face outward with the hands at shoulder height, arms bending then extending to the sides.",
+      "evidence": "Frames 1.6-2.0 show elbows bent with palms turned outward at shoulder level, and by 2.2 the arms extend sideways keeping palms outward at shoulder height, not raised beside the head.",
+      "evidence_times": [
+        1.6,
+        1.8,
+        2.0,
+        2.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Are the palms facing outward at shoulder height, or raised at the sides near the shoulders?",
+        "start": 1.6,
+        "end": 2.1,
+        "alternatives": [
+          "Trial 1: arms bent at the sides with palms facing outward",
+          "Trial 2: hands up beside her shoulders with palms facing out"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0005_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Palms facing outward at shoulder height",
+          "final_observation": "Her palms face outward with the hands at shoulder height, arms bending then extending to the sides.",
+          "evidence": "Frames 1.6-2.0 show elbows bent with palms turned outward at shoulder level, and by 2.2 the arms extend sideways keeping palms outward at shoulder height, not raised beside the head.",
+          "evidence_times": [
+            1.6,
+            1.8,
+            2.0,
+            2.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Extends one leg with the toe pointed",
+      "final_observation": "Rising from the squat, she simply extends the left leg out to the side with the toe pointed rather than lifting it forward to hip height.",
+      "evidence": "At 2.4-2.6 the left leg extends straight to the side, foot pointed off the floor, as she rises with arms lifting overhead; no forward hip-height lift occurs.",
+      "evidence_times": [
+        2.4,
+        2.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she lift the left leg forward to roughly hip height while rising, or does she simply extend one leg with the toe pointed?",
+        "start": 2.1,
+        "end": 2.7,
+        "alternatives": [
+          "Trial 1: one leg extended and toe pointed",
+          "Trial 2: lifts the left leg forward to roughly hip height while opening arms out and upward"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Extends one leg with the toe pointed",
+          "final_observation": "Rising from the squat, she simply extends the left leg out to the side with the toe pointed rather than lifting it forward to hip height.",
+          "evidence": "At 2.4-2.6 the left leg extends straight to the side, foot pointed off the floor, as she rises with arms lifting overhead; no forward hip-height lift occurs.",
+          "evidence_times": [
+            2.4,
+            2.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Foot draws up to the inner thigh",
+      "final_observation": "The raised leg bends and the foot draws up to the inner thigh of the standing leg.",
+      "evidence": "At 3.0 the leg is still extended to the side; by 3.2 the knee bends and at 3.4-3.5 the foot rests against the inner thigh of the standing leg.",
+      "evidence_times": [
+        3.0,
+        3.2,
+        3.4,
+        3.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the raised leg go forward and upward to hip height, or does the foot draw up to the inner thigh of the standing leg?",
+        "start": 2.9,
+        "end": 3.5,
+        "alternatives": [
+          "Trial 1: raises the free leg forward and upward to about hip height",
+          "Trial 2: bends the lifted leg so the left foot rests against her inner right thigh near the thigh"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0007_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Foot draws up to the inner thigh",
+          "final_observation": "The raised leg bends and the foot draws up to the inner thigh of the standing leg.",
+          "evidence": "At 3.0 the leg is still extended to the side; by 3.2 the knee bends and at 3.4-3.5 the foot rests against the inner thigh of the standing leg.",
+          "evidence_times": [
+            3.0,
+            3.2,
+            3.4,
+            3.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Leg actively bends and draws in",
+      "final_observation": "During this interval the leg is actively bending and drawing the foot inward to the standing leg's thigh, then settling into the held position.",
+      "evidence": "At 3.2 the foot is still traveling upward; by 3.4-3.6 it contacts the inner thigh and remains there through 3.8-3.9, showing the draw-in happens within the interval.",
+      "evidence_times": [
+        3.2,
+        3.4,
+        3.6,
+        3.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the leg already at the inner thigh and simply held there, or is it actively bending and drawing in during this interval?",
+        "start": 3.2,
+        "end": 3.9,
+        "alternatives": [
+          "Trial 1: bends the raised knee, drawing the foot up toward the inner standing leg",
+          "Trial 2: the lifted foot remaining at the inner thigh (already in position)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0008_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Leg actively bends and draws in",
+          "final_observation": "During this interval the leg is actively bending and drawing the foot inward to the standing leg's thigh, then settling into the held position.",
+          "evidence": "At 3.2 the foot is still traveling upward; by 3.4-3.6 it contacts the inner thigh and remains there through 3.8-3.9, showing the draw-in happens within the interval.",
+          "evidence_times": [
+            3.2,
+            3.4,
+            3.6,
+            3.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hands travel past the waist to rest at the sides",
+      "final_observation": "The hands move down past the waist and come to rest at the sides of her body.",
+      "evidence": "At 4.6-5.0 the hands are raised near the chest; by 5.2-5.6 they travel downward past the waist, and at 5.8-6.0 they hang at the sides as she releases the pose.",
+      "evidence_times": [
+        4.6,
+        5.0,
+        5.4,
+        5.8,
+        6.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Do the hands move outward and downward to hang at the sides, or travel past the waist to rest at the sides?",
+        "start": 4.6,
+        "end": 5.8,
+        "alternatives": [
+          "Trial 1: hands travel from the chest past the waist to rest at her sides",
+          "Trial 2: hands move from the chest outward and downward to hang at her sides"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Hands travel past the waist to rest at the sides",
+          "final_observation": "The hands move down past the waist and come to rest at the sides of her body.",
+          "evidence": "At 4.6-5.0 the hands are raised near the chest; by 5.2-5.6 they travel downward past the waist, and at 5.8-6.0 they hang at the sides as she releases the pose.",
+          "evidence_times": [
+            4.6,
+            5.0,
+            5.4,
+            5.8,
+            6.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Takes several normal steps",
+      "final_observation": "She takes several normal steps across the studio floor rather than a single step.",
+      "evidence": "Frames 6.0-6.8 show repeated alternating footfalls moving her across the floor, with the trailing foot lifting and stepping down multiple times.",
+      "evidence_times": [
+        6.0,
+        6.4,
+        6.6,
+        6.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she take a single step forward, or several normal steps across the studio floor?",
+        "start": 6.0,
+        "end": 6.8,
+        "alternatives": [
+          "Trial 1: takes a step forward (V0009) then several normal steps across the wooden floor (V0010)",
+          "Trial 2: takes steps across the floor (single event V0009)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Takes several normal steps",
+          "final_observation": "She takes several normal steps across the studio floor rather than a single step.",
+          "evidence": "Frames 6.0-6.8 show repeated alternating footfalls moving her across the floor, with the trailing foot lifting and stepping down multiple times.",
+          "evidence_times": [
+            6.0,
+            6.4,
+            6.6,
+            6.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Takes several normal steps across the wooden floor",
+      "final_observation": "She takes several normal steps across the wooden floor.",
+      "evidence": "Between 6.6 and 7.2 she continues walking with alternating steps across the wooden floor before initiating the spin.",
+      "evidence_times": [
+        6.6,
+        6.8,
+        7.0,
+        7.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 6.6,
+        "end": 7.4
+      },
+      "folder": "V0011_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Takes several normal steps across the wooden floor",
+          "final_observation": "She takes several normal steps across the wooden floor.",
+          "evidence": "Between 6.6 and 7.2 she continues walking with alternating steps across the wooden floor before initiating the spin.",
+          "evidence_times": [
+            6.6,
+            6.8,
+            7.0,
+            7.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Folds downward into a crouch",
+      "final_observation": "During the spin she does not lift a leg off the floor; she folds her body downward into a deep crouch toward the floor.",
+      "evidence": "At 7.4-7.6 her arms swing and torso folds down into a low crouch with both feet staying on the floor, and at 7.8-7.9 she reaches the floor from this crouched position.",
+      "evidence_times": [
+        7.4,
+        7.6,
+        7.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she lift one leg off the floor during the spin, or does she simply fold downward into a crouch?",
+        "start": 7.4,
+        "end": 7.9,
+        "alternatives": [
+          "Trial 1: swings an arm across and lifts a leg off the floor while her body drops into a crouch",
+          "Trial 2: swings one arm across and folds downward into a crouch with a hand reaching to the floor"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0012_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Folds downward into a crouch",
+          "final_observation": "During the spin she does not lift a leg off the floor; she folds her body downward into a deep crouch toward the floor.",
+          "evidence": "At 7.4-7.6 her arms swing and torso folds down into a low crouch with both feet staying on the floor, and at 7.8-7.9 she reaches the floor from this crouched position.",
+          "evidence_times": [
+            7.4,
+            7.6,
+            7.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Rolls torso back before ending seated",
+      "final_observation": "She rolls her torso backward onto the floor before coming to rest in a seated position.",
+      "evidence": "At 7.9-8.0 her hips and back lower toward the floor as the torso tilts back, and by 8.2-8.4 she ends seated with knees bent after the backward roll.",
+      "evidence_times": [
+        7.9,
+        8.0,
+        8.2,
+        8.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she simply lower to a seated position, or does she roll her torso back before ending seated?",
+        "start": 7.9,
+        "end": 8.4,
+        "alternatives": [
+          "Trial 1: lowers fully to the floor, ending seated with knees bent",
+          "Trial 2: rolling her torso back and bending her knees so she ends seated"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Rolls torso back before ending seated",
+          "final_observation": "She rolls her torso backward onto the floor before coming to rest in a seated position.",
+          "evidence": "At 7.9-8.0 her hips and back lower toward the floor as the torso tilts back, and by 8.2-8.4 she ends seated with knees bent after the backward roll.",
+          "evidence_times": [
+            7.9,
+            8.0,
+            8.2,
+            8.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "pushes up onto hands and feet then raises arm",
+      "final_observation": "She first pushes up onto her hands and feet and then raises one arm overhead.",
+      "evidence": "At 8.6, her hips are already raised onto hands and feet, and her arm is just beginning to sweep upward, reaching full extension by 8.8.",
+      "evidence_times": [
+        8.6,
+        8.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she lift one arm overhead while raising hips into the bridge simultaneously, or does she first push up onto hands and feet and then raise the arm in a separate step?",
+        "start": 8.4,
+        "end": 9.4,
+        "alternatives": [
+          "Trial 1: two separate motions—pushes up onto hands and feet (V0013), then raises one arm into a side bridge (V0014)",
+          "Trial 2: one combined motion—presses one hand, lifts hips into side-bridge, and sweeps the free arm upward (V0012)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0014_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "pushes up onto hands and feet then raises arm",
+          "final_observation": "She first pushes up onto her hands and feet and then raises one arm overhead.",
+          "evidence": "At 8.6, her hips are already raised onto hands and feet, and her arm is just beginning to sweep upward, reaching full extension by 8.8.",
+          "evidence_times": [
+            8.6,
+            8.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "maintains bridge with arm up",
+      "final_observation": "She maintains the bridge position with one arm reaching upward.",
+      "evidence": "From 9.6 to 9.8, she holds her hips up on hands and feet while keeping one arm fully extended toward the ceiling.",
+      "evidence_times": [
+        9.6,
+        9.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 9.4,
+        "end": 10.0
+      },
+      "folder": "V0015_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0015_01",
+          "event_id": "V0015",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "maintains bridge with arm up",
+          "final_observation": "She maintains the bridge position with one arm reaching upward.",
+          "evidence": "From 9.6 to 9.8, she holds her hips up on hands and feet while keeping one arm fully extended toward the ceiling.",
+          "evidence_times": [
+            9.6,
+            9.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "ends in low position with leg extended sideways",
+      "final_observation": "She ends in a low position with a leg extended sideways.",
+      "evidence": "At 10.2 and 10.4, her body is lowered close to the floor with one leg stretched out to the side before she begins to roll.",
+      "evidence_times": [
+        10.2,
+        10.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she end in a low position with a leg extended sideways, or does she settle into a prone position with a leg extended?",
+        "start": 10.0,
+        "end": 11.0,
+        "alternatives": [
+          "Trial 1: sweeps her body down until low on the floor with a leg extended sideways",
+          "Trial 2: lowering her torso and head toward the floor into a prone position with a leg extended"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0016_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "ends in low position with leg extended sideways",
+          "final_observation": "She ends in a low position with a leg extended sideways.",
+          "evidence": "At 10.2 and 10.4, her body is lowered close to the floor with one leg stretched out to the side before she begins to roll.",
+          "evidence_times": [
+            10.2,
+            10.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "head tilt occurs as part of coming up",
+      "final_observation": "The head tilt occurs as part of coming up into the straddle.",
+      "evidence": "At 11.0, as she pushes her torso up into the seated straddle, her head is already beginning to tilt backward, completing the motion by 11.2.",
+      "evidence_times": [
+        11.0,
+        11.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she push up into a seated straddle and then separately tilt her head back, or does the head tilt occur as part of coming up into the straddle?",
+        "start": 11.0,
+        "end": 12.2,
+        "alternatives": [
+          "Trial 1: two events—rolls onto back and sits up in straddle (V0017), then tilts head back while seated (V0018)",
+          "Trial 2: one event—rolls to seated straddle and tilts head back (V0014)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0017_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "head tilt occurs as part of coming up",
+          "final_observation": "The head tilt occurs as part of coming up into the straddle.",
+          "evidence": "At 11.0, as she pushes her torso up into the seated straddle, her head is already beginning to tilt backward, completing the motion by 11.2.",
+          "evidence_times": [
+            11.0,
+            11.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "rolls onto stomach ending prone",
+      "final_observation": "She rolls through onto her stomach, ending prone with limbs drawing in.",
+      "evidence": "Between 12.6 and 12.8, she transitions from her side onto her stomach, with her legs bending and drawing in beside her torso.",
+      "evidence_times": [
+        12.6,
+        12.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she end curled on the floor with legs bent, or does she roll through onto her stomach ending prone with limbs drawing in?",
+        "start": 12.2,
+        "end": 13.1,
+        "alternatives": [
+          "Trial 1: rolls, ending curled on the floor with legs bent",
+          "Trial 2: rolls her body forward onto her stomach, ending prone with limbs drawing in"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0018_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "rolls onto stomach ending prone",
+          "final_observation": "She rolls through onto her stomach, ending prone with limbs drawing in.",
+          "evidence": "Between 12.6 and 12.8, she transitions from her side onto her stomach, with her legs bending and drawing in beside her torso.",
+          "evidence_times": [
+            12.6,
+            12.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "legs bend and draw in as arms extend",
+      "final_observation": "Her legs bend and draw in beside her as she extends her arms.",
+      "evidence": "At 13.2 and 13.4, while lying prone and reaching her arms forward, her knees are bent and her feet are drawn in close to her hips.",
+      "evidence_times": [
+        13.2,
+        13.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she extend one leg while rolling through, or do her legs bend and draw in beside her as she extends her arms?",
+        "start": 13.2,
+        "end": 14.0,
+        "alternatives": [
+          "Trial 1: rolls through, extending one leg",
+          "Trial 2: legs bend and draw in beside her while arms slide forward"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0019_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0019_01",
+          "event_id": "V0019",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "legs bend and draw in as arms extend",
+          "final_observation": "Her legs bend and draw in beside her as she extends her arms.",
+          "evidence": "At 13.2 and 13.4, while lying prone and reaching her arms forward, her knees are bent and her feet are drawn in close to her hips.",
+          "evidence_times": [
+            13.2,
+            13.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0020",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "brings arms beneath head",
+      "final_observation": "Lying face down, she brings her arms in beneath her head.",
+      "evidence": "From 14.2 to 14.4, while prone, she retracts her extended arms and tucks them underneath her head and chest.",
+      "evidence_times": [
+        14.2,
+        14.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.0,
+        "end": 14.6
+      },
+      "folder": "V0020_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0020_01",
+          "event_id": "V0020",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "brings arms beneath head",
+          "final_observation": "Lying face down, she brings her arms in beneath her head.",
+          "evidence": "From 14.2 to 14.4, while prone, she retracts her extended arms and tucks them underneath her head and chest.",
+          "evidence_times": [
+            14.2,
+            14.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0021",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Rolls onto her back and then lifts both legs vertically",
+      "final_observation": "She rolls onto her back first and then lifts both legs vertically.",
+      "evidence": "The woman is seen rolling onto her back before subsequently lifting both legs into the air.",
+      "evidence_times": [
+        16.2,
+        17.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she roll onto her back first and then lift the legs, or does she lift both legs vertically from a prone-to-back transition in one continuous motion?",
+        "start": 15.6,
+        "end": 17.2,
+        "alternatives": [
+          "Trial 1: two events—extends arms forward and begins rolling back (V0022), then lifts both legs overhead while rolling backward (V0023)",
+          "Trial 2: one event—lying on her stomach then rolling onto her back, lifts both legs straight up toward the ceiling with arms extended on the floor (V0017)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0021_01",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.84
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0021_01",
+          "event_id": "V0021",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Rolls onto her back and then lifts both legs vertically",
+          "final_observation": "She rolls onto her back first and then lifts both legs vertically.",
+          "evidence": "The woman is seen rolling onto her back before subsequently lifting both legs into the air.",
+          "evidence_times": [
+            16.2,
+            17.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0022",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Comes down with legs passing overhead and lands on knees in forward fold",
+      "final_observation": "She comes down with her legs passing overhead and lands on her knees in a forward-folded position with head down.",
+      "evidence": "Her legs pass over her head as she places her hands on the floor, ultimately landing on her knees with her head facing down.",
+      "evidence_times": [
+        18.0,
+        18.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she land on her knees in a forward-folded position with head down, or does she come down on hands and knees with legs passing overhead?",
+        "start": 17.4,
+        "end": 18.6,
+        "alternatives": [
+          "Trial 1: rolls forward, hands pressing the floor, head dropping, kneeling with torso folded down",
+          "Trial 2: tucks and rolls forward, legs passing overhead, hands reaching the floor, lands on her knees in a forward-folded position"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0022_01",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.84
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0022_01",
+          "event_id": "V0022",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Comes down with legs passing overhead and lands on knees in forward fold",
+          "final_observation": "She comes down with her legs passing overhead and lands on her knees in a forward-folded position with head down.",
+          "evidence": "Her legs pass over her head as she places her hands on the floor, ultimately landing on her knees with her head facing down.",
+          "evidence_times": [
+            18.0,
+            18.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0023",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Raises upper body to upright kneeling position",
+      "final_observation": "She raises her upper body to an upright kneeling position without settling back on her heels.",
+      "evidence": "The woman lifts her torso into an upright kneeling posture, keeping her hips above her heels rather than sitting back on them.",
+      "evidence_times": [
+        19.0,
+        19.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she settle back on her heels, or does she simply raise her upper body to an upright kneeling position?",
+        "start": 18.6,
+        "end": 19.4,
+        "alternatives": [
+          "Trial 1: lifts her torso, settles back on her heels",
+          "Trial 2: raises her upper body to an upright kneeling position"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0023_01",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.84
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0023_01",
+          "event_id": "V0023",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Raises upper body to upright kneeling position",
+          "final_observation": "She raises her upper body to an upright kneeling position without settling back on her heels.",
+          "evidence": "The woman lifts her torso into an upright kneeling posture, keeping her hips above her heels rather than sitting back on them.",
+          "evidence_times": [
+            19.0,
+            19.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0025",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Brings hands down from overhead to chest",
+      "final_observation": "She brings her hands down from overhead to the chest.",
+      "evidence": "The woman's hands are visible moving from a raised overhead position down to meet at her chest.",
+      "evidence_times": [
+        20.2,
+        20.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 20.1,
+        "end": 20.6
+      },
+      "folder": "V0025_01",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.84
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0025_01",
+          "event_id": "V0025",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Brings hands down from overhead to chest",
+          "final_observation": "She brings her hands down from overhead to the chest.",
+          "evidence": "The woman's hands are visible moving from a raised overhead position down to meet at her chest.",
+          "evidence_times": [
+            20.2,
+            20.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0026",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Kicks up into one-leg inverted balance",
+      "final_observation": "She kicks up into a one-leg inverted balance with the other foot briefly on the floor.",
+      "evidence": "The woman lifts one leg into an inverted position while the other foot remains on or near the floor, rather than achieving a two-leg vertical handstand.",
+      "evidence_times": [
+        21.5,
+        22.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she kick up into a one-leg inverted balance with the other foot briefly on the floor, or does she push up into a full vertical handstand with both legs up?",
+        "start": 21.0,
+        "end": 22.2,
+        "alternatives": [
+          "Trial 1: kicks one leg up overhead, body inverted on hands with the other foot briefly on the floor (V0029)",
+          "Trial 2: swings one leg and the other up until both legs are vertical in a handstand (V0021)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0026_01",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.84
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0026_01",
+          "event_id": "V0026",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Kicks up into one-leg inverted balance",
+          "final_observation": "She kicks up into a one-leg inverted balance with the other foot briefly on the floor.",
+          "evidence": "The woman lifts one leg into an inverted position while the other foot remains on or near the floor, rather than achieving a two-leg vertical handstand.",
+          "evidence_times": [
+            21.5,
+            22.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0027",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Lands seated with knees bent, one hand supporting, and other arm raised",
+      "final_observation": "She lands seated with knees bent, one hand planted on the floor, and the other arm raised.",
+      "evidence": "Upon landing, the woman is seated with bent knees, one hand on the floor for support, and the opposite arm lifted upwards.",
+      "evidence_times": [
+        23.0,
+        23.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she land seated with one hand planted behind and the other arm raised, or does she settle seated with knees bent and one hand supporting?",
+        "start": 22.4,
+        "end": 23.6,
+        "alternatives": [
+          "Trial 1: seated with one hand planted behind and the other arm raised",
+          "Trial 2: seated on the floor with knees bent and one hand supporting"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0027_01",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.84
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0027_01",
+          "event_id": "V0027",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Lands seated with knees bent, one hand supporting, and other arm raised",
+          "final_observation": "She lands seated with knees bent, one hand planted on the floor, and the other arm raised.",
+          "evidence": "Upon landing, the woman is seated with bent knees, one hand on the floor for support, and the opposite arm lifted upwards.",
+          "evidence_times": [
+            23.0,
+            23.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0028",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Lifts one arm above head while seated",
+      "final_observation": "Seated with one hand on the floor, she lifts the other arm above her head.",
+      "evidence": "The woman maintains a seated position with one hand on the floor while raising the other arm overhead.",
+      "evidence_times": [
+        23.2,
+        23.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 23.2,
+        "end": 23.8
+      },
+      "folder": "V0028_01",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.84
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0028_01",
+          "event_id": "V0028",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Lifts one arm above head while seated",
+          "final_observation": "Seated with one hand on the floor, she lifts the other arm above her head.",
+          "evidence": "The woman maintains a seated position with one hand on the floor while raising the other arm overhead.",
+          "evidence_times": [
+            23.2,
+            23.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

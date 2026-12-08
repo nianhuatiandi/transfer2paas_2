@@ -1,0 +1,120 @@
+{
+  "source_release": "qwen_conservative_20261202_v04",
+  "adaptation": "Restored audio stages with minor-errors-v1: scoped speech partitioning, audited normalizations and conservative fallback of optional refinements.",
+  "functions": [
+    {
+      "source": "pipeline/3_audio_energy.py",
+      "source_sha256": "1cc5d831b590658b5e76db029c6b15a016904609e3033d4743d1b25719784284",
+      "functions": [
+        "valleys",
+        "prompt"
+      ]
+    },
+    {
+      "source": "pipeline/3_audio_visual.py",
+      "source_sha256": "3333a7d10d915d99c50c062cf01da85b232ae6f4ba7686d76ce7389dde3a5f32",
+      "functions": [
+        "media_refs",
+        "context_prompt",
+        "check_context",
+        "source_context",
+        "quarantine_context_bounds"
+      ]
+    },
+    {
+      "source": "pipeline/1_prepare_media.py",
+      "source_sha256": "fed7e41ddbf6702d9df808a94e29ad401c14a99effdf6a07b1a42bf7ff07f94e",
+      "functions": [
+        "audio_context_refs"
+      ]
+    },
+    {
+      "source": "pipeline/3_review_and_align.py",
+      "source_sha256": "6c35e1fd54bbcd08d3ca66017c1d10309e194a3fc754ca229807490caa502576",
+      "functions": [
+        "shot_scopes"
+      ]
+    },
+    {
+      "source": "pipeline/3_audio_bursts.py",
+      "source_sha256": "2cf9b7556197bf032a64ef3ca1270dd4ab4eb541f17149bed3014f9e30da3d65",
+      "functions": [
+        "utterances"
+      ]
+    },
+    {
+      "source": "pipeline/3_sparse_speech.py",
+      "source_sha256": "3931039c2730a6e5d73f9e211cde605f1fcdd096da5271806bb9b90006c9e2cd",
+      "functions": [
+        "spans",
+        "inspect"
+      ]
+    },
+    {
+      "source": "pipeline/2_audio_transients.py",
+      "source_sha256": "d44bd0b77b61085c5ae495ec26e2534ac9fda1700c1a34db68147c9697328f80",
+      "functions": [
+        "proposals",
+        "verify",
+        "reconcile_previous"
+      ]
+    },
+    {
+      "source": "pipeline/2_audio_layers.py",
+      "source_sha256": "5c4688afbc0ffc010a30a5b78611f5d5d8329eb60afbbde5a7fdd0c86d4f95a7",
+      "functions": [
+        "apply_review",
+        "refine"
+      ]
+    },
+    {
+      "source": "pipeline/2_sequence_pipeline.py",
+      "source_sha256": "2753d0f93ba405f3e3adf0235c579269d5e69c6dfd582919fdc9b8c0a63b6f14",
+      "functions": [
+        "listen",
+        "discover_foreground_sounds",
+        "speech_turns",
+        "transcript_key"
+      ]
+    }
+  ],
+  "prompts": [
+    {
+      "source": "prompt\\sequence\\audio.txt",
+      "destination": "code\\prompt\\sequence\\audio.txt",
+      "sha256": "a923951248254eaf8591797fedf18dbffda8ec432fc61a510ee60bc09bc8d900"
+    },
+    {
+      "source": "prompt\\sequence\\audio_reconcile.txt",
+      "destination": "code\\prompt\\sequence\\audio_reconcile.txt",
+      "sha256": "d3118a76cd135b835faa0506ceee671dd8e933dde7c1fcc50413697f09c6b64f"
+    },
+    {
+      "source": "prompt\\sequence\\audio_layers.txt",
+      "destination": "code\\prompt\\sequence\\audio_layers.txt",
+      "sha256": "9771fbbc1c63b99db8a5d813ab8698092a1dfc0fe5ead4f80225273bde8b2c34"
+    },
+    {
+      "source": "prompt\\sequence\\speech_turns.txt",
+      "destination": "code\\prompt\\sequence\\speech_turns.txt",
+      "sha256": "ef12d82839c7895ab0cc057f6cbae05c47d0d34986a261e1253e2dc97dac0ae2",
+      "original_sha256": "8cf9fc2e51e951b68f36ae956b74b775bdd340a776c43f840536d2a31d423ea4",
+      "adaptation": "Dedicated target speech scope; minor variants and explicit unresolved output."
+    },
+    {
+      "source": "prompt\\sequence\\transient_probe.txt",
+      "destination": "code\\prompt\\sequence\\transient_probe.txt",
+      "sha256": "a3390c37dcb8b1fb0dcea7eaf98919b4c4815bc214250cd98398d2fa3fb2379f"
+    },
+    {
+      "source": "prompt\\sequence\\transient_reconcile.txt",
+      "destination": "code\\prompt\\sequence\\transient_reconcile.txt",
+      "sha256": "10c00f32ef9015da57e487f10817d0e60d426dd3b4581633f2a15c3b0a4c2668"
+    },
+    {
+      "source": "prompt\\bench\\speech_bursts.txt",
+      "destination": "code\\prompt\\sequence\\speech_bursts.txt",
+      "sha256": "70b95ed73fa0b922a469ed26d9be5da33dfe0730942d3f3fa8f912bfc08a3863"
+    }
+  ]
+}

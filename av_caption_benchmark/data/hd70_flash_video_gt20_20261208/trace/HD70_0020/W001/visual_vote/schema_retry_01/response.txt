@@ -1,0 +1,453 @@
+{
+  "events": [
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 0.0,
+      "end": 0.3,
+      "label": "Retracts right fist from an extended punch",
+      "brief": "The man's right arm, extended forward at shoulder height, bends back so the right fist returns to his face.",
+      "detail": "The right arm is stretched forward with a closed fist while the left fist is held at the chin; the right elbow bends and the right fist travels back to rest beside the face, joining the left fist in a guard.",
+      "support": [[1, "V0001"], [2, "V0001"]],
+      "disputes": [
+        {
+          "question": "Does the event begin with the right arm already fully extended, or does it include the forward extension itself?",
+          "start": 0.0,
+          "end": 0.3,
+          "alternatives": [
+            "Trial 1: the arm is already extended at frame zero; only the retraction is observed (0.0–0.15).",
+            "Trial 2: the arm extends forward and then retracts within the same event (0.0–0.3)."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 0.3,
+      "end": 2.5,
+      "label": "Holds a two-fist guard at the face",
+      "brief": "The man keeps both fists raised close to his face in a boxing guard posture.",
+      "detail": "Standing in profile facing right, both fists are clenched and raised near the chin with the forearms roughly vertical, maintained across the interval.",
+      "support": [[1, "V0002"], [2, "V0002"]],
+      "disputes": [
+        {
+          "question": "Is the guard a static hold, or does the man make small repeated jabbing motions with one fist during this interval?",
+          "start": 0.3,
+          "end": 2.5,
+          "alternatives": [
+            "Trial 1: a static two-fist guard with only slight shifting (0.15–3.0).",
+            "Trial 2: rapid back-and-forth small hand extensions that cannot be counted into separate jabs (0.3–2.5)."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 2.2,
+      "end": 2.55,
+      "label": "Raises right knee toward the chest",
+      "brief": "While keeping both fists at his face, the man lifts his right leg so the knee rises high toward the torso.",
+      "detail": "With both fists held at the face, the man bends his right hip and knee, lifting the right thigh upward so the knee rises toward the chest, reaching a high-knee position before the leg begins to come down.",
+      "support": [[1, "V0003"], [2, "V0003"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 2.55,
+      "end": 2.8,
+      "label": "Lowers right leg back to standing",
+      "brief": "The man brings the raised right knee back down to the floor while keeping his fists at his face.",
+      "detail": "From the high-knee position the man extends the right leg downward, returning the foot to the floor and resuming the upright stance, with both fists remaining raised at the face throughout.",
+      "support": [[1, "V0004"], [2, "V0003"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "state",
+      "start": 3.003,
+      "end": 3.403,
+      "label": "Holds guard stance facing the right side of the frame",
+      "brief": "The man stands with both fists raised near his face, body angled toward the right side of the frame.",
+      "detail": "Feet apart on the red mat, knees slightly bent, both hands clenched and held up beside the head, torso turned so the face points toward the right side of the frame; no large limb movement occurs.",
+      "support": [[1, "V0005"], [2, "V0004"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 3.403,
+      "end": 4.203,
+      "label": "Pivots the body to face the camera",
+      "brief": "The man rotates his torso and feet so his front faces the camera instead of the right side of the frame.",
+      "detail": "Starting from the right-facing guard, he turns his head and shoulders forward and repositions his feet until his chest and face are directed toward the camera, fists remaining raised near the face.",
+      "support": [[1, "V0006"], [2, "V0005"]],
+      "disputes": [
+        {
+          "question": "Does the turn to face the camera conclude by 3.903 s, allowing a separate bounce phase before the punch, or does it continue through 4.203 s directly into the punch?",
+          "start": 3.403,
+          "end": 4.203,
+          "alternatives": [
+            "Trial 1: the pivot spans 3.703–4.203 and is immediately followed by the punch (no separate bounce event).",
+            "Trial 2: the pivot ends at 3.903, followed by a distinct bounce-in-place phase (3.903–4.403) before the punch."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 3.903,
+      "end": 4.403,
+      "label": "Bounce in place with guard",
+      "brief": "Facing the camera, the man rhythmically bounces on his feet with fists at his chin.",
+      "detail": "With both fists held high, he shifts weight and bobs slightly, stepping small amounts in place while squared to the camera; no arm is extended during this interval.",
+      "support": [[2, "V0006"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "gesture",
+      "start": 4.203,
+      "end": 5.103,
+      "label": "Extends an arm forward in a punch toward the camera",
+      "brief": "From the camera-facing guard, the man straightens one arm forward toward the camera and then retracts it.",
+      "detail": "With the other hand kept raised beside the head, he pushes one clenched fist out to a fully extended position aimed at the camera, holds the extension briefly, then bends the elbow to return the hand to the guard.",
+      "support": [[1, "V0007"], [2, "V0007"]],
+      "disputes": [
+        {
+          "question": "Is the punch directed toward the camera or toward screen-left, and is it a single punch or multiple rapid punches?",
+          "start": 4.403,
+          "end": 5.103,
+          "alternatives": [
+            "Trial 1: a single arm extension aimed forward toward the camera (4.203–5.103).",
+            "Trial 2: the right arm extends toward screen-left, and the same extension reappears in the next sampled frame, so the exact number of punches is unresolved (4.403–5.103)."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 5.103,
+      "end": 5.703,
+      "label": "Raises one knee while keeping the guard",
+      "brief": "The man lifts one leg, bringing the knee up toward his chest, with both fists still held at the face.",
+      "detail": "From the camera-facing stance, he bends one hip and knee to raise the foot off the mat to roughly waist height while the supporting leg stays planted and both hands remain clenched near the head.",
+      "support": [[1, "V0008"], [2, "V0008"]],
+      "disputes": [
+        {
+          "question": "Is the raised knee still up at the end of the interval, or has the leg already begun lowering?",
+          "start": 5.203,
+          "end": 5.803,
+          "alternatives": [
+            "Trial 1: the knee is raised and then the leg is lowered within the same event (5.203–5.803).",
+            "Trial 2: the leg is still raised at the end of the interval; the lowering is reported in the next event (5.103–5.703)."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 5.703,
+      "end": 6.703,
+      "label": "Lowers the raised knee and resumes guard bounce",
+      "brief": "The man puts his foot back down and continues bouncing in the squared guard.",
+      "detail": "The raised leg returns to the floor and he resumes a small bouncing stance facing the camera with both fists at chin level, no arm extended.",
+      "support": [[1, "V0008"], [2, "V0009"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "state",
+      "start": 5.803,
+      "end": 6.703,
+      "label": "Maintains camera-facing guard with small bobs",
+      "brief": "The man holds his fists up facing the camera, shifting his weight and bouncing slightly without throwing strikes.",
+      "detail": "Feet planted, knees bent, both hands clenched at face height directed toward the camera; the body rises and falls in small repeated bounces. The rapid bounce cycles are continuous and not separately resolvable.",
+      "support": [[1, "V0009"], [2, "V0009"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 6.703,
+      "end": 7.103,
+      "label": "Pivots the body toward the right side of the frame",
+      "brief": "The man rotates his torso and feet so he again faces the right side of the frame.",
+      "detail": "From the camera-facing guard, he turns his head and shoulders and repositions his feet until his front points toward the right side of the frame, hands staying raised.",
+      "support": [[1, "V0010"], [2, "V0010"]],
+      "disputes": [
+        {
+          "question": "Does the turn to the side stance begin at 6.703 s or at 7.103 s?",
+          "start": 6.703,
+          "end": 7.103,
+          "alternatives": [
+            "Trial 1: the pivot spans 7.103–7.703, overlapping with the subsequent punch.",
+            "Trial 2: the pivot spans 6.703–7.103, completed before the punch begins."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "gesture",
+      "start": 7.103,
+      "end": 7.903,
+      "label": "Extends an arm toward the right side of the frame in a punch",
+      "brief": "From the side-facing guard, the man straightens one arm outward toward the right side of the frame and then retracts it.",
+      "detail": "With the body now facing right, he pushes one clenched fist out to a fully extended horizontal position aimed to the right of the frame, then bends the elbow to bring the hand back to the guard.",
+      "support": [[1, "V0011"], [2, "V0011"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 7.903,
+      "end": 8.403,
+      "label": "Steps forward in side stance",
+      "brief": "The man moves his feet to advance a step while keeping his guard facing right.",
+      "detail": "From the right-facing guard, he shifts weight and brings the rear foot forward to take a step toward the right side of the frame, hands remaining raised beside the head throughout the foot movement.",
+      "support": [[1, "V0012"], [2, "V0012"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "gesture",
+      "start": 8.403,
+      "end": 8.803,
+      "label": "Extends an arm in a punch toward screen-right",
+      "brief": "From the profile stance, the man thrusts an arm forward toward screen-right and then retracts it.",
+      "detail": "With the body facing right, one arm extends straight out toward screen-right while the other hand stays at the face, then the arm returns to guard.",
+      "support": [[2, "V0013"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 8.803,
+      "end": 9.403,
+      "label": "Bounce in side-stance guard",
+      "brief": "The man bobs and shifts weight in the profile guard without extending an arm.",
+      "detail": "Facing screen-right with both fists at chin level, he makes small bouncing adjustments of his feet and torso, no strike thrown.",
+      "support": [[2, "V0014"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "gesture",
+      "start": 9.403,
+      "end": 9.703,
+      "label": "Extends an arm toward the right side of the frame in a punch",
+      "brief": "The man straightens one arm outward toward the right side of the frame and then retracts it.",
+      "detail": "From the right-facing guard after the step, he pushes one clenched fist to a fully extended horizontal position aimed to the right of the frame, then bends the elbow to return the hand to the guard.",
+      "support": [[1, "V0013"], [2, "V0015"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "gesture",
+      "start": 9.703,
+      "end": 10.203,
+      "label": "Extends an arm toward screen-right in a punch",
+      "brief": "The man again thrusts an arm toward screen-right from the profile stance.",
+      "detail": "Following the previous retraction, an arm extends out toward screen-right while the other hand stays at the face, then returns to guard.",
+      "support": [[2, "V0016"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "gesture",
+      "start": 10.203,
+      "end": 10.703,
+      "label": "Extends an arm toward screen-right in a punch",
+      "brief": "The man extends an arm toward screen-right once more from the profile stance.",
+      "detail": "An arm reaches out horizontally toward screen-right with the other hand at the chin, then retracts as he prepares to turn.",
+      "support": [[2, "V0017"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 10.403,
+      "end": 11.403,
+      "label": "Pivots back to face the camera",
+      "brief": "The man rotates his torso and feet so his front returns to face the camera.",
+      "detail": "From the right-facing guard, he turns his head and shoulders and repositions his feet until his chest and face are directed toward the camera again, hands staying raised.",
+      "support": [[1, "V0014"], [2, "V0018"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "gesture",
+      "start": 12.103,
+      "end": 13.103,
+      "label": "Extends an arm forward in a punch toward the camera",
+      "brief": "From the camera-facing guard, the man straightens one arm forward toward the camera and then retracts it.",
+      "detail": "With the other hand kept raised beside the head, he pushes one clenched fist out to a fully extended position aimed at the camera, holds it briefly, then bends the elbow to return the hand to the guard.",
+      "support": [[1, "V0015"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "state",
+      "start": 13.103,
+      "end": 16.903,
+      "label": "Maintains camera-facing guard with continuous bouncing",
+      "brief": "The man holds his fists up facing the camera, bouncing and shifting weight without throwing further resolvable strikes.",
+      "detail": "Feet on the mat, knees bent, both hands clenched at face height directed toward the camera; the body rises and falls in small repeated bounces and slight weight shifts. The rapid bounce cycles are continuous and not separately resolvable.",
+      "support": [[1, "V0016"], [2, "V0019"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C003-P1",
+      "shot_id": "C003",
+      "kind": "motion",
+      "start": 17.358,
+      "end": 17.758,
+      "label": "Raises right knee off the floor",
+      "brief": "The right leg is lifted until the knee is bent and the foot is raised off the ground.",
+      "detail": "Initially both bare feet are near the red floor; the right leg then bends at the knee and swings upward so the foot rises while the left foot stays planted, ending with the right knee raised and the right foot in the air.",
+      "support": [[1, "V0017"], [2, "V0020"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C003-P1",
+      "shot_id": "C003",
+      "kind": "motion",
+      "start": 17.858,
+      "end": 18.258,
+      "label": "Lowers right leg back to the floor",
+      "brief": "The raised right leg is brought back down until the foot returns to the ground.",
+      "detail": "From the raised right-knee position, the right leg extends and descends, the foot swinging down toward the floor, until both feet are again placed on the red mat in a standing stance.",
+      "support": [[1, "V0018"], [2, "V0021"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C003-P1",
+      "shot_id": "C003",
+      "kind": "motion",
+      "start": 19.058,
+      "end": 20.358,
+      "label": "Raises right heel off the floor",
+      "brief": "With both feet flat, the person lifts the right foot onto its toes, raising the heel and holding it.",
+      "detail": "Both feet are flat on the mat in a wide stance; the right foot pivots onto the ball of the foot so the right heel rises off the mat while the left foot stays flat, and the person holds the stance with the red 'FIGHT' shirt visible on the torso.",
+      "support": [[1, "V0019"], [2, "V0022"]],
+      "disputes": [
+        {
+          "question": "Is the movement a continuous bounce with alternating foot lifts, or a single sustained right-heel raise with the left foot staying flat?",
+          "start": 19.058,
+          "end": 20.358,
+          "alternatives": [
+            "Trial 1: continuous small bounce with heels and feet alternately rising and falling in quick succession (18.358–20.458).",
+            "Trial 2: the right heel specifically rises onto the toes while the left foot remains flat, held in that position (19.058–20.358)."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C004-P1",
+      "shot_id": "C004",
+      "kind": "state",
+      "start": 20.478,
+      "end": 21.478,
+      "label": "Holds fists raised in front of face",
+      "brief": "The man stands with knees slightly bent and both closed fists held up near his chin.",
+      "detail": "He faces the camera with feet apart and knees softly bent, both hands clenched and raised so the fists sit just in front of his chin; this upright guarded posture is maintained with only small shifts of weight.",
+      "support": [[1, "V0020"], [2, "V0023"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C004-P1",
+      "shot_id": "C004",
+      "kind": "motion",
+      "start": 21.478,
+      "end": 21.978,
+      "label": "Raises one knee while crossing forearms",
+      "brief": "He lifts one knee up in front of his body and brings both forearms across in front of his chest.",
+      "detail": "From the raised-fist stance he draws his forearms together across the front of his chest and simultaneously lifts one leg so the knee rises high in front of him, balancing on the other leg; the knee reaches its peak height with the arms crossed.",
+      "support": [[1, "V0021"], [2, "V0024"]],
+      "disputes": [
+        {
+          "question": "Is the leg action a knee raise (thigh up, lower leg hanging) or a kick (lower leg extending forward at hip height)?",
+          "start": 21.478,
+          "end": 22.378,
+          "alternatives": [
+            "Trial 1: the knee rises high in front of the body with the lower leg hanging (21.478–21.978).",
+            "Trial 2: the right knee rises and the foot extends out in front at roughly hip height, described as a kick (21.478–22.378)."
+          ]
+        },
+        {
+          "question": "Are the crossed forearms positioned in front of the chest or in front of the face?",
+          "start": 21.478,
+          "end": 21.978,
+          "alternatives": [
+            "Trial 1: forearms brought across in front of the chest.",
+            "Trial 2: both forearms crossed in front of the face."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C004-P1",
+      "shot_id": "C004",
+      "kind": "motion",
+      "start": 21.978,
+      "end": 22.378,
+      "label": "Lowers the raised knee and reopens the arms",
+      "brief": "He brings the lifted foot back down to the floor and uncrosses his arms back toward the chin.",
+      "detail": "The raised knee descends as the foot returns to the mat, and the crossed forearms separate and rise again so the fists come back up near the face, ending in the same upright guarded stance he held before the lift.",
+      "support": [[1, "V0022"], [2, "V0024"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C004-P1",
+      "shot_id": "C004",
+      "kind": "motion",
+      "start": 22.378,
+      "end": 22.878,
+      "label": "Turns to face sideways",
+      "brief": "He rotates his torso and feet so his body now faces the side instead of the camera.",
+      "detail": "From the forward-facing guard he twists his upper body and shifts his feet, ending with his chest and fists oriented to one side of the frame in a sideways standing posture, hands still held up near his face.",
+      "support": [[1, "V0023"], [2, "V0025"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C004-P1",
+      "shot_id": "C004",
+      "kind": "motion",
+      "start": 22.878,
+      "end": 23.878,
+      "label": "Steps forward in side stance",
+      "brief": "He walks forward with alternating bare feet while keeping his hands raised in the sideways posture.",
+      "detail": "Maintaining the side-facing guard with fists near his face, he advances by moving one foot then the other across the red mat, his legs passing through a wider stride as he progresses toward the right side of the frame.",
+      "support": [[1, "V0024"], [2, "V0026"]],
+      "disputes": []
+    }
+  ]
+}

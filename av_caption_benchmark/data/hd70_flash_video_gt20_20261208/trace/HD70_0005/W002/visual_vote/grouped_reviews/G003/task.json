@@ -1,0 +1,136 @@
+{
+  "window_id": "G003",
+  "source_window_start": 14.0,
+  "source_window_end": 21.021,
+  "issues": [
+    {
+      "issue_id": "V0016_01",
+      "event_id": "V0016",
+      "actor_id": "C001-P2",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0016",
+        "actor_id": "C001-P2",
+        "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes",
+        "kind": "motion",
+        "start": 17.2,
+        "end": 18.1
+      },
+      "disputed_point": {
+        "question": "Does P2 sweep the racket downward toward the floor or upward to lift the shuttle?",
+        "start": 17.2,
+        "end": 18.1
+      },
+      "review_scope": {
+        "start": 17.2,
+        "end": 18.1
+      }
+    },
+    {
+      "issue_id": "V0017_01",
+      "event_id": "V0017",
+      "actor_id": "C001-P1",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0017",
+        "actor_id": "C001-P1",
+        "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers",
+        "kind": "motion",
+        "start": 18.1,
+        "end": 18.4,
+        "proposed_action": "P1 swings the racket to hit the shuttle again."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 18.1,
+        "end": 18.4
+      },
+      "review_scope": {
+        "start": 18.1,
+        "end": 18.4
+      }
+    },
+    {
+      "issue_id": "V0018_01",
+      "event_id": "V0018",
+      "actor_id": "C001-P1",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0018",
+        "actor_id": "C001-P1",
+        "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers",
+        "kind": "motion",
+        "start": 19.0,
+        "end": 20.8
+      },
+      "disputed_point": {
+        "question": "Is P1 walking toward the net or toward a shuttle resting on the floor?",
+        "start": 19.0,
+        "end": 20.8
+      },
+      "review_scope": {
+        "start": 19.0,
+        "end": 20.8
+      }
+    }
+  ],
+  "timestamp_basis": "processing_video_seconds",
+  "nearby_actions": [
+    {
+      "id": "V0013",
+      "actor_id": "C001-P1",
+      "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 13.4,
+      "end": 14.2,
+      "label": "Swings racket underhand to serve",
+      "brief": "P1 sweeps the racket forward under waist height to send the shuttle over the net.",
+      "detail": "P1's racket arm sweeps forward and up from a low position, launching the shuttle toward the far court."
+    },
+    {
+      "id": "V0014",
+      "actor_id": "C001-P2",
+      "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 15.0,
+      "end": 15.7,
+      "label": "Overhead strike to return shuttle",
+      "brief": "P2 raises the racket above her head and swings down to hit the shuttle.",
+      "detail": "P2 lifts the racket overhead, swings the arm through, and follows through with the racket high after contacting the shuttle."
+    },
+    {
+      "id": "V0015",
+      "actor_id": "C001-P1",
+      "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 16.2,
+      "end": 16.3,
+      "label": "Lunges sideways to return shuttle",
+      "brief": "P1 drops into a lunge and swings the racket out to her side to hit the shuttle.",
+      "detail": "P1 bends into a wide lunge, extending the racket to meet the incoming shuttle at her side."
+    },
+    {
+      "id": "V0019",
+      "actor_id": "C001-P2",
+      "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 19.0,
+      "end": 20.8,
+      "label": "Walks across far court after rally",
+      "brief": "P2 takes easy steps across the far side of the court after the rally concludes.",
+      "detail": "P2 moves laterally and forward across the background court, racket carried low, repositioning after the rally ends."
+    }
+  ],
+  "video_clock": {
+    "video_time_zero_on_processing_clock": 14.014,
+    "video_duration_seconds": 7.007,
+    "evidence_time_bounds": [
+      14.014,
+      21.021
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "event_id": "V0025",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Continuous bounce with repeated heel lifts",
+  "final_observation": "The movement is a continuous bounce in which the heels repeatedly rise and drop as weight shifts, not a single sustained right-heel raise with the left foot held flat.",
+  "evidence": "Close-up of the bare feet shows the heel lifting and settling in repeated cycles (left-side foot heel raised at 19.1 and 20.0, both feet flat at 19.6 and 20.3), indicating an ongoing bounce rather than one held raise.",
+  "evidence_times": [
+    19.1,
+    19.6,
+    20.0,
+    20.3
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the movement a continuous bounce with alternating foot lifts, or a single sustained right-heel raise with the left foot staying flat?",
+    "start": 19.058,
+    "end": 20.358,
+    "alternatives": [
+      "Trial 1: continuous small bounce with heels and feet alternately rising and falling in quick succession (18.358–20.458).",
+      "Trial 2: the right heel specifically rises onto the toes while the left foot remains flat, held in that position (19.058–20.358)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0025_01",
+  "source_window_seconds": [
+    14.0,
+    23.940583
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.940583
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0025_01",
+      "event_id": "V0025",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Continuous bounce with repeated heel lifts",
+      "final_observation": "The movement is a continuous bounce in which the heels repeatedly rise and drop as weight shifts, not a single sustained right-heel raise with the left foot held flat.",
+      "evidence": "Close-up of the bare feet shows the heel lifting and settling in repeated cycles (left-side foot heel raised at 19.1 and 20.0, both feet flat at 19.6 and 20.3), indicating an ongoing bounce rather than one held raise.",
+      "evidence_times": [
+        19.1,
+        19.6,
+        20.0,
+        20.3
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

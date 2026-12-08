@@ -1,0 +1,62 @@
+{
+  "event_id": "V0002",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Seated background man holding a small light-colored object",
+  "final_observation": "The shirtless young man in blue pants seated on the blue block keeps his hands clasped on his lap while holding a small light-colored object.",
+  "evidence": "In the first shot, the background seated gymnast's hands rest together on his lap and a small white/light item is visible in them throughout the interval.",
+  "evidence_times": [
+    0.0,
+    0.7,
+    1.5,
+    2.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the seated man holding a small light-colored object in his hands?",
+    "start": 0.0,
+    "end": 2.27,
+    "alternatives": [
+      "Trial 1: holding a small light-colored object in both hands",
+      "Trial 2: hands together in his lap (no object mentioned)"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0002_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0002_01",
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Seated background man holding a small light-colored object",
+      "final_observation": "The shirtless young man in blue pants seated on the blue block keeps his hands clasped on his lap while holding a small light-colored object.",
+      "evidence": "In the first shot, the background seated gymnast's hands rest together on his lap and a small white/light item is visible in them throughout the interval.",
+      "evidence_times": [
+        0.0,
+        0.7,
+        1.5,
+        2.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

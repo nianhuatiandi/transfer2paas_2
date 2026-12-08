@@ -1,0 +1,1520 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 26,
+  "excluded_event_ids": [
+    "V0012",
+    "V0018",
+    "V0021"
+  ],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "racket already lifted at swing start",
+      "final_observation": "At the start of the swing the racket was already raised above P1's head (visible at the top of the frame at 0.0 s), not lifted during 0.0-0.2 s.",
+      "evidence": "Frame 0.0 s shows P1's racket head already high above her head; by 0.2 s it is coming down through the swing.",
+      "evidence_times": [
+        0.0,
+        0.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Did P1 begin the swing by raising the racket above her head, or was the racket already lifted at the start?",
+        "start": 0.0,
+        "end": 0.2,
+        "alternatives": [
+          "P1 raises the racket up over her head and then swings it down and forward",
+          "The racket is already lifted at the start; the arm and racket sweep down and forward through the strike zone"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "racket already lifted at swing start",
+          "final_observation": "At the start of the swing the racket was already raised above P1's head (visible at the top of the frame at 0.0 s), not lifted during 0.0-0.2 s.",
+          "evidence": "Frame 0.0 s shows P1's racket head already high above her head; by 0.2 s it is coming down through the swing.",
+          "evidence_times": [
+            0.0,
+            0.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "standing/planted at swing start",
+      "final_observation": "At the start of the swing P1's feet were planted in a standing swing posture; she only shifted and stepped out of frame afterward.",
+      "evidence": "Frames 0.0-0.2 s show feet apart and planted during the overhead swing; movement out of frame appears by 0.5 s.",
+      "evidence_times": [
+        0.0,
+        0.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Was P1's posture moving or standing at the start of the swing?",
+        "start": 0.0,
+        "end": 0.6,
+        "alternatives": [
+          "moving",
+          "standing"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0001_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_02",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "standing/planted at swing start",
+          "final_observation": "At the start of the swing P1's feet were planted in a standing swing posture; she only shifted and stepped out of frame afterward.",
+          "evidence": "Frames 0.0-0.2 s show feet apart and planted during the overhead swing; movement out of frame appears by 0.5 s.",
+          "evidence_times": [
+            0.0,
+            0.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "continues walking until ~3.0 s",
+      "final_observation": "P2 did not stop at 1.0 s; she continued walking forward across the far court until about 3.0 s.",
+      "evidence": "Mid-stride leg positions are visible at 1.0, 1.4, 1.8, 2.2, 2.7 and 3.0 s, showing continuous walking.",
+      "evidence_times": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Did P2 stop walking at 1.0 s and stand, or continue walking until 3.0 s?",
+        "start": 1.0,
+        "end": 3.0,
+        "alternatives": [
+          "P2 stops at 1.0 and stands ready with small weight shifts until 4.8",
+          "P2 continues walking stepwise toward the net until 3.0"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0002_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0002_01",
+          "event_id": "V0002",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "continues walking until ~3.0 s",
+          "final_observation": "P2 did not stop at 1.0 s; she continued walking forward across the far court until about 3.0 s.",
+          "evidence": "Mid-stride leg positions are visible at 1.0, 1.4, 1.8, 2.2, 2.7 and 3.0 s, showing continuous walking.",
+          "evidence_times": [
+            1.0,
+            2.0,
+            3.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "walks then stands with small weight shifts",
+      "final_observation": "P2 walks forward until about 3.0 s, then stands on the far side with small weight shifts through 4.8 s; she does not remain standing for the whole interval.",
+      "evidence": "Walking through 3.0 s, then an upright stance with weight shifts and racket handling at 3.3, 4.0 and 4.8 s.",
+      "evidence_times": [
+        3.3,
+        4.0,
+        4.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 1.0,
+        "end": 4.8
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "walks then stands with small weight shifts",
+          "final_observation": "P2 walks forward until about 3.0 s, then stands on the far side with small weight shifts through 4.8 s; she does not remain standing for the whole interval.",
+          "evidence": "Walking through 3.0 s, then an upright stance with weight shifts and racket handling at 3.3, 4.0 and 4.8 s.",
+          "evidence_times": [
+            3.3,
+            4.0,
+            4.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "lifts hand toward face while standing",
+      "final_observation": "P2 lifts one hand toward her face/shoulder while standing on the far side.",
+      "evidence": "Raised hand near the face visible at 3.3, 3.5 and 3.8 s.",
+      "evidence_times": [
+        3.3,
+        3.5,
+        3.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 3.3,
+        "end": 3.9
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "lifts hand toward face while standing",
+          "final_observation": "P2 lifts one hand toward her face/shoulder while standing on the far side.",
+          "evidence": "Raised hand near the face visible at 3.3, 3.5 and 3.8 s.",
+          "evidence_times": [
+            3.3,
+            3.5,
+            3.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "overhead motion beside the head",
+      "final_observation": "P2's swing was an overhead motion with the racket arm raised beside/above the head, not a lateral cross-body swing.",
+      "evidence": "At 5.0-5.2 s the racket arm is raised upward beside the head in an overhead motion.",
+      "evidence_times": [
+        4.9,
+        5.0,
+        5.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Was P2's swing an overhead motion beside the head, or a lateral swing across the body from a wider stance?",
+        "start": 4.9,
+        "end": 5.3,
+        "alternatives": [
+          "P2 raises her racket arm up beside her head and swings",
+          "P2 spreads her legs into a wider stance and brings the racket up and across the body, ending with the arm extended toward the net"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0005_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "overhead motion beside the head",
+          "final_observation": "P2's swing was an overhead motion with the racket arm raised beside/above the head, not a lateral cross-body swing.",
+          "evidence": "At 5.0-5.2 s the racket arm is raised upward beside the head in an overhead motion.",
+          "evidence_times": [
+            4.9,
+            5.0,
+            5.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 lifts racket upward re-entering left foreground",
+      "final_observation": "P1 re-enters the left foreground with her racket lifted upward.",
+      "evidence": "Racket head and raised arm visible at the left edge at 4.9 and 5.0 s.",
+      "evidence_times": [
+        4.9,
+        5.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 4.9,
+        "end": 5.3
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 lifts racket upward re-entering left foreground",
+          "final_observation": "P1 re-enters the left foreground with her racket lifted upward.",
+          "evidence": "Racket head and raised arm visible at the left edge at 4.9 and 5.0 s.",
+          "evidence_times": [
+            4.9,
+            5.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "advances from back toward net",
+      "final_observation": "P2 advances from the back of the far court toward the net across this interval.",
+      "evidence": "Her position moves progressively closer to the net from 5.8 s through 7.5-7.8 s.",
+      "evidence_times": [
+        5.8,
+        6.5,
+        7.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 5.8,
+        "end": 7.8
+      },
+      "folder": "V0007_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "advances from back toward net",
+          "final_observation": "P2 advances from the back of the far court toward the net across this interval.",
+          "evidence": "Her position moves progressively closer to the net from 5.8 s through 7.5-7.8 s.",
+          "evidence_times": [
+            5.8,
+            6.5,
+            7.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "static ready stance",
+      "final_observation": "P1 held a static ready stance with racket up in the right foreground rather than taking positioning steps.",
+      "evidence": "Feet remain in the same ready position at 6.0, 6.2, 6.5 and 6.7 s.",
+      "evidence_times": [
+        6.0,
+        6.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Was P1 taking small steps to position herself (moving) or holding a static ready stance (standing)?",
+        "start": 6.0,
+        "end": 7.0,
+        "alternatives": [
+          "P1 takes small steps to position herself, shifting her stance",
+          "P1 raises the racket overhead and holds it in a ready striking posture, standing still"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0008_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "static ready stance",
+          "final_observation": "P1 held a static ready stance with racket up in the right foreground rather than taking positioning steps.",
+          "evidence": "Feet remain in the same ready position at 6.0, 6.2, 6.5 and 6.7 s.",
+          "evidence_times": [
+            6.0,
+            6.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "presence extends to 7.8 s",
+      "final_observation": "P1 remained visible in the right foreground through 7.8 s, not only until 7.0 s.",
+      "evidence": "P1 still present and beginning to swing at 7.2, 7.5 and 7.8 s.",
+      "evidence_times": [
+        7.0,
+        7.5,
+        7.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Did P1's appearance at the right foreground extend to 7.8 s or end at 7.0 s?",
+        "start": 7.0,
+        "end": 7.8,
+        "alternatives": [
+          "P1 remains visible from behind at the right foreground until 7.8",
+          "P1's event ends at 7.0"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0008_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_02",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "presence extends to 7.8 s",
+          "final_observation": "P1 remained visible in the right foreground through 7.8 s, not only until 7.0 s.",
+          "evidence": "P1 still present and beginning to swing at 7.2, 7.5 and 7.8 s.",
+          "evidence_times": [
+            7.0,
+            7.5,
+            7.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "forward racket swing (contact not visible)",
+      "final_observation": "P2 performs a forward racket swing; the shuttle itself is not clearly visible, so actual contact/sending is not confirmed.",
+      "evidence": "Racket swings forward across the body at 6.8, 7.0 and 7.2 s; no distinct shuttle trajectory is visible.",
+      "evidence_times": [
+        6.8,
+        7.0,
+        7.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 6.8,
+        "end": 7.4
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "forward racket swing (contact not visible)",
+          "final_observation": "P2 performs a forward racket swing; the shuttle itself is not clearly visible, so actual contact/sending is not confirmed.",
+          "evidence": "Racket swings forward across the body at 6.8, 7.0 and 7.2 s; no distinct shuttle trajectory is visible.",
+          "evidence_times": [
+            6.8,
+            7.0,
+            7.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "steps into a forward lunge",
+      "final_observation": "P1 stepped into a forward lunge (front knee bent, back leg extended, torso leaning) during the swing.",
+      "evidence": "At 8.5-8.6 s her legs are in a wide stride with a bent front leg and extended back leg as she swings.",
+      "evidence_times": [
+        8.5,
+        8.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Did P1 step into a low lunge during the swing, or was the swing performed without a lunge?",
+        "start": 8.0,
+        "end": 8.6,
+        "alternatives": [
+          "P1 swings down while lunging forward, stepping into a low lunge as her body rotates",
+          "P1 arches back and whips the arm down in a full overhead swing with hair swinging, no lunge mentioned"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "steps into a forward lunge",
+          "final_observation": "P1 stepped into a forward lunge (front knee bent, back leg extended, torso leaning) during the swing.",
+          "evidence": "At 8.5-8.6 s her legs are in a wide stride with a bent front leg and extended back leg as she swings.",
+          "evidence_times": [
+            8.5,
+            8.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "overhead swing ends with follow-through by ~8.9 s",
+      "final_observation": "The overhead swing's follow-through completes by about 8.9 s; by 9.2 s P1 has lowered the racket and is stepping forward, so the overhead swing did not extend to 9.2 s but ended around 8.6-8.9 s.",
+      "evidence": "At 8.607 s the arm is descending from the overhead position, at 8.907 s the follow-through is complete with racket low and body bent, and at 9.207 s P1 is stepping forward with the racket no longer raised.",
+      "evidence_times": [
+        8.607,
+        8.907,
+        9.207
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Did the overhead swing extend to 9.2 s or end at 8.6 s?",
+        "start": 8.6,
+        "end": 9.2,
+        "alternatives": [
+          "The swing and lunge continue until 9.2",
+          "The swing ends at 8.6"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0010_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_02",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "overhead swing ends with follow-through by ~8.9 s",
+          "final_observation": "The overhead swing's follow-through completes by about 8.9 s; by 9.2 s P1 has lowered the racket and is stepping forward, so the overhead swing did not extend to 9.2 s but ended around 8.6-8.9 s.",
+          "evidence": "At 8.607 s the arm is descending from the overhead position, at 8.907 s the follow-through is complete with racket low and body bent, and at 9.207 s P1 is stepping forward with the racket no longer raised.",
+          "evidence_times": [
+            8.607,
+            8.907,
+            9.207
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 steps forward and recenters in the foreground",
+      "final_observation": "P1 moves forward from the right side and settles into a centered, wide stance in the foreground.",
+      "evidence": "At 9.207 s P1 is advancing forward, at 9.507-9.807 s she squares up with the racket raised, and by 10.207 s she is centered in the foreground in a wide ready stance.",
+      "evidence_times": [
+        9.207,
+        9.507,
+        9.807,
+        10.207
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 9.2,
+        "end": 10.2
+      },
+      "folder": "V0011_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 steps forward and recenters in the foreground",
+          "final_observation": "P1 moves forward from the right side and settles into a centered, wide stance in the foreground.",
+          "evidence": "At 9.207 s P1 is advancing forward, at 9.507-9.807 s she squares up with the racket raised, and by 10.207 s she is centered in the foreground in a wide ready stance.",
+          "evidence_times": [
+            9.207,
+            9.507,
+            9.807,
+            10.207
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "Throughout 9.3-9.8 s P2 remains standing at the net on the far side without any swing or shuttle contact; her return swing occurs later (around 10.2-10.8 s), so the proposed stepping-and-swinging action does not occur in this interval.",
+      "evidence_times": [
+        9.207,
+        9.507,
+        9.807
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 9.3,
+        "end": 9.8
+      },
+      "folder": "V0012_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "status": "resolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "Throughout 9.3-9.8 s P2 remains standing at the net on the far side without any swing or shuttle contact; her return swing occurs later (around 10.2-10.8 s), so the proposed stepping-and-swinging action does not occur in this interval.",
+          "evidence_times": [
+            9.207,
+            9.507,
+            9.807
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "wide lunge with one leg extended",
+      "final_observation": "During the sideways swing P1 drops into a low wide lunge with the front leg bent and the back leg extended behind her.",
+      "evidence": "At 10.507 s the legs are spread wide, and at 10.807 s P1 is clearly lunged low with the racket extended sideways and one leg stretched back, before recovering at 11.207 s.",
+      "evidence_times": [
+        10.507,
+        10.807,
+        11.207
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Did P1 drop into a wide lunge with one leg extended during the sideways swing, or was the swing performed from a standing position?",
+        "start": 10.3,
+        "end": 11.1,
+        "alternatives": [
+          "P1 brings the racket back and swings it across to her right side, ending with the racket extended outward",
+          "P1 drops into a wide lunge with one leg extended and sweeps the racket out to the side in a low swing, then rises back to standing"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "wide lunge with one leg extended",
+          "final_observation": "During the sideways swing P1 drops into a low wide lunge with the front leg bent and the back leg extended behind her.",
+          "evidence": "At 10.507 s the legs are spread wide, and at 10.807 s P1 is clearly lunged low with the racket extended sideways and one leg stretched back, before recovering at 11.207 s.",
+          "evidence_times": [
+            10.507,
+            10.807,
+            11.207
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "stands still holding the racket",
+      "final_observation": "P1 stands nearly motionless in the foreground holding the racket, only beginning to turn and walk near the end of the interval.",
+      "evidence": "From 11.207 s through 12.207 s P1 remains planted in the center holding the racket, and only at 12.507-13.207 s does she start turning and stepping leftward.",
+      "evidence_times": [
+        11.207,
+        11.807,
+        12.207,
+        12.507
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 11.2,
+        "end": 13.2
+      },
+      "folder": "V0014_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "stands still holding the racket",
+          "final_observation": "P1 stands nearly motionless in the foreground holding the racket, only beginning to turn and walk near the end of the interval.",
+          "evidence": "From 11.207 s through 12.207 s P1 remains planted in the center holding the racket, and only at 12.507-13.207 s does she start turning and stepping leftward.",
+          "evidence_times": [
+            11.207,
+            11.807,
+            12.207,
+            12.507
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "practice swing without shuttle contact",
+      "final_observation": "P1's sideways swing shows no shuttle near the racket; the shuttle is with P2 on the far side, indicating a loose practice swing without contact.",
+      "evidence": "At 14.207-14.807 s P1 swings the racket sideways but no shuttlecock is visible at or near the racket, and P2 on the far side is walking back after having collected the shuttle.",
+      "evidence_times": [
+        14.207,
+        14.507,
+        14.807
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Was P1's sideways swing accompanied by a clear shuttle contact, or was it a loose practice swing without contact?",
+        "start": 14.0,
+        "end": 14.8,
+        "alternatives": [
+          "P1 swings the racket back and forth at her side as she moves (loosely swinging)",
+          "P1 brings the racket across the body in a swing and follows through, without an opponent-side shuttle clearly in contact"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0017_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "practice swing without shuttle contact",
+          "final_observation": "P1's sideways swing shows no shuttle near the racket; the shuttle is with P2 on the far side, indicating a loose practice swing without contact.",
+          "evidence": "At 14.207-14.807 s P1 swings the racket sideways but no shuttlecock is visible at or near the racket, and P2 on the far side is walking back after having collected the shuttle.",
+          "evidence_times": [
+            14.207,
+            14.507,
+            14.807
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "P2 straightens from a bent-over position around local 0.5-1.0 (processing 14.5-15.0), but remains standing near the net through local 2.5 (processing 16.5) without walking back toward the rear of the court. The 'walks back' component of the proposed action does not occur.",
+      "evidence_times": [
+        14.514,
+        15.014,
+        16.014,
+        16.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.5,
+        "end": 16.5
+      },
+      "folder": "V0018_01",
+      "source_window_seconds": [
+        14.0,
+        20.987633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.987633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "status": "resolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "P2 straightens from a bent-over position around local 0.5-1.0 (processing 14.5-15.0), but remains standing near the net through local 2.5 (processing 16.5) without walking back toward the rear of the court. The 'walks back' component of the proposed action does not occur.",
+          "evidence_times": [
+            14.514,
+            15.014,
+            16.014,
+            16.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0020",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P2 stands on the far side holding the racket and shuttle.",
+      "final_observation": "P2 stands on the far side holding the racket and shuttle.",
+      "evidence": "From local 2.5 to 5.5 (processing 16.5-19.5), P2 remains standing on the far side of the net, holding the racket in one hand and a shuttle visible in the other hand.",
+      "evidence_times": [
+        16.514,
+        17.514,
+        18.514,
+        19.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.5,
+        "end": 19.5
+      },
+      "folder": "V0020_01",
+      "source_window_seconds": [
+        14.0,
+        20.987633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.987633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0020_01",
+          "event_id": "V0020",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P2 stands on the far side holding the racket and shuttle.",
+          "final_observation": "P2 stands on the far side holding the racket and shuttle.",
+          "evidence": "From local 2.5 to 5.5 (processing 16.5-19.5), P2 remains standing on the far side of the net, holding the racket in one hand and a shuttle visible in the other hand.",
+          "evidence_times": [
+            16.514,
+            17.514,
+            18.514,
+            19.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0021",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "At local 2.5 (processing 16.5), P2 is already facing the net and remains in roughly the same position through local 4.0 (processing 18.0). No forward walk or turn occurs; P2 was already oriented toward the net before this interval.",
+      "evidence_times": [
+        16.514,
+        17.014,
+        17.514,
+        18.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.5,
+        "end": 18.2
+      },
+      "folder": "V0021_01",
+      "source_window_seconds": [
+        14.0,
+        20.987633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.987633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0021_01",
+          "event_id": "V0021",
+          "status": "resolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "At local 2.5 (processing 16.5), P2 is already facing the net and remains in roughly the same position through local 4.0 (processing 18.0). No forward walk or turn occurs; P2 was already oriented toward the net before this interval.",
+          "evidence_times": [
+            16.514,
+            17.014,
+            17.514,
+            18.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0022",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 lifts the racket high at the left edge of the frame.",
+      "final_observation": "P1 lifts the racket high at the left edge of the frame.",
+      "evidence": "At local 3.5-4.5 (processing 17.5-18.5), a racket head is clearly visible raised high at the upper-left edge of the frame, held by P1's arm entering from the left.",
+      "evidence_times": [
+        17.514,
+        18.014,
+        18.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 17.0,
+        "end": 18.5
+      },
+      "folder": "V0022_01",
+      "source_window_seconds": [
+        14.0,
+        20.987633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.987633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0022_01",
+          "event_id": "V0022",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 lifts the racket high at the left edge of the frame.",
+          "final_observation": "P1 lifts the racket high at the left edge of the frame.",
+          "evidence": "At local 3.5-4.5 (processing 17.5-18.5), a racket head is clearly visible raised high at the upper-left edge of the frame, held by P1's arm entering from the left.",
+          "evidence_times": [
+            17.514,
+            18.014,
+            18.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0023",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 steps into the frame from the left to assume a ready stance.",
+      "final_observation": "P1 was stepping back into the frame from the left edge to assume the ready stance, rather than already being static.",
+      "evidence": "At local 4.5 (processing 18.5), P1 is at the left edge with body angled and in motion. By local 5.0 (processing 19.0), P1 has settled into a clear ready stance facing the net. The transition shows entry into the stance, not a pre-existing static pose.",
+      "evidence_times": [
+        18.514,
+        19.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Was P1 already in a static ready stance, or was she stepping back into the frame to assume the stance?",
+        "start": 18.5,
+        "end": 19.6,
+        "alternatives": [
+          "P1 stands in a ready stance at the left foreground with racket raised (state)",
+          "P1 re-enters the frame, steps back into the left foreground, and sets the ready stance (motion)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0023_01",
+      "source_window_seconds": [
+        14.0,
+        20.987633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.987633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0023_01",
+          "event_id": "V0023",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 steps into the frame from the left to assume a ready stance.",
+          "final_observation": "P1 was stepping back into the frame from the left edge to assume the ready stance, rather than already being static.",
+          "evidence": "At local 4.5 (processing 18.5), P1 is at the left edge with body angled and in motion. By local 5.0 (processing 19.0), P1 has settled into a clear ready stance facing the net. The transition shows entry into the stance, not a pre-existing static pose.",
+          "evidence_times": [
+            18.514,
+            19.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0023",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1's ready stance extends to approximately 20.2 s.",
+      "final_observation": "P1's ready stance extends past 19.6 s to approximately 20.2 s, ending just before the return swing begins.",
+      "evidence": "At local 5.5 (processing 19.5) and local 6.0 (processing 20.0), P1 remains in a static ready stance facing the net with racket raised. The swing is clearly in progress by local 6.5 (processing 20.5), indicating the stance ended around 20.2-20.4.",
+      "evidence_times": [
+        19.514,
+        20.014,
+        20.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Did P1's ready stance extend to 20.2 s or end at 19.6 s?",
+        "start": 19.6,
+        "end": 20.2,
+        "alternatives": [
+          "P1 remains in the ready stance until 20.2",
+          "P1's event ends at 19.6"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0023_02",
+      "source_window_seconds": [
+        14.0,
+        20.987633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.987633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0023_02",
+          "event_id": "V0023",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1's ready stance extends to approximately 20.2 s.",
+          "final_observation": "P1's ready stance extends past 19.6 s to approximately 20.2 s, ending just before the return swing begins.",
+          "evidence": "At local 5.5 (processing 19.5) and local 6.0 (processing 20.0), P1 remains in a static ready stance facing the net with racket raised. The swing is clearly in progress by local 6.5 (processing 20.5), indicating the stance ended around 20.2-20.4.",
+          "evidence_times": [
+            19.514,
+            20.014,
+            20.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0024",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P2's swing is a brief forward/level motion.",
+      "final_observation": "P2's swing is a brief forward/level motion rather than a full overhead swing.",
+      "evidence": "At local 6.0 (processing 20.0), P2 holds the racket near shoulder/head level. At local 6.5 (processing 20.5), the racket is extended forward at chest level and the shuttle travels on a roughly horizontal trajectory toward the near side, consistent with a forward/level swing rather than a downward overhead arc.",
+      "evidence_times": [
+        20.014,
+        20.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Was P2's swing an overhead or brief forward motion, or an underhand/level swing?",
+        "start": 19.8,
+        "end": 20.4,
+        "alternatives": [
+          "P2 brings the racket forward in a brief swing, sending the shuttle toward the near side",
+          "P2 brings the racket forward in a swing underhand/level and follows through"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0024_01",
+      "source_window_seconds": [
+        14.0,
+        20.987633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.987633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0024_01",
+          "event_id": "V0024",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P2's swing is a brief forward/level motion.",
+          "final_observation": "P2's swing is a brief forward/level motion rather than a full overhead swing.",
+          "evidence": "At local 6.0 (processing 20.0), P2 holds the racket near shoulder/head level. At local 6.5 (processing 20.5), the racket is extended forward at chest level and the shuttle travels on a roughly horizontal trajectory toward the near side, consistent with a forward/level swing rather than a downward overhead arc.",
+          "evidence_times": [
+            20.014,
+            20.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0025",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1's return swing begins at approximately 20.3 s.",
+      "final_observation": "P1's return swing begins at approximately 20.3 s, not 20.5 s; by 20.5 the swing is already in full mid-motion.",
+      "evidence": "At local 6.0 (processing 20.0), P1 is still in a static ready stance. At local 6.5 (processing 20.5), P1's racket shows clear motion blur and the arm is fully extended in a mid-swing follow-through, indicating the swing started before 20.5, closer to 20.3.",
+      "evidence_times": [
+        20.014,
+        20.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Did P1's return swing begin at 20.3 s or at 20.5 s?",
+        "start": 20.3,
+        "end": 20.5,
+        "alternatives": [
+          "P1 begins the swing at 20.3",
+          "P1 begins the swing at 20.5"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0025_01",
+      "source_window_seconds": [
+        14.0,
+        20.987633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.987633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0025_01",
+          "event_id": "V0025",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1's return swing begins at approximately 20.3 s.",
+          "final_observation": "P1's return swing begins at approximately 20.3 s, not 20.5 s; by 20.5 the swing is already in full mid-motion.",
+          "evidence": "At local 6.0 (processing 20.0), P1 is still in a static ready stance. At local 6.5 (processing 20.5), P1's racket shows clear motion blur and the arm is fully extended in a mid-swing follow-through, indicating the swing started before 20.5, closer to 20.3.",
+          "evidence_times": [
+            20.014,
+            20.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "event_id": "V0014",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Coach lifts gaze to forward while right hand on mat",
+  "final_observation": "Within the interval the coach raises his head from a downward look to face forward while his right hand remains on the blue mat.",
+  "evidence": "The coach's head tilts down at the start of the scope and is upright facing forward by the end, with the right hand still on the mat.",
+  "evidence_times": [
+    16.814,
+    17.014,
+    17.214
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 16.549866666666667,
+    "end": 17.349866666666667
+  },
+  "folder": "V0014_01",
+  "source_window_seconds": [
+    14.0,
+    20.887533
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0014_01",
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Coach lifts gaze to forward while right hand on mat",
+      "final_observation": "Within the interval the coach raises his head from a downward look to face forward while his right hand remains on the blue mat.",
+      "evidence": "The coach's head tilts down at the start of the scope and is upright facing forward by the end, with the right hand still on the mat.",
+      "evidence_times": [
+        16.814,
+        17.014,
+        17.214
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

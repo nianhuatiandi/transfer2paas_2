@@ -1,0 +1,61 @@
+{
+  "event_id": "V0028",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "lavalier microphone clipped to collar",
+  "final_observation": "A small black clip-on microphone is visible attached to the center man's collar throughout the clip.",
+  "evidence": "Dark clip-on mic visible at the neckline in frames at processing 14.514s, 16.514s, 18.514s, and 20.514s.",
+  "evidence_times": [
+    14.514,
+    16.514,
+    18.514,
+    20.514
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is a microphone clipped to the center man's collar?",
+    "start": 14.5145,
+    "end": 20.9145,
+    "alternatives": [
+      "A small microphone is clipped to his collar."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0028_02",
+  "source_window_seconds": [
+    14.0,
+    20.979292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.979292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0028_02",
+      "event_id": "V0028",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "lavalier microphone clipped to collar",
+      "final_observation": "A small black clip-on microphone is visible attached to the center man's collar throughout the clip.",
+      "evidence": "Dark clip-on mic visible at the neckline in frames at processing 14.514s, 16.514s, 18.514s, and 20.514s.",
+      "evidence_times": [
+        14.514,
+        16.514,
+        18.514,
+        20.514
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

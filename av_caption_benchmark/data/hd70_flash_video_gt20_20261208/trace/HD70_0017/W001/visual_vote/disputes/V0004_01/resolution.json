@@ -1,0 +1,61 @@
+{
+  "event_id": "V0004",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "raise sword to guard",
+  "final_observation": "P2 raises the blade from the low floor-pointing position back up into an angled guard within 1.6-2.2, matching trial 2.",
+  "evidence": "At 1.6 the sword still points down; at 1.8-2.2 the weapon arm lifts the blade up into guard.",
+  "evidence_times": [
+    1.6,
+    1.8,
+    2.0,
+    2.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Did P2 raise the sword back to guard at 1.6–2.2 as trial 2 specifies, or at a different time within the 0.0–2.8 window as trial 1 implies?",
+    "start": 1.6,
+    "end": 2.2,
+    "alternatives": [
+      "Trial 2: raises sword 1.6–2.2. Trial 1: mentions 'then raising it again' within 0.0–2.8 without a precise sub-time."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0004_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0004_01",
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "raise sword to guard",
+      "final_observation": "P2 raises the blade from the low floor-pointing position back up into an angled guard within 1.6-2.2, matching trial 2.",
+      "evidence": "At 1.6 the sword still points down; at 1.8-2.2 the weapon arm lifts the blade up into guard.",
+      "evidence_times": [
+        1.6,
+        1.8,
+        2.0,
+        2.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

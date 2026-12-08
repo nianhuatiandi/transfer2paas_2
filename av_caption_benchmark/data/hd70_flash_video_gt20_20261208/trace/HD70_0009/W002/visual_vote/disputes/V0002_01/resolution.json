@@ -1,0 +1,64 @@
+{
+  "event_id": "V0002",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "five separate step-touch cycles",
+  "final_observation": "The movement consists of five distinct step-touch cycles rather than one continuous operation.",
+  "evidence": "Clear separation between each step-touch movement from 0.4 to 5.4.",
+  "evidence_times": [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does Trial 1's grouping of all step-touch cycles as one continuous operation conflict with Trial 2's identification of five separate cycles?",
+    "start": 0.0,
+    "end": 5.5,
+    "alternatives": [
+      "Trial 1: one ongoing repeated footwork operation, not individually counted beats",
+      "Trial 2: five discrete lunge-and-return cycles (V0002–V0010)"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0002_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0002_01",
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "five separate step-touch cycles",
+      "final_observation": "The movement consists of five distinct step-touch cycles rather than one continuous operation.",
+      "evidence": "Clear separation between each step-touch movement from 0.4 to 5.4.",
+      "evidence_times": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

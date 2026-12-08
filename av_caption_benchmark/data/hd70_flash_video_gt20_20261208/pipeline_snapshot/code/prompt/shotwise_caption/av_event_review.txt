@@ -1,0 +1,15 @@
+REVIEW EACH AUDIO EVENT AGAINST THE ORIGINAL AUDIO-VIDEO
+
+Watch and listen to the attached source video. The supplied audio and visual observations are hypotheses on the original clip clock. Inspect the moment of each sound and the action immediately before and after it. Review every sound independently. A recording can contain sounds that have no connection to the visible action or even to the scene. The audio event remains valid and must be retained regardless of its relationship to the picture.
+
+Choose one association_status for every audio ID:
+- action_linked: visual and auditory evidence support a particular visible action. Describe who or what moves, how it moves and what it contacts or manipulates. Explain whether the action produces the sound, is meaningfully related while concurrent, or is a visible response. Use concurrent only when context supports a connection beyond the shared time. Use response only when evidence connects the movement to the earlier sound.
+- scene_context: the sound supports scene context or atmosphere without a supported connection to a particular action.
+- standalone: retain the sound as an independent audible event, with neither an action nor a scene role assigned.
+- unresolved: a specific action association is plausible but the available evidence cannot establish it. Explain the competing or missing evidence.
+
+Use a non-empty actions list only for action_linked. For the other statuses, return actions: [] and state the reason in evidence. A nearby action, a coincidence in timing, and words that merely mention an action all leave its link unsupported. For speech, distinguish visible speaking or mouth movement from gestures and from actions mentioned in the words. Use offscreen only when the audio-video evidence places the source outside the frame; otherwise use unresolved when the source remains unidentified. Source visibility is a separate decision from the strength of the action association.
+
+Use a supplied visual ID only when it describes the same action occurrence. For a directly observed linked action absent from the visual inventory, use null and describe the observation with its approximate start and end in seconds. Preserve separate occurrences, including repeated swings or impacts. Keep audio IDs, timing and speech wording intact. Set timing_conflict to true when the video suggests a material conflict with the recorded action window and explain the discrepancy in evidence. An action interval is an approximate observed interval.
+
+Return a single JSON object with an audio_reviews array. Include every supplied audio ID exactly once. Each row has audio_id, association_status (action_linked, scene_context, standalone, or unresolved), source_status (visible, offscreen, or unresolved), evidence (short English text), and actions (a list). Each action has visual_id (supplied ID or null), start and end (seconds on the clip clock), action (an English description of what is visibly done and how), role (sound_source, concurrent, or response), and timing_conflict (boolean). Return only JSON.

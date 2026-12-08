@@ -1,0 +1,58 @@
+{
+  "event_id": "V0007",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Lifts racket primarily with right arm",
+  "final_observation": "P1 lifts the racket overhead mainly with the right arm; the left hand stays near the chest.",
+  "evidence": "At 1.6 and 1.9 the right arm extends upward holding the racket while the left hand remains at chest level.",
+  "evidence_times": [
+    1.6,
+    1.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1 lift the racket with both hands or primarily the right arm?",
+    "start": 1.4,
+    "end": 1.8,
+    "alternatives": [
+      "Trial 1: lifts both arms so the racket travels overhead",
+      "Trial 2: raises his right arm so the racket travels upward, with his left hand also rising beside it"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0007_01",
+  "source_window_seconds": [
+    0.0,
+    6.589917
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        6.589917
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0007_01",
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Lifts racket primarily with right arm",
+      "final_observation": "P1 lifts the racket overhead mainly with the right arm; the left hand stays near the chest.",
+      "evidence": "At 1.6 and 1.9 the right arm extends upward holding the racket while the left hand remains at chest level.",
+      "evidence_times": [
+        1.6,
+        1.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

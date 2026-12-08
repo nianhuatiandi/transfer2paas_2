@@ -1,0 +1,60 @@
+{
+  "event_id": "V0016",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Shuttle travels in a high lofted arc",
+  "final_observation": "After the feed, the shuttle follows a high, lofted arc from the right side toward the net, descending toward the drill player.",
+  "evidence": "At 18.8 the shuttle appears high on the right after the feeder's release; at 18.9-19.0 it is seen high above the net moving left in a descending lofted path.",
+  "evidence_times": [
+    18.8,
+    19.0,
+    19.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What is the shuttle's trajectory after the feed?",
+    "start": 18.6,
+    "end": 19.2,
+    "alternatives": [
+      "travels across the net toward the drill player",
+      "arcs high toward P2"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0016_01",
+  "source_window_seconds": [
+    14.0,
+    21.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        21.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0016_01",
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Shuttle travels in a high lofted arc",
+      "final_observation": "After the feed, the shuttle follows a high, lofted arc from the right side toward the net, descending toward the drill player.",
+      "evidence": "At 18.8 the shuttle appears high on the right after the feeder's release; at 18.9-19.0 it is seen high above the net moving left in a descending lofted path.",
+      "evidence_times": [
+        18.8,
+        19.0,
+        19.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

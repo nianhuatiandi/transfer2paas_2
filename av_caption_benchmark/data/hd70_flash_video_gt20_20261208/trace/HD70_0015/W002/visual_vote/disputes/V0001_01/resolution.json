@@ -1,0 +1,63 @@
+{
+  "event_id": "V0001",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Speech continues through end of clip",
+  "final_observation": "The man's mouth remains open and moving from 6.5 s through 8.2 s, indicating speech continues past 6.5 s to the end of the clip.",
+  "evidence": "Mouth visibly open and moving in frames at 6.5, 6.8, 7.0, 7.2, 7.5, 7.8, 8.0, and 8.2 s, consistent with continued talking.",
+  "evidence_times": [
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the man's speech continue past 6.5 s to the end of the clip at 8.2 s?",
+    "start": 6.5,
+    "end": 8.2,
+    "alternatives": [
+      "Trial 2 reports continuous speech through 8.2 s; Trial 1 bounds speech at 6.5 s."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0001_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0001_01",
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Speech continues through end of clip",
+      "final_observation": "The man's mouth remains open and moving from 6.5 s through 8.2 s, indicating speech continues past 6.5 s to the end of the clip.",
+      "evidence": "Mouth visibly open and moving in frames at 6.5, 6.8, 7.0, 7.2, 7.5, 7.8, 8.0, and 8.2 s, consistent with continued talking.",
+      "evidence_times": [
+        6.5,
+        7.0,
+        7.5,
+        8.0,
+        8.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

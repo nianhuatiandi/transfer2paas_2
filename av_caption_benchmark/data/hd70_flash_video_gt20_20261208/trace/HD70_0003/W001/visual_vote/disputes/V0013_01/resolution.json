@@ -1,0 +1,60 @@
+{
+  "event_id": "V0013",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Standing still with racket at side",
+  "final_observation": "During this period P1 is essentially standing still, holding the racket down at his side after the follow-through.",
+  "evidence": "Racket is already lowered at the side by 5.5 and remains there through 6.2-6.5.",
+  "evidence_times": [
+    5.5,
+    6.0,
+    6.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is this period a state of standing still or a motion of lowering the racket to the side?",
+    "start": 5.5,
+    "end": 6.3,
+    "alternatives": [
+      "Trial 1: state – P1 stands watching the far side after the swing",
+      "Trial 2: motion – P1 lowers the racket to the side"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0013_01",
+  "source_window_seconds": [
+    0.0,
+    6.589917
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        6.589917
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Standing still with racket at side",
+      "final_observation": "During this period P1 is essentially standing still, holding the racket down at his side after the follow-through.",
+      "evidence": "Racket is already lowered at the side by 5.5 and remains there through 6.2-6.5.",
+      "evidence_times": [
+        5.5,
+        6.0,
+        6.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

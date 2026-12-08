@@ -1,0 +1,178 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot, on red gym mats."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Man in red shirt and black shorts",
+      "kind": "state",
+      "activity": "Demonstrating fighting stances and strikes",
+      "label": "Standing with hands raised near face",
+      "brief": "He stands facing forward with both hands held up beside his face in a guard posture.",
+      "detail": "Initial arrangement: P1 stands roughly centered on the red mat, feet apart, knees slightly bent, both hands raised to cheek height in front of his face. Throughout the interval he shifts his weight and bobs slightly but keeps the hands-up guard, ending still facing the camera.",
+      "start": 0.0,
+      "end": 0.4,
+      "sequence_group": 1,
+      "execution_time": 0.2,
+      "body_parts": ["hands", "arms", "legs", "torso"],
+      "movement_roles": ["guard posture"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 0.0, "observation": "hands up beside face, facing camera, slight bounce"},
+        {"time": 0.2, "observation": "hands still up, weight shifting on red mat"}
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Man in red shirt and black shorts",
+      "kind": "motion",
+      "activity": "Demonstrating fighting stances and strikes",
+      "label": "Turning while sweeping both arms across the body",
+      "brief": "He rotates his torso to one side and swings both hands across in front of him.",
+      "detail": "From the hands-up guard, P1 turns his body to his right, bringing both hands together and sweeping them across the front of his chest as if executing a strike or parry. He then rotates back to face the camera, hands returning to the guard position.",
+      "start": 0.4,
+      "end": 1.0,
+      "sequence_group": 2,
+      "execution_time": 0.7,
+      "body_parts": ["torso", "arms", "hands"],
+      "movement_roles": ["body rotation", "arm sweep"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 0.5, "observation": "torso turned, hands sweeping across front of body"},
+        {"time": 0.9, "observation": "rotating back, hands raised again"}
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Man in red shirt and black shorts",
+      "kind": "state",
+      "activity": "Demonstrating fighting stances and strikes",
+      "label": "Holding a side stance with hands up",
+      "brief": "He stands in profile with both hands held up near his face.",
+      "detail": "P1 shifts into a sideways stance, body turned to his left, feet staggered, both fists held up in front of his chin. He holds this guard for the interval, preparing for the next movement.",
+      "start": 1.2,
+      "end": 1.9,
+      "sequence_group": 3,
+      "execution_time": 1.5,
+      "body_parts": ["hands", "arms", "legs"],
+      "movement_roles": ["stance"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 1.4, "observation": "side profile, hands up near face"},
+        {"time": 1.9, "observation": "still in side stance, fists raised"}
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P1",
+      "actor": "Man in red shirt and black shorts",
+      "kind": "motion",
+      "activity": "Demonstrating fighting stances and strikes",
+      "label": "Extending an arm forward in a punch",
+      "brief": "From the side stance he thrusts one arm straight out in front of him.",
+      "detail": "While in the sideways guard, P1 drives his leading arm forward until the hand is fully extended at shoulder height, the other hand staying near his face. He holds the extended-arm position across several frames before withdrawing.",
+      "start": 1.9,
+      "end": 2.9,
+      "sequence_group": 4,
+      "execution_time": 2.4,
+      "body_parts": ["arm", "hand", "shoulder"],
+      "movement_roles": ["forward extension"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 2.2, "observation": "arm extended straight forward, fist clenched"},
+        {"time": 2.5, "observation": "arm still fully extended forward"},
+        {"time": 2.8, "observation": "extended arm held, body in side stance"}
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P1",
+      "actor": "Man in red shirt and black shorts",
+      "kind": "motion",
+      "activity": "Demonstrating fighting stances and strikes",
+      "label": "Raising one leg and kicking",
+      "brief": "He lifts one leg off the mat and extends it outward in a kick.",
+      "detail": "P1 turns, lifts his right leg high with the knee bent, then snaps the lower leg outward so the foot extends forward at about hip height while his arms stay raised near his face. He then lowers the leg back toward the mat.",
+      "start": 3.0,
+      "end": 3.9,
+      "sequence_group": 5,
+      "execution_time": 3.5,
+      "body_parts": ["leg", "foot", "arms"],
+      "movement_roles": ["leg lift", "kick extension"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 3.2, "observation": "leg lifting, body turning"},
+        {"time": 3.5, "observation": "leg raised and extended outward, foot off mat"},
+        {"time": 3.8, "observation": "leg coming back down"}
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0006",
+      "actor_id": "P1",
+      "actor": "Man in red shirt and black shorts",
+      "kind": "motion",
+      "activity": "Demonstrating fighting stances and strikes",
+      "label": "Raising the other leg and kicking",
+      "brief": "He lifts his opposite leg and extends it forward in a second kick.",
+      "detail": "After landing the first kick, P1 turns again and raises his left leg, extending the foot forward and upward to about hip height while his hands remain up by his face. He then brings the leg down.",
+      "start": 3.9,
+      "end": 4.9,
+      "sequence_group": 6,
+      "execution_time": 4.5,
+      "body_parts": ["leg", "foot", "arms"],
+      "movement_roles": ["leg lift", "kick extension"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 4.0, "observation": "body turning, leg beginning to lift"},
+        {"time": 4.5, "observation": "leg fully extended forward and high"},
+        {"time": 4.8, "observation": "leg lowering back toward mat"}
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0007",
+      "actor_id": "P1",
+      "actor": "Man in red shirt and black shorts",
+      "kind": "state",
+      "activity": "Demonstrating fighting stances and strikes",
+      "label": "Returning to a hands-up guard",
+      "brief": "He settles back into a stance with both hands raised near his face.",
+      "detail": "After the second kick lands, P1 returns to a squared stance with both fists held up in front of his chin, ending the sequence in the guard posture.",
+      "start": 4.9,
+      "end": 5.17,
+      "sequence_group": 7,
+      "execution_time": 5.0,
+      "body_parts": ["hands", "arms", "legs"],
+      "movement_roles": ["guard posture"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 5.0, "observation": "standing with both hands up near face"}
+      ],
+      "posture": "standing",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [],
+  "uncertainties": [
+    "The exact technique names (e.g., type of punch or kick) are not asserted; only the visible arm/leg extensions are described.",
+    "Whether the extended-arm segment represents one or more rapid punches could not be resolved at the available frame rate; it is described as a single extended-arm motion."
+  ]
+}

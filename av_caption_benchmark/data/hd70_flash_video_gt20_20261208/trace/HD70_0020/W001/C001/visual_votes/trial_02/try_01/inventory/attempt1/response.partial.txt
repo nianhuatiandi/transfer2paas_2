@@ -1,0 +1,96 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Man with short dark hair, wearing a red short-sleeved t-shirt and black pants, standing in profile facing right in a gym."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Man in red shirt",
+      "kind": "motion",
+      "activity": "Shadowboxing / striking drill",
+      "label": "Extends right arm forward in a punch then draws it back",
+      "brief": "The man thrusts his right arm straight out and retracts it to his face.",
+      "detail": "At the start his right arm is fully extended forward with the fist blurred from motion while the left fist rests by his chin; he then pulls the right arm back so both fists come up together in front of his face.",
+      "start": 0.0,
+      "end": 0.3,
+      "sequence_group": 1,
+      "execution_time": 0.15,
+      "body_parts": ["right arm", "right fist", "left fist"],
+      "movement_roles": ["punching", "retracting"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 0.0, "observation": "Right arm extended forward, fist blurred, left fist at chin."},
+        {"time": 0.2, "observation": "Both fists drawn back together in front of the face."}
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Man in red shirt",
+      "kind": "motion",
+      "activity": "Shadowboxing / striking drill",
+      "label": "Repeatedly moves fists in front of the face in short jabs and guard",
+      "brief": "The man keeps both fists raised near his head, throwing small quick hand extensions in an unresolved repeated cycle.",
+      "detail": "Both fists stay held up around chin and forehead level; across the interval the hands shift and one fist occasionally darts slightly forward before returning, a rapid back-and-forth that cannot be counted into separate distinct jabs at this resolution.",
+      "start": 0.3,
+      "end": 2.5,
+      "sequence_group": 2,
+      "execution_time": 1.4,
+      "body_parts": ["both fists", "forearms", "head"],
+      "movement_roles": ["guarding", "jabbing"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 0.5, "observation": "Both fists together in front of the face."},
+        {"time": 1.0, "observation": "Right fist slightly extended forward while left stays by chin."},
+        {"time": 1.2, "observation": "Both fists raised higher near the forehead, elbows tucked."},
+        {"time": 2.0, "observation": "Fists held in front of the face, right fist partly forward."}
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Man in red shirt",
+      "kind": "motion",
+      "activity": "Shadowboxing / striking drill",
+      "label": "Raises one knee upward then lowers the leg",
+      "brief": "The man lifts his right knee high toward his chest and then brings the leg back down.",
+      "detail": "From a standing position with fists at his head, he drives one knee upward so the thigh becomes nearly horizontal and the lower leg hangs down, then lowers the foot back toward the floor while the fists remain raised.",
+      "start": 2.2,
+      "end": 2.9,
+      "sequence_group": 3,
+      "execution_time": 2.5,
+      "body_parts": ["right leg", "knee", "fists"],
+      "movement_roles": ["knee raise", "leg lowering"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 2.2, "observation": "Knee beginning to lift, fists raised near head."},
+        {"time": 2.5, "observation": "Knee raised high with thigh horizontal, fists by forehead."},
+        {"time": 2.7, "observation": "Leg descending, fists back in front of the face."}
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0002",
+      "right_id": "V0003",
+      "evidence": "While the knee lifts at 2.2-2.5 the fists remain raised and active near the head, so the hand movement and the leg raise occur together."
+    }
+  ],
+  "uncertainties": [
+    "The exact number of individual hand jabs within V0002 cannot be resolved; it is described as a continuous repeated operation.",
+    "Which specific hand throws the small forward extensions is partly obscured by motion blur."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "event_id": "V0045",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Left arm reaches out while right hand rises to guard near the face",
+  "final_observation": "The left arm reaches out while the right hand rises to guard near the face.",
+  "evidence": "At local 1.8-2.0s (processing 15.8-16.0s) the right hand is raised near the face while the left arm is back; at local 2.1s (processing 16.1s) the left arm begins reaching out as the right hand transitions forward. The described action is visible in this interval.",
+  "evidence_times": [
+    15.8,
+    15.9,
+    16.0,
+    16.1
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 16.6,
+    "end": 17.2
+  },
+  "folder": "V0045_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0045_01",
+      "event_id": "V0045",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Left arm reaches out while right hand rises to guard near the face",
+      "final_observation": "The left arm reaches out while the right hand rises to guard near the face.",
+      "evidence": "At local 1.8-2.0s (processing 15.8-16.0s) the right hand is raised near the face while the left arm is back; at local 2.1s (processing 16.1s) the left arm begins reaching out as the right hand transitions forward. The described action is visible in this interval.",
+      "evidence_times": [
+        15.8,
+        15.9,
+        16.0,
+        16.1
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

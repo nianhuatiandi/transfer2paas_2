@@ -1,0 +1,134 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Barefoot adult with muscular lower legs, wearing black athletic shorts and a red t-shirt whose white block lettering ('FIGHT') becomes visible when the camera frames the torso; shown from roughly the waist down for most of the clip."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Barefoot person in black shorts",
+      "kind": "motion",
+      "activity": "Standing on a red gym mat performing a leg movement",
+      "label": "Lift right knee forward",
+      "brief": "From a planted two-foot stance the person raises the right leg, bending the knee until the foot leaves the mat.",
+      "detail": "Initial arrangement: both bare feet are on the red mat with the legs apart. Change: the right leg bends and swings forward and upward, the knee rising high while the foot lifts clear of the floor. Resulting arrangement: the person balances on the left leg with the right knee raised and the right foot off the ground.",
+      "start": 0.3,
+      "end": 0.7,
+      "sequence_group": 1,
+      "execution_time": 0.5,
+      "body_parts": [
+        "right leg",
+        "right knee",
+        "right foot"
+      ],
+      "movement_roles": [
+        "active limb",
+        "supporting limb"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.2,
+          "observation": "both feet near the mat, right foot beginning to rise"
+        },
+        {
+          "time": 0.5,
+          "observation": "right knee bent and lifted, foot off the floor"
+        },
+        {
+          "time": 0.7,
+          "observation": "right knee raised high, right foot tucked near the left knee"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Barefoot person in black shorts",
+      "kind": "motion",
+      "activity": "Returning the raised leg to the floor",
+      "label": "Lower right leg back to the mat",
+      "brief": "The raised right leg extends downward until the right foot is placed back on the mat beside the left.",
+      "detail": "Initial arrangement: the right knee is raised with the foot off the ground. Change: the right leg straightens and descends, swinging down and slightly back. Resulting arrangement: both bare feet are again planted on the red mat in a wide standing stance.",
+      "start": 0.8,
+      "end": 1.3,
+      "sequence_group": 2,
+      "execution_time": 1.05,
+      "body_parts": [
+        "right leg",
+        "right foot"
+      ],
+      "movement_roles": [
+        "active limb"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.9,
+          "observation": "right leg blurred in downward motion"
+        },
+        {
+          "time": 1.1,
+          "observation": "right foot extended low near the floor behind"
+        },
+        {
+          "time": 1.3,
+          "observation": "both feet planted on the mat"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Barefoot person in black shorts and red shirt",
+      "kind": "motion",
+      "activity": "Standing with the torso now in frame, shifting weight onto the toes",
+      "label": "Raise right heel off the floor",
+      "brief": "With both feet flat, the person lifts the right foot onto its toes, raising the heel and holding it.",
+      "detail": "Initial arrangement: both feet are flat on the mat in a wide stance. Change: the right foot pivots onto the ball of the foot so the right heel rises off the mat while the left foot stays flat. Resulting arrangement: the right heel remains lifted on the toes as the person holds the stance, with the red shirt and white 'FIGHT' lettering visible on the torso.",
+      "start": 2.0,
+      "end": 3.3,
+      "sequence_group": 3,
+      "execution_time": 2.65,
+      "body_parts": [
+        "right foot",
+        "right heel",
+        "left foot"
+      ],
+      "movement_roles": [
+        "active limb",
+        "supporting limb"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.1,
+          "observation": "right foot starting to rise onto the toes"
+        },
+        {
+          "time": 2.5,
+          "observation": "right heel clearly off the mat, left foot flat"
+        },
+        {
+          "time": 3.3,
+          "observation": "right heel still raised on the toes, torso and 'FIGHT' lettering in frame"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [],
+  "uncertainties": [
+    "The exact onset of the right-foot heel lift at the start (around 0.2s) is ambiguous and may be preparatory to the knee lift rather than a separate action.",
+    "Whether the final right-heel elevation is a single held calf raise or a small repeated bounce cannot be fully resolved at this frame rate; it is recorded as a held lift.",
+    "The camera pans upward to reveal the torso; this framing change is not attributed as a person action."
+  ]
+}

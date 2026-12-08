@@ -1,0 +1,56 @@
+{
+  "event_id": "V0010",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "hands on thighs",
+  "final_observation": "Her hands are placed on her thighs during the crouch.",
+  "evidence": "From 7.2 to 7.7, she crouches down with both hands resting on her thighs to push off for the jump.",
+  "evidence_times": [
+    7.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Where are her hands during the crouch?",
+    "start": 7.2,
+    "end": 7.7,
+    "alternatives": [
+      "hands near her thighs",
+      "hands joined in front of her thighs"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0010_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "hands on thighs",
+      "final_observation": "Her hands are placed on her thighs during the crouch.",
+      "evidence": "From 7.2 to 7.7, she crouches down with both hands resting on her thighs to push off for the jump.",
+      "evidence_times": [
+        7.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

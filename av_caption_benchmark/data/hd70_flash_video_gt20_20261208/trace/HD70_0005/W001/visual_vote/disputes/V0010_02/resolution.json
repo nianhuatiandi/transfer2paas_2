@@ -1,0 +1,60 @@
+{
+  "event_id": "V0010",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "overhead swing ends with follow-through by ~8.9 s",
+  "final_observation": "The overhead swing's follow-through completes by about 8.9 s; by 9.2 s P1 has lowered the racket and is stepping forward, so the overhead swing did not extend to 9.2 s but ended around 8.6-8.9 s.",
+  "evidence": "At 8.607 s the arm is descending from the overhead position, at 8.907 s the follow-through is complete with racket low and body bent, and at 9.207 s P1 is stepping forward with the racket no longer raised.",
+  "evidence_times": [
+    8.607,
+    8.907,
+    9.207
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Did the overhead swing extend to 9.2 s or end at 8.6 s?",
+    "start": 8.6,
+    "end": 9.2,
+    "alternatives": [
+      "The swing and lunge continue until 9.2",
+      "The swing ends at 8.6"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0010_02",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0010_02",
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "overhead swing ends with follow-through by ~8.9 s",
+      "final_observation": "The overhead swing's follow-through completes by about 8.9 s; by 9.2 s P1 has lowered the racket and is stepping forward, so the overhead swing did not extend to 9.2 s but ended around 8.6-8.9 s.",
+      "evidence": "At 8.607 s the arm is descending from the overhead position, at 8.907 s the follow-through is complete with racket low and body bent, and at 9.207 s P1 is stepping forward with the racket no longer raised.",
+      "evidence_times": [
+        8.607,
+        8.907,
+        9.207
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

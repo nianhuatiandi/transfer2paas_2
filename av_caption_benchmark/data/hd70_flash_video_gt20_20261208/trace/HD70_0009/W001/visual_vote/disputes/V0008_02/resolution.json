@@ -1,0 +1,64 @@
+{
+  "event_id": "V0008",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Right arm extended to her right side",
+  "final_observation": "In the second part (6.8–7.4 s) the right arm remains extended out to her right side (viewer's left) while the left hand rests on her thigh; it begins lowering near 7.3–7.4 s.",
+  "evidence": "Frames 6.8–7.2 show the right arm fully extended to the viewer's left; 7.3–7.4 show it lowering.",
+  "evidence_times": [
+    6.8,
+    7.0,
+    7.2,
+    7.3,
+    7.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Which arm is extended out to the side in the second part?",
+    "start": 6.8,
+    "end": 7.4,
+    "alternatives": [
+      "the right arm raised up and out to the side",
+      "the left arm lifted out to her left at shoulder height"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0008_02",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0008_02",
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm extended to her right side",
+      "final_observation": "In the second part (6.8–7.4 s) the right arm remains extended out to her right side (viewer's left) while the left hand rests on her thigh; it begins lowering near 7.3–7.4 s.",
+      "evidence": "Frames 6.8–7.2 show the right arm fully extended to the viewer's left; 7.3–7.4 show it lowering.",
+      "evidence_times": [
+        6.8,
+        7.0,
+        7.2,
+        7.3,
+        7.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

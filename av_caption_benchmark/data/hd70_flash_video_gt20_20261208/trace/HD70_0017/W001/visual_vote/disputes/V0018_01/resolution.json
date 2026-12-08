@@ -1,0 +1,59 @@
+{
+  "event_id": "V0018",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "begin recovery",
+  "final_observation": "P1 is still fully in the lunge at 16.3 s and only starts pushing out of it near 16.6 s, so the recovery begins at the later time.",
+  "evidence": "At 16.31 P1 holds a deep lunge; by 16.51 the body is rising and the back foot begins to move; at 16.71 P1 is upright stepping back.",
+  "evidence_times": [
+    16.31,
+    16.51,
+    16.71
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1's recovery begin at 16.3 as trial 1 reports or at 16.6 as trial 2 reports?",
+    "start": 16.3,
+    "end": 16.6,
+    "alternatives": [
+      "Trial 1: recover 16.3–16.9. Trial 2: recover 16.6–17.4."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0018_01",
+  "source_window_seconds": [
+    12.8,
+    22.8
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G005",
+      "source_window_seconds": [
+        12.8,
+        22.8
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G005/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0018_01",
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "begin recovery",
+      "final_observation": "P1 is still fully in the lunge at 16.3 s and only starts pushing out of it near 16.6 s, so the recovery begins at the later time.",
+      "evidence": "At 16.31 P1 holds a deep lunge; by 16.51 the body is rising and the back foot begins to move; at 16.71 P1 is upright stepping back.",
+      "evidence_times": [
+        16.31,
+        16.51,
+        16.71
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G005/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

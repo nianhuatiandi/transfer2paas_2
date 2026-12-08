@@ -1,0 +1,60 @@
+{
+  "event_id": "V0008",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "arms extended for balance during kick",
+  "final_observation": "During the kick the left man spreads both arms outward horizontally for balance, then brings one arm back up into guard as the leg descends.",
+  "evidence": "Arms extended wide at 5.0-5.5, one arm returning to face guard at 5.7-5.8.",
+  "evidence_times": [
+    5.2,
+    5.5,
+    5.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What do the arms do during the kick?",
+    "start": 4.8,
+    "end": 6.0,
+    "alternatives": [
+      "Arms swing for balance.",
+      "Both arms lift near the head."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0008_02",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0008_02",
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arms extended for balance during kick",
+      "final_observation": "During the kick the left man spreads both arms outward horizontally for balance, then brings one arm back up into guard as the leg descends.",
+      "evidence": "Arms extended wide at 5.0-5.5, one arm returning to face guard at 5.7-5.8.",
+      "evidence_times": [
+        5.2,
+        5.5,
+        5.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,538 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 9,
+  "excluded_event_ids": [
+    "V0016"
+  ],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "ready stance watching shuttle",
+      "final_observation": "P1 stands near mid-court with feet apart and racket held up in front of him, tracking the shuttlecock as it travels toward him.",
+      "evidence": "From 0.0s to 0.8s P1 holds a split-foot ready stance with the racket raised in front; a white shuttle is visible in flight approaching from the right at 0.6s-0.8s.",
+      "evidence_times": [
+        0.0,
+        0.4,
+        0.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 0.0,
+        "end": 0.9
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "ready stance watching shuttle",
+          "final_observation": "P1 stands near mid-court with feet apart and racket held up in front of him, tracking the shuttlecock as it travels toward him.",
+          "evidence": "From 0.0s to 0.8s P1 holds a split-foot ready stance with the racket raised in front; a white shuttle is visible in flight approaching from the right at 0.6s-0.8s.",
+          "evidence_times": [
+            0.0,
+            0.4,
+            0.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "overhead strike with jump",
+      "final_observation": "P1 leaves the ground with a small jump as he strikes the shuttle overhead; both feet are visibly off the floor at contact and he lands in the next frame.",
+      "evidence": "At 1.1s feet are grounded; at 1.2s the body is elevated with both shoes above the floor line during the overhead swing; at 1.3s he lands back on the court.",
+      "evidence_times": [
+        1.1,
+        1.2,
+        1.3
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does P1 leave the ground (jump) during this overhead strike?",
+        "start": 1.0,
+        "end": 1.3,
+        "alternatives": [
+          "Trial 1: P1 bends his knees and rises off the floor to strike the shuttle.",
+          "Trial 2: P1 swings overhead and steps forward with the follow-through (no jump described)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "overhead strike with jump",
+          "final_observation": "P1 leaves the ground with a small jump as he strikes the shuttle overhead; both feet are visibly off the floor at contact and he lands in the next frame.",
+          "evidence": "At 1.1s feet are grounded; at 1.2s the body is elevated with both shoes above the floor line during the overhead swing; at 1.3s he lands back on the court.",
+          "evidence_times": [
+            1.1,
+            1.2,
+            1.3
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "ready stance watching incoming shuttle",
+      "final_observation": "P1 stands with feet apart and racket raised near his head, watching for the incoming shuttlecock.",
+      "evidence": "Frames 2.0s-2.2s show P1 in a split stance with racket cocked near head height; a white shuttle is visible in the air at the right side at 2.2s.",
+      "evidence_times": [
+        2.0,
+        2.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 2.0,
+        "end": 2.4
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "ready stance watching incoming shuttle",
+          "final_observation": "P1 stands with feet apart and racket raised near his head, watching for the incoming shuttlecock.",
+          "evidence": "Frames 2.0s-2.2s show P1 in a split stance with racket cocked near head height; a white shuttle is visible in the air at the right side at 2.2s.",
+          "evidence_times": [
+            2.0,
+            2.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "overhead strike with jump",
+      "final_observation": "P1 leaves the ground with a small jump during the overhead strike; at contact his feet are above the floor and he lands on the next frame.",
+      "evidence": "At 2.5s feet are grounded; at 2.6s the body is airborne with shoes above the floor line during the overhead swing; at 2.7s he is back on the ground.",
+      "evidence_times": [
+        2.5,
+        2.6,
+        2.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does P1 leave the ground (jump) during this overhead strike?",
+        "start": 2.4,
+        "end": 2.7,
+        "alternatives": [
+          "Trial 1: P1 jumps and contacts the shuttle above his head.",
+          "Trial 2: P1 swings overhead and steps forward after the swing (no jump described)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0005_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "overhead strike with jump",
+          "final_observation": "P1 leaves the ground with a small jump during the overhead strike; at contact his feet are above the floor and he lands on the next frame.",
+          "evidence": "At 2.5s feet are grounded; at 2.6s the body is airborne with shoes above the floor line during the overhead swing; at 2.7s he is back on the ground.",
+          "evidence_times": [
+            2.5,
+            2.6,
+            2.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "overhead strike with jump",
+      "final_observation": "P1 leaves the ground with a small jump during the overhead strike; both feet are off the floor at contact and he lands afterward.",
+      "evidence": "At 4.5s feet are grounded; at 4.6s the body is elevated with shoes above the floor line during the overhead swing; at 4.7s he lands on the court.",
+      "evidence_times": [
+        4.5,
+        4.6,
+        4.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does P1 leave the ground (jump) during this overhead strike?",
+        "start": 4.2,
+        "end": 4.7,
+        "alternatives": [
+          "Trial 1: P1 jumps with both feet to contact the shuttle above his head.",
+          "Trial 2: P1 swings overhead and steps into the follow-through (no jump described)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "overhead strike with jump",
+          "final_observation": "P1 leaves the ground with a small jump during the overhead strike; both feet are off the floor at contact and he lands afterward.",
+          "evidence": "At 4.5s feet are grounded; at 4.6s the body is elevated with shoes above the floor line during the overhead swing; at 4.7s he lands on the court.",
+          "evidence_times": [
+            4.5,
+            4.6,
+            4.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "overhead strike with jump",
+      "final_observation": "P1 leaves the ground with a small jump during the overhead strike; at contact his feet are above the floor and he lands on the following frame.",
+      "evidence": "At 7.7s feet are grounded; at 7.8s the body is airborne with shoes above the floor line during the overhead swing; at 7.9s he lands back on the court.",
+      "evidence_times": [
+        7.7,
+        7.8,
+        7.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does P1 leave the ground (jump) during this overhead strike?",
+        "start": 7.5,
+        "end": 8.1,
+        "alternatives": [
+          "Trial 1: P1 springs upward and strikes the shuttle overhead.",
+          "Trial 2: P1 swings overhead and steps forward (no jump described)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0007_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "overhead strike with jump",
+          "final_observation": "P1 leaves the ground with a small jump during the overhead strike; at contact his feet are above the floor and he lands on the following frame.",
+          "evidence": "At 7.7s feet are grounded; at 7.8s the body is airborne with shoes above the floor line during the overhead swing; at 7.9s he lands back on the court.",
+          "evidence_times": [
+            7.7,
+            7.8,
+            7.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 performs the overhead strike while keeping both feet on the ground (no jump)",
+      "final_observation": "During the overhead strike P1 reaches up with the racket, but both feet remain planted on the court floor; he does not leave the ground.",
+      "evidence": "At processing 15.6s, 15.8s and 16.0s P1's racket arm extends overhead for the strike while both shoes stay in contact with the green court surface; no airborne frame is visible.",
+      "evidence_times": [
+        15.6,
+        15.8,
+        16.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does P1 leave the ground (jump) during this overhead strike?",
+        "start": 15.6,
+        "end": 16.1,
+        "alternatives": [
+          "Trial 1: P1 jumps with the racket raised to contact the shuttle above his head.",
+          "Trial 2: P1 swings overhead and steps into the follow-through (no jump described)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        14.0,
+        21.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            21.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 performs the overhead strike while keeping both feet on the ground (no jump)",
+          "final_observation": "During the overhead strike P1 reaches up with the racket, but both feet remain planted on the court floor; he does not leave the ground.",
+          "evidence": "At processing 15.6s, 15.8s and 16.0s P1's racket arm extends overhead for the strike while both shoes stay in contact with the green court surface; no airborne frame is visible.",
+          "evidence_times": [
+            15.6,
+            15.8,
+            16.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 reaches down with his left hand to adjust his shorts/waistband",
+      "final_observation": "P1 lowers his left hand to his hip/waistband area and appears to tug at his shorts before returning to a ready posture.",
+      "evidence": "From processing 17.6s to 18.2s P1's left hand is seen down at his waist/shorts, with the right hand holding the racket low; the left hand then returns to his side.",
+      "evidence_times": [
+        17.6,
+        17.8,
+        18.0,
+        18.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does P1 reach down with his left hand to adjust his shorts or waistband during this interval?",
+        "start": 17.3,
+        "end": 18.4,
+        "alternatives": [
+          "Trial 1: P1 reaches down with his left hand to his shorts/waistband and adjusts them while walking slightly.",
+          "Trial 2: P1 stands nearly upright with feet together, looking toward the right (no hand-to-waistband action described)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0011_01",
+      "source_window_seconds": [
+        14.0,
+        21.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            21.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 reaches down with his left hand to adjust his shorts/waistband",
+          "final_observation": "P1 lowers his left hand to his hip/waistband area and appears to tug at his shorts before returning to a ready posture.",
+          "evidence": "From processing 17.6s to 18.2s P1's left hand is seen down at his waist/shorts, with the right hand holding the racket low; the left hand then returns to his side.",
+          "evidence_times": [
+            17.6,
+            17.8,
+            18.0,
+            18.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "In the interval 20.6s-20.8s P1 is still in the wide lunge stance after the strike, with legs spread apart; he watches the shuttle toward P2 but does not bring his feet together or step back toward the middle within this window.",
+      "evidence_times": [
+        20.6,
+        20.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 20.5,
+        "end": 20.9
+      },
+      "folder": "V0016_01",
+      "source_window_seconds": [
+        14.0,
+        21.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            21.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "status": "resolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "In the interval 20.6s-20.8s P1 is still in the wide lunge stance after the strike, with legs spread apart; he watches the shuttle toward P2 but does not bring his feet together or step back toward the middle within this window.",
+          "evidence_times": [
+            20.6,
+            20.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

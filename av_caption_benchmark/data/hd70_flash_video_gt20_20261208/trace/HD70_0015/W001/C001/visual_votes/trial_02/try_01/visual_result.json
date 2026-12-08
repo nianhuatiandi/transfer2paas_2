@@ -1,0 +1,270 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Adult male coach wearing a black short-sleeved shirt with white stripes on the shoulders and red pants"
+    },
+    {
+      "id": "P2",
+      "appearance": "Young male gymnast wearing a red and white sleeveless top and red shorts"
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Adult male coach in black shirt and red pants",
+      "kind": "motion",
+      "activity": "Approaching and supporting the gymnast on parallel bars",
+      "label": "Steps forward and grasps the gymnast's torso",
+      "brief": "The coach steps in from a standing position and places both hands around the gymnast's midsection to support him.",
+      "detail": "Initially the coach stands upright with arms at his sides in front of the hanging gymnast. He steps forward and reaches out, wrapping both arms around the gymnast's torso at the waist level, establishing a supporting hold.",
+      "start": 0,
+      "end": 1.0,
+      "sequence_group": 1,
+      "execution_time": 0.5,
+      "body_parts": [
+        "legs",
+        "arms",
+        "torso"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Coach stands upright with arms at sides, gymnast hangs below bars"
+        },
+        {
+          "time": 0.5,
+          "observation": "Coach steps forward, hands reaching toward gymnast"
+        },
+        {
+          "time": 1.0,
+          "observation": "Coach's arms wrapped around gymnast's torso"
+        }
+      ]
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P2",
+      "actor": "Young male gymnast in red and white top",
+      "kind": "motion",
+      "activity": "Swinging legs up on parallel bars with coach support",
+      "label": "Swings legs from hanging to forward horizontal",
+      "brief": "The gymnast lifts his legs from a hanging position below the bars up to a horizontal forward extension while the coach supports his torso.",
+      "detail": "Starting with body hanging below the bars and arms fully extended overhead, the gymnast raises his legs forward and upward until they are extended horizontally in front of him, toes pointed, held in position by the coach's support at his waist.",
+      "start": 1.0,
+      "end": 2.5,
+      "sequence_group": 2,
+      "execution_time": 1.75,
+      "body_parts": [
+        "legs",
+        "torso",
+        "arms"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.0,
+          "observation": "Gymnast's legs swinging up from below"
+        },
+        {
+          "time": 1.5,
+          "observation": "Legs rising toward horizontal"
+        },
+        {
+          "time": 2.0,
+          "observation": "Legs extended forward at horizontal, coach supporting"
+        },
+        {
+          "time": 2.5,
+          "observation": "Legs held forward, coach's hands on torso"
+        }
+      ]
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P2",
+      "actor": "Young male gymnast in red and white top",
+      "kind": "motion",
+      "activity": "Rocking swing on parallel bars with coach support",
+      "label": "Rocks body back and forth through the bars in repeated swings",
+      "brief": "The gymnast repeatedly swings his legs up over the bar and back down behind it while the coach supports his torso, performing multiple rocking cycles.",
+      "detail": "From the forward horizontal leg position, the gymnast swings his legs upward and over the bar so his body inverts, then swings them back down and forward again. This rocking motion repeats in continuous cycles; the individual repetitions are rapid and cannot be resolved at the available frame rate, so the overall operation is described as a continuous repeated swing. The coach's hands remain on the gymnast's torso throughout, guiding the motion.",
+      "start": 4.5,
+      "end": 13.5,
+      "sequence_group": 3,
+      "execution_time": 9.0,
+      "body_parts": [
+        "legs",
+        "torso",
+        "arms"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 5.0,
+          "observation": "Legs beginning to rise from horizontal"
+        },
+        {
+          "time": 6.0,
+          "observation": "Legs up over the bar, body inverting"
+        },
+        {
+          "time": 7.5,
+          "observation": "Body rotating, legs coming down behind"
+        },
+        {
+          "time": 9.0,
+          "observation": "Legs swinging up again"
+        },
+        {
+          "time": 10.5,
+          "observation": "Legs up over bar again"
+        },
+        {
+          "time": 12.0,
+          "observation": "Legs swinging up"
+        },
+        {
+          "time": 13.0,
+          "observation": "Legs coming down, preparing for final swing"
+        }
+      ],
+      "phase_note": "Incomplete phase data withheld"
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P2",
+      "actor": "Young male gymnast in red and white top",
+      "kind": "motion",
+      "activity": "Final swing to support on parallel bars",
+      "label": "Swings up to a support position on top of the bars",
+      "brief": "After the repeated rocking, the gymnast completes a final swing upward, bringing his body above the bars into a support position with legs extended upward.",
+      "detail": "The gymnast swings his legs up over the bar one final time and, with the coach pushing upward on his torso, transitions to a position where his arms are extended above the bars and his body is held above them with legs pointing upward. The coach's hands move from around the torso to an upward push under the gymnast's back/waist to help him rise onto the bars.",
+      "start": 13.5,
+      "end": 15.0,
+      "sequence_group": 4,
+      "execution_time": 14.25,
+      "body_parts": [
+        "legs",
+        "torso",
+        "arms"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 13.5,
+          "observation": "Legs swinging up, body rising"
+        },
+        {
+          "time": 14.0,
+          "observation": "Gymnast above bars, legs up, coach pushing upward"
+        },
+        {
+          "time": 14.5,
+          "observation": "Gymnast in support on bars, legs extended upward"
+        },
+        {
+          "time": 15.0,
+          "observation": "Gymnast holding support, legs still up"
+        }
+      ]
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P2",
+      "actor": "Young male gymnast in red and white top",
+      "kind": "motion",
+      "activity": "Lowering legs into support position on parallel bars",
+      "label": "Lowers legs from vertical to forward in support position",
+      "brief": "The gymnast lowers his legs from a vertical position down to a forward horizontal position while maintaining a support on the bars with arms extended.",
+      "detail": "From a support position with legs pointing straight up, the gymnast lowers his legs forward until they are extended horizontally in front of him, toes pointed, while his arms remain fully extended on the bars holding his body above them.",
+      "start": 15.0,
+      "end": 16.0,
+      "sequence_group": 5,
+      "execution_time": 15.5,
+      "body_parts": [
+        "legs",
+        "arms"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 15.0,
+          "observation": "Legs vertical above bars"
+        },
+        {
+          "time": 15.5,
+          "observation": "Legs lowering forward"
+        },
+        {
+          "time": 16.0,
+          "observation": "Legs extended forward at horizontal in support"
+        }
+      ]
+    },
+    {
+      "id": "V0006",
+      "actor_id": "P1",
+      "actor": "Adult male coach in black shirt and red pants",
+      "kind": "motion",
+      "activity": "Releasing the gymnast from support",
+      "label": "Releases hands and steps back",
+      "brief": "The coach removes his hands from the gymnast and steps backward, leaving the gymnast in a self-supported position on the bars.",
+      "detail": "The coach, who had been standing close with arms raised supporting the gymnast, lowers his arms and steps back slightly, breaking contact. The gymnast remains in a support position on the parallel bars with arms extended and legs forward.",
+      "start": 16.0,
+      "end": 16.5,
+      "sequence_group": 6,
+      "execution_time": 16.25,
+      "body_parts": [
+        "arms",
+        "legs"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 16.0,
+          "observation": "Coach's hands still near gymnast"
+        },
+        {
+          "time": 16.5,
+          "observation": "Coach stepping back, arms lowered, gymnast holding support alone"
+        }
+      ]
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0001",
+      "right_id": "V0002",
+      "evidence": "Coach grasps torso while gymnast simultaneously swings legs up"
+    },
+    {
+      "left_id": "V0003",
+      "right_id": "V0001",
+      "evidence": "Coach maintains torso support throughout the rocking swings"
+    }
+  ],
+  "uncertainties": [
+    "The exact number of rocking cycles in V0003 cannot be resolved due to rapid repetition and frame sampling; described as continuous unresolved repetition."
+  ]
+}

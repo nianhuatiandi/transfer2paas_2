@@ -1,0 +1,60 @@
+{
+  "event_id": "V0013",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Foot close-up begins around 21.6-21.7",
+  "final_observation": "The full-body wide shot ends by 21.5 and the feet close-up is already on screen at 21.7, so the close-up starts near 21.6-21.7 rather than at 22.2.",
+  "evidence": "21.5 still wide shot; 21.7, 22.0, 22.2 show the cropped view of shoes and lower legs.",
+  "evidence_times": [
+    21.7,
+    22.0,
+    22.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the foot close-up begin at 21.6 or 22.2 seconds?",
+    "start": 21.6,
+    "end": 22.2,
+    "alternatives": [
+      "Trial 1: close-up begins at 21.6 s.",
+      "Trial 2: first foot movement observed at 22.2 s."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0013_01",
+  "source_window_seconds": [
+    14.0,
+    24.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Foot close-up begins around 21.6-21.7",
+      "final_observation": "The full-body wide shot ends by 21.5 and the feet close-up is already on screen at 21.7, so the close-up starts near 21.6-21.7 rather than at 22.2.",
+      "evidence": "21.5 still wide shot; 21.7, 22.0, 22.2 show the cropped view of shoes and lower legs.",
+      "evidence_times": [
+        21.7,
+        22.0,
+        22.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,56 @@
+{
+  "event_id": "V0026",
+  "status": "resolved",
+  "keep_event": false,
+  "final_label": "",
+  "final_observation": "",
+  "evidence": "The gymnast's hands remain stationary on the bar and do not move progressively to the left.",
+  "evidence_times": [
+    15.582,
+    18.082,
+    20.582
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 15.582233333333333,
+    "end": 20.582233333333335
+  },
+  "folder": "V0026_01",
+  "source_window_seconds": [
+    14.0,
+    20.887533
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0026_01",
+      "event_id": "V0026",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "The gymnast's hands remain stationary on the bar and do not move progressively to the left.",
+      "evidence_times": [
+        15.582,
+        18.082,
+        20.582
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

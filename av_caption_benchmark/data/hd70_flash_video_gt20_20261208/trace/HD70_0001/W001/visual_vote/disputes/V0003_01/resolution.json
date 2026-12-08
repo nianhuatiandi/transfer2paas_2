@@ -1,0 +1,60 @@
+{
+  "event_id": "V0003",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "underhand toss from hand",
+  "final_observation": "The man released the shuttlecock underhand from his hand rather than striking it with the racket; the racket remained extended but did not contact the shuttlecock, which rose vertically from his hand area.",
+  "evidence": "At 4.0s the man extends his right arm with the racket while the shuttlecock is at his hand; at 4.2s the shuttlecock is in the air just above his hand with no racket contact visible; at 4.5s the shuttlecock has risen upward near the purple pole, consistent with an underhand release rather than a racket strike.",
+  "evidence_times": [
+    4.0,
+    4.2,
+    4.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Did the man hit the shuttlecock with his racket or throw it underhand from his hand?",
+    "start": 4.0,
+    "end": 4.6,
+    "alternatives": [
+      "hits shuttlecock with racket",
+      "throws shuttlecock underhand"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0003_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0003_01",
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "underhand toss from hand",
+      "final_observation": "The man released the shuttlecock underhand from his hand rather than striking it with the racket; the racket remained extended but did not contact the shuttlecock, which rose vertically from his hand area.",
+      "evidence": "At 4.0s the man extends his right arm with the racket while the shuttlecock is at his hand; at 4.2s the shuttlecock is in the air just above his hand with no racket contact visible; at 4.5s the shuttlecock has risen upward near the purple pole, consistent with an underhand release rather than a racket strike.",
+      "evidence_times": [
+        4.0,
+        4.2,
+        4.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

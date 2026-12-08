@@ -1,0 +1,91 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Barefoot person wearing black athletic shorts; a red shirt with white block lettering reading 'FIGHT' becomes visible when the camera frames the torso."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Barefoot person in black shorts",
+      "kind": "motion",
+      "activity": "Demonstrating a leg lift in a gym",
+      "label": "Raise right knee off the floor",
+      "brief": "The right leg is lifted until the knee is bent and the foot is raised off the ground.",
+      "detail": "Initially both bare feet are near the red floor with the right heel beginning to lift; the right leg then bends at the knee and swings upward so the foot rises to roughly mid-shin height while the left foot stays planted, ending with the right knee raised and the right foot flexed in the air.",
+      "start": 0.2,
+      "end": 0.7,
+      "sequence_group": 1,
+      "execution_time": 0.45,
+      "body_parts": ["right leg", "right knee", "right foot", "left foot"],
+      "movement_roles": ["lift", "support"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 0.2, "observation": "right heel lifting off the red floor while left foot remains planted"},
+        {"time": 0.5, "observation": "right leg bent and rising, foot blurred in mid-air"},
+        {"time": 0.6, "observation": "right knee raised high, right foot flexed off the ground, left leg supporting"}
+      ],
+      "visible_text": null,
+      "posture": "moving",
+      "evidence": null
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Barefoot person in black shorts",
+      "kind": "motion",
+      "activity": "Demonstrating a leg lift in a gym",
+      "label": "Lower right leg back to the floor",
+      "brief": "The raised right leg is brought back down until the foot returns to the ground.",
+      "detail": "From the raised right-knee position, the right leg extends and descends, the foot swinging down toward the floor, until both feet are again placed on the red mat in a standing stance.",
+      "start": 0.8,
+      "end": 1.2,
+      "sequence_group": 2,
+      "execution_time": 1.0,
+      "body_parts": ["right leg", "right foot"],
+      "movement_roles": ["lower", "support"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 0.9, "observation": "right leg blurred in downward swing, foot descending"},
+        {"time": 1.1, "observation": "right foot near the floor, knee partly bent"},
+        {"time": 1.2, "observation": "both feet back on the red floor in standing position"}
+      ],
+      "visible_text": null,
+      "posture": "moving",
+      "evidence": null
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Barefoot person in black shorts and red shirt",
+      "kind": "motion",
+      "activity": "Bouncing in place in a gym",
+      "label": "Continuous bouncing with alternating foot lifts",
+      "brief": "The person repeatedly bounces on the spot, alternately lifting each foot, in an unresolved rapid cycle.",
+      "detail": "Standing with feet apart on the red mat, the body performs a continuous small bounce; the heels and feet alternately rise and fall in quick succession, and the rapid repetition cannot be resolved into a definite count, ending still bouncing as the torso and red 'FIGHT' shirt remain in frame.",
+      "start": 1.3,
+      "end": 3.4,
+      "sequence_group": 3,
+      "execution_time": 2.35,
+      "body_parts": ["legs", "feet", "torso"],
+      "movement_roles": ["bounce", "alternating foot lift"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 1.6, "observation": "feet apart on floor, slight bounce posture"},
+        {"time": 2.5, "observation": "right foot lifted off floor during bounce, left planted"},
+        {"time": 3.0, "observation": "left foot lifted off floor, body bobbing, red shirt visible"},
+        {"time": 3.3, "observation": "feet alternating lift in continued bounce"}
+      ],
+      "visible_text": null,
+      "posture": "moving",
+      "evidence": null
+    }
+  ],
+  "concurrent_pairs": [],
+  "uncertainties": [
+    "The exact number of bounce cycles in the final continuous motion cannot be resolved at the available frame rate.",
+    "The camera framing shifts upward to reveal the torso and red shirt; this is a camera movement, not an action performed by the person."
+  ]
+}

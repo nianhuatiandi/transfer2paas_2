@@ -1,0 +1,58 @@
+{
+  "event_id": "V0017",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "head tilt occurs as part of coming up",
+  "final_observation": "The head tilt occurs as part of coming up into the straddle.",
+  "evidence": "At 11.0, as she pushes her torso up into the seated straddle, her head is already beginning to tilt backward, completing the motion by 11.2.",
+  "evidence_times": [
+    11.0,
+    11.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she push up into a seated straddle and then separately tilt her head back, or does the head tilt occur as part of coming up into the straddle?",
+    "start": 11.0,
+    "end": 12.2,
+    "alternatives": [
+      "Trial 1: two events—rolls onto back and sits up in straddle (V0017), then tilts head back while seated (V0018)",
+      "Trial 2: one event—rolls to seated straddle and tilts head back (V0014)"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0017_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0017_01",
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "head tilt occurs as part of coming up",
+      "final_observation": "The head tilt occurs as part of coming up into the straddle.",
+      "evidence": "At 11.0, as she pushes her torso up into the seated straddle, her head is already beginning to tilt backward, completing the motion by 11.2.",
+      "evidence_times": [
+        11.0,
+        11.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

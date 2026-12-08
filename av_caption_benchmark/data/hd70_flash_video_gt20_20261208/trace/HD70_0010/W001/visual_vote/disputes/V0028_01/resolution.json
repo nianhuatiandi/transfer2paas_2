@@ -1,0 +1,54 @@
+{
+  "event_id": "V0028",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Lifts one arm above head while seated",
+  "final_observation": "Seated with one hand on the floor, she lifts the other arm above her head.",
+  "evidence": "The woman maintains a seated position with one hand on the floor while raising the other arm overhead.",
+  "evidence_times": [
+    23.2,
+    23.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 23.2,
+    "end": 23.8
+  },
+  "folder": "V0028_01",
+  "source_window_seconds": [
+    14.0,
+    23.84
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0028_01",
+      "event_id": "V0028",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Lifts one arm above head while seated",
+      "final_observation": "Seated with one hand on the floor, she lifts the other arm above her head.",
+      "evidence": "The woman maintains a seated position with one hand on the floor while raising the other arm overhead.",
+      "evidence_times": [
+        23.2,
+        23.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,59 @@
+{
+  "event_id": "V0034",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "The left leg executes the side kick",
+  "final_observation": "The left leg executes the side kick, extending horizontally to his left as the body turns away from the camera.",
+  "evidence": "At 12.8s the chambered leg is his left; at 13.0-13.2s, with his back turned toward the camera, the leg extended to the image left is his left leg.",
+  "evidence_times": [
+    12.807,
+    13.007,
+    13.207
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Which leg executes the side kick?",
+    "start": 12.7,
+    "end": 13.6,
+    "alternatives": [
+      "Trial 1 reports the right leg snaps out to the side (V0017). Trial 2 reports the left leg extends outward to the side (V0032)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0034_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0034_01",
+      "event_id": "V0034",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The left leg executes the side kick",
+      "final_observation": "The left leg executes the side kick, extending horizontally to his left as the body turns away from the camera.",
+      "evidence": "At 12.8s the chambered leg is his left; at 13.0-13.2s, with his back turned toward the camera, the leg extended to the image left is his left leg.",
+      "evidence_times": [
+        12.807,
+        13.007,
+        13.207
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

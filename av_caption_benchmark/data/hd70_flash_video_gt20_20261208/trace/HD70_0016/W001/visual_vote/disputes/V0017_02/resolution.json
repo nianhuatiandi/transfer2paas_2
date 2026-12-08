@@ -1,0 +1,56 @@
+{
+  "event_id": "V0017",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "lowers prop to waist level",
+  "final_observation": "He lowers the prop to waist level, holding it horizontally at his hips.",
+  "evidence": "At processing 20.6 the horizontal prop is held down at waist/hip level before being raised again.",
+  "evidence_times": [
+    20.6
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does he lower the prop to waist level or hold it at chest level?",
+    "start": 20.5,
+    "end": 21.0,
+    "alternatives": [
+      "lowers the prop to a horizontal position at the waist with open palms",
+      "returns the prop to a horizontal position at chest level"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0017_02",
+  "source_window_seconds": [
+    14.0,
+    23.990633
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0017_02",
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "lowers prop to waist level",
+      "final_observation": "He lowers the prop to waist level, holding it horizontally at his hips.",
+      "evidence": "At processing 20.6 the horizontal prop is held down at waist/hip level before being raised again.",
+      "evidence_times": [
+        20.6
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

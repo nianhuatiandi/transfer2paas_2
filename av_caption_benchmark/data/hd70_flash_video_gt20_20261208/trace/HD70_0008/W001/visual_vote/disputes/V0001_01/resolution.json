@@ -1,0 +1,56 @@
+{
+  "event_id": "V0001",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Hands hovering near the knees",
+  "final_observation": "In the crouched starting position, both hands hover near the knees rather than resting on the thighs.",
+  "evidence": "At 0.0s the right hand is positioned just above the right knee and the left hand near the left knee, neither resting on the thigh surface.",
+  "evidence_times": [
+    0.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Are the hands resting close to the thighs or hovering near the knees?",
+    "start": 0.0,
+    "end": 0.3,
+    "alternatives": [
+      "Trial 1: hands resting close to the thighs",
+      "Trial 2: hands hovering near the knees"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0001_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0001_01",
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hands hovering near the knees",
+      "final_observation": "In the crouched starting position, both hands hover near the knees rather than resting on the thighs.",
+      "evidence": "At 0.0s the right hand is positioned just above the right knee and the left hand near the left knee, neither resting on the thigh surface.",
+      "evidence_times": [
+        0.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

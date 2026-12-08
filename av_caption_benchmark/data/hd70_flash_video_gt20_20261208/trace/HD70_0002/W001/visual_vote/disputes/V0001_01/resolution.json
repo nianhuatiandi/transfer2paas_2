@@ -1,0 +1,56 @@
+{
+  "event_id": "V0001",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Man looks upward at the start",
+  "final_observation": "At the start of the clip the man's head is tilted back and his gaze is directed upward, tracking a shuttlecock in the air above him.",
+  "evidence": "Frame at 0.0 shows the man's head tilted back with eyes looking up; the upward gaze continues into 0.2.",
+  "evidence_times": [
+    0.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Which direction is the man's gaze at the start?",
+    "start": 0.0,
+    "end": 0.08,
+    "alternatives": [
+      "looking upward",
+      "looking to the right across the court"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0001_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0001_01",
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Man looks upward at the start",
+      "final_observation": "At the start of the clip the man's head is tilted back and his gaze is directed upward, tracking a shuttlecock in the air above him.",
+      "evidence": "Frame at 0.0 shows the man's head tilted back with eyes looking up; the upward gaze continues into 0.2.",
+      "evidence_times": [
+        0.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

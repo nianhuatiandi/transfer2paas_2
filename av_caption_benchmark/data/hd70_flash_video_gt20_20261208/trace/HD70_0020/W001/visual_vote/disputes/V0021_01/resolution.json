@@ -1,0 +1,56 @@
+{
+  "event_id": "V0021",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Straightens one arm forward toward the camera in a jab",
+  "final_observation": "From the camera-facing guard, the man straightens his right arm forward toward the camera in a jab and then retracts it.",
+  "evidence": "At 12.107s the right arm begins extending toward the camera; at 12.207s the arm is fully extended forward; by 12.307s the hand returns to the guard position.",
+  "evidence_times": [
+    12.107,
+    12.207,
+    12.307
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 12.103,
+    "end": 13.103
+  },
+  "folder": "V0021_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0021_01",
+      "event_id": "V0021",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Straightens one arm forward toward the camera in a jab",
+      "final_observation": "From the camera-facing guard, the man straightens his right arm forward toward the camera in a jab and then retracts it.",
+      "evidence": "At 12.107s the right arm begins extending toward the camera; at 12.207s the arm is fully extended forward; by 12.307s the hand returns to the guard position.",
+      "evidence_times": [
+        12.107,
+        12.207,
+        12.307
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

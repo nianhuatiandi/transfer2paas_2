@@ -1,0 +1,57 @@
+{
+  "event_id": "V0010",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Kicking leg goes out to the side",
+  "final_observation": "The kicking leg extends out to the side at roughly hip height, rather than forward and upward.",
+  "evidence": "At 5.9s she faces the camera with the leg stretched horizontally to her right side (image left) at hip level, pointed, while the standing leg stays on the floor.",
+  "evidence_times": [
+    5.7,
+    5.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the kicking leg go out to the side or forward and upward?",
+    "start": 5.5,
+    "end": 6.0,
+    "alternatives": [
+      "Trial 1 says she lifts the leg out to the side; Trial 2 says she swings the leg forward and upward."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0010_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Kicking leg goes out to the side",
+      "final_observation": "The kicking leg extends out to the side at roughly hip height, rather than forward and upward.",
+      "evidence": "At 5.9s she faces the camera with the leg stretched horizontally to her right side (image left) at hip level, pointed, while the standing leg stays on the floor.",
+      "evidence_times": [
+        5.7,
+        5.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

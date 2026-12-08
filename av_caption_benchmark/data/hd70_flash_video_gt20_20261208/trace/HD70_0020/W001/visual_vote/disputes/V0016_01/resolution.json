@@ -1,0 +1,58 @@
+{
+  "event_id": "V0016",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Bobs and shifts weight in the profile guard without extending an arm",
+  "final_observation": "The man remains in the right-facing profile guard with both fists raised at face height, bobbing and shifting weight between feet without any arm extension toward screen-right.",
+  "evidence": "Frames at 8.807s through 9.407s show both hands clenched at chin height in profile stance; no arm straightens outward; only small vertical bobbing and foot weight shifts are visible.",
+  "evidence_times": [
+    8.807,
+    9.007,
+    9.207,
+    9.407
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 8.803,
+    "end": 9.403
+  },
+  "folder": "V0016_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0016_01",
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Bobs and shifts weight in the profile guard without extending an arm",
+      "final_observation": "The man remains in the right-facing profile guard with both fists raised at face height, bobbing and shifting weight between feet without any arm extension toward screen-right.",
+      "evidence": "Frames at 8.807s through 9.407s show both hands clenched at chin height in profile stance; no arm straightens outward; only small vertical bobbing and foot weight shifts are visible.",
+      "evidence_times": [
+        8.807,
+        9.007,
+        9.207,
+        9.407
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

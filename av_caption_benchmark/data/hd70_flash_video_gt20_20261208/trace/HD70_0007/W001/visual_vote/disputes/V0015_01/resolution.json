@@ -1,0 +1,57 @@
+{
+  "event_id": "V0015",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Arms drop from behind-head and extend horizontally to the sides",
+  "final_observation": "She lowers her arms from the behind-head pose; they drop and then extend outward horizontally to the sides rather than rising upward.",
+  "evidence": "At local 5.0 (processing 19.0) the arms are coming down from behind the head; by local 5.5 (processing 19.5) one arm is extended horizontally to the side while the other moves toward the hip, confirming a downward-then-outward path, not upward.",
+  "evidence_times": [
+    19.0,
+    19.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Do the arms go upward and outward, or drop and extend horizontally to the sides?",
+    "start": 18.6,
+    "end": 19.2,
+    "alternatives": [
+      "Trial 1 reports lifting both arms upward and outward; Trial 2 reports letting hands drop away and extending arms outward horizontally."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0015_01",
+  "source_window_seconds": [
+    14.0,
+    24.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0015_01",
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms drop from behind-head and extend horizontally to the sides",
+      "final_observation": "She lowers her arms from the behind-head pose; they drop and then extend outward horizontally to the sides rather than rising upward.",
+      "evidence": "At local 5.0 (processing 19.0) the arms are coming down from behind the head; by local 5.5 (processing 19.5) one arm is extended horizontally to the side while the other moves toward the hip, confirming a downward-then-outward path, not upward.",
+      "evidence_times": [
+        19.0,
+        19.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

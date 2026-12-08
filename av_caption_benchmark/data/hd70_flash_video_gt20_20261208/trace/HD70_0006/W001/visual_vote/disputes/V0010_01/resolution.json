@@ -1,0 +1,58 @@
+{
+  "event_id": "V0010",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Man stands in pose with woman's back to camera, right hand on her back, joined hands raised",
+  "final_observation": "From 16.2 to 18.5 the couple holds a stationary embrace: the woman's back faces the camera, the man's right hand rests on her back (with a brief downward point in between), and their clasped hands are raised at head height.",
+  "evidence": "Wide shot shows woman's back to camera and man's right hand on her back with raised clasped hands; pose stable across the interval.",
+  "evidence_times": [
+    16.2,
+    16.5,
+    18.0,
+    18.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 16.2,
+    "end": 18.5
+  },
+  "folder": "V0010_01",
+  "source_window_seconds": [
+    14.0,
+    24.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Man stands in pose with woman's back to camera, right hand on her back, joined hands raised",
+      "final_observation": "From 16.2 to 18.5 the couple holds a stationary embrace: the woman's back faces the camera, the man's right hand rests on her back (with a brief downward point in between), and their clasped hands are raised at head height.",
+      "evidence": "Wide shot shows woman's back to camera and man's right hand on her back with raised clasped hands; pose stable across the interval.",
+      "evidence_times": [
+        16.2,
+        16.5,
+        18.0,
+        18.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

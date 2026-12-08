@@ -1,0 +1,54 @@
+{
+  "event_id": "V0010",
+  "status": "resolved",
+  "keep_event": false,
+  "final_label": "",
+  "final_observation": "",
+  "evidence": "At 8.0 and 8.2 s the man remains stationary in the same spot beside the bars with no forward or lateral stepping; no walking motion is visible within this interval.",
+  "evidence_times": [
+    8.0,
+    8.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 8.0,
+    "end": 8.2
+  },
+  "folder": "V0010_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "At 8.0 and 8.2 s the man remains stationary in the same spot beside the bars with no forward or lateral stepping; no walking motion is visible within this interval.",
+      "evidence_times": [
+        8.0,
+        8.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

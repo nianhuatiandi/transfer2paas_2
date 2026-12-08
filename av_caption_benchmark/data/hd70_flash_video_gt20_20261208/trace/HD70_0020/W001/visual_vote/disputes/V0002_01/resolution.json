@@ -1,0 +1,62 @@
+{
+  "event_id": "V0002",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Static guard hold, no jabbing",
+  "final_observation": "From 0.3 s to 2.5 s the man holds a static guard with both fists at his face; no repeated jabbing motions with one fist occur.",
+  "evidence": "Frames 0.3 s through 2.2 s show both clenched fists held at chin/face with no arm extending forward.",
+  "evidence_times": [
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the guard a static hold, or does the man make small repeated jabbing motions with one fist during this interval?",
+    "start": 0.3,
+    "end": 2.5,
+    "alternatives": [
+      "Trial 1: a static two-fist guard with only slight shifting (0.15–3.0).",
+      "Trial 2: rapid back-and-forth small hand extensions that cannot be counted into separate jabs (0.3–2.5)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0002_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0002_01",
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Static guard hold, no jabbing",
+      "final_observation": "From 0.3 s to 2.5 s the man holds a static guard with both fists at his face; no repeated jabbing motions with one fist occur.",
+      "evidence": "Frames 0.3 s through 2.2 s show both clenched fists held at chin/face with no arm extending forward.",
+      "evidence_times": [
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

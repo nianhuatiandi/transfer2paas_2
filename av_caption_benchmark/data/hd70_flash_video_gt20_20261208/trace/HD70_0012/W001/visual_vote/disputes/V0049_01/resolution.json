@@ -1,0 +1,52 @@
+{
+  "event_id": "V0049",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "small child raises arms near pole",
+  "final_observation": "The small child raises her arms while standing near the pole.",
+  "evidence": "At 18.014 the child by the pole has both arms lifted upward; earlier frames show arms lowered.",
+  "evidence_times": [
+    18.014
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 17.247466666666668,
+    "end": 18.047466666666665
+  },
+  "folder": "V0049_01",
+  "source_window_seconds": [
+    14.0,
+    23.990633
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0049_01",
+      "event_id": "V0049",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "small child raises arms near pole",
+      "final_observation": "The small child raises her arms while standing near the pole.",
+      "evidence": "At 18.014 the child by the pole has both arms lifted upward; earlier frames show arms lowered.",
+      "evidence_times": [
+        18.014
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

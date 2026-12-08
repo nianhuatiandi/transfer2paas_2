@@ -1,0 +1,61 @@
+{
+  "event_id": "V0006",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Standing still in held pose",
+  "final_observation": "She stands essentially still holding the pose with both hands raised near her head, without noticeable swaying or turning.",
+  "evidence": "From 4.6s to 6.2s her body orientation, arm position, and foot placement remain constant; only minor breathing movement is visible, with no rotation or lateral sway.",
+  "evidence_times": [
+    4.6,
+    5.0,
+    5.5,
+    6.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is she swaying or slowly turning during the hold, or standing still?",
+    "start": 4.6,
+    "end": 6.2,
+    "alternatives": [
+      "Trial 1 reports she is shifting her weight and slowly turning; Trial 2 reports she holds a symmetrical pose facing the audience with no mention of turning."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0006_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0006_01",
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Standing still in held pose",
+      "final_observation": "She stands essentially still holding the pose with both hands raised near her head, without noticeable swaying or turning.",
+      "evidence": "From 4.6s to 6.2s her body orientation, arm position, and foot placement remain constant; only minor breathing movement is visible, with no rotation or lateral sway.",
+      "evidence_times": [
+        4.6,
+        5.0,
+        5.5,
+        6.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

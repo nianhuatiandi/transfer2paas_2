@@ -1,0 +1,61 @@
+{
+  "event_id": "V0043",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Right open-hand extension during lunge",
+  "final_observation": "The right arm extends forward with an open hand (fingers spread) during the lunge, not a closed fist.",
+  "evidence": "At local 2.0-2.7s (processing 16.0-16.7s) the man is in a lunge with the right arm fully extended forward and the hand clearly open with spread fingers; no fist is visible.",
+  "evidence_times": [
+    16.1,
+    16.3,
+    16.5,
+    16.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the right arm extend with an open hand or a closed fist during the lunge?",
+    "start": 16.1,
+    "end": 16.9,
+    "alternatives": [
+      "Trial 1 describes the right arm extended forward with the left arm drawn back (V0020). Trial 2 describes the right arm extending forward in a lunge (V0040) without specifying hand shape."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0043_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0043_01",
+      "event_id": "V0043",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right open-hand extension during lunge",
+      "final_observation": "The right arm extends forward with an open hand (fingers spread) during the lunge, not a closed fist.",
+      "evidence": "At local 2.0-2.7s (processing 16.0-16.7s) the man is in a lunge with the right arm fully extended forward and the hand clearly open with spread fingers; no fist is visible.",
+      "evidence_times": [
+        16.1,
+        16.3,
+        16.5,
+        16.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,62 @@
+{
+  "event_id": "V0006",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "right hand extends forward",
+  "final_observation": "During the gesture, the center man's right hand extends forward (toward the camera) with the palm turned upward, then returns to his side.",
+  "evidence": "At 7.9s through 8.2s the right hand moves from his side to a forward-extended position with palm supinated, then retracts by 8.4s.",
+  "evidence_times": [
+    7.9,
+    8.0,
+    8.1,
+    8.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "In which direction does the right hand extend?",
+    "start": 7.6,
+    "end": 8.5,
+    "alternatives": [
+      "Trial 1: out to his right side at waist-to-chest height",
+      "Trial 2: out in front of his body"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0006_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0006_01",
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "right hand extends forward",
+      "final_observation": "During the gesture, the center man's right hand extends forward (toward the camera) with the palm turned upward, then returns to his side.",
+      "evidence": "At 7.9s through 8.2s the right hand moves from his side to a forward-extended position with palm supinated, then retracts by 8.4s.",
+      "evidence_times": [
+        7.9,
+        8.0,
+        8.1,
+        8.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

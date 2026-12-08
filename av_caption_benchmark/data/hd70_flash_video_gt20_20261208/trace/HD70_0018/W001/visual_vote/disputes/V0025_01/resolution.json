@@ -1,0 +1,54 @@
+{
+  "event_id": "V0025",
+  "status": "resolved",
+  "keep_event": false,
+  "final_label": "",
+  "final_observation": "",
+  "evidence": "At 9.9s it is the right arm that is raised overhead while the left hand stays at the chest; at 10.1s the right leg kicks and the arms are in a chest guard. No frame shows the left arm above the head with the right hand at the waist.",
+  "evidence_times": [
+    9.907,
+    10.107
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 9.8,
+    "end": 10.1
+  },
+  "folder": "V0025_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0025_01",
+      "event_id": "V0025",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "At 9.9s it is the right arm that is raised overhead while the left hand stays at the chest; at 10.1s the right leg kicks and the arms are in a chest guard. No frame shows the left arm above the head with the right hand at the waist.",
+      "evidence_times": [
+        9.907,
+        10.107
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

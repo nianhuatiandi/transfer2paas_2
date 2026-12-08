@@ -1,0 +1,126 @@
+{
+  "window_id": "G001",
+  "source_window_start": 0.0,
+  "source_window_end": 10.0,
+  "issues": [
+    {
+      "issue_id": "V0001_01",
+      "event_id": "V0001",
+      "actor_id": "C001-P1",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0001",
+        "actor_id": "C001-P1",
+        "actor": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot",
+        "kind": "state",
+        "start": 0.0,
+        "end": 0.3,
+        "proposed_action": "The boy hangs straight down from the parallel bars with arms fully extended and feet near the mat."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 0.0,
+        "end": 0.3
+      },
+      "review_scope": {
+        "start": 0.0,
+        "end": 0.3
+      }
+    },
+    {
+      "issue_id": "V0003_01",
+      "event_id": "V0003",
+      "actor_id": "C001-P1",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0003",
+        "actor_id": "C001-P1",
+        "actor": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot",
+        "kind": "motion",
+        "start": 0.3,
+        "end": 1.3,
+        "proposed_action": "The boy swings his straight legs up from the vertical hang until they point overhead."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 0.3,
+        "end": 1.3
+      },
+      "review_scope": {
+        "start": 0.3,
+        "end": 1.3
+      }
+    }
+  ],
+  "timestamp_basis": "processing_video_seconds",
+  "nearby_actions": [
+    {
+      "id": "V0002",
+      "actor_id": "C001-P2",
+      "actor": "Adult man with short brown hair, wearing a black short-sleeve shirt with white shoulder stripes, red sweatpants and sneakers",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 0.2,
+      "end": 1.0,
+      "label": "Steps in and grasps the gymnast's torso",
+      "brief": "The coach steps toward the hanging boy and places his hands around the boy's torso to support him.",
+      "detail": "As the boy begins to lift his legs, the coach shifts closer and wraps his arms around the boy's waist and back, establishing a spotting hold."
+    },
+    {
+      "id": "V0004",
+      "actor_id": "C001-P2",
+      "actor": "Adult man with short brown hair, wearing a black short-sleeve shirt with white shoulder stripes, red sweatpants and sneakers",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 1.0,
+      "end": 13.4,
+      "label": "Supports the gymnast's torso throughout the swings",
+      "brief": "The coach keeps his hands on the boy's torso, moving with each swing and rotation to guide him.",
+      "detail": "Throughout the horizontal hold and the repeated rotations, the coach maintains contact with the boy's torso, adjusting his grip and body position to follow the boy's movement around the bar."
+    },
+    {
+      "id": "V0005",
+      "actor_id": "C001-P1",
+      "actor": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 1.3,
+      "end": 4.8,
+      "label": "Lowers legs to a horizontal hold and maintains it",
+      "brief": "The boy lowers his raised legs to a straight horizontal position in front of him and holds it.",
+      "detail": "From the legs-vertical position the boy lowers his extended legs until his body forms a horizontal line with legs stretched forward, holding this position for several seconds while the coach supports his torso."
+    },
+    {
+      "id": "V0006",
+      "actor_id": "C001-P1",
+      "actor": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 4.8,
+      "end": 6.2,
+      "label": "Swings legs from horizontal up to vertical",
+      "brief": "The boy lifts his extended legs from the horizontal hold back up to a vertical position.",
+      "detail": "From the horizontal hold the boy raises his straight legs upward again until they point overhead, preparing to rotate around the bar while the coach keeps his hands on the torso."
+    },
+    {
+      "id": "V0007",
+      "actor_id": "C001-P1",
+      "actor": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 6.2,
+      "end": 13.4,
+      "label": "Performs continuous repeated rotations around the bar",
+      "brief": "The boy swings his body in a continuous series of rotations around the bar, cycling legs up and over repeatedly.",
+      "detail": "The boy repeatedly rotates his body around the bar: legs rise vertical, the body inverts and swings over and around the bar, then returns to legs-up, cycling through several similar swings. The cycles are rapid and cannot be resolved into a definite count; the coach keeps his hands on the torso throughout to guide each pass."
+    }
+  ],
+  "video_clock": {
+    "video_time_zero_on_processing_clock": 0.0,
+    "video_duration_seconds": 10.0,
+    "evidence_time_bounds": [
+      0.0,
+      10.0
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "event_id": "V0007",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Foot draws up to the inner thigh",
+  "final_observation": "The raised leg bends and the foot draws up to the inner thigh of the standing leg.",
+  "evidence": "At 3.0 the leg is still extended to the side; by 3.2 the knee bends and at 3.4-3.5 the foot rests against the inner thigh of the standing leg.",
+  "evidence_times": [
+    3.0,
+    3.2,
+    3.4,
+    3.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the raised leg go forward and upward to hip height, or does the foot draw up to the inner thigh of the standing leg?",
+    "start": 2.9,
+    "end": 3.5,
+    "alternatives": [
+      "Trial 1: raises the free leg forward and upward to about hip height",
+      "Trial 2: bends the lifted leg so the left foot rests against her inner right thigh near the thigh"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0007_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0007_01",
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Foot draws up to the inner thigh",
+      "final_observation": "The raised leg bends and the foot draws up to the inner thigh of the standing leg.",
+      "evidence": "At 3.0 the leg is still extended to the side; by 3.2 the knee bends and at 3.4-3.5 the foot rests against the inner thigh of the standing leg.",
+      "evidence_times": [
+        3.0,
+        3.2,
+        3.4,
+        3.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

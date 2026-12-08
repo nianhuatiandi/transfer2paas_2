@@ -1,0 +1,69 @@
+{
+  "events": [
+    {
+      "id": "W001_A0001",
+      "start": 0.0,
+      "end": 0.24,
+      "window_id": "W001",
+      "source_event_id": "A0001",
+      "local_observation": {
+        "id": "A0001",
+        "kind": "speech",
+        "actor": "male speaker",
+        "label": "spoken word",
+        "text": "tion",
+        "english": "tion",
+        "layer": "foreground",
+        "start": 0,
+        "end": 0.24,
+        "source_status": "supported",
+        "candidate_id": null,
+        "evidence": "A male voice speaks the syllable 'tion' at the beginning of the clip.",
+        "whole_source_interval": [
+          0,
+          0.24
+        ],
+        "source_event_id": "A0001",
+        "source_clip_id": "FULL_SOURCE_AUDIO",
+        "source_local_range": [
+          0,
+          0.24
+        ]
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_A0002",
+      "start": 1.36,
+      "end": 1.85,
+      "window_id": "W001",
+      "source_event_id": "A0002",
+      "local_observation": {
+        "id": "A0002",
+        "kind": "sound",
+        "actor": "unidentified source",
+        "label": "sharp impact",
+        "text": "Sharp percussive impact with a brief metallic ring.",
+        "english": "Sharp percussive impact with a brief metallic ring.",
+        "layer": "foreground",
+        "start": 1.36,
+        "end": 1.85,
+        "source_status": "uncertain",
+        "candidate_id": "P002",
+        "evidence": "A loud, sharp transient occurs around 1.4 seconds, followed by a short decay and faint ringing.",
+        "whole_source_interval": [
+          1.36,
+          1.85
+        ],
+        "source_event_id": "A0002",
+        "source_clip_id": "FULL_SOURCE_AUDIO",
+        "source_local_range": [
+          1.36,
+          1.85
+        ]
+      },
+      "nested_timestamps_are_window_local": true
+    }
+  ],
+  "cross_window_event_merging": false
+}

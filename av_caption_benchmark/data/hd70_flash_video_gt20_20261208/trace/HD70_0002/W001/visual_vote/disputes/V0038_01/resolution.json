@@ -1,0 +1,62 @@
+{
+  "event_id": "V0038",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Walks laterally across background",
+  "final_observation": "After turning away, the man walks laterally from left to right across the background.",
+  "evidence": "From local 6.5 (processing 20.514) he has his back turned and progresses rightward through local 8.0 (22.014), crossing behind the speaker.",
+  "evidence_times": [
+    20.514,
+    21.014,
+    21.514,
+    22.014
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the man walk laterally across the background after turning away?",
+    "start": 20.624041666666667,
+    "end": 22.324041666666666,
+    "alternatives": [
+      "He walks steadily deeper into the hall toward a bench",
+      "He walks laterally from left to right behind the speaker"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0038_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0038_01",
+      "event_id": "V0038",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Walks laterally across background",
+      "final_observation": "After turning away, the man walks laterally from left to right across the background.",
+      "evidence": "From local 6.5 (processing 20.514) he has his back turned and progresses rightward through local 8.0 (22.014), crossing behind the speaker.",
+      "evidence_times": [
+        20.514,
+        21.014,
+        21.514,
+        22.014
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

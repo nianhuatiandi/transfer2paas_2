@@ -1,0 +1,56 @@
+{
+  "event_id": "V0025",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Steps and spreads feet while looking up",
+  "final_observation": "The man in the purple shirt takes small steps and widens his stance while keeping his head tilted upward watching the shuttle.",
+  "evidence": "At local 2.0-2.5 (processing 16.014-16.514) his foot positions change from a narrow stance to a wide split stance while his gaze stays upward.",
+  "evidence_times": [
+    16.024,
+    16.214,
+    16.514
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 16.024041666666665,
+    "end": 16.524041666666665
+  },
+  "folder": "V0025_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0025_01",
+      "event_id": "V0025",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Steps and spreads feet while looking up",
+      "final_observation": "The man in the purple shirt takes small steps and widens his stance while keeping his head tilted upward watching the shuttle.",
+      "evidence": "At local 2.0-2.5 (processing 16.014-16.514) his foot positions change from a narrow stance to a wide split stance while his gaze stays upward.",
+      "evidence_times": [
+        16.024,
+        16.214,
+        16.514
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

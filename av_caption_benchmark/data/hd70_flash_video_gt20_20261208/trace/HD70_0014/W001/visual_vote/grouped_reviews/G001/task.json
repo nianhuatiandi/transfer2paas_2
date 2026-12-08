@@ -1,0 +1,88 @@
+{
+  "window_id": "G001",
+  "source_window_start": 0.0,
+  "source_window_end": 10.0,
+  "issues": [
+    {
+      "issue_id": "V0002_01",
+      "event_id": "V0002",
+      "actor_id": "C001-P2",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0002",
+        "actor_id": "C001-P2",
+        "actor": "shirtless young man in blue pants seated on a blue block in the background",
+        "kind": "state",
+        "start": 0.0,
+        "end": 2.27
+      },
+      "disputed_point": {
+        "question": "Is the seated man holding a small light-colored object in his hands?",
+        "start": 0.0,
+        "end": 2.27
+      },
+      "review_scope": {
+        "start": 0.0,
+        "end": 2.27
+      }
+    },
+    {
+      "issue_id": "V0003_01",
+      "event_id": "V0003",
+      "actor_id": "C001-P1",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0003",
+        "actor_id": "C001-P1",
+        "actor": "shirtless young man wearing red shorts and white socks, performing on the pommel horse",
+        "kind": "motion",
+        "start": 2.27,
+        "end": 6.97
+      },
+      "disputed_point": {
+        "question": "Are the man's hands gripping upright pommel handles or pressing on the smooth top surface of the horse?",
+        "start": 2.27,
+        "end": 6.97
+      },
+      "review_scope": {
+        "start": 2.27,
+        "end": 6.97
+      }
+    }
+  ],
+  "timestamp_basis": "processing_video_seconds",
+  "nearby_actions": [
+    {
+      "id": "V0001",
+      "actor_id": "C001-P1",
+      "actor": "shirtless young man wearing red shorts and white socks, performing on the pommel horse",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 0.0,
+      "end": 2.27,
+      "label": "Continuous circular leg swing around the pommel horse",
+      "brief": "The shirtless young man in red shorts grips the two upright handles and sweeps his joined legs in a repeated circular path around his body, too fast to count individual cycles.",
+      "detail": "From the front, the man's hands grip the two upright handles on the horse and his torso stays roughly horizontal above them; his legs, held together, swing from one side of the horse to the other, passing in front of the horse between side positions, repeating this sweeping motion throughout the shot without the individual sweeps being separable."
+    },
+    {
+      "id": "V0004",
+      "actor_id": "C002-P1",
+      "actor": "Shirtless male gymnast with short dark hair, wearing red shorts with a white side panel and white shoes.",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 6.973633333333333,
+      "end": 12.343633333333333,
+      "label": "Continuous circular leg swing around the pommel horse",
+      "brief": "The gymnast, arms straight and hands fixed on the two handles, sweeps his together-strapped legs in a wide horizontal circle around the apparatus; the repeated cycles are too rapid to count individually.",
+      "detail": "With both arms extended and hands on the two pommel handles, the gymnast keeps his torso leaning forward over the horse while his legs, held together and nearly straight, travel in a horizontal plane: extending out to one side, swinging around behind, emerging on the opposite side, and returning. This cycle repeats continuously across the whole clip as one ongoing operation."
+    }
+  ],
+  "video_clock": {
+    "video_time_zero_on_processing_clock": 0.0,
+    "video_duration_seconds": 10.0,
+    "evidence_time_bounds": [
+      0.0,
+      10.0
+    ]
+  }
+}

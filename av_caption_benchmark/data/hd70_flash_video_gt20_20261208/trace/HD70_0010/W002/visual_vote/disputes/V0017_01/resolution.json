@@ -1,0 +1,59 @@
+{
+  "event_id": "V0017",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Roll onto her side first, then onto her back",
+  "final_observation": "She descends into the roll with her body oriented sideways, lying on her side with the leg extended laterally before her back reaches the floor.",
+  "evidence": "Local 6.2 (processing 13.2) shows her dropping with hips/shoulder to the side; local 6.3 (processing 13.3) shows her clearly on her side with the leg extended sideways; local 6.4 (processing 13.4) shows her back on the floor.",
+  "evidence_times": [
+    13.2,
+    13.3,
+    13.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she roll onto her side first or roll directly onto her back?",
+    "start": 13.0,
+    "end": 14.0,
+    "alternatives": [
+      "Trial 1 says she rolls from her back onto her side then forward; Trial 2 says she rolls onto her back with legs extended upward then brings them down and forward."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0017_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0017_01",
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Roll onto her side first, then onto her back",
+      "final_observation": "She descends into the roll with her body oriented sideways, lying on her side with the leg extended laterally before her back reaches the floor.",
+      "evidence": "Local 6.2 (processing 13.2) shows her dropping with hips/shoulder to the side; local 6.3 (processing 13.3) shows her clearly on her side with the leg extended sideways; local 6.4 (processing 13.4) shows her back on the floor.",
+      "evidence_times": [
+        13.2,
+        13.3,
+        13.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

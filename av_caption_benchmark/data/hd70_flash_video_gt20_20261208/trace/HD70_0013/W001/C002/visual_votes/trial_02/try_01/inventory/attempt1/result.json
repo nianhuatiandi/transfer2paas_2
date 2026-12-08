@@ -1,0 +1,70 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Female gymnast with blonde hair in a bun, wearing a black long-sleeved leotard with teal/green and white side stripes and white hand grips"
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Female gymnast in black and green leotard",
+      "kind": "motion",
+      "activity": "Uneven bars training on the high bar",
+      "label": "Repeatedly swings body in full circles around the high bar",
+      "brief": "The gymnast, gripping the high bar, continuously swings her extended body up through horizontal, over the bar, and back down beneath it in repeated giant-swing rotations.",
+      "detail": "Initial arrangement: the gymnast hangs from the high bar with both arms extended overhead and her body stretched out away from the bar. Throughout the excerpt she rotates her whole body around the bar in a continuous series of circles: her legs and hips rise from beneath the bar until her body is stretched out horizontally (visible around 0.5, 3.0, 5.5), she carries on rotating until her torso passes over the bar with her legs trailing down behind it (visible around 1.5, 4.0, 6.5), then she swings back down through a vertical hang beneath the bar (visible around 1.0, 2.0, 3.5, 4.5, 6.0) and immediately begins the next circle. The rotations repeat continuously without pause; the exact number of completed cycles cannot be resolved from the sampled frames, and the sequence is still ongoing when the excerpt ends.",
+      "start": 0.0,
+      "end": 6.9,
+      "sequence_group": 1,
+      "execution_time": 6.9,
+      "body_parts": [
+        "arms",
+        "torso",
+        "legs",
+        "hips"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [
+        "upswing to horizontal",
+        "rotation over the bar",
+        "downswing through vertical hang"
+      ],
+      "evidence_frames": [
+        {
+          "time": 0.5,
+          "observation": "Body stretched out horizontally from the bar, arms extended overhead, legs to the left"
+        },
+        {
+          "time": 1.5,
+          "observation": "Torso leaning over the high bar with legs trailing downward on the far side"
+        },
+        {
+          "time": 3.0,
+          "observation": "Body again horizontal, extended away from the bar"
+        },
+        {
+          "time": 4.0,
+          "observation": "Body over the bar with legs hanging down behind the support upright"
+        },
+        {
+          "time": 5.5,
+          "observation": "Body horizontal in mid-swing"
+        },
+        {
+          "time": 6.5,
+          "observation": "Body rotating over the bar, legs trailing down"
+        }
+      ],
+      "posture": "moving",
+      "evidence": "No speech visible; continuous rotational swinging around the bar."
+    }
+  ],
+  "concurrent_pairs": [],
+  "uncertainties": [
+    "The precise count and phase ordering of the repeated swings cannot be fully resolved at the available frame sampling; the repetition is therefore described as a continuous operation rather than a definite number of cycles."
+  ]
+}

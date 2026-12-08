@@ -1,0 +1,17 @@
+{
+  "passed": false,
+  "errors": [
+    "A0002/V0004: temporal relation contradicts supplied intervals"
+  ],
+  "warnings": [],
+  "pairs": [
+    {
+      "audio_id": "A0002",
+      "visual_id": "V0004",
+      "recorded_relation": "audio_after",
+      "model_relation": "overlap",
+      "coupled_storyline_reference": true
+    }
+  ],
+  "scope": "Schema, recorded interval consistency and coupled references only; prose order, phase and causation require semantic review."
+}

@@ -1,0 +1,54 @@
+{
+  "event_id": "V0016",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Vertical handstand sustained",
+  "final_observation": "The gymnast holds a steady upside-down handstand on the parallel bars with body and legs extended vertically.",
+  "evidence": "At 21.014s the wider shot shows the gymnast fully inverted, arms straight, legs together and vertical on the parallel bars; this posture persists through 21.214s.",
+  "evidence_times": [
+    21.014,
+    21.214
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 20.979291666666665,
+    "end": 21.279291666666666
+  },
+  "folder": "V0016_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0016_01",
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Vertical handstand sustained",
+      "final_observation": "The gymnast holds a steady upside-down handstand on the parallel bars with body and legs extended vertically.",
+      "evidence": "At 21.014s the wider shot shows the gymnast fully inverted, arms straight, legs together and vertical on the parallel bars; this posture persists through 21.214s.",
+      "evidence_times": [
+        21.014,
+        21.214
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,58 @@
+{
+  "event_id": "V0021",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "arm configuration in rocking",
+  "final_observation": "During the rocking the right man holds one hand raised across the face and the other arm extended downward.",
+  "evidence": "At 11.4-12.4s the right man's right hand is across his face while the left arm extends down.",
+  "evidence_times": [
+    11.6,
+    12.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What is the arm configuration during this rocking step?",
+    "start": 11.2,
+    "end": 13.0,
+    "alternatives": [
+      "Hands raised near the face.",
+      "Right forearm across the face in the lunge, arms extended down and out in the wide stance."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0021_02",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0021_02",
+      "event_id": "V0021",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arm configuration in rocking",
+      "final_observation": "During the rocking the right man holds one hand raised across the face and the other arm extended downward.",
+      "evidence": "At 11.4-12.4s the right man's right hand is across his face while the left arm extends down.",
+      "evidence_times": [
+        11.6,
+        12.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

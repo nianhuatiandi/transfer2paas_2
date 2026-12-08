@@ -1,0 +1,60 @@
+{
+  "event_id": "V0013",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Back arch performed in side profile",
+  "final_observation": "The backward arch with arms overhead is performed in side profile (facing the sea), not facing the camera.",
+  "evidence": "Local 6.5-6.8s frames show her leaning backward with arms overhead while her body is in clear side profile.",
+  "evidence_times": [
+    13.5,
+    13.7,
+    13.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the arch performed facing the camera (Trial 1) or in side profile (Trial 2)?",
+    "start": 12.7,
+    "end": 14.15,
+    "alternatives": [
+      "Trial 1: no body orientation specified; implies front-facing",
+      "Trial 2: explicitly in profile with legs crossed"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0013_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Back arch performed in side profile",
+      "final_observation": "The backward arch with arms overhead is performed in side profile (facing the sea), not facing the camera.",
+      "evidence": "Local 6.5-6.8s frames show her leaning backward with arms overhead while her body is in clear side profile.",
+      "evidence_times": [
+        13.5,
+        13.7,
+        13.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

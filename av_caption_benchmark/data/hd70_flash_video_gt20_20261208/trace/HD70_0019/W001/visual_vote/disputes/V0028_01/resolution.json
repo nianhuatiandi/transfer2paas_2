@@ -1,0 +1,56 @@
+{
+  "event_id": "V0028",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "speech continues through the end of the clip",
+  "final_observation": "The center man's mouth remains open and moving at the last visible frame (processing 20.514s), and the clip ends at 20.979s, so the speech event runs to its stated end of 20.9145s.",
+  "evidence": "Mouth visibly open and changing shape at local 6.5s (processing 20.514s); no frame shows the mouth closed before the clip ends.",
+  "evidence_times": [
+    20.514
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "When does the center man's speech end?",
+    "start": 20.8145,
+    "end": 20.9145,
+    "alternatives": [
+      "Ends at 20.8145 seconds.",
+      "Ends at 20.9145 seconds."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0028_01",
+  "source_window_seconds": [
+    14.0,
+    20.979292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.979292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0028_01",
+      "event_id": "V0028",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "speech continues through the end of the clip",
+      "final_observation": "The center man's mouth remains open and moving at the last visible frame (processing 20.514s), and the clip ends at 20.979s, so the speech event runs to its stated end of 20.9145s.",
+      "evidence": "Mouth visibly open and changing shape at local 6.5s (processing 20.514s); no frame shows the mouth closed before the clip ends.",
+      "evidence_times": [
+        20.514
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

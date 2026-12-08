@@ -1,0 +1,64 @@
+{
+  "event_id": "V0011",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Visible speech continuing past 13.0 seconds",
+  "final_observation": "The man's mouth stays open in a talking configuration beyond 13.0 seconds, so the visible speech continues past the original 13.0s endpoint and runs through the end of the reviewed scope.",
+  "evidence": "From local ~7.7s onward (processing ~13.2s) the supine man's face is clearly visible with the mouth open in a speech posture; this open-mouth talking expression persists at local 8.3, 8.8, 9.3 and 9.7s (processing 13.8, 14.3, 14.8, 15.2s), confirming speech continues past 13.0s.",
+  "evidence_times": [
+    13.2,
+    13.8,
+    14.3,
+    14.8,
+    15.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the speech continue past 13.0 seconds?",
+    "start": 6.0,
+    "end": 15.0,
+    "alternatives": [
+      "Trial 1: speech continues to 15.0",
+      "Trial 2: speech reported through 13.0 only"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0011_01",
+  "source_window_seconds": [
+    5.5,
+    15.5
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G004",
+      "source_window_seconds": [
+        5.5,
+        15.5
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G004/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0011_01",
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Visible speech continuing past 13.0 seconds",
+      "final_observation": "The man's mouth stays open in a talking configuration beyond 13.0 seconds, so the visible speech continues past the original 13.0s endpoint and runs through the end of the reviewed scope.",
+      "evidence": "From local ~7.7s onward (processing ~13.2s) the supine man's face is clearly visible with the mouth open in a speech posture; this open-mouth talking expression persists at local 8.3, 8.8, 9.3 and 9.7s (processing 13.8, 14.3, 14.8, 15.2s), confirming speech continues past 13.0s.",
+      "evidence_times": [
+        13.2,
+        13.8,
+        14.3,
+        14.8,
+        15.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G004/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

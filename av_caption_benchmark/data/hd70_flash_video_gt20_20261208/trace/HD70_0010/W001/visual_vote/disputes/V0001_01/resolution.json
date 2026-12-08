@@ -1,0 +1,54 @@
+{
+  "event_id": "V0001",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Stands upright with one foot stretched forward and hand on hip",
+  "final_observation": "She stands upright with one foot stretched forward touching the floor and one hand resting on her hip.",
+  "evidence": "Frames 0.0-0.2 show her upright with the left foot extended forward, toe touching the floor, and the right hand on her hip before the arms open.",
+  "evidence_times": [
+    0.0,
+    0.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 0.0,
+    "end": 0.4
+  },
+  "folder": "V0001_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0001_01",
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Stands upright with one foot stretched forward and hand on hip",
+      "final_observation": "She stands upright with one foot stretched forward touching the floor and one hand resting on her hip.",
+      "evidence": "Frames 0.0-0.2 show her upright with the left foot extended forward, toe touching the floor, and the right hand on her hip before the arms open.",
+      "evidence_times": [
+        0.0,
+        0.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

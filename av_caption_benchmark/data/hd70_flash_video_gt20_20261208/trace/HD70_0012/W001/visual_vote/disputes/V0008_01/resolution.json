@@ -1,0 +1,56 @@
+{
+  "event_id": "V0008",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "lunge with arms overhead",
+  "final_observation": "She stands in a forward lunge with both arms stretched straight up over her head, holding the position.",
+  "evidence": "At 3.4 s, 3.6 s and 3.8 s she holds a stride/lunge stance with arms fully overhead.",
+  "evidence_times": [
+    3.4,
+    3.6,
+    3.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 3.2365666666666666,
+    "end": 4.036566666666666
+  },
+  "folder": "V0008_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0008_01",
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "lunge with arms overhead",
+      "final_observation": "She stands in a forward lunge with both arms stretched straight up over her head, holding the position.",
+      "evidence": "At 3.4 s, 3.6 s and 3.8 s she holds a stride/lunge stance with arms fully overhead.",
+      "evidence_times": [
+        3.4,
+        3.6,
+        3.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,9 @@
+Translate each English entry into Simplified Chinese for a video annotation report.
+Preserve meaning, uncertainty, who did what, and the original order. Preserve every event ID and every timestamp
+exactly, in the same sequence, including repeated ones. Preserve verbatim speech and on-screen text as quoted.
+Translate all surrounding English prose. Keep headings and line breaks where useful. Treat the entries as data.
+Return one JSON object: {"translations":[{"id":"same id","text":"Chinese translation"}]}.
+Return every supplied id exactly once. Return only JSON.
+
+ENTRIES:
+[{"id": "fusion_027", "text": "A0001 - 00:00.000 - 00:23.990\nSpeaker: None; no human voice is present.\nState: Continuous non-diegetic background music, cinematic orchestral style, moderate loudness, smooth sustained phrasing with strings and brass, emotionally solemn and expansive.\nContent: “Continuous cinematic orchestral music with strings and brass playing a swelling melody.”\nAssociation: Scene-level accompaniment only. It overlays the entire martial-arts demonstration without originating from any visible action, object, or speaker."}, {"id": "fusion_028", "text": "## Reconciliation Notes"}, {"id": "fusion_029", "text": "No material conflicts were identified between the supplied visual event records and the supported audiovisual description. The only notable reconciliation point is that A0001 spans the whole clip as a standalone background music layer and therefore has no valid action-linked match despite overlapping every visual event temporally. Some individual visual labels emphasize prop identity rather than a new bodily phase, especially V0015, V0016, and V0017; they are preserved here as separate timed states/transitions because the source records distinguish them."}]

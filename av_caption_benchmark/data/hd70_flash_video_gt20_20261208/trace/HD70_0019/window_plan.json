@@ -1,0 +1,25 @@
+{
+  "source": "D:\\Desktop\\caption_bench\\transfer2paas_2\\av_caption_benchmark\\data\\motion_life_hd70_20261203\\videos\\HD70_0019.mp4",
+  "source_sha256": "71cedbf08717dd3a76d9b64c2ff59ae85e622ba53a339c364fcba4d642789c3b",
+  "duration": 42.00029166666666,
+  "windows": [
+    {
+      "id": "W001",
+      "start": 0.0,
+      "end": 20.979291666666665,
+      "video": "D:\\Desktop\\caption_bench\\transfer2paas_2\\output\\test\\hd70_flash_video_review_20_20261208\\HD70_0019\\inputs\\W001.mp4",
+      "sha256": "a1d684d46b21c7301420fbc90e4917645dc4d53a10f03d5332418b40cbf1a4d1"
+    },
+    {
+      "id": "W002",
+      "start": 20.979291666666665,
+      "end": 42.00029166666666,
+      "video": "D:\\Desktop\\caption_bench\\transfer2paas_2\\output\\test\\hd70_flash_video_review_20_20261208\\HD70_0019\\inputs\\W002.mp4",
+      "sha256": "3f3a95cedd38c808b465c0c6695520889be2e81b4ff8c951680a456270b5445a"
+    }
+  ],
+  "coverage": "continuous nonoverlapping complete source interval",
+  "cross_window_inference": false,
+  "seam_review_required": true,
+  "policy": "up-to-28s-balanced-shot-preferred-windows-v1"
+}

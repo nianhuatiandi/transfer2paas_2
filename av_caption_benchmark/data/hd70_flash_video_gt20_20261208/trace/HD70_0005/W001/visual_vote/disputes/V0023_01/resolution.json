@@ -1,0 +1,58 @@
+{
+  "event_id": "V0023",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P1 steps into the frame from the left to assume a ready stance.",
+  "final_observation": "P1 was stepping back into the frame from the left edge to assume the ready stance, rather than already being static.",
+  "evidence": "At local 4.5 (processing 18.5), P1 is at the left edge with body angled and in motion. By local 5.0 (processing 19.0), P1 has settled into a clear ready stance facing the net. The transition shows entry into the stance, not a pre-existing static pose.",
+  "evidence_times": [
+    18.514,
+    19.014
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Was P1 already in a static ready stance, or was she stepping back into the frame to assume the stance?",
+    "start": 18.5,
+    "end": 19.6,
+    "alternatives": [
+      "P1 stands in a ready stance at the left foreground with racket raised (state)",
+      "P1 re-enters the frame, steps back into the left foreground, and sets the ready stance (motion)"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0023_01",
+  "source_window_seconds": [
+    14.0,
+    20.987633
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.987633
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0023_01",
+      "event_id": "V0023",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 steps into the frame from the left to assume a ready stance.",
+      "final_observation": "P1 was stepping back into the frame from the left edge to assume the ready stance, rather than already being static.",
+      "evidence": "At local 4.5 (processing 18.5), P1 is at the left edge with body angled and in motion. By local 5.0 (processing 19.0), P1 has settled into a clear ready stance facing the net. The transition shows entry into the stance, not a pre-existing static pose.",
+      "evidence_times": [
+        18.514,
+        19.014
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

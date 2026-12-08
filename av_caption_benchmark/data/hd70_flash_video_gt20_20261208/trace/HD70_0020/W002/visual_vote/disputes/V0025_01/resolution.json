@@ -1,0 +1,56 @@
+{
+  "event_id": "V0025",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Returns both hands to face and continues small bouncing steps in stance",
+  "final_observation": "The man returns both hands to his face and continues small bouncing steps in stance.",
+  "evidence": "From local 6.0s-6.9s (20.0s-20.9s) both hands are held up at face level in guard while he performs small bouncing steps in his stance.",
+  "evidence_times": [
+    20.0,
+    20.5,
+    20.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 19.683,
+    "end": 20.983
+  },
+  "folder": "V0025_01",
+  "source_window_seconds": [
+    14.0,
+    24.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0025_01",
+      "event_id": "V0025",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Returns both hands to face and continues small bouncing steps in stance",
+      "final_observation": "The man returns both hands to his face and continues small bouncing steps in stance.",
+      "evidence": "From local 6.0s-6.9s (20.0s-20.9s) both hands are held up at face level in guard while he performs small bouncing steps in his stance.",
+      "evidence_times": [
+        20.0,
+        20.5,
+        20.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

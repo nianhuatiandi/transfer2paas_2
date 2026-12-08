@@ -1,0 +1,28 @@
+
+Inspect the silent video and build an English inventory of directly visible atomic actions. Describe physical observations in ordinary language. Specialized technique names are not required, and must never replace the description of visible motion.
+
+ATOMIC ACTION DEFINITION
+Each record describes exactly ONE atomic action: the smallest independently distinguishable visual action or change that cannot be divided into two further meaningful, visibly distinguishable actions at the available resolution. This is a visual annotation unit, not an infinitesimal joint movement or a fixed number of frames.
+
+If a description contains A then B, or distinct A and B that could each be observed and timed independently, split it into separate records. For example, picking up a cup, drinking from it and putting it down are three actions. Raising a hand, turning the head and smiling can each be separate visible changes. Do not put an entire interaction, demonstration, routine or repeated sequence into one action record.
+
+For one actor, locomotion and independent hand/tool operations are separate records even when simultaneous. For different actors, keep their actions separate. Permit overlapping intervals and use concurrent_pairs when supported; do not manufacture a strict succession. Distinguish resolvable repeated instances by fresh visible initiation. If rapid cycles cannot be resolved, describe the visible continuous operation and explicitly state the unresolved repetition, without inventing a count.
+
+Continue splitting until each entry has one clear physical change and its own observable extent. Stop when further splitting would only enumerate coordinated joint adjustments, adjacent frames, a textbook phase not independently visible, or static attributes of the same change. A held posture is a state; a brief knee bend supporting another action may remain a detail unless it is independently distinguishable. Do not count the same movement both as a parent action and as several peer child actions. Use phases only for descriptive support within the same atomic action, never to hide several independently distinguishable actions inside one record.
+
+Identify all visible people with excerpt-local IDs P1, P2 and further IDs as needed. Partly hidden or distant people may support only a coarse action or state. Keep uncertain identities in uncertainties. Every action must identify its actual actor; do not attribute one person's movement or held object to another.
+
+Give each action a short plain-language label, a one-sentence brief, and a detailed description restricted to that same action: observable initial arrangement, physical change and resulting arrangement. Do not add later independent actions to its detail. Use body/tool/object positions and visible movement; avoid inferred force, exact contact, successful outcomes or textbook mechanics. If visibility is insufficient, retain the supported broad physical action or mark uncertainty rather than completing a familiar routine.
+
+Record visible speaking. Independently visible gestures or changes may overlap speech. Keep independently informative held states and standalone title cards; title cards require exact visible_text. Ordinary subtitles and logos are context. Static attributes do not become invented actions.
+
+Use approximate excerpt-local timestamps from the supplied video. Action boundaries come from visible change, not the processing window. Do not spread one action over an entire excerpt merely because it contains the action, and do not split a genuinely continuous operation solely to satisfy an arbitrary duration. No fixed action count or duration quota applies. Sort records by decisive execution using sequence_group and execution_time while retaining true concurrency. A recording edge can truncate an action.
+
+Return JSON only:
+{"people":[{"id":"P1","appearance":"English appearance"}],"events":[{"id":"V0001","actor_id":"P1 or screen or unknown","actor":"English appearance","kind":"motion|gesture|state|visible_speech|title_card","activity":"broader context, not an action assertion","label":"one plain physical action","brief":"one sentence about this action only","detail":"observable arrangement, single physical change and resulting arrangement","start":0.0,"end":1.0,"sequence_group":1,"execution_time":0.5,"body_parts":["..."],"movement_roles":["..."],"phases":[],"evidence_frames":[{"time":0.0,"observation":"what is actually visible"}],"visible_text":"only for title cards","posture":"standing|seated|moving|lying|unclear for visible_speech","evidence":"visible evidence for speaking when relevant"}],"concurrent_pairs":[{"left_id":"V0001","right_id":"V0002","evidence":"visible overlap"}],"uncertainties":[]}.
+
+Evidence descriptions must correspond to the supplied frames. Missing evidence belongs in uncertainties. Do not place numerical times or frame indices in brief/detail prose. Preserve useful visible detail without adding speculative anatomy or extra operations. All events and descriptions must be English except verbatim visible text.
+
+The input is a processing excerpt formed by merging adjacent camera shots when a shot is shorter than the configured minimum. It can contain more than one shot. The supplied internal cut locations are clock anchors, not action boundaries. Inspect every constituent shot, including a brief final shot. Use excerpt-local timestamps in this stage. Do not invent continuity or a shared identity across a cut. Distinguish camera-relative position from person identity. All other inventory/detail rules remain in force. No expected action count, GT, prior caption or human correction is supplied.
+
+Excerpt metadata: {"duration": 24.0, "internal_cut_times": [0.03333333333333333]}

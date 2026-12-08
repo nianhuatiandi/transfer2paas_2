@@ -1,0 +1,370 @@
+```json
+{
+  "events": [
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 0.0,
+      "end": 0.3,
+      "label": "Holds bamboo roller horizontally at waist",
+      "brief": "The man stands wide and holds the bamboo roller level at his waist with open palms.",
+      "detail": "He is in a wide horse stance facing the camera; both hands are open with palms inward, holding the bamboo roller horizontally at waist height.",
+      "support": [[1, "V0001"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 0.3,
+      "end": 1.0,
+      "label": "Lifts prop from waist to face level",
+      "brief": "He raises the horizontal prop with both hands from waist height up to face level.",
+      "detail": "From the waist hold with palms facing inward, both hands lift the horizontal prop upward until it is level with his face, elbows flaring outward.",
+      "support": [[1, "V0002"], [2, "V0001"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 0.3,
+          "end": 1.0,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 1.2,
+      "end": 2.0,
+      "label": "Lowers prop from face level back to waist",
+      "brief": "He brings the horizontal prop back down from face height to waist height.",
+      "detail": "The horizontal prop is lowered with both hands from face height back to waist height, returning to the open-palm hold with palms facing inward.",
+      "support": [[1, "V0003"], [2, "V0002"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 1.2,
+          "end": 2.0,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 2.3,
+      "end": 3.1,
+      "label": "Holds roller at waist",
+      "brief": "He pauses holding the roller horizontally at his waist.",
+      "detail": "The man remains in the wide stance with the bamboo roller held level at waist height before the next lift.",
+      "support": [[1, "V0004"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 3.1,
+      "end": 4.0,
+      "label": "Lifts prop from waist to forehead",
+      "brief": "He raises the horizontal prop from waist level up to forehead height.",
+      "detail": "Both hands lift the horizontal prop upward until it reaches forehead level, arms bent with hands raised and fingers spread beside the prop.",
+      "support": [[1, "V0005"], [2, "V0003"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 3.1,
+          "end": 4.0,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 4.1,
+      "end": 5.5,
+      "label": "Turns body to right and sets prop vertical",
+      "brief": "He rotates his torso to his right side while turning the prop from horizontal to vertical at chest height.",
+      "detail": "From the forehead hold, the prop is rotated to a vertical position in front of the chest as the torso and stance pivot toward his right side into a side stance.",
+      "support": [[1, "V0006"], [2, "V0004"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 4.1,
+          "end": 5.5,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 5.5,
+      "end": 7.0,
+      "label": "Holds right-side stance with vertical prop",
+      "brief": "He maintains the right-facing side stance with the prop held vertical at chest height.",
+      "detail": "In the side stance facing his right, the prop is held upright at chest height between the hands.",
+      "support": [[1, "V0007"], [2, "V0004"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 5.5,
+          "end": 7.0,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        },
+        {
+          "question": "Does he rotate his hands around the prop while holding the side stance?",
+          "start": 5.5,
+          "end": 7.0,
+          "alternatives": ["hands rotate around the prop", "hands hold the prop stationary between them"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 7.0,
+      "end": 8.0,
+      "label": "Turns back to front with prop horizontal",
+      "brief": "He pivots back to face the camera and raises the prop to a horizontal position.",
+      "detail": "The torso rotates from the right side back to face forward; the prop moves from vertical to a horizontal position with the hands spread beside it.",
+      "support": [[1, "V0008"], [2, "V0005"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 7.0,
+          "end": 8.0,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        },
+        {
+          "question": "Does he raise the prop to overhead level or return it to forehead level?",
+          "start": 7.0,
+          "end": 8.0,
+          "alternatives": ["raises the prop overhead with head tilted up", "returns the prop to a horizontal position at forehead level"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 8.2,
+      "end": 9.8,
+      "label": "Turns body to left and sets prop vertical",
+      "brief": "He rotates his torso to his left side while turning the prop from horizontal to vertical at chest height.",
+      "detail": "From the front stance with the prop horizontal, the prop is brought down to vertical as the body pivots toward his left side into a side stance.",
+      "support": [[1, "V0009"], [2, "V0006"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 8.2,
+          "end": 9.8,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 9.8,
+      "end": 11.8,
+      "label": "Holds left-side stance with vertical prop",
+      "brief": "He maintains the left-facing side stance with the prop held vertical at chest height.",
+      "detail": "In the side stance facing his left, the prop is held upright at chest height with both hands on it.",
+      "support": [[1, "V0010"], [2, "V0006"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 9.8,
+          "end": 11.8,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 12.0,
+      "end": 13.0,
+      "label": "Turns back to front with prop horizontal",
+      "brief": "He pivots back to face the camera and raises the prop to a horizontal position.",
+      "detail": "The torso rotates from the left side back to front; the prop passes through a horizontal position with hands spread beside it.",
+      "support": [[1, "V0011"], [2, "V0007"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 12.0,
+          "end": 13.0,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        },
+        {
+          "question": "Does he raise the prop to overhead level or return it to forehead level?",
+          "start": 12.0,
+          "end": 13.0,
+          "alternatives": ["raises the prop to a horizontal position above the head", "returns the prop to a horizontal position at forehead level"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 13.0,
+      "end": 14.5,
+      "label": "Turns body to right and sets prop vertical",
+      "brief": "He rotates his torso to his right side while turning the prop from horizontal to vertical at chest height.",
+      "detail": "From the front stance with the prop horizontal, the prop is brought to vertical as the body pivots toward his right side into a side stance.",
+      "support": [[1, "V0012"], [2, "V0008"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 13.0,
+          "end": 14.5,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 14.5,
+      "end": 16.0,
+      "label": "Holds right-side stance with vertical prop",
+      "brief": "He maintains the right-facing side stance with the prop held vertical at chest height.",
+      "detail": "In the side stance facing his right, the prop is held upright at chest height with both hands on it.",
+      "support": [[1, "V0013"], [2, "V0008"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 14.5,
+          "end": 16.0,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 16.5,
+      "end": 17.0,
+      "label": "Turns back to front with prop horizontal",
+      "brief": "He pivots back to face the camera and raises the prop to a horizontal position.",
+      "detail": "The torso rotates from the right side back to front; the prop moves from vertical to a horizontal position with the hands spread beside it.",
+      "support": [[1, "V0014"], [2, "V0009"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 16.5,
+          "end": 17.0,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        },
+        {
+          "question": "Does he raise the prop to overhead level or return it to forehead level?",
+          "start": 16.5,
+          "end": 17.0,
+          "alternatives": ["raises the prop to a horizontal position above the head with head tilted up", "returns the prop to a horizontal position at forehead level"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 17.8,
+      "end": 19.5,
+      "label": "Turns body to left and sets prop vertical",
+      "brief": "He rotates his torso to his left side while turning the prop from horizontal to vertical at chest height.",
+      "detail": "From the front stance with the prop horizontal, the prop is brought down to vertical as the body pivots toward his left side into a side stance.",
+      "support": [[1, "V0015"], [2, "V0010"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 17.8,
+          "end": 19.5,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 19.5,
+      "end": 20.0,
+      "label": "Holds left-side stance with vertical prop",
+      "brief": "He maintains the left-facing side stance with the prop held vertical at chest height.",
+      "detail": "In the side stance facing his left, the prop is held upright at chest height with both hands on it.",
+      "support": [[1, "V0016"], [2, "V0010"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 19.5,
+          "end": 20.0,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 20.5,
+      "end": 21.0,
+      "label": "Turns back to front with prop horizontal",
+      "brief": "He pivots back to face the camera and brings the prop to a horizontal position.",
+      "detail": "The torso rotates from the left side back to front; the prop is lowered from vertical to a horizontal position with open palms.",
+      "support": [[1, "V0017"], [2, "V0011"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 20.5,
+          "end": 21.0,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        },
+        {
+          "question": "Does he lower the prop to waist level or hold it at chest level?",
+          "start": 20.5,
+          "end": 21.0,
+          "alternatives": ["lowers the prop to a horizontal position at the waist with open palms", "returns the prop to a horizontal position at chest level"]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 21.3,
+      "end": 23.5,
+      "label": "Raises prop overhead",
+      "brief": "He lifts the horizontal prop from chest level up over his head and holds it there.",
+      "detail": "Both hands raise the horizontal prop overhead while the head tilts up and the arms extend, ending with the prop held horizontally above the head.",
+      "support": [[1, "V0018"], [2, "V0012"]],
+      "disputes": [
+        {
+          "question": "Is the prop a bamboo roller or a short wooden staff?",
+          "start": 21.3,
+          "end": 23.5,
+          "alternatives": ["bamboo roller", "short wooden staff"]
+        },
+        {
+          "question": "Does he arch his torso backward while raising the prop overhead?",
+          "start": 21.3,
+          "end": 23.5,
+          "alternatives": ["torso arches backward while raising the prop overhead", "head tilts slightly upward and arms extend overhead without backward arch"]
+        }
+      ]
+    }
+  ]
+}
+```

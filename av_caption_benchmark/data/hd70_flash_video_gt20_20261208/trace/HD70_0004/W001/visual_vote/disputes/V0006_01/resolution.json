@@ -1,0 +1,62 @@
+{
+  "event_id": "V0006",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Struck as an overhead hit above the net",
+  "final_observation": "P2 contacts the shuttle at head/shoulder level above the net tape in an overhead swing, not a low net shot.",
+  "evidence": "At 6.0s the shuttle is above the net cord; at 6.2s-6.5s the racket strikes the shuttle at head height, well above the net tape, with the shuttle continuing forward at that elevated level.",
+  "evidence_times": [
+    6.0,
+    6.2,
+    6.5,
+    6.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the shuttle struck as a low net shot or as an overhead hit?",
+    "start": 5.8,
+    "end": 7.2,
+    "alternatives": [
+      "lunges forward and plays a net shot at the net",
+      "raises the racket overhead and strikes the high shuttle"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0006_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0006_01",
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Struck as an overhead hit above the net",
+      "final_observation": "P2 contacts the shuttle at head/shoulder level above the net tape in an overhead swing, not a low net shot.",
+      "evidence": "At 6.0s the shuttle is above the net cord; at 6.2s-6.5s the racket strikes the shuttle at head height, well above the net tape, with the shuttle continuing forward at that elevated level.",
+      "evidence_times": [
+        6.0,
+        6.2,
+        6.5,
+        6.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

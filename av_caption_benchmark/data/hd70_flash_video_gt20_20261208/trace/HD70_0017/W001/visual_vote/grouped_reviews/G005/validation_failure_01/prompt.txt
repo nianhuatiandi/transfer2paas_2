@@ -1,0 +1,54 @@
+Review the listed visual issues using only the attached silent video excerpt.
+The request uses native video input with API fps=10. This review window is at most
+10 seconds. The excerpt player starts at local time zero. The task's video_clock
+specifies video_time_zero_on_processing_clock: add this offset to an excerpt-local
+time to obtain its processing-video time. All task intervals, final evidence_times,
+and times mentioned in your evidence must use the PROCESSING-VIDEO clock.
+For example, if the supplied offset is 7.0, local 2.0 seconds means processing
+9.0 seconds. Use the actual supplied offset, not this example. Do not add any
+parent recording offset. Preserve all issue IDs and stored event intervals.
+
+Answer every supplied issue_id exactly once and independently. Several questions
+share this video excerpt to avoid repeating the same input. Do not invent new issues or
+merge separate occurrences. Actor descriptions and nearby_actions are fallible
+context, not evidence. No previous reviewer verdict is supplied. Inspect the video.
+The draft interval may be imprecise: identify the SAME occurrence, without
+substituting another repetition. Do not change target IDs or stored intervals.
+
+For review_type="presence", confirm whether the proposed action occurs. Use
+keep_event=true and status="resolved" only with visible support. If ruled out use
+keep_event=false and status="resolved". If inconclusive use keep_event=false and
+status="unresolved". For review_type="detail", keep_event=true because the two
+observations share an action; resolve only the questioned detail. If uncertain,
+preserve the shared action, state the uncertainty, and use status="unresolved".
+
+An issue longer than the maximum window can be split into review fragments.
+When fragment_of is present, judge ONLY the supplied review_scope portion of the
+same occurrence. Do not claim that unseen portions occurred. Preserve uncertainty
+when a boundary prevents deciding. Final wording must be restricted to this portion.
+
+A swing alone does not prove racket contact. Track the small object's visible
+positions before and after the action when available. Distinguish a strike, a
+release/drop, a miss, and insufficient evidence. Do not invent contact or a
+trajectory hidden between frames. Do not infer sound, speech, intent or unseen actions.
+Return concise final wording that can replace the disputed observation directly.
+
+Return only an English JSON object:
+{"window_id":"supplied window_id","resolutions":[
+ {"issue_id":"supplied issue_id","event_id":"supplied event_id",
+  "status":"resolved or unresolved","keep_event":true,
+  "final_label":"short replacement label",
+  "final_observation":"replacement wording for this action and reviewed detail",
+  "evidence":"visible cues on the supplied clock",
+  "evidence_times":[0.0]}]}
+When keep_event=false, final_label and final_observation must be empty strings.
+evidence_times must contain at most six approximate times of visible evidence,
+converted to the processing-video clock and inside video_clock.evidence_time_bounds
+(start inclusive, end exclusive). There are no separately supplied image labels;
+do not invent frame numbers or claim exact frame-label alignment. Leave the list
+empty if no relevant visual evidence exists. Every resolution must include evidence,
+including when keep_event=false or status="unresolved".
+Never return Markdown. All final wording and evidence must be English.
+
+SOURCE OBSERVATIONS:
+{"window_id": "G005", "source_window_start": 12.8, "source_window_end": 22.8, "issues": [{"issue_id": "V0001_01__part02", "event_id": "V0001", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0001", "actor_id": "C001-P1", "actor": "Fencer in a dark blue t-shirt and blue shorts, silver-grey fencing mask, white glove on the weapon hand, white athletic shoes with dark stripes, holding a thin sword with a round bell guard.", "kind": "motion", "start": 0.0, "end": 2.8}, "disputed_point": {"question": "Does P1's bouncing footwork continue throughout the entire clip (0.0\u201323.9) as reported by trial 2, or is it limited to the initial 0.0\u20132.8 interval as reported by trial 1?", "start": 12.8, "end": 22.8}, "review_scope": {"start": 12.8, "end": 22.8}, "fragment_of": "V0001_01"}, {"issue_id": "V0002_01__part02", "event_id": "V0002", "actor_id": "C001-P2", "review_type": "detail", "target_event": {"id": "V0002", "actor_id": "C001-P2", "actor": "Fencer in a black hooded top and black shorts, black fencing mask with a small red mark, black glove on the weapon hand, white-and-black shoes, holding a thin sword with a round bell guard.", "kind": "motion", "start": 0.0, "end": 2.8}, "disputed_point": {"question": "Does P2's bouncing footwork continue throughout the entire clip (0.0\u201323.9) as reported by trial 2, or is it limited to the initial 0.0\u20132.8 interval as reported by trial 1?", "start": 12.8, "end": 22.8}, "review_scope": {"start": 12.8, "end": 22.8}, "fragment_of": "V0002_01"}, {"issue_id": "V0017_01", "event_id": "V0017", "actor_id": "C001-P2", "review_type": "detail", "target_event": {"id": "V0017", "actor_id": "C001-P2", "actor": "Fencer in a black hooded top and black shorts, black fencing mask with a small red mark, black glove on the weapon hand, white-and-black shoes, holding a thin sword with a round bell guard.", "kind": "motion", "start": 15.3, "end": 16.2}, "disputed_point": {"question": "Does P2 raise the blade fully above the head as trial 2 describes, or only to a high angled position as trial 1 describes?", "start": 15.3, "end": 16.2}, "review_scope": {"start": 15.3, "end": 16.2}}, {"issue_id": "V0018_01", "event_id": "V0018", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0018", "actor_id": "C001-P1", "actor": "Fencer in a dark blue t-shirt and blue shorts, silver-grey fencing mask, white glove on the weapon hand, white athletic shoes with dark stripes, holding a thin sword with a round bell guard.", "kind": "motion", "start": 16.6, "end": 16.9}, "disputed_point": {"question": "Does P1's recovery begin at 16.3 as trial 1 reports or at 16.6 as trial 2 reports?", "start": 16.3, "end": 16.6}, "review_scope": {"start": 16.3, "end": 16.6}}, {"issue_id": "V0019_01", "event_id": "V0019", "actor_id": "C001-P2", "review_type": "detail", "target_event": {"id": "V0019", "actor_id": "C001-P2", "actor": "Fencer in a black hooded top and black shorts, black fencing mask with a small red mark, black glove on the weapon hand, white-and-black shoes, holding a thin sword with a round bell guard.", "kind": "motion", "start": 17.6, "end": 18.6}, "disputed_point": {"question": "Does P2 begin lowering the sword at 17.3 as trial 1 reports or at 17.6 as trial 2 reports?", "start": 17.3, "end": 17.6}, "review_scope": {"start": 17.3, "end": 17.6}}], "timestamp_basis": "processing_video_seconds", "nearby_actions": [{"id": "V0015", "actor_id": "C001-P2", "actor": "Fencer in a black hooded top and black shorts, black fencing mask with a small red mark, black glove on the weapon hand, white-and-black shoes, holding a thin sword with a round bell guard.", "shot_id": "C001", "kind": "motion", "start": 13.2, "end": 14.5, "label": "raise sword horizontal", "brief": "P2 lifts the blade to a horizontal forward position.", "detail": "P2 raises the weapon arm so the sword is held out roughly horizontal toward P1."}, {"id": "V0016", "actor_id": "C001-P1", "actor": "Fencer in a dark blue t-shirt and blue shorts, silver-grey fencing mask, white glove on the weapon hand, white athletic shoes with dark stripes, holding a thin sword with a round bell guard.", "shot_id": "C001", "kind": "motion", "start": 15.0, "end": 16.0, "label": "lunge with sword extended", "brief": "P1 lunges forward with the arm straight toward P2.", "detail": "P1 steps into a deep lunge and extends the sword toward P2's guard."}, {"id": "V0020", "actor_id": "C001-P2", "actor": "Fencer in a black hooded top and black shorts, black fencing mask with a small red mark, black glove on the weapon hand, white-and-black shoes, holding a thin sword with a round bell guard.", "shot_id": "C001", "kind": "motion", "start": 19.6, "end": 20.2, "label": "raise sword to guard", "brief": "P2 lifts the blade back up into a guard.", "detail": "P2 raises the weapon arm so the sword points up and forward."}, {"id": "V0021", "actor_id": "C001-P1", "actor": "Fencer in a dark blue t-shirt and blue shorts, silver-grey fencing mask, white glove on the weapon hand, white athletic shoes with dark stripes, holding a thin sword with a round bell guard.", "shot_id": "C001", "kind": "motion", "start": 22.0, "end": 23.0, "label": "lunge with sword extended", "brief": "P1 lunges forward with the arm straight.", "detail": "P1 steps into a deep lunge and extends the sword toward P2, blades meeting."}, {"id": "V0022", "actor_id": "C001-P2", "actor": "Fencer in a black hooded top and black shorts, black fencing mask with a small red mark, black glove on the weapon hand, white-and-black shoes, holding a thin sword with a round bell guard.", "shot_id": "C001", "kind": "motion", "start": 22.4, "end": 23.0, "label": "extend arm to meet blade", "brief": "P2 straightens the weapon arm against P1's blade.", "detail": "P2 extends the sword arm forward so the guards meet P1's blade during the lunge."}], "video_clock": {"video_time_zero_on_processing_clock": 12.8128, "video_duration_seconds": 9.9872, "evidence_time_bounds": [12.8128, 22.799999999999997]}}

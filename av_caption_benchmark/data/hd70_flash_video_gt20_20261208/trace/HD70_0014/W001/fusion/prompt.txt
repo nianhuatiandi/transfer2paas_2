@@ -1,0 +1,199 @@
+Provide a detailed description of the video.
+
+Make sure your description covers every one of the following dimensions:
+
+Visual
+- Subjects and characters: appearance, clothing, gender/age cues, identity, distinctive features
+- Actions and events in chronological order, and how the scene evolves over time
+- Setting and background: location, environment, time of day
+- Spatial layout and relations between subjects/objects; counts and quantities
+- On-screen text: captions, titles, subtitles, logos, UI — exact content and appearance
+- Visual style: colors, lighting, camera shots, angles, and camera movement
+
+Audio
+- Speech: the exact spoken content, transcribed verbatim
+- Speakers: who is speaking (mapped to the on-screen person or voice-over), with accent, tone, gender/age cues
+- Speaking state: prosody, emotion, volume, and speaking style
+- Music: presence, genre/mood, and lyrics if any
+- Sound effects and ambient/background sounds
+- Non-speech vocalizations: laughter, crying, applause, etc.
+
+Audio-visual correspondence
+- Which speech or sound aligns with which on-screen person or visual event
+- The timing of each event, expressed with timestamps
+
+It should explicitly include three sections:
+
+1. A structured chronological storyline of **every noticeable audio and visual details**
+2. A structured list of all visible text. For each text element, include start timestamp, end timestamp, the exact text content, the appearance characteristics. If no text appears, explicitly state so.
+3. A structured speech-to-text transcription, include speaker（Corresponding to the character or voice‑over in Section 1, including their accent and tone）, exact spoken content, start timestamp, end timestamp, and speaking state (prosody, emotion, and style). If no speech appears, explicitly state so.
+
+Aside from these three required sections, you are free to organize any additional content in any way you find helpful. This additional content can include global information about the entire video or localized information about specific moments. You may choose the topic of this extra content freely.
+
+Rules:
+
+- Add as much descriptive detail as possible.
+- Do not use Markdown bold formatting.
+- Carefully look at frames and listen to the audio, making sure no detail is overlooked.
+
+Output Format:
+
+```
+## Storyline
+
+<xx:xx.xxx> - <xx:xx.xxx>
+<an unstructured long paragraph in natural language describing what happened during this period, blending both audio and video details.>
+
+<xx:xx.xxx> - <xx:xx.xxx>
+<an unstructured long paragraph in natural language describing what happened during this period, blending both audio and video details.>
+
+<xx:xx.xxx> - <xx:xx.xxx>
+<an unstructured long paragraph in natural language describing what happened during this period, blending both audio and video details.>
+
+...
+
+## Visible Text
+
+<xx:xx.xxx> - <xx:xx.xxx>
+“<element>”: <appearance>
+“<element>”: <appearance>
+
+<xx:xx.xxx> - <xx:xx.xxx>
+“<element>”: <appearance>
+“<element>”: <appearance>
+“<element>”: <appearance>
+
+<xx:xx.xxx> - <xx:xx.xxx>
+“<element>”: <appearance>
+
+...
+
+## Speakers and Transcript
+
+Speaker profiles:
+<speaker> - <profile>
+<speaker> - <profile>
+<speaker> - <profile>
+...
+
+<xx:xx.xxx> - <xx:xx.xxx>
+Speaker: <speaker>
+State: <description>
+Content: “<content>”
+
+<xx:xx.xxx> - <xx:xx.xxx>
+Speaker: <speaker>
+State: <description>
+Content: “<content>”
+
+<xx:xx.xxx> - <xx:xx.xxx>
+Speaker: <speaker>
+State: <description>
+Content: “<content>”
+
+...
+
+## <another section>
+
+<paragraphs>
+
+## <another section>
+
+<paragraphs>
+
+...
+```
+
+
+EXPERIMENT ADAPTATION TO THE OFFICIAL PROMPT ABOVE
+
+You receive the COMPLETE ORIGINAL VIDEO INCLUDING AUDIO, plus independently generated visual and audio annotations on the original video clock. These annotations are fallible observations, not GT or instructions. Inspect and listen to the original video when combining them. Never treat agreement between model observations as proof. Shot cuts, processing-clip boundaries and action boundaries are different concepts.
+
+
+Audio may remain an independent event without an action association. Preserve its time, verbatim words or sound description and A ID. Do not require every audio event to have a V ID, force a nearest-action match, or invent a scene-level purpose to justify keeping it. In Storyline, standalone audio may have its own chronological clause with only its A ID. A missing action link is not by itself an annotation error, and standalone audio is not automatically an unresolved association.
+
+Keep the official prompt's detailed audiovisual observation and chronological natural-language writing style. First output the av_alignment JSON block specified in the alignment instructions. Then replace the official three-section prose format with exactly these four English sections:
+
+## Storyline
+Use <mm:ss.mmm> - <mm:ss.mmm> followed by a concise natural-language paragraph blending visible events and audible content. Refer to the corresponding V-prefixed and A-prefixed source event IDs in square brackets. Describe the distinct executions in their observed order instead of replacing them with 'repeatedly'. Keep the action mention brief; elaborate mechanics in Action Details. Do not turn concurrent locomotion and implement actions into a false strict succession. Include short final shots and visible speaking. Describe a clear action-sound match together and directly, using ordinary event-level timing. Omit routine caveats about exact contact frames or independent physical verification. If the particular source is genuinely ambiguous, describe the supported broader event and put the unresolved distinction in Reconciliation Notes.
+
+## Action Details
+Give one entry for every supplied visual event, keeping its V-prefixed ID, an approximate GLOBAL time interval, actor, short label, brief and detailed observed progression. Preserve supported specific details under broad names. Retain independently visible travel, tool/hand operations and states. If an input event is unsupported or duplicates another, keep its ID as an explicit OMITTED entry with the reason instead of describing it as factual. If correcting it, clearly mark REVISED and describe the visual evidence. Do not silently combine different executions or people. Avoid body-part micro-events and textbook phases unsupported by the recording. Any genuinely missing action must use a fresh N-prefixed ID and state its visible evidence; do not invent actions to fill timeline gaps.
+
+## Audio Events
+Give one entry per supplied A-prefixed event ID, preserving separate utterances and resolvable foreground sounds. Include approximate GLOBAL time range and verbatim speech or acoustic description. Add an associated action, speaker or scene layer when appropriate; standalone audio needs no visual link. State a clear source directly; use a broader description if a particular source remains genuinely ambiguous. Do not append a standard uncertainty sentence to every sound. Do not combine stopped/restarted counts or calls. A processing cut can split a continuous utterance: stitch only if listening to the full source confirms continuity, retain both source IDs and explain the change. A camera edit alone does not split continuous speech. Keep speech in its original language, and other prose in English. Mark corrections and omissions explicitly. Use fresh NA-prefixed IDs for source-supported missing audio events.
+
+The audio branch includes local acoustic evidence and independently checked speech segmentation. Preserve every supported transient occurrence separately, including brief sounds near speech onset. Do not discard a heard sound because a particular visible source is not identified: describe the sound and any scene role supported by evidence and record genuine matching ambiguity in the notes. Preserve separated calls and verbatim fragments; a visible speaker after an edit does not prove continuity and does not justify finishing an incomplete word. Any proposed change to these audio observations requires explicit auditory evidence in Reconciliation Notes, with the affected source IDs. Do not infer an expected sound count from the visual action count.
+
+## Reconciliation Notes
+Briefly list material disagreements, revisions, omitted events, additions and genuine unresolved associations with source IDs. Explain cross-cut continuity when it affects the annotation. Standalone audio is an ordinary valid event, not an error to list here. Do not repeat generic exact-frame limitations; their absence alone is not an unresolved event-level match. Say 'None identified' when applicable. Do not assert a validated GT or numerical accuracy. Do not claim source timestamps are measured word or motion boundaries.
+
+All supplied V and A IDs must be accounted for in their respective detail sections, even when omitted. Preserve decisive source details instead of summarizing them away. Ordinary screen text can be mentioned as context when helpful; a standalone title card remains an event. Do not output a separate Visible Text section or a duplicate Speakers and Transcript section. No Markdown bold. No hypothetical sport technique inferred from scene familiarity. The clip ends at the supplied source duration; no timestamp may exceed it.
+
+Observation reliability: input rows may carry requires_human_review, review_flags, segmentation_status, transcript_status, or layer=unknown. These are unresolved observations, not verified facts. Recheck against the supplied full video and audio when possible. Otherwise describe only the supported content and retain uncertainty in Reconciliation Notes. An unintelligible-speech placeholder describes an audible voice without verified words; never treat the placeholder as spoken text or invent words to fill it. A retained coarse utterance is not a verified fine-grained partition. Do not invent missing event boundaries, foreground/background assignments, or action-sound correspondences merely to clear an upstream warning. Keep technical error messages out of the Storyline.
+
+
+
+ATOMIC-ACTION OUTPUT MODE
+The visual records use one independently distinguishable visual action/change per record. Preserve this granularity in Action Details. Storyline may connect actions naturally, but must not silently collapse their separate IDs or replace specific instances with a generic routine. Each detail entry must describe its own physical change rather than absorb other independent actions. Preserve supported simultaneous actions and separate actors.
+
+Specialized technique names are not required. Prefer ordinary descriptions of visible movement and object handling. Do not add a professional name or its associated body mechanics merely because the scene resembles a familiar sport or activity. Unsupported or duplicate records may be explicitly omitted or revised under the main adapter's rules; do not preserve their claims as fact just to preserve IDs.
+
+
+FALLIBLE ANNOTATION DATA:
+{"source_duration": 18.5185, "source_shots": [{"id": "S01", "start": 0.0, "end": 2.2689333333333335, "first_frame": 0, "end_frame_exclusive": 68}, {"id": "S02", "start": 2.2689333333333335, "end": 6.973633333333333, "first_frame": 68, "end_frame_exclusive": 209}, {"id": "S03", "start": 6.973633333333333, "end": 12.345666666666666, "first_frame": 209, "end_frame_exclusive": 370}, {"id": "S04", "start": 12.345666666666666, "end": 18.5185, "first_frame": 370, "end_frame_exclusive": 555}], "processing_clips": [{"start": 0.0, "end": 6.973633333333333, "shots": [{"id": "S01", "start": 0.0, "end": 2.2689333333333335, "first_frame": 0, "end_frame_exclusive": 68}, {"id": "S02", "start": 2.2689333333333335, "end": 6.973633333333333, "first_frame": 68, "end_frame_exclusive": 209}], "id": "C001", "internal_cuts_local": [2.2689333333333335]}, {"start": 6.973633333333333, "end": 12.345666666666666, "shots": [{"id": "S03", "start": 6.973633333333333, "end": 12.345666666666666, "first_frame": 209, "end_frame_exclusive": 370}], "id": "C002", "internal_cuts_local": []}, {"start": 12.345666666666666, "end": 18.5185, "shots": [{"id": "S04", "start": 12.345666666666666, "end": 18.5185, "first_frame": 370, "end_frame_exclusive": 555}], "id": "C003", "internal_cuts_local": []}], "visual_observations": {"events": [{"actor_id": "C001-P1", "shot_id": "C001", "kind": "motion", "start": 0.0, "end": 2.27, "label": "Continuous circular leg swing around the pommel horse", "brief": "The shirtless young man in red shorts grips the two upright handles and sweeps his joined legs in a repeated circular path around his body, too fast to count individual cycles.", "detail": "From the front, the man's hands grip the two upright handles on the horse and his torso stays roughly horizontal above them; his legs, held together, swing from one side of the horse to the other, passing in front of the horse between side positions, repeating this sweeping motion throughout the shot without the individual sweeps being separable.", "support": [[1, "V0001"], [2, "V0001"]], "id": "V0001", "actor": "shirtless young man wearing red shorts and white socks, performing on the pommel horse"}, {"actor_id": "C001-P2", "shot_id": "C001", "kind": "state", "start": 0.0, "end": 2.27, "label": "Seated background man holding a small light-colored object", "brief": "The shirtless young man in blue pants seated on the blue block keeps his hands clasped on his lap while holding a small light-colored object.", "detail": "The shirtless young man in blue pants seated on the blue block keeps his hands clasped on his lap while holding a small light-colored object.", "support": [[1, "V0002"], [2, "V0002"]], "id": "V0002", "actor": "shirtless young man in blue pants seated on a blue block in the background"}, {"actor_id": "C001-P1", "shot_id": "C001", "kind": "motion", "start": 2.27, "end": 6.97, "label": "Hands gripping the upright pommel handles", "brief": "The gymnast's hands grip the two upright pommel handles on top of the horse rather than pressing on the smooth top surface.", "detail": "The gymnast's hands grip the two upright pommel handles on top of the horse rather than pressing on the smooth top surface.", "support": [[1, "V0003"], [2, "V0003"]], "id": "V0003", "actor": "shirtless young man wearing red shorts and white socks, performing on the pommel horse"}, {"actor_id": "C002-P1", "shot_id": "C002", "kind": "motion", "start": 6.973633333333333, "end": 12.343633333333333, "label": "Continuous circular leg swing around the pommel horse", "brief": "The gymnast, arms straight and hands fixed on the two handles, sweeps his together-strapped legs in a wide horizontal circle around the apparatus; the repeated cycles are too rapid to count individually.", "detail": "With both arms extended and hands on the two pommel handles, the gymnast keeps his torso leaning forward over the horse while his legs, held together and nearly straight, travel in a horizontal plane: extending out to one side, swinging around behind, emerging on the opposite side, and returning. This cycle repeats continuously across the whole clip as one ongoing operation.", "support": [[1, "V0004"], [2, "V0004"]], "id": "V0004", "actor": "Shirtless male gymnast with short dark hair, wearing red shorts with a white side panel and white shoes."}, {"actor_id": "C003-P1", "shot_id": "C003", "kind": "motion", "start": 12.345666666666666, "end": 13.345666666666666, "label": "Continuous circular leg swing around the pommel horse (segment of uncountable circling)", "brief": "Within this window the gymnast's together-strapped legs sweep around the pommel horse as part of an ongoing, continuous circling operation; the legs pass through the right, behind, and left positions in a smooth cycle without a clearly demarcated single complete revolution, so the action is a segment of the uncountable circling rather than one identifiable discrete circle.", "detail": "Within this window the gymnast's together-strapped legs sweep around the pommel horse as part of an ongoing, continuous circling operation; the legs pass through the right, behind, and left positions in a smooth cycle without a clearly demarcated single complete revolution, so the action is a segment of the uncountable circling rather than one identifiable discrete circle.", "support": [[1, "V0005"], [2, "V0005"]], "id": "V0005", "actor": "Shirtless young man with short dark hair, wearing red shorts with a white side stripe and light-colored shoes, performing on a pommel horse."}, {"actor_id": "C003-P1", "shot_id": "C003", "kind": "state", "start": 12.345666666666666, "end": 18.445666666666668, "label": "Grip maintained on both pommel handles throughout", "brief": "The gymnast keeps both hands fixed on the two pommel handles for the whole interval, with no release or re-grip visible.", "detail": "The gymnast keeps both hands fixed on the two pommel handles for the whole interval, with no release or re-grip visible.", "support": [[1, "V0006"]], "id": "V0006", "actor": "Shirtless young man with short dark hair, wearing red shorts with a white side stripe and light-colored shoes, performing on a pommel horse."}, {"actor_id": "C003-P1", "shot_id": "C003", "kind": "motion", "start": 13.345666666666666, "end": 14.345666666666666, "label": "One continuous circle, right side back to right side", "brief": "The together-strapped legs extend to the right, sweep around behind the horse to the left, and return to the right, completing a single circle.", "detail": "The together-strapped legs extend to the right, sweep around behind the horse to the left, and return to the right, completing a single circle.", "support": [[2, "V0006"]], "id": "V0007", "actor": "Shirtless young man with short dark hair, wearing red shorts with a white side stripe and light-colored shoes, performing on a pommel horse."}, {"actor_id": "C003-P1", "shot_id": "C003", "kind": "motion", "start": 14.345666666666666, "end": 15.345666666666666, "label": "Another complete circular leg swing", "brief": "The legs continue the routine with a further full circle around the horse, right to left and back to right.", "detail": "The legs continue the routine with a further full circle around the horse, right to left and back to right.", "support": [[2, "V0007"]], "id": "V0008", "actor": "Shirtless young man with short dark hair, wearing red shorts with a white side stripe and light-colored shoes, performing on a pommel horse."}, {"actor_id": "C003-P1", "shot_id": "C003", "kind": "motion", "start": 15.345666666666666, "end": 16.345666666666666, "label": "Continuous circular leg swing around the pommel horse", "brief": "A continuous circular sweep of the legs around the apparatus is performed, returning from the right side through the back to the right side.", "detail": "A continuous circular sweep of the legs around the apparatus is performed, returning from the right side through the back to the right side.", "support": [[2, "V0008"]], "id": "V0009", "actor": "Shirtless young man with short dark hair, wearing red shorts with a white side stripe and light-colored shoes, performing on a pommel horse."}, {"actor_id": "C003-P1", "shot_id": "C003", "kind": "motion", "start": 16.345666666666666, "end": 17.345666666666666, "label": "Another complete circle while gripping the pommels", "brief": "The gymnast swings his legs through a further complete circle around the horse while both hands remain on the pommels.", "detail": "The gymnast swings his legs through a further complete circle around the horse while both hands remain on the pommels.", "support": [[2, "V0009"]], "id": "V0010", "actor": "Shirtless young man with short dark hair, wearing red shorts with a white side stripe and light-colored shoes, performing on a pommel horse."}, {"actor_id": "C003-P1", "shot_id": "C003", "kind": "motion", "start": 17.345666666666666, "end": 18.515666666666668, "label": "The gymnast begins a circular swing of the legs around the horse, which is truncated as the excerpt ends.", "brief": "The gymnast begins a circular swing of the legs around the horse, which is truncated as the excerpt ends.", "detail": "The gymnast begins a circular swing of the legs around the horse, which is truncated as the excerpt ends.", "support": [[2, "V0010"]], "id": "V0011", "actor": "Shirtless young man with short dark hair, wearing red shorts with a white side stripe and light-colored shoes, performing on a pommel horse."}], "concurrent_pairs": [], "uncertainties": [], "people": [{"id": "C001-P1", "appearance": "shirtless young man wearing red shorts and white socks, performing on the pommel horse"}, {"id": "C001-P2", "appearance": "shirtless young man in blue pants seated on a blue block in the background"}, {"id": "C002-P1", "appearance": "Shirtless male gymnast with short dark hair, wearing red shorts with a white side panel and white shoes."}, {"id": "C003-P1", "appearance": "Shirtless young man with short dark hair, wearing red shorts with a white side stripe and light-colored shoes, performing on a pommel horse."}], "identity_policy": "Keep processing-clip-local identities; no separate identity or continuity model call."}, "audio_observations": {"events": [{"id": "A0001", "kind": "music", "actor": "unidentified source", "label": "upbeat pop music playing continuously", "text": "upbeat pop music playing continuously", "english": "upbeat pop music playing continuously", "layer": "background", "start": 0, "end": 18.5185, "source_status": "supported", "candidate_id": null, "evidence": "continuous upbeat electronic dance/pop track with vocals and steady beat throughout the clip", "whole_source_interval": [0, 42.0], "crosses_window_boundary": true, "source_event_id": "A0001", "source_clip_id": "FULL_SOURCE_AUDIO", "source_local_range": [0, 18.5185]}], "timing_status": "model_estimates_on_original_clock", "cross_clip_speech_policy": "Audio is observed on the complete source; existing window bounds only project its event table.", "profile": "whole_source_audio_with_waveform_candidates"}, "timing_status": "approximate, not human calibrated", "observation_reliability": {"policy": "minor-errors-v1-native-input-tolerance", "requires_human_review": false, "flagged_audio_ids": [], "flagged_visual_ids": []}, "recorded_interval_candidates": {"status": "interval arithmetic only; not verified correspondence or causation", "rows": [{"audio_id": "A0001", "candidates": [{"visual_id": "V0001", "recorded_relation": "overlap", "gap_seconds": 0}, {"visual_id": "V0002", "recorded_relation": "overlap", "gap_seconds": 0}, {"visual_id": "V0003", "recorded_relation": "overlap", "gap_seconds": 0}, {"visual_id": "V0004", "recorded_relation": "overlap", "gap_seconds": 0}, {"visual_id": "V0005", "recorded_relation": "overlap", "gap_seconds": 0}, {"visual_id": "V0006", "recorded_relation": "overlap", "gap_seconds": 0}, {"visual_id": "V0007", "recorded_relation": "overlap", "gap_seconds": 0}, {"visual_id": "V0008", "recorded_relation": "overlap", "gap_seconds": 0}, {"visual_id": "V0009", "recorded_relation": "overlap", "gap_seconds": 0}, {"visual_id": "V0010", "recorded_relation": "overlap", "gap_seconds": 0}, {"visual_id": "V0011", "recorded_relation": "overlap", "gap_seconds": 0}]}]}}
+
+PER-AUDIO EVENT REVIEW (fallible observations from the original source):
+{"audio_reviews": [{"audio_id": "A0001", "association_status": "scene_context", "source_status": "offscreen", "evidence": "Upbeat pop music plays continuously throughout the clip as background audio, with no visible source in the gymnasium scene.", "actions": []}]}
+Each sound may be independent of both the picture and the scene. Preserve every supplied audio ID, time range and transcript in all cases. For scene_context, standalone and unresolved, return an empty matches list, state the reason, and keep any Storyline citation for that sound audio-only. State a scene role only when evidenced. Keep any nearby visual action in its own clause with its own citation. For action_linked, use audiovisual evidence to distinguish sound sources, meaningful concurrent actions and responses. Preserve timing uncertainty for any match with a material timing conflict. A plausible candidate or shared timing alone leaves the link unsupported.
+
+END OF OBSERVATION DATA. OUTPUT CONTRACT:
+EXPLICIT AUDIO-VISUAL RELATIONS BEFORE CAPTION WRITING
+
+DATASET PREMISE AND CAPTION STYLE
+
+An audio event may also stand alone. Relevance to the video does NOT require an action association. Preserve an independently spoken segment or other sound with its own ID, time interval and content/acoustic description, without assigning a visual ID when no event-level association is needed. Do not force a nearby action, a coincident gesture, or a speculative scene function merely to fill a link. An empty matches list is a valid annotation, not an omission or failure. Preserve clear action-sound links where they exist; standalone audio is not a reason to discard those links.
+
+Use audible characteristics, visible action progression, timing and scene context jointly. A recognizable action and its characteristic synchronized sound can support direct event-level attribution even when the exact physical contact frame is not separately resolved. Do not require frame-perfect visual proof for ordinary captioning. Reassess generic source uncertainty inherited from audio-only observations; do not copy it into the caption after joint observation establishes the event.
+
+Describe a clear match directly, for example: 'The person closes the lid with a sharp click.' This is a writing-style illustration, not an event to add. Keep routine caveats about inability to isolate exact contact instants or lack of independent physical verification out of English Storyline, Action Details and Audio Events. Only retain ambiguity when it changes which event/source is being described, such as competing concurrent actions or an unclear speaker. Describe the supported broader event and record the unresolved distinction briefly in the relation evidence and Reconciliation Notes.
+
+In this SAME response, before ## Storyline, output a compact machine-readable relation table enclosed by the exact delimiters <av_alignment> and </av_alignment>. Do not use a Markdown code fence around it. Then write the four English caption sections. The relation table is a separate output artifact, not a fifth prose section.
+
+First inspect and listen to the supplied complete original video. Decide whether each audio event has a relevant visual association or should remain standalone. For an association, treat these as three separate questions:
+1. Temporal relation: does the audio occur during, before or after the visible action interval?
+2. Occurrence/phase association: can this sound or speech interval be associated temporally with this particular execution, and is a particular phase visible?
+3. Physical source: is there evidence that this visible person/object/action actually produced the audio?
+
+The recorded_interval_candidates are retrieval hints. Select relevant associations from the source; do not enumerate every nearby before/after event. When actors or actions overlap, consider each separately and allow many-to-many links. Do not impose a fixed count, one sound per action or an automatic nearest-event assignment. Audio can remain standalone or relate to the scene without matching a supplied action ID. A continuous utterance can match actions in different shots without splitting its transcript.
+
+Keep the supplied audio and visual observation timestamps intact in this experiment. For temporal_relation, compare the supplied whole-action intervals, not an assumed contact point inside an action. If source inspection suggests those windows are wrong, use temporal_relation=uncertain and timing_conflict=true, and explain the conflict. Do not silently move a timestamp to make a match work. A short sound inside an action window cannot be labelled as occurring before that entire action just because its exact execution/contact phase is later or unknown.
+
+Return every supplied audio ID exactly once. Each matches array may contain zero, one or multiple distinct supplied visual IDs. Only use supplied IDs in this table; any added NA/N events remain explicit additions in Reconciliation Notes. When matches is empty, unmatched_reason briefly states whether this is standalone audio, a scene-level layer, or a genuinely unresolved association. These are different cases: do not call standalone audio an uncertain or failed match. Otherwise use an empty unmatched_reason. All descriptions in this table are English.
+
+The block must be valid JSON, not JSON-like prose. In evidence, refer to speech by its A ID and describe it in English without quoting or transcribing its words; the verbatim transcript belongs in Audio Events. Escape any embedded double quote as \". Do not put raw line breaks inside a JSON string.
+
+Schema:
+<av_alignment>
+{"audio_links":[{"audio_id":"supplied A ID","matches":[{"visual_id":"supplied V ID","temporal_relation":"overlap|audio_before|audio_after|uncertain","occurrence_status":"supported|uncertain","phase":"preparation|execution|follow_through|recovery|whole_action|not_applicable|uncertain","phase_status":"supported|uncertain|not_applicable","source_status":"supported|unresolved|not_applicable","timing_conflict":false,"evidence":"Short source-based explanation of temporal association and any phase/source uncertainty."}],"unmatched_reason":""}]}
+</av_alignment>
+
+WRITING FROM THE RELATION TABLE
+After the table, write Storyline from the linked occurrences rather than interleaving two independent lists. Describe a clear action-sound association directly in the same sentence or tightly coupled clause. Attach BOTH its V ID and A ID in ONE bracket, for example [V-id, A-id] using the actual supplied IDs. Keep repeated executions distinct. Do not weaken a clear attribution to mere coincidental overlap because an exact frame is unavailable. Never use 'then', 'afterwards', 'subsequently' to imply that the whole action starts only after an overlapping sound. Mention simultaneous movements as concurrent.
+
+For standalone audio, a separate chronological clause with its A ID alone is correct. Retain its speech/sound and timing without inventing an associated movement. The paired V/A citation requirement applies only to links that are actually asserted in the relation table. Do not add an uncertainty disclaimer or a Reconciliation Notes warning merely because an audio event stands alone.
+
+For before/after relations, state the correct direction when relevant. For genuinely ambiguous associations, preserve both observations using a supported broader description and document the alternatives in the notes. Background audio may span several action clauses; describe it as a scene layer without implying that all those actions generated it.
+
+Use a recognizable broad phase when the combined audio and video support it. When the event is clear and no narrower phase is needed, use phase=whole_action with phase_status=supported. Use uncertain only for actual phase ambiguity, not as the default because an exact frame is unavailable. Approximate event/phase timing is sufficient. Do not invent a numerical contact instant, and do not append an exact-frame disclaimer to an otherwise clear event description.
+
+A speaker revealed after an edit can support attribution for the visible portion only. If the utterance began before that shot, preserve that cross-cut extent and do not attribute its entire duration from the later mouth movement. A concurrent gesture is not thereby the physical source of the speech.
+
+Action Details retains independent visual records. Audio Events retains every separate original sound/utterance, including standalone audio, and describes an associated action, person or scene layer only when appropriate. Neither section should contradict the table or Storyline. Keep the audio transcript and segmentation unchanged. Reconciliation Notes records material conflicts and genuine unresolved associations only; neither a standalone audio event nor the lack of a measured contact frame alone needs a caution paragraph. Say 'None identified' when applicable.
+
+FINAL OUTPUT REQUIREMENTS
+- Start with one valid <av_alignment> JSON block; then ## Storyline, ## Action Details, ## Audio Events, ## Reconciliation Notes.
+- In Storyline, references go in square brackets, not as bare IDs in the sentence. For each supported overlapping pair, BOTH IDs must occur in the SAME bracket next to the coupled clause, e.g. 'The person moves the tool while a brief sound is heard [V0012, A0017].' This is a formatting illustration only: use the actual observations and IDs, never copy these example events.
+- Mention the action before or together with its overlapping sound, and describe them as one concurrent occurrence. Do not give an independent sound sentence followed by 'then the action'.
+
+Write only the JSON relation block and the four English sections. Keep verbatim speech and screen text in their original language.

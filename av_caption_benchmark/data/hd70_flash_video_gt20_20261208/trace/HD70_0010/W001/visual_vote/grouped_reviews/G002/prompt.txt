@@ -1,0 +1,54 @@
+Review the listed visual issues using only the attached silent video excerpt.
+The request uses native video input with API fps=10. This review window is at most
+10 seconds. The excerpt player starts at local time zero. The task's video_clock
+specifies video_time_zero_on_processing_clock: add this offset to an excerpt-local
+time to obtain its processing-video time. All task intervals, final evidence_times,
+and times mentioned in your evidence must use the PROCESSING-VIDEO clock.
+For example, if the supplied offset is 7.0, local 2.0 seconds means processing
+9.0 seconds. Use the actual supplied offset, not this example. Do not add any
+parent recording offset. Preserve all issue IDs and stored event intervals.
+
+Answer every supplied issue_id exactly once and independently. Several questions
+share this video excerpt to avoid repeating the same input. Do not invent new issues or
+merge separate occurrences. Actor descriptions and nearby_actions are fallible
+context, not evidence. No previous reviewer verdict is supplied. Inspect the video.
+The draft interval may be imprecise: identify the SAME occurrence, without
+substituting another repetition. Do not change target IDs or stored intervals.
+
+For review_type="presence", confirm whether the proposed action occurs. Use
+keep_event=true and status="resolved" only with visible support. If ruled out use
+keep_event=false and status="resolved". If inconclusive use keep_event=false and
+status="unresolved". For review_type="detail", keep_event=true because the two
+observations share an action; resolve only the questioned detail. If uncertain,
+preserve the shared action, state the uncertainty, and use status="unresolved".
+
+An issue longer than the maximum window can be split into review fragments.
+When fragment_of is present, judge ONLY the supplied review_scope portion of the
+same occurrence. Do not claim that unseen portions occurred. Preserve uncertainty
+when a boundary prevents deciding. Final wording must be restricted to this portion.
+
+A swing alone does not prove racket contact. Track the small object's visible
+positions before and after the action when available. Distinguish a strike, a
+release/drop, a miss, and insufficient evidence. Do not invent contact or a
+trajectory hidden between frames. Do not infer sound, speech, intent or unseen actions.
+Return concise final wording that can replace the disputed observation directly.
+
+Return only an English JSON object:
+{"window_id":"supplied window_id","resolutions":[
+ {"issue_id":"supplied issue_id","event_id":"supplied event_id",
+  "status":"resolved or unresolved","keep_event":true,
+  "final_label":"short replacement label",
+  "final_observation":"replacement wording for this action and reviewed detail",
+  "evidence":"visible cues on the supplied clock",
+  "evidence_times":[0.0]}]}
+When keep_event=false, final_label and final_observation must be empty strings.
+evidence_times must contain at most six approximate times of visible evidence,
+converted to the processing-video clock and inside video_clock.evidence_time_bounds
+(start inclusive, end exclusive). There are no separately supplied image labels;
+do not invent frame numbers or claim exact frame-label alignment. Leave the list
+empty if no relevant visual evidence exists. Every resolution must include evidence,
+including when keep_event=false or status="unresolved".
+Never return Markdown. All final wording and evidence must be English.
+
+SOURCE OBSERVATIONS:
+{"window_id": "G002", "source_window_start": 7.0, "source_window_end": 17.0, "issues": [{"issue_id": "V0014_01", "event_id": "V0014", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0014", "actor_id": "C001-P1", "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot", "kind": "motion", "start": 8.4, "end": 9.5}, "disputed_point": {"question": "Does she lift one arm overhead while raising hips into the bridge simultaneously, or does she first push up onto hands and feet and then raise the arm in a separate step?", "start": 8.4, "end": 9.4}, "review_scope": {"start": 8.4, "end": 9.4}}, {"issue_id": "V0015_01", "event_id": "V0015", "actor_id": "C001-P1", "review_type": "presence", "target_event": {"id": "V0015", "actor_id": "C001-P1", "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot", "kind": "state", "start": 9.4, "end": 10.0, "proposed_action": "She maintains the bridge position with one arm reaching upward."}, "disputed_point": {"question": "Does the proposed visual action occur in this interval?", "start": 9.4, "end": 10.0}, "review_scope": {"start": 9.4, "end": 10.0}}, {"issue_id": "V0016_01", "event_id": "V0016", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0016", "actor_id": "C001-P1", "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot", "kind": "motion", "start": 9.6, "end": 11.0}, "disputed_point": {"question": "Does she end in a low position with a leg extended sideways, or does she settle into a prone position with a leg extended?", "start": 10.0, "end": 11.0}, "review_scope": {"start": 10.0, "end": 11.0}}, {"issue_id": "V0017_01", "event_id": "V0017", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0017", "actor_id": "C001-P1", "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot", "kind": "motion", "start": 10.6, "end": 12.2}, "disputed_point": {"question": "Does she push up into a seated straddle and then separately tilt her head back, or does the head tilt occur as part of coming up into the straddle?", "start": 11.0, "end": 12.2}, "review_scope": {"start": 11.0, "end": 12.2}}, {"issue_id": "V0018_01", "event_id": "V0018", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0018", "actor_id": "C001-P1", "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot", "kind": "motion", "start": 12.0, "end": 13.1}, "disputed_point": {"question": "Does she end curled on the floor with legs bent, or does she roll through onto her stomach ending prone with limbs drawing in?", "start": 12.2, "end": 13.1}, "review_scope": {"start": 12.2, "end": 13.1}}, {"issue_id": "V0019_01", "event_id": "V0019", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0019", "actor_id": "C001-P1", "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot", "kind": "motion", "start": 12.8, "end": 15.6}, "disputed_point": {"question": "Does she extend one leg while rolling through, or do her legs bend and draw in beside her as she extends her arms?", "start": 13.2, "end": 14.0}, "review_scope": {"start": 13.2, "end": 14.0}}, {"issue_id": "V0020_01", "event_id": "V0020", "actor_id": "C001-P1", "review_type": "presence", "target_event": {"id": "V0020", "actor_id": "C001-P1", "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot", "kind": "motion", "start": 14.0, "end": 14.6, "proposed_action": "Lying face down, she brings her arms in beneath her head."}, "disputed_point": {"question": "Does the proposed visual action occur in this interval?", "start": 14.0, "end": 14.6}, "review_scope": {"start": 14.0, "end": 14.6}}], "timestamp_basis": "processing_video_seconds", "nearby_actions": [{"id": "V0011", "actor_id": "C001-P1", "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot", "shot_id": "C001", "kind": "motion", "start": 6.6, "end": 7.4, "label": "walks forward across the floor", "brief": "She takes several normal steps across the wooden floor.", "detail": "With arms swinging slightly at her sides, she walks a few steps forward across the studio floor."}, {"id": "V0012", "actor_id": "C001-P1", "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot", "shot_id": "C001", "kind": "motion", "start": 6.9, "end": 7.9, "label": "Spins with arms swinging as she drops down", "brief": "She rotates her body with an arm sweep and lowers toward the floor into a crouch.", "detail": "Mid-stride she pivots, swinging an arm across and lifting a leg off the floor while her body drops into a crouch with a hand reaching to the floor."}, {"id": "V0013", "actor_id": "C001-P1", "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot", "shot_id": "C001", "kind": "motion", "start": 7.9, "end": 8.4, "label": "Lands seated on the floor", "brief": "She completes the drop, arriving seated with knees bent.", "detail": "From the crouch she lowers fully to the floor, ending seated with her knees bent and body folded slightly forward."}, {"id": "V0021", "actor_id": "C001-P1", "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot", "shot_id": "C001", "kind": "motion", "start": 14.6, "end": 17.4, "label": "Extends arms forward and lifts both legs overhead while rolling backward", "brief": "She reaches her arms out again and begins turning her body over, then raises both legs up over her head as her hips lift off the floor.", "detail": "From arms-under-head prone she extends her arms forward on the floor, rolls onto her back with arms out, then lifts both legs into the air and over her head, hips rising, hands coming toward the floor beside her shoulders as the body rolls backward."}], "video_clock": {"video_time_zero_on_processing_clock": 7.0, "video_duration_seconds": 10.0, "evidence_time_bounds": [7.0, 17.0]}}

@@ -1,0 +1,130 @@
+{
+  "window_id": "G003",
+  "source_window_start": 14.0,
+  "source_window_end": 24.0,
+  "issues": [
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "actor_id": "C001-P1",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0010",
+        "actor_id": "C001-P1",
+        "actor": "Man with short dark hair wearing a black long-sleeved shirt, black trousers and black shoes",
+        "kind": "state",
+        "start": 16.2,
+        "end": 18.5,
+        "proposed_action": "P1 stands still facing the camera with P2's back toward it, right hand on P2's back, left hands clasped and raised."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.2,
+        "end": 18.5
+      },
+      "review_scope": {
+        "start": 16.2,
+        "end": 18.5
+      }
+    },
+    {
+      "issue_id": "V0012_01",
+      "event_id": "V0012",
+      "actor_id": "unknown",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0012",
+        "actor_id": "unknown",
+        "actor": "unknown",
+        "kind": "motion",
+        "start": 18.5,
+        "end": 21.5
+      },
+      "disputed_point": {
+        "question": "Is the turn completed fully, or is it interrupted by the close-up cut?",
+        "start": 21.0,
+        "end": 21.5
+      },
+      "review_scope": {
+        "start": 21.0,
+        "end": 21.5
+      }
+    },
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "actor_id": "unknown",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0013",
+        "actor_id": "unknown",
+        "actor": "unknown",
+        "kind": "motion",
+        "start": 22.2,
+        "end": 23.2
+      },
+      "disputed_point": {
+        "question": "Does the foot close-up begin at 21.6 or 22.2 seconds?",
+        "start": 21.6,
+        "end": 22.2
+      },
+      "review_scope": {
+        "start": 21.6,
+        "end": 22.2
+      }
+    }
+  ],
+  "timestamp_basis": "processing_video_seconds",
+  "nearby_actions": [
+    {
+      "id": "V0009",
+      "actor_id": "unknown",
+      "actor": "unknown",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 13.5,
+      "end": 16.2,
+      "label": "Couple turns again until the woman's back faces the camera",
+      "brief": "The pair pivots once more, ending with the woman turned away from the camera and the man facing her.",
+      "detail": "The woman steps and the couple rotates together; their joined hands move across the frame, and by the end the woman's back is toward the camera while the man faces her.",
+      "posture": "moving",
+      "evidence": "orientation changes continuously between frames"
+    },
+    {
+      "id": "V0011",
+      "actor_id": "C001-P1",
+      "actor": "Man with short dark hair wearing a black long-sleeved shirt, black trousers and black shoes",
+      "shot_id": "C001",
+      "kind": "gesture",
+      "start": 16.8,
+      "end": 18.0,
+      "label": "Man points downward with his right hand then returns it",
+      "brief": "The man releases his right hand from the woman's back, points down toward the floor, then places it back.",
+      "detail": "With the woman's back to the camera, the man's right hand drops away from her back, the arm extends downward with the hand pointing at the floor for a moment, and then the hand is placed back on her back. Both trials confirm the release, downward point, and return.",
+      "posture": "standing",
+      "evidence": "hand visibly lowered and pointing, then restored"
+    },
+    {
+      "id": "V0014",
+      "actor_id": "unknown",
+      "actor": "unknown",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 23.3,
+      "end": 24.0,
+      "label": "Couple dances forward across the frame",
+      "brief": "In the wide shot, the pair moves together in embrace, stepping forward and traveling from the right side toward the left.",
+      "detail": "After the cut back to the full view, the couple in close hold takes steps that carry them across the white floor; the man's left leg extends forward and the woman follows, the pair shifting leftward within the frame.",
+      "posture": "moving",
+      "evidence": "position within frame changes between frames"
+    }
+  ],
+  "video_clock": {
+    "video_time_zero_on_processing_clock": 14.0,
+    "video_duration_seconds": 10.0,
+    "evidence_time_bounds": [
+      14.0,
+      24.0
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "event_id": "V0027",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Lands seated with knees bent, one hand supporting, and other arm raised",
+  "final_observation": "She lands seated with knees bent, one hand planted on the floor, and the other arm raised.",
+  "evidence": "Upon landing, the woman is seated with bent knees, one hand on the floor for support, and the opposite arm lifted upwards.",
+  "evidence_times": [
+    23.0,
+    23.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she land seated with one hand planted behind and the other arm raised, or does she settle seated with knees bent and one hand supporting?",
+    "start": 22.4,
+    "end": 23.6,
+    "alternatives": [
+      "Trial 1: seated with one hand planted behind and the other arm raised",
+      "Trial 2: seated on the floor with knees bent and one hand supporting"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0027_01",
+  "source_window_seconds": [
+    14.0,
+    23.84
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0027_01",
+      "event_id": "V0027",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Lands seated with knees bent, one hand supporting, and other arm raised",
+      "final_observation": "She lands seated with knees bent, one hand planted on the floor, and the other arm raised.",
+      "evidence": "Upon landing, the woman is seated with bent knees, one hand on the floor for support, and the opposite arm lifted upwards.",
+      "evidence_times": [
+        23.0,
+        23.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

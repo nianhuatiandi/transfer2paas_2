@@ -1,0 +1,314 @@
+{
+  "model": "qwen3.8-flash",
+  "source_sha256": "fb7c99282a509e1589947e579fc33c89cd6f8a24a6fae503125e818b6a90348a",
+  "duration": 23.982291666666665,
+  "max_seconds": 10,
+  "fps": 10,
+  "overlap_seconds": 3,
+  "windows": [
+    {
+      "id": "G001",
+      "start": 0.0,
+      "end": 10.0,
+      "issues": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0001",
+            "actor_id": "C001-P1",
+            "actor": "Young man with short brown hair, wearing a black t-shirt with a white-and-red flag logo and the text 'United States Gymnastics Development Center', white pants, white shoes, and wrist guards (tan on one wrist, blue on the other).",
+            "kind": "state",
+            "start": 0.0,
+            "end": 0.3
+          },
+          "disputed_point": {
+            "question": "Are both legs extended straight forward, or is one leg extended sideways with the other bent?",
+            "start": 0.0,
+            "end": 0.3
+          },
+          "review_scope": {
+            "start": 0.0,
+            "end": 0.3
+          }
+        },
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0003",
+            "actor_id": "C001-P1",
+            "actor": "Young man with short brown hair, wearing a black t-shirt with a white-and-red flag logo and the text 'United States Gymnastics Development Center', white pants, white shoes, and wrist guards (tan on one wrist, blue on the other).",
+            "kind": "motion",
+            "start": 2.0,
+            "end": 3.6
+          },
+          "disputed_point": {
+            "question": "Does the leg spread and close occur during the upward swing (before full inversion) or after the body is already inverted?",
+            "start": 2.0,
+            "end": 3.6
+          },
+          "review_scope": {
+            "start": 2.0,
+            "end": 3.6
+          }
+        },
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0004",
+            "actor_id": "C001-P1",
+            "actor": "Young man with short brown hair, wearing a black t-shirt with a white-and-red flag logo and the text 'United States Gymnastics Development Center', white pants, white shoes, and wrist guards (tan on one wrist, blue on the other).",
+            "kind": "motion",
+            "start": 3.9,
+            "end": 4.7,
+            "proposed_action": "While inverted, the man opens his legs wide into a V-shape and then brings them back together vertical."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 3.9,
+            "end": 4.7
+          },
+          "review_scope": {
+            "start": 3.9,
+            "end": 4.7
+          }
+        }
+      ]
+    },
+    {
+      "id": "G002",
+      "start": 7.0,
+      "end": 17.0,
+      "issues": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "actor_id": "C002-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0011",
+            "actor_id": "C002-P1",
+            "actor": "Male gymnast wearing a black T‑shirt, white pants, and wrist grips (blue band on one wrist)",
+            "kind": "state",
+            "start": 13.626583333333333,
+            "end": 14.126583333333333
+          },
+          "disputed_point": {
+            "question": "Is the final phase a steady held handstand or the tail end of the upward swing arriving at inversion?",
+            "start": 13.626583333333333,
+            "end": 14.126583333333333
+          },
+          "review_scope": {
+            "start": 13.626583333333333,
+            "end": 14.126583333333333
+          }
+        }
+      ]
+    },
+    {
+      "id": "G003",
+      "start": 14.0,
+      "end": 23.982292,
+      "issues": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "actor_id": "C003-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0014",
+            "actor_id": "C003-P1",
+            "actor": "Male gymnast wearing a black short-sleeved shirt, white trousers and white shoes, with wristbands and chalked hands",
+            "kind": "motion",
+            "start": 18.739125,
+            "end": 20.639125
+          },
+          "disputed_point": {
+            "question": "Does the gymnast perform multiple rapid up-and-down swinging cycles or a single swing up into the handstand?",
+            "start": 18.739125,
+            "end": 20.639125
+          },
+          "review_scope": {
+            "start": 18.739125,
+            "end": 20.639125
+          }
+        },
+        {
+          "issue_id": "V0015_01",
+          "event_id": "V0015",
+          "actor_id": "C003-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0015",
+            "actor_id": "C003-P1",
+            "actor": "Male gymnast wearing a black short-sleeved shirt, white trousers and white shoes, with wristbands and chalked hands",
+            "kind": "motion",
+            "start": 20.639125,
+            "end": 20.979125,
+            "proposed_action": "While inverted the gymnast rotates his body and lets go of one bar as his legs begin to come down."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 20.639125,
+            "end": 20.979125
+          },
+          "review_scope": {
+            "start": 20.639125,
+            "end": 20.979125
+          }
+        },
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "actor_id": "C004-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0016",
+            "actor_id": "C004-P1",
+            "actor": "Gymnast wearing a dark short-sleeved shirt, white long pants and white shoes, with a blue band on one wrist, inverted on parallel bars.",
+            "kind": "state",
+            "start": 20.979291666666665,
+            "end": 21.279291666666666,
+            "proposed_action": "The gymnast sustains an upside-down handstand on the parallel bars with body and legs extended vertically."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 20.979291666666665,
+            "end": 21.279291666666666
+          },
+          "review_scope": {
+            "start": 20.979291666666665,
+            "end": 21.279291666666666
+          }
+        },
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "actor_id": "C004-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0017",
+            "actor_id": "C004-P1",
+            "actor": "Gymnast wearing a dark short-sleeved shirt, white long pants and white shoes, with a blue band on one wrist, inverted on parallel bars.",
+            "kind": "motion",
+            "start": 21.379291666666663,
+            "end": 21.979291666666665
+          },
+          "disputed_point": {
+            "question": "Does the hand slide along the same bar to a wider grip, or does it travel across the gap to grip the other parallel bar?",
+            "start": 21.379291666666663,
+            "end": 21.979291666666665
+          },
+          "review_scope": {
+            "start": 21.379291666666663,
+            "end": 21.979291666666665
+          }
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "issue_id": "V0001_01",
+      "fragment_id": "V0001_01",
+      "window_id": "G001",
+      "review_scope": [
+        0.0,
+        0.3
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0003_01",
+      "fragment_id": "V0003_01",
+      "window_id": "G001",
+      "review_scope": [
+        2.0,
+        3.6
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0004_01",
+      "fragment_id": "V0004_01",
+      "window_id": "G001",
+      "review_scope": [
+        3.9,
+        4.7
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0011_01",
+      "fragment_id": "V0011_01",
+      "window_id": "G002",
+      "review_scope": [
+        13.626583333333333,
+        14.126583333333333
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.1265833333333326
+    },
+    {
+      "issue_id": "V0014_01",
+      "fragment_id": "V0014_01",
+      "window_id": "G003",
+      "review_scope": [
+        18.739125,
+        20.639125
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0015_01",
+      "fragment_id": "V0015_01",
+      "window_id": "G003",
+      "review_scope": [
+        20.639125,
+        20.979125
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0016_01",
+      "fragment_id": "V0016_01",
+      "window_id": "G003",
+      "review_scope": [
+        20.979291666666665,
+        21.279291666666666
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0017_01",
+      "fragment_id": "V0017_01",
+      "window_id": "G003",
+      "review_scope": [
+        21.379291666666663,
+        21.979291666666665
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    }
+  ],
+  "issue_count": 8,
+  "request_count": 3,
+  "prior_verdicts_supplied": false,
+  "input": "native_silent_video",
+  "timestamp_basis": "processing_video_seconds",
+  "all_pending_issues_included": true
+}

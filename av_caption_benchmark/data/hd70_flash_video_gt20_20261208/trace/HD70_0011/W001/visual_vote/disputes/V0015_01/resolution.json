@@ -1,0 +1,54 @@
+{
+  "event_id": "V0015",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Inverted rotation with one-bar release",
+  "final_observation": "While inverted the gymnast rotates his body and releases one hand from its bar as the legs begin to angle downward.",
+  "evidence": "At 20.714s the gymnast is inverted with one hand off the bar; at 20.814s the body is rotated and the legs are tilting, confirming the release and rotation.",
+  "evidence_times": [
+    20.714,
+    20.814
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 20.639125,
+    "end": 20.979125
+  },
+  "folder": "V0015_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0015_01",
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Inverted rotation with one-bar release",
+      "final_observation": "While inverted the gymnast rotates his body and releases one hand from its bar as the legs begin to angle downward.",
+      "evidence": "At 20.714s the gymnast is inverted with one hand off the bar; at 20.814s the body is rotated and the legs are tilting, confirming the release and rotation.",
+      "evidence_times": [
+        20.714,
+        20.814
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

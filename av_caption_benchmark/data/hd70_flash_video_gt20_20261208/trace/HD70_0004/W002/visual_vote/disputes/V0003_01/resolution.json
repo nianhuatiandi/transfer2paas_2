@@ -1,0 +1,60 @@
+{
+  "event_id": "V0003",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "overhead strike with jump",
+  "final_observation": "P1 leaves the ground with a small jump as he strikes the shuttle overhead; both feet are visibly off the floor at contact and he lands in the next frame.",
+  "evidence": "At 1.1s feet are grounded; at 1.2s the body is elevated with both shoes above the floor line during the overhead swing; at 1.3s he lands back on the court.",
+  "evidence_times": [
+    1.1,
+    1.2,
+    1.3
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1 leave the ground (jump) during this overhead strike?",
+    "start": 1.0,
+    "end": 1.3,
+    "alternatives": [
+      "Trial 1: P1 bends his knees and rises off the floor to strike the shuttle.",
+      "Trial 2: P1 swings overhead and steps forward with the follow-through (no jump described)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0003_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0003_01",
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "overhead strike with jump",
+      "final_observation": "P1 leaves the ground with a small jump as he strikes the shuttle overhead; both feet are visibly off the floor at contact and he lands in the next frame.",
+      "evidence": "At 1.1s feet are grounded; at 1.2s the body is elevated with both shoes above the floor line during the overhead swing; at 1.3s he lands back on the court.",
+      "evidence_times": [
+        1.1,
+        1.2,
+        1.3
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

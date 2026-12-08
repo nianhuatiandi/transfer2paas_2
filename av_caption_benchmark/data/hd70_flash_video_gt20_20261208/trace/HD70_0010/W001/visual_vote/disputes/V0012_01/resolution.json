@@ -1,0 +1,60 @@
+{
+  "event_id": "V0012",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Folds downward into a crouch",
+  "final_observation": "During the spin she does not lift a leg off the floor; she folds her body downward into a deep crouch toward the floor.",
+  "evidence": "At 7.4-7.6 her arms swing and torso folds down into a low crouch with both feet staying on the floor, and at 7.8-7.9 she reaches the floor from this crouched position.",
+  "evidence_times": [
+    7.4,
+    7.6,
+    7.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she lift one leg off the floor during the spin, or does she simply fold downward into a crouch?",
+    "start": 7.4,
+    "end": 7.9,
+    "alternatives": [
+      "Trial 1: swings an arm across and lifts a leg off the floor while her body drops into a crouch",
+      "Trial 2: swings one arm across and folds downward into a crouch with a hand reaching to the floor"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0012_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0012_01",
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Folds downward into a crouch",
+      "final_observation": "During the spin she does not lift a leg off the floor; she folds her body downward into a deep crouch toward the floor.",
+      "evidence": "At 7.4-7.6 her arms swing and torso folds down into a low crouch with both feet staying on the floor, and at 7.8-7.9 she reaches the floor from this crouched position.",
+      "evidence_times": [
+        7.4,
+        7.6,
+        7.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

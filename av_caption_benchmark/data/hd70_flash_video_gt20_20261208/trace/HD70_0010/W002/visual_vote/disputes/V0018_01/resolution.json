@@ -1,0 +1,59 @@
+{
+  "event_id": "V0018",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Slides into full split with hands on front thigh",
+  "final_observation": "She settles into a full front split with her hands resting on the extended front thigh, not on her hips.",
+  "evidence": "At processing 16.0-16.5 she moves from kneeling into a full split while both hands remain placed on the front thigh just above the knee.",
+  "evidence_times": [
+    16.0,
+    16.2,
+    16.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she rest her hands on her hips at the end of the split?",
+    "start": 16.0,
+    "end": 16.6,
+    "alternatives": [
+      "Trial 2 says she straightens her torso upright resting her hands on her hips; Trial 1 does not mention hand placement at the end of the split."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0018_01",
+  "source_window_seconds": [
+    14.0,
+    23.84
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0018_01",
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Slides into full split with hands on front thigh",
+      "final_observation": "She settles into a full front split with her hands resting on the extended front thigh, not on her hips.",
+      "evidence": "At processing 16.0-16.5 she moves from kneeling into a full split while both hands remain placed on the front thigh just above the knee.",
+      "evidence_times": [
+        16.0,
+        16.2,
+        16.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

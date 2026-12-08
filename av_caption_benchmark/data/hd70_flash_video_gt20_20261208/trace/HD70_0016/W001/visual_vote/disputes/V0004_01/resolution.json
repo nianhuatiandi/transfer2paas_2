@@ -1,0 +1,54 @@
+{
+  "event_id": "V0004",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "He pauses holding the roller horizontally at his waist.",
+  "final_observation": "He pauses holding the roller horizontally at his waist.",
+  "evidence": "Between 2.3 and 3.1 seconds, the man holds the prop stationary at waist level before initiating the next upward movement.",
+  "evidence_times": [
+    2.5,
+    2.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 2.3,
+    "end": 3.1
+  },
+  "folder": "V0004_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0004_01",
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "He pauses holding the roller horizontally at his waist.",
+      "final_observation": "He pauses holding the roller horizontally at his waist.",
+      "evidence": "Between 2.3 and 3.1 seconds, the man holds the prop stationary at waist level before initiating the next upward movement.",
+      "evidence_times": [
+        2.5,
+        2.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

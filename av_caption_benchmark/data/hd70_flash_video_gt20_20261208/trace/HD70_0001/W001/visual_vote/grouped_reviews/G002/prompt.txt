@@ -1,0 +1,54 @@
+Review the listed visual issues using only the attached silent video excerpt.
+The request uses native video input with API fps=10. This review window is at most
+10 seconds. The excerpt player starts at local time zero. The task's video_clock
+specifies video_time_zero_on_processing_clock: add this offset to an excerpt-local
+time to obtain its processing-video time. All task intervals, final evidence_times,
+and times mentioned in your evidence must use the PROCESSING-VIDEO clock.
+For example, if the supplied offset is 7.0, local 2.0 seconds means processing
+9.0 seconds. Use the actual supplied offset, not this example. Do not add any
+parent recording offset. Preserve all issue IDs and stored event intervals.
+
+Answer every supplied issue_id exactly once and independently. Several questions
+share this video excerpt to avoid repeating the same input. Do not invent new issues or
+merge separate occurrences. Actor descriptions and nearby_actions are fallible
+context, not evidence. No previous reviewer verdict is supplied. Inspect the video.
+The draft interval may be imprecise: identify the SAME occurrence, without
+substituting another repetition. Do not change target IDs or stored intervals.
+
+For review_type="presence", confirm whether the proposed action occurs. Use
+keep_event=true and status="resolved" only with visible support. If ruled out use
+keep_event=false and status="resolved". If inconclusive use keep_event=false and
+status="unresolved". For review_type="detail", keep_event=true because the two
+observations share an action; resolve only the questioned detail. If uncertain,
+preserve the shared action, state the uncertainty, and use status="unresolved".
+
+An issue longer than the maximum window can be split into review fragments.
+When fragment_of is present, judge ONLY the supplied review_scope portion of the
+same occurrence. Do not claim that unseen portions occurred. Preserve uncertainty
+when a boundary prevents deciding. Final wording must be restricted to this portion.
+
+A swing alone does not prove racket contact. Track the small object's visible
+positions before and after the action when available. Distinguish a strike, a
+release/drop, a miss, and insufficient evidence. Do not invent contact or a
+trajectory hidden between frames. Do not infer sound, speech, intent or unseen actions.
+Return concise final wording that can replace the disputed observation directly.
+
+Return only an English JSON object:
+{"window_id":"supplied window_id","resolutions":[
+ {"issue_id":"supplied issue_id","event_id":"supplied event_id",
+  "status":"resolved or unresolved","keep_event":true,
+  "final_label":"short replacement label",
+  "final_observation":"replacement wording for this action and reviewed detail",
+  "evidence":"visible cues on the supplied clock",
+  "evidence_times":[0.0]}]}
+When keep_event=false, final_label and final_observation must be empty strings.
+evidence_times must contain at most six approximate times of visible evidence,
+converted to the processing-video clock and inside video_clock.evidence_time_bounds
+(start inclusive, end exclusive). There are no separately supplied image labels;
+do not invent frame numbers or claim exact frame-label alignment. Leave the list
+empty if no relevant visual evidence exists. Every resolution must include evidence,
+including when keep_event=false or status="unresolved".
+Never return Markdown. All final wording and evidence must be English.
+
+SOURCE OBSERVATIONS:
+{"window_id": "G002", "source_window_start": 7.0, "source_window_end": 17.0, "issues": [{"issue_id": "V0009_01", "event_id": "V0009", "actor_id": "C001-P2", "review_type": "presence", "target_event": {"id": "V0009", "actor_id": "C001-P2", "actor": "Small girl wearing a white sleeveless top, light patterned shorts, a polka-dot headband, and white sneakers; holds a badminton racket.", "kind": "state", "start": 11.5, "end": 12.5, "proposed_action": "The girl stands holding the shuttlecock out, racket drawn back, ready to serve again."}, "disputed_point": {"question": "Does the proposed visual action occur in this interval?", "start": 11.5, "end": 12.5}, "review_scope": {"start": 11.5, "end": 12.5}}], "timestamp_basis": "processing_video_seconds", "nearby_actions": [{"id": "V0005", "actor_id": "C001-P2", "actor": "Small girl wearing a white sleeveless top, light patterned shorts, a polka-dot headband, and white sneakers; holds a badminton racket.", "shot_id": "C001", "kind": "motion", "start": 6.1, "end": 7.3, "label": "crouches to pick up shuttlecock", "brief": "The girl bends down and lifts the shuttlecock from the ground.", "detail": "The girl crouches, reaches down with her free hand to the shuttlecock on the ground, and rises holding it."}, {"id": "V0006", "actor_id": "C001-P2", "actor": "Small girl wearing a white sleeveless top, light patterned shorts, a polka-dot headband, and white sneakers; holds a badminton racket.", "shot_id": "C001", "kind": "state", "start": 7.5, "end": 9.5, "label": "holds shuttlecock raised", "brief": "The girl stands holding the shuttlecock out in one hand and the racket in the other, poised to serve.", "detail": "She stands with her left arm extended holding the shuttlecock and her racket held low, facing the man, holding this ready posture."}, {"id": "V0007", "actor_id": "C001-P2", "actor": "Small girl wearing a white sleeveless top, light patterned shorts, a polka-dot headband, and white sneakers; holds a badminton racket.", "shot_id": "C001", "kind": "motion", "start": 9.5, "end": 10.1, "label": "hits shuttlecock toward man", "brief": "The girl swings her racket to send the shuttlecock across the court.", "detail": "Holding the shuttlecock out in one hand and the racket in the other, the girl swings forward; the shuttlecock is launched toward the man's side."}, {"id": "V0008", "actor_id": "C001-P2", "actor": "Small girl wearing a white sleeveless top, light patterned shorts, a polka-dot headband, and white sneakers; holds a badminton racket.", "shot_id": "C001", "kind": "motion", "start": 10.5, "end": 11.5, "label": "crouches to pick up shuttlecock", "brief": "The girl bends down to retrieve the shuttlecock.", "detail": "The girl crouches low, reaches down to the shuttlecock near the ground, and stands up holding it."}, {"id": "V0010", "actor_id": "C001-P2", "actor": "Small girl wearing a white sleeveless top, light patterned shorts, a polka-dot headband, and white sneakers; holds a badminton racket.", "shot_id": "C001", "kind": "motion", "start": 12.5, "end": 13.1, "label": "hits shuttlecock toward man", "brief": "The girl swings her racket to send the shuttlecock to the man.", "detail": "With the shuttlecock held out and racket drawn back, the girl swings; the shuttlecock travels toward the man on the right."}, {"id": "V0011", "actor_id": "C001-P1", "actor": "Adult man wearing a black short-sleeved shirt with green stripes on the sleeves, red shorts with a blue side stripe, and dark sneakers with blue soles; holds a badminton racket and shuttlecock.", "shot_id": "C001", "kind": "motion", "start": 13.5, "end": 14.1, "label": "walks toward shuttlecock", "brief": "The man steps toward where the shuttlecock landed.", "detail": "The man shifts his position and walks a few steps toward the shuttlecock that has come down near the playground structure."}, {"id": "V0012", "actor_id": "C001-P1", "actor": "Adult man wearing a black short-sleeved shirt with green stripes on the sleeves, red shorts with a blue side stripe, and dark sneakers with blue soles; holds a badminton racket and shuttlecock.", "shot_id": "C001", "kind": "motion", "start": 14.2, "end": 15.4, "label": "bends to pick up shuttlecock", "brief": "The man bends down and lifts the shuttlecock.", "detail": "The man bends at the waist with one leg extended back, reaches down to the shuttlecock on the ground, and straightens up holding it."}, {"id": "V0013", "actor_id": "C001-P1", "actor": "Adult man wearing a black short-sleeved shirt with green stripes on the sleeves, red shorts with a blue side stripe, and dark sneakers with blue soles; holds a badminton racket and shuttlecock.", "shot_id": "C001", "kind": "state", "start": 15.5, "end": 16.5, "label": "holds shuttlecock ready", "brief": "The man stands holding the shuttlecock in front of him, preparing to toss it.", "detail": "He holds the shuttlecock out in his hand with the racket lowered, facing the girl in a ready stance."}, {"id": "V0014", "actor_id": "C001-P1", "actor": "Adult man wearing a black short-sleeved shirt with green stripes on the sleeves, red shorts with a blue side stripe, and dark sneakers with blue soles; holds a badminton racket and shuttlecock.", "shot_id": "C001", "kind": "motion", "start": 16.6, "end": 17.2, "label": "sends shuttlecock toward girl", "brief": "The man sends the shuttlecock leftward toward the girl.", "detail": "Holding the shuttlecock and racket, the man swings forward; the shuttlecock flies left toward the girl."}], "video_clock": {"video_time_zero_on_processing_clock": 7.0, "video_duration_seconds": 10.0, "evidence_time_bounds": [7.0, 17.0]}}

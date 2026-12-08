@@ -1,0 +1,1041 @@
+{
+  "model": "qwen3.8-flash",
+  "source_sha256": "ecd5e453b32ae23715a8526814d67f4410ce1694d8755fae6ccb80a4b605d4dd",
+  "duration": 21.896874999999998,
+  "max_seconds": 10,
+  "fps": 10,
+  "overlap_seconds": 3,
+  "windows": [
+    {
+      "id": "G001",
+      "start": 0.0,
+      "end": 10.0,
+      "issues": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0003",
+            "actor_id": "C001-P1",
+            "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot",
+            "kind": "motion",
+            "start": 1.7,
+            "end": 2.5
+          },
+          "disputed_point": {
+            "question": "Which leg is used for this first kick?",
+            "start": 1.7,
+            "end": 2.5
+          },
+          "review_scope": {
+            "start": 1.7,
+            "end": 2.5
+          }
+        },
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0004",
+            "actor_id": "C001-P1",
+            "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot",
+            "kind": "motion",
+            "start": 2.9,
+            "end": 3.5
+          },
+          "disputed_point": {
+            "question": "Which leg is used for this second kick?",
+            "start": 2.9,
+            "end": 3.5
+          },
+          "review_scope": {
+            "start": 2.9,
+            "end": 3.5
+          }
+        },
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0005",
+            "actor_id": "C001-P1",
+            "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot",
+            "kind": "motion",
+            "start": 3.9,
+            "end": 4.5
+          },
+          "disputed_point": {
+            "question": "Which leg is used for this third kick?",
+            "start": 3.9,
+            "end": 4.5
+          },
+          "review_scope": {
+            "start": 3.9,
+            "end": 4.5
+          }
+        },
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0006",
+            "actor_id": "C001-P1",
+            "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot",
+            "kind": "motion",
+            "start": 4.9,
+            "end": 5.5
+          },
+          "disputed_point": {
+            "question": "Which leg is used for this fourth kick?",
+            "start": 4.9,
+            "end": 5.5
+          },
+          "review_scope": {
+            "start": 4.9,
+            "end": 5.5
+          }
+        },
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0011",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "motion",
+            "start": 8.35825,
+            "end": 8.55825,
+            "proposed_action": "He drives his right arm straight out in front while the left fist stays at his chin."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 8.35825,
+            "end": 8.55825
+          },
+          "review_scope": {
+            "start": 8.35825,
+            "end": 8.55825
+          }
+        }
+      ]
+    },
+    {
+      "id": "G002",
+      "start": 7.0,
+      "end": 17.0,
+      "issues": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0010",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "visible_speech",
+            "start": 8.25825,
+            "end": 12.55825,
+            "proposed_action": "His mouth changes shape across the clip in a manner consistent with talking."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 8.25825,
+            "end": 12.55825
+          },
+          "review_scope": {
+            "start": 8.25825,
+            "end": 12.55825
+          }
+        },
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0013",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "motion",
+            "start": 8.85825,
+            "end": 9.05825,
+            "proposed_action": "He again shoots his right arm straight ahead from the crossed position while the left hand returns to guard his chin."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 8.85825,
+            "end": 9.05825
+          },
+          "review_scope": {
+            "start": 8.85825,
+            "end": 9.05825
+          }
+        },
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0014",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "motion",
+            "start": 9.05825,
+            "end": 9.35825,
+            "proposed_action": "He pulls the right arm back and re-forms the two-fist guard in front of his face and chest."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 9.05825,
+            "end": 9.35825
+          },
+          "review_scope": {
+            "start": 9.05825,
+            "end": 9.35825
+          }
+        },
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "actor_id": "C002-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0016",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "motion",
+            "start": 9.55825,
+            "end": 9.95825
+          },
+          "disputed_point": {
+            "question": "Which leg is raised for the knee lift?",
+            "start": 9.55825,
+            "end": 9.95825
+          },
+          "review_scope": {
+            "start": 9.55825,
+            "end": 9.95825
+          }
+        },
+        {
+          "issue_id": "V0016_02",
+          "event_id": "V0016",
+          "actor_id": "C002-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0016",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "motion",
+            "start": 9.55825,
+            "end": 9.95825
+          },
+          "disputed_point": {
+            "question": "What does the hand do during the knee lift?",
+            "start": 9.55825,
+            "end": 9.95825
+          },
+          "review_scope": {
+            "start": 9.55825,
+            "end": 9.95825
+          }
+        },
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0017",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "gesture",
+            "start": 9.55825,
+            "end": 9.95825,
+            "proposed_action": "He holds his right hand up by his temple with thumb and forefinger pinched while the left arm hangs down."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 9.55825,
+            "end": 9.95825
+          },
+          "review_scope": {
+            "start": 9.55825,
+            "end": 9.95825
+          }
+        },
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0018",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "motion",
+            "start": 9.95825,
+            "end": 10.15825,
+            "proposed_action": "He lowers the leg and brings both closed fists back up in front of his chin and chest."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 9.95825,
+            "end": 10.15825
+          },
+          "review_scope": {
+            "start": 9.95825,
+            "end": 10.15825
+          }
+        },
+        {
+          "issue_id": "V0019_01",
+          "event_id": "V0019",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0019",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "state",
+            "start": 10.05825,
+            "end": 10.75825,
+            "proposed_action": "He keeps both open palms held in front of his face with fingers spread."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 10.05825,
+            "end": 10.75825
+          },
+          "review_scope": {
+            "start": 10.05825,
+            "end": 10.75825
+          }
+        },
+        {
+          "issue_id": "V0020_01",
+          "event_id": "V0020",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0020",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "motion",
+            "start": 10.15825,
+            "end": 11.55825,
+            "proposed_action": "He rapidly alternates open-hand blocks/parries at his face with straight right punches in a fast cycle."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 10.15825,
+            "end": 11.55825
+          },
+          "review_scope": {
+            "start": 10.15825,
+            "end": 11.55825
+          }
+        },
+        {
+          "issue_id": "V0021_01",
+          "event_id": "V0021",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0021",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "motion",
+            "start": 10.85825,
+            "end": 11.35825,
+            "proposed_action": "He sweeps his open hands across each other in front of his chest once more."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 10.85825,
+            "end": 11.35825
+          },
+          "review_scope": {
+            "start": 10.85825,
+            "end": 11.35825
+          }
+        },
+        {
+          "issue_id": "V0023_01",
+          "event_id": "V0023",
+          "actor_id": "C002-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0023",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "motion",
+            "start": 11.85825,
+            "end": 12.25825
+          },
+          "disputed_point": {
+            "question": "Which leg is raised for the second knee lift?",
+            "start": 11.85825,
+            "end": 12.25825
+          },
+          "review_scope": {
+            "start": 11.85825,
+            "end": 12.25825
+          }
+        },
+        {
+          "issue_id": "V0023_02",
+          "event_id": "V0023",
+          "actor_id": "C002-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0023",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "motion",
+            "start": 11.85825,
+            "end": 12.25825
+          },
+          "disputed_point": {
+            "question": "What is the hand configuration during the second knee lift?",
+            "start": 11.85825,
+            "end": 12.25825
+          },
+          "review_scope": {
+            "start": 11.85825,
+            "end": 12.25825
+          }
+        },
+        {
+          "issue_id": "V0024_01",
+          "event_id": "V0024",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0024",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "gesture",
+            "start": 11.85825,
+            "end": 12.35825,
+            "proposed_action": "He holds his left hand up open-palmed beside his head while the right leg kicks."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 11.85825,
+            "end": 12.35825
+          },
+          "review_scope": {
+            "start": 11.85825,
+            "end": 12.35825
+          }
+        },
+        {
+          "issue_id": "V0025_01",
+          "event_id": "V0025",
+          "actor_id": "C002-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0025",
+            "actor_id": "C002-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him.",
+            "kind": "motion",
+            "start": 12.35825,
+            "end": 12.55825
+          },
+          "disputed_point": {
+            "question": "Are the hands open or in fists at the end?",
+            "start": 12.35825,
+            "end": 12.55825
+          },
+          "review_scope": {
+            "start": 12.35825,
+            "end": 12.55825
+          }
+        },
+        {
+          "issue_id": "V0028_01",
+          "event_id": "V0028",
+          "actor_id": "C003-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0028",
+            "actor_id": "C003-P1",
+            "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot, on red gym mats.",
+            "kind": "motion",
+            "start": 13.96275,
+            "end": 14.66275
+          },
+          "disputed_point": {
+            "question": "Does he remain static in the side stance or take forward steps?",
+            "start": 13.96275,
+            "end": 14.66275
+          },
+          "review_scope": {
+            "start": 13.96275,
+            "end": 14.66275
+          }
+        }
+      ]
+    },
+    {
+      "id": "G003",
+      "start": 14.0,
+      "end": 21.896875,
+      "issues": [
+        {
+          "issue_id": "V0030_01",
+          "event_id": "V0030",
+          "actor_id": "C003-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0030",
+            "actor_id": "C003-P1",
+            "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot, on red gym mats.",
+            "kind": "motion",
+            "start": 15.76275,
+            "end": 16.66275
+          },
+          "disputed_point": {
+            "question": "Which leg is used for the first kick in this shot?",
+            "start": 15.76275,
+            "end": 16.66275
+          },
+          "review_scope": {
+            "start": 15.76275,
+            "end": 16.66275
+          }
+        },
+        {
+          "issue_id": "V0031_01",
+          "event_id": "V0031",
+          "actor_id": "C003-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0031",
+            "actor_id": "C003-P1",
+            "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot, on red gym mats.",
+            "kind": "motion",
+            "start": 16.66275,
+            "end": 17.66275
+          },
+          "disputed_point": {
+            "question": "Which leg is used for the second kick in this shot?",
+            "start": 16.66275,
+            "end": 17.66275
+          },
+          "review_scope": {
+            "start": 16.66275,
+            "end": 17.66275
+          }
+        },
+        {
+          "issue_id": "V0032_01",
+          "event_id": "V0032",
+          "actor_id": "C003-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0032",
+            "actor_id": "C003-P1",
+            "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot, on red gym mats.",
+            "kind": "state",
+            "start": 17.66275,
+            "end": 17.93275,
+            "proposed_action": "He settles back into a stance with both hands raised near his face, ending the sequence in the guard posture."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 17.66275,
+            "end": 17.93275
+          },
+          "review_scope": {
+            "start": 17.66275,
+            "end": 17.93275
+          }
+        },
+        {
+          "issue_id": "V0033_01",
+          "event_id": "V0033",
+          "actor_id": "C004-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0033",
+            "actor_id": "C004-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt with white lettering and a small lavalier microphone clipped to the collar, standing in profile against a brick wall with a red-and-black training dummy to his left.",
+            "kind": "motion",
+            "start": 17.934583333333332,
+            "end": 18.534583333333334,
+            "proposed_action": "The man's right arm extends forward and then retracts back toward his face."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 17.934583333333332,
+            "end": 18.534583333333334
+          },
+          "review_scope": {
+            "start": 17.934583333333332,
+            "end": 18.534583333333334
+          }
+        },
+        {
+          "issue_id": "V0034_01",
+          "event_id": "V0034",
+          "actor_id": "C004-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0034",
+            "actor_id": "C004-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt with white lettering and a small lavalier microphone clipped to the collar, standing in profile against a brick wall with a red-and-black training dummy to his left.",
+            "kind": "motion",
+            "start": 17.934583333333332,
+            "end": 18.934583333333332,
+            "proposed_action": "The man alternately shoots one fist forward and pulls it back toward his face in a fast repeating cycle."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 17.934583333333332,
+            "end": 18.934583333333332
+          },
+          "review_scope": {
+            "start": 17.934583333333332,
+            "end": 18.934583333333332
+          }
+        },
+        {
+          "issue_id": "V0035_01",
+          "event_id": "V0035",
+          "actor_id": "C004-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0035",
+            "actor_id": "C004-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt with white lettering and a small lavalier microphone clipped to the collar, standing in profile against a brick wall with a red-and-black training dummy to his left.",
+            "kind": "motion",
+            "start": 18.83458333333333,
+            "end": 19.534583333333334
+          },
+          "disputed_point": {
+            "question": "What is the arm position when the back faces the camera?",
+            "start": 18.934583333333332,
+            "end": 19.2
+          },
+          "review_scope": {
+            "start": 18.934583333333332,
+            "end": 19.2
+          }
+        },
+        {
+          "issue_id": "V0037_01",
+          "event_id": "V0037",
+          "actor_id": "C004-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0037",
+            "actor_id": "C004-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt with white lettering and a small lavalier microphone clipped to the collar, standing in profile against a brick wall with a red-and-black training dummy to his left.",
+            "kind": "gesture",
+            "start": 20.13458333333333,
+            "end": 20.934583333333332,
+            "proposed_action": "The man unclenches his fists and moves his open hands to meet in front of his mouth."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 20.13458333333333,
+            "end": 20.934583333333332
+          },
+          "review_scope": {
+            "start": 20.13458333333333,
+            "end": 20.934583333333332
+          }
+        },
+        {
+          "issue_id": "V0038_01",
+          "event_id": "V0038",
+          "actor_id": "C004-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0038",
+            "actor_id": "C004-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt with white lettering and a small lavalier microphone clipped to the collar, standing in profile against a brick wall with a red-and-black training dummy to his left.",
+            "kind": "motion",
+            "start": 20.534583333333334,
+            "end": 21.83458333333333,
+            "proposed_action": "The man moves his two fists together so the hands meet and rub in front of his face, ending with fingers spread."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 20.534583333333334,
+            "end": 21.83458333333333
+          },
+          "review_scope": {
+            "start": 20.534583333333334,
+            "end": 21.83458333333333
+          }
+        },
+        {
+          "issue_id": "V0039_01",
+          "event_id": "V0039",
+          "actor_id": "C004-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0039",
+            "actor_id": "C004-P1",
+            "actor": "Man with short dark hair wearing a red t-shirt with white lettering and a small lavalier microphone clipped to the collar, standing in profile against a brick wall with a red-and-black training dummy to his left.",
+            "kind": "state",
+            "start": 20.934583333333332,
+            "end": 21.734583333333333,
+            "proposed_action": "The man keeps his open hands pressed together beside his mouth, fingers interlaced or touching, posture unchanged."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 20.934583333333332,
+            "end": 21.734583333333333
+          },
+          "review_scope": {
+            "start": 20.934583333333332,
+            "end": 21.734583333333333
+          }
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "issue_id": "V0003_01",
+      "fragment_id": "V0003_01",
+      "window_id": "G001",
+      "review_scope": [
+        1.7,
+        2.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0004_01",
+      "fragment_id": "V0004_01",
+      "window_id": "G001",
+      "review_scope": [
+        2.9,
+        3.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0005_01",
+      "fragment_id": "V0005_01",
+      "window_id": "G001",
+      "review_scope": [
+        3.9,
+        4.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0006_01",
+      "fragment_id": "V0006_01",
+      "window_id": "G001",
+      "review_scope": [
+        4.9,
+        5.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0010_01",
+      "fragment_id": "V0010_01",
+      "window_id": "G002",
+      "review_scope": [
+        8.25825,
+        12.55825
+      ],
+      "missing_left_context_seconds": 1.7417499999999997,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0011_01",
+      "fragment_id": "V0011_01",
+      "window_id": "G001",
+      "review_scope": [
+        8.35825,
+        8.55825
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 1.5582499999999992
+    },
+    {
+      "issue_id": "V0013_01",
+      "fragment_id": "V0013_01",
+      "window_id": "G002",
+      "review_scope": [
+        8.85825,
+        9.05825
+      ],
+      "missing_left_context_seconds": 1.14175,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0014_01",
+      "fragment_id": "V0014_01",
+      "window_id": "G002",
+      "review_scope": [
+        9.05825,
+        9.35825
+      ],
+      "missing_left_context_seconds": 0.9417500000000008,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0016_01",
+      "fragment_id": "V0016_01",
+      "window_id": "G002",
+      "review_scope": [
+        9.55825,
+        9.95825
+      ],
+      "missing_left_context_seconds": 0.44175000000000075,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0016_02",
+      "fragment_id": "V0016_02",
+      "window_id": "G002",
+      "review_scope": [
+        9.55825,
+        9.95825
+      ],
+      "missing_left_context_seconds": 0.44175000000000075,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0017_01",
+      "fragment_id": "V0017_01",
+      "window_id": "G002",
+      "review_scope": [
+        9.55825,
+        9.95825
+      ],
+      "missing_left_context_seconds": 0.44175000000000075,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0018_01",
+      "fragment_id": "V0018_01",
+      "window_id": "G002",
+      "review_scope": [
+        9.95825,
+        10.15825
+      ],
+      "missing_left_context_seconds": 0.0417500000000004,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0019_01",
+      "fragment_id": "V0019_01",
+      "window_id": "G002",
+      "review_scope": [
+        10.05825,
+        10.75825
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0020_01",
+      "fragment_id": "V0020_01",
+      "window_id": "G002",
+      "review_scope": [
+        10.15825,
+        11.55825
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0021_01",
+      "fragment_id": "V0021_01",
+      "window_id": "G002",
+      "review_scope": [
+        10.85825,
+        11.35825
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0023_01",
+      "fragment_id": "V0023_01",
+      "window_id": "G002",
+      "review_scope": [
+        11.85825,
+        12.25825
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0023_02",
+      "fragment_id": "V0023_02",
+      "window_id": "G002",
+      "review_scope": [
+        11.85825,
+        12.25825
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0024_01",
+      "fragment_id": "V0024_01",
+      "window_id": "G002",
+      "review_scope": [
+        11.85825,
+        12.35825
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0025_01",
+      "fragment_id": "V0025_01",
+      "window_id": "G002",
+      "review_scope": [
+        12.35825,
+        12.55825
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0028_01",
+      "fragment_id": "V0028_01",
+      "window_id": "G002",
+      "review_scope": [
+        13.96275,
+        14.66275
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.6627500000000026
+    },
+    {
+      "issue_id": "V0030_01",
+      "fragment_id": "V0030_01",
+      "window_id": "G003",
+      "review_scope": [
+        15.76275,
+        16.66275
+      ],
+      "missing_left_context_seconds": 1.2372499999999995,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0031_01",
+      "fragment_id": "V0031_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.66275,
+        17.66275
+      ],
+      "missing_left_context_seconds": 0.33725000000000094,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0032_01",
+      "fragment_id": "V0032_01",
+      "window_id": "G003",
+      "review_scope": [
+        17.66275,
+        17.93275
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0033_01",
+      "fragment_id": "V0033_01",
+      "window_id": "G003",
+      "review_scope": [
+        17.934583333333332,
+        18.534583333333334
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0034_01",
+      "fragment_id": "V0034_01",
+      "window_id": "G003",
+      "review_scope": [
+        17.934583333333332,
+        18.934583333333332
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0035_01",
+      "fragment_id": "V0035_01",
+      "window_id": "G003",
+      "review_scope": [
+        18.934583333333332,
+        19.2
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0037_01",
+      "fragment_id": "V0037_01",
+      "window_id": "G003",
+      "review_scope": [
+        20.13458333333333,
+        20.934583333333332
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0038_01",
+      "fragment_id": "V0038_01",
+      "window_id": "G003",
+      "review_scope": [
+        20.534583333333334,
+        21.83458333333333
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0039_01",
+      "fragment_id": "V0039_01",
+      "window_id": "G003",
+      "review_scope": [
+        20.934583333333332,
+        21.734583333333333
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    }
+  ],
+  "issue_count": 29,
+  "request_count": 3,
+  "prior_verdicts_supplied": false,
+  "input": "native_silent_video",
+  "timestamp_basis": "processing_video_seconds",
+  "all_pending_issues_included": true
+}

@@ -1,0 +1,57 @@
+{
+  "event_id": "V0011",
+  "status": "unresolved",
+  "keep_event": true,
+  "final_label": "P1's second lunge begins at ~9.4 s",
+  "final_observation": "The second lunge clearly develops by 9.4–9.5 s, but at 10 fps the 9.3–9.4 s boundary frames show P1 still in his upright stance with no decisive forward step, so the exact onset between 9.3 s and 9.4 s cannot be distinguished; the lunge is retained with onset placed at ~9.4 s.",
+  "evidence": "Frame at ~9.3 s shows P1 still standing; the deep lunge is visible by ~9.5 s, leaving the 9.3–9.4 s onset indeterminate.",
+  "evidence_times": [
+    9.3,
+    9.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1's second lunge begin at 9.3 as trial 1 reports or at 9.4 as trial 2 reports?",
+    "start": 9.3,
+    "end": 9.4,
+    "alternatives": [
+      "Trial 1: lunge 9.3–10.2. Trial 2: lunge 9.4–10.2."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0011_01",
+  "source_window_seconds": [
+    2.8,
+    12.8
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G004",
+      "source_window_seconds": [
+        2.8,
+        12.8
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G004/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0011_01",
+      "event_id": "V0011",
+      "status": "unresolved",
+      "keep_event": true,
+      "final_label": "P1's second lunge begins at ~9.4 s",
+      "final_observation": "The second lunge clearly develops by 9.4–9.5 s, but at 10 fps the 9.3–9.4 s boundary frames show P1 still in his upright stance with no decisive forward step, so the exact onset between 9.3 s and 9.4 s cannot be distinguished; the lunge is retained with onset placed at ~9.4 s.",
+      "evidence": "Frame at ~9.3 s shows P1 still standing; the deep lunge is visible by ~9.5 s, leaving the 9.3–9.4 s onset indeterminate.",
+      "evidence_times": [
+        9.3,
+        9.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G004/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,480 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 8,
+  "excluded_event_ids": [],
+  "resolutions": [
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Man raises right hand with curled fingers in a small up-and-down shaking gesture",
+      "final_observation": "During the raised-hand portion, the man's fingers are curled into a loose hand shape with a small up-and-down shaking motion, not an open flat palm.",
+      "evidence": "At 1.3s the raised right hand shows curled fingers; at 1.6s the hand is in a similar curled position slightly higher; at 1.9s the curled hand persists with minor vertical displacement indicating a shaking motion.",
+      "evidence_times": [
+        1.3,
+        1.6,
+        1.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "During the raised-hand portion of this gesture, is the palm open and flat, or are the fingers curled with a small up-and-down shaking motion?",
+        "start": 1.1,
+        "end": 2.0,
+        "alternatives": [
+          "Trial 1: palm open and held still at chest level.",
+          "Trial 2: fingers curled with a small up-and-down shake at shoulder height."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Man raises right hand with curled fingers in a small up-and-down shaking gesture",
+          "final_observation": "During the raised-hand portion, the man's fingers are curled into a loose hand shape with a small up-and-down shaking motion, not an open flat palm.",
+          "evidence": "At 1.3s the raised right hand shows curled fingers; at 1.6s the hand is in a similar curled position slightly higher; at 1.9s the curled hand persists with minor vertical displacement indicating a shaking motion.",
+          "evidence_times": [
+            1.3,
+            1.6,
+            1.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 tilts his head sideways so his face comes close to P2's head",
+      "final_observation": "The man tilts his head to his right, bringing his face into close proximity with the woman's head/temple area during the embrace.",
+      "evidence": "At 4.9s the man's head is clearly tilted sideways toward the woman with his face near her head; at 5.2s the close head-to-head position is maintained before rotation begins.",
+      "evidence_times": [
+        4.9,
+        5.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 4.6,
+        "end": 5.5
+      },
+      "folder": "V0005_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 tilts his head sideways so his face comes close to P2's head",
+          "final_observation": "The man tilts his head to his right, bringing his face into close proximity with the woman's head/temple area during the embrace.",
+          "evidence": "At 4.9s the man's head is clearly tilted sideways toward the woman with his face near her head; at 5.2s the close head-to-head position is maintained before rotation begins.",
+          "evidence_times": [
+            4.9,
+            5.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The couple's turn begins at approximately 5.5 seconds",
+      "final_observation": "At 5.2s the couple remains stationary in the close embrace with no rotational movement; by 5.5s the woman's body has started to pivot, marking the beginning of the turn.",
+      "evidence": "At 5.2s (frame 12) the couple is still in the static close embrace with no change in orientation; at 5.5s (frame 13) the woman's back begins rotating away, indicating the turn has started.",
+      "evidence_times": [
+        5.2,
+        5.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the turn begin at 5.2 or 5.5 seconds?",
+        "start": 5.2,
+        "end": 5.5,
+        "alternatives": [
+          "Trial 1: turn starts at 5.2 s.",
+          "Trial 2: turn starts at 5.5 s."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The couple's turn begins at approximately 5.5 seconds",
+          "final_observation": "At 5.2s the couple remains stationary in the close embrace with no rotational movement; by 5.5s the woman's body has started to pivot, marking the beginning of the turn.",
+          "evidence": "At 5.2s (frame 12) the couple is still in the static close embrace with no change in orientation; at 5.5s (frame 13) the woman's back begins rotating away, indicating the turn has started.",
+          "evidence_times": [
+            5.2,
+            5.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The turn ends at approximately 9.0 seconds",
+      "final_observation": "The rotational movement is still ongoing at 8.0s and continues through 8.6s; the couple reaches a stationary final orientation around 8.9-9.1s, so the turn ends closer to 9.0s rather than 8.0s.",
+      "evidence": "At 8.0s (frame 19) the man's back is still shifting in rotation; at 8.6s (frame 21) slight rotation persists; at 9.1s (frame 23) the couple is fully stationary in the final position.",
+      "evidence_times": [
+        8.0,
+        8.6,
+        9.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the turn end at 8.0 or 9.0 seconds?",
+        "start": 8.0,
+        "end": 9.0,
+        "alternatives": [
+          "Trial 1: turn ends at 9.0 s.",
+          "Trial 2: turn ends at 8.0 s."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0006_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_02",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The turn ends at approximately 9.0 seconds",
+          "final_observation": "The rotational movement is still ongoing at 8.0s and continues through 8.6s; the couple reaches a stationary final orientation around 8.9-9.1s, so the turn ends closer to 9.0s rather than 8.0s.",
+          "evidence": "At 8.0s (frame 19) the man's back is still shifting in rotation; at 8.6s (frame 21) slight rotation persists; at 9.1s (frame 23) the couple is fully stationary in the final position.",
+          "evidence_times": [
+            8.0,
+            8.6,
+            9.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P2 shifts her feet, lifting and repositioning one foot slightly while remaining in the hold.",
+      "final_observation": "During the stationary embrace with the man's back to the camera, the woman's feet visibly move: a heel lifts and one foot is repositioned/crossed relative to the other across the interval, while both partners stay in the hold.",
+      "evidence": "Frames show the woman's feet changing configuration (heel raised, foot slid and crossed) while the couple remains in embrace with the man's back to the camera.",
+      "evidence_times": [
+        9.8,
+        10.2,
+        10.5,
+        11.0,
+        11.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 9.8,
+        "end": 11.6
+      },
+      "folder": "V0008_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P2 shifts her feet, lifting and repositioning one foot slightly while remaining in the hold.",
+          "final_observation": "During the stationary embrace with the man's back to the camera, the woman's feet visibly move: a heel lifts and one foot is repositioned/crossed relative to the other across the interval, while both partners stay in the hold.",
+          "evidence": "Frames show the woman's feet changing configuration (heel raised, foot slid and crossed) while the couple remains in embrace with the man's back to the camera.",
+          "evidence_times": [
+            9.8,
+            10.2,
+            10.5,
+            11.0,
+            11.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Man stands in pose with woman's back to camera, right hand on her back, joined hands raised",
+      "final_observation": "From 16.2 to 18.5 the couple holds a stationary embrace: the woman's back faces the camera, the man's right hand rests on her back (with a brief downward point in between), and their clasped hands are raised at head height.",
+      "evidence": "Wide shot shows woman's back to camera and man's right hand on her back with raised clasped hands; pose stable across the interval.",
+      "evidence_times": [
+        16.2,
+        16.5,
+        18.0,
+        18.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.2,
+        "end": 18.5
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Man stands in pose with woman's back to camera, right hand on her back, joined hands raised",
+          "final_observation": "From 16.2 to 18.5 the couple holds a stationary embrace: the woman's back faces the camera, the man's right hand rests on her back (with a brief downward point in between), and their clasped hands are raised at head height.",
+          "evidence": "Wide shot shows woman's back to camera and man's right hand on her back with raised clasped hands; pose stable across the interval.",
+          "evidence_times": [
+            16.2,
+            16.5,
+            18.0,
+            18.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Turn completed fully before the close-up cut",
+      "final_observation": "Within 21.0-21.5 the rotation is finished, with the woman's back squarely toward the camera in a held pose; the close-up cut occurs only after ~21.6, so it does not interrupt the turn.",
+      "evidence": "Frames at 21.0, 21.2, 21.5 show the completed back-to-camera orientation; the feet close-up first appears at 21.7.",
+      "evidence_times": [
+        21.0,
+        21.2,
+        21.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the turn completed fully, or is it interrupted by the close-up cut?",
+        "start": 21.0,
+        "end": 21.5,
+        "alternatives": [
+          "Trial 1: the couple begins turning and the close-up cut interrupts the motion before completion.",
+          "Trial 2: P1 rotates through a full turn and ends facing the camera with P2's back turned toward it."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0012_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Turn completed fully before the close-up cut",
+          "final_observation": "Within 21.0-21.5 the rotation is finished, with the woman's back squarely toward the camera in a held pose; the close-up cut occurs only after ~21.6, so it does not interrupt the turn.",
+          "evidence": "Frames at 21.0, 21.2, 21.5 show the completed back-to-camera orientation; the feet close-up first appears at 21.7.",
+          "evidence_times": [
+            21.0,
+            21.2,
+            21.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Foot close-up begins around 21.6-21.7",
+      "final_observation": "The full-body wide shot ends by 21.5 and the feet close-up is already on screen at 21.7, so the close-up starts near 21.6-21.7 rather than at 22.2.",
+      "evidence": "21.5 still wide shot; 21.7, 22.0, 22.2 show the cropped view of shoes and lower legs.",
+      "evidence_times": [
+        21.7,
+        22.0,
+        22.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the foot close-up begin at 21.6 or 22.2 seconds?",
+        "start": 21.6,
+        "end": 22.2,
+        "alternatives": [
+          "Trial 1: close-up begins at 21.6 s.",
+          "Trial 2: first foot movement observed at 22.2 s."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Foot close-up begins around 21.6-21.7",
+          "final_observation": "The full-body wide shot ends by 21.5 and the feet close-up is already on screen at 21.7, so the close-up starts near 21.6-21.7 rather than at 22.2.",
+          "evidence": "21.5 still wide shot; 21.7, 22.0, 22.2 show the cropped view of shoes and lower legs.",
+          "evidence_times": [
+            21.7,
+            22.0,
+            22.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

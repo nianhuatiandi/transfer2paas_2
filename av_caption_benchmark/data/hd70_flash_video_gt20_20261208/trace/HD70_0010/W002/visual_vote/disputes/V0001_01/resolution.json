@@ -1,0 +1,61 @@
+{
+  "event_id": "V0001",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Right hand planted, left arm extended",
+  "final_observation": "At the start of the floor push-up she plants her right hand on the floor for support while extending her left arm out to the side.",
+  "evidence": "Frames show her back to the camera with the hand on the floor on the image right (her right hand) and the other arm stretched out to the image left; when she rotates to face the camera at 0.9s the planted hand is on the image left, confirming it is her right hand.",
+  "evidence_times": [
+    0.0,
+    0.2,
+    0.5,
+    0.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Which hand is planted and which arm is extended at the start of the push-up?",
+    "start": 0.0,
+    "end": 0.5,
+    "alternatives": [
+      "Trial 2 specifies the right hand is planted and the left arm is extended backward; Trial 1 only says 'one hand planted and the other arm extended' without specifying sides."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0001_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0001_01",
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right hand planted, left arm extended",
+      "final_observation": "At the start of the floor push-up she plants her right hand on the floor for support while extending her left arm out to the side.",
+      "evidence": "Frames show her back to the camera with the hand on the floor on the image right (her right hand) and the other arm stretched out to the image left; when she rotates to face the camera at 0.9s the planted hand is on the image left, confirming it is her right hand.",
+      "evidence_times": [
+        0.0,
+        0.2,
+        0.5,
+        0.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

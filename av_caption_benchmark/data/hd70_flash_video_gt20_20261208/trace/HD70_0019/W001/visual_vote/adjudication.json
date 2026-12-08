@@ -1,0 +1,3170 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 53,
+  "excluded_event_ids": [],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "rocking step with guard/extended arm alternation",
+      "final_observation": "During the rocking step the center man holds one arm bent up protecting the face/shoulder while the other arm extends downward and outward, the arms swinging between guard and extended as the weight shifts side to side.",
+      "evidence": "Frames show P1 with one hand raised near the face and the other arm extended down/out (e.g. 0.0, 1.5, 3.0) and both arms spread wide at the weight-shift extremes (e.g. 1.0, 2.5, 4.0).",
+      "evidence_times": [
+        0.0,
+        1.5,
+        3.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What is the arm configuration during the rocking step?",
+        "start": 0.0,
+        "end": 4.0,
+        "alternatives": [
+          "Both hands kept up near the face with arms bent, guarding the upper body throughout.",
+          "Right forearm held horizontally across the face in the lunge phase, both arms extended down and out to the sides in the wide-stance phase."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "rocking step with guard/extended arm alternation",
+          "final_observation": "During the rocking step the center man holds one arm bent up protecting the face/shoulder while the other arm extends downward and outward, the arms swinging between guard and extended as the weight shifts side to side.",
+          "evidence": "Frames show P1 with one hand raised near the face and the other arm extended down/out (e.g. 0.0, 1.5, 3.0) and both arms spread wide at the weight-shift extremes (e.g. 1.0, 2.5, 4.0).",
+          "evidence_times": [
+            0.0,
+            1.5,
+            3.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "rocking step with guard/extended arm alternation",
+      "final_observation": "During the rocking step the left man holds one arm bent up protecting the face/shoulder while the other arm extends downward and outward, the arms swinging between guard and extended as the weight shifts side to side.",
+      "evidence": "Frames show P2 with one hand raised near the face and the other arm extended down/out (e.g. 0.0, 1.5, 3.0) and both arms spread wide at the weight-shift extremes (e.g. 1.0, 2.5, 4.0).",
+      "evidence_times": [
+        0.0,
+        1.5,
+        3.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What is the arm configuration during the rocking step?",
+        "start": 0.0,
+        "end": 4.0,
+        "alternatives": [
+          "Both hands kept up near the face with arms bent.",
+          "Right forearm raised across the face in the lunge, both arms extended down and out to the sides in the wide stance."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0002_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0002_01",
+          "event_id": "V0002",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "rocking step with guard/extended arm alternation",
+          "final_observation": "During the rocking step the left man holds one arm bent up protecting the face/shoulder while the other arm extends downward and outward, the arms swinging between guard and extended as the weight shifts side to side.",
+          "evidence": "Frames show P2 with one hand raised near the face and the other arm extended down/out (e.g. 0.0, 1.5, 3.0) and both arms spread wide at the weight-shift extremes (e.g. 1.0, 2.5, 4.0).",
+          "evidence_times": [
+            0.0,
+            1.5,
+            3.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "rocking step with guard/extended arm alternation",
+      "final_observation": "During the rocking step the right man holds one arm bent up protecting the face/shoulder while the other arm extends downward and outward, the arms swinging between guard and extended as the weight shifts side to side.",
+      "evidence": "Frames show P3 with one hand raised near the face and the other arm extended down/out (e.g. 0.0, 1.5, 3.0) and both arms spread wide at the weight-shift extremes (e.g. 1.0, 2.5, 4.0).",
+      "evidence_times": [
+        0.0,
+        1.5,
+        3.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What is the arm configuration during the rocking step?",
+        "start": 0.0,
+        "end": 4.0,
+        "alternatives": [
+          "Hands raised in front of the face with arms bent.",
+          "Right forearm across the face in the lunge, both arms extended down and out in the wide stance."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "rocking step with guard/extended arm alternation",
+          "final_observation": "During the rocking step the right man holds one arm bent up protecting the face/shoulder while the other arm extends downward and outward, the arms swinging between guard and extended as the weight shifts side to side.",
+          "evidence": "Frames show P3 with one hand raised near the face and the other arm extended down/out (e.g. 0.0, 1.5, 3.0) and both arms spread wide at the weight-shift extremes (e.g. 1.0, 2.5, 4.0).",
+          "evidence_times": [
+            0.0,
+            1.5,
+            3.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "pivot into side stance ends",
+      "final_observation": "The center man's pivot into the side stance is complete by about 4.8 seconds, when his body is fully side-on with both arms extended horizontally; the kick then begins.",
+      "evidence": "At 4.7 P1 is mid-turn, at 4.8 he is side-on with arms extended horizontally, and at 5.0 the leg rises into the kick.",
+      "evidence_times": [
+        4.7,
+        4.8,
+        5.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the pivot into the side stance end?",
+        "start": 4.8,
+        "end": 5.0,
+        "alternatives": [
+          "Ends at 5.0 seconds.",
+          "Ends at 4.8 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "pivot into side stance ends",
+          "final_observation": "The center man's pivot into the side stance is complete by about 4.8 seconds, when his body is fully side-on with both arms extended horizontally; the kick then begins.",
+          "evidence": "At 4.7 P1 is mid-turn, at 4.8 he is side-on with arms extended horizontally, and at 5.0 the leg rises into the kick.",
+          "evidence_times": [
+            4.7,
+            4.8,
+            5.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "pivot into side stance ends",
+      "final_observation": "The left man's pivot into the side stance is complete by about 4.8 seconds, when his body is fully side-on with both arms extended horizontally; the kick then begins.",
+      "evidence": "At 4.7 P2 is mid-turn, at 4.8 he is side-on with arms extended horizontally, and at 5.0 the leg rises into the kick.",
+      "evidence_times": [
+        4.7,
+        4.8,
+        5.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the pivot into the side stance end?",
+        "start": 4.8,
+        "end": 5.0,
+        "alternatives": [
+          "Ends at 5.0 seconds.",
+          "Ends at 4.8 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0005_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "pivot into side stance ends",
+          "final_observation": "The left man's pivot into the side stance is complete by about 4.8 seconds, when his body is fully side-on with both arms extended horizontally; the kick then begins.",
+          "evidence": "At 4.7 P2 is mid-turn, at 4.8 he is side-on with arms extended horizontally, and at 5.0 the leg rises into the kick.",
+          "evidence_times": [
+            4.7,
+            4.8,
+            5.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "pivot into side stance ends",
+      "final_observation": "The right man's pivot into the side stance is complete by about 4.8 seconds, when his body is fully side-on with both arms extended horizontally; the kick then begins.",
+      "evidence": "At 4.7 P3 is mid-turn, at 4.8 he is side-on with arms extended horizontally, and at 5.0 the leg rises into the kick.",
+      "evidence_times": [
+        4.7,
+        4.8,
+        5.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the pivot into the side stance end?",
+        "start": 4.8,
+        "end": 5.0,
+        "alternatives": [
+          "Ends at 5.0 seconds.",
+          "Ends at 4.8 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "pivot into side stance ends",
+          "final_observation": "The right man's pivot into the side stance is complete by about 4.8 seconds, when his body is fully side-on with both arms extended horizontally; the kick then begins.",
+          "evidence": "At 4.7 P3 is mid-turn, at 4.8 he is side-on with arms extended horizontally, and at 5.0 the leg rises into the kick.",
+          "evidence_times": [
+            4.7,
+            4.8,
+            5.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "high kick begins and ends",
+      "final_observation": "The center man's high kick begins at about 5.0 seconds, reaches its peak around 5.2-5.5 seconds, and ends by about 5.7 seconds as the leg returns to the stance.",
+      "evidence": "Leg rises at 5.0, fully extended high at 5.2-5.5, descending at 5.7, back in stance at 5.8.",
+      "evidence_times": [
+        5.0,
+        5.2,
+        5.5,
+        5.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the high kick begin and end?",
+        "start": 4.8,
+        "end": 6.0,
+        "alternatives": [
+          "Begins at 5.0 and ends at 6.0 seconds.",
+          "Begins at 4.8 and ends at 5.8 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0007_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "high kick begins and ends",
+          "final_observation": "The center man's high kick begins at about 5.0 seconds, reaches its peak around 5.2-5.5 seconds, and ends by about 5.7 seconds as the leg returns to the stance.",
+          "evidence": "Leg rises at 5.0, fully extended high at 5.2-5.5, descending at 5.7, back in stance at 5.8.",
+          "evidence_times": [
+            5.0,
+            5.2,
+            5.5,
+            5.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arms extended for balance during kick",
+      "final_observation": "During the kick the center man spreads both arms outward horizontally for balance, then brings one arm back up into guard as the leg descends.",
+      "evidence": "Arms extended wide at 5.0-5.5, one arm returning to face guard at 5.7-5.8.",
+      "evidence_times": [
+        5.2,
+        5.5,
+        5.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What do the arms do during the kick?",
+        "start": 4.8,
+        "end": 6.0,
+        "alternatives": [
+          "Arms swing for balance with the torso leaning back.",
+          "Both arms come up bent beside the head."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0007_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_02",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "arms extended for balance during kick",
+          "final_observation": "During the kick the center man spreads both arms outward horizontally for balance, then brings one arm back up into guard as the leg descends.",
+          "evidence": "Arms extended wide at 5.0-5.5, one arm returning to face guard at 5.7-5.8.",
+          "evidence_times": [
+            5.2,
+            5.5,
+            5.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "high kick begins and ends",
+      "final_observation": "The left man's high kick begins at about 5.0 seconds, reaches its peak around 5.2-5.5 seconds, and ends by about 5.7 seconds as the leg returns to the stance.",
+      "evidence": "Leg rises at 5.0, fully extended high at 5.2-5.5, descending at 5.7, back in stance at 5.8.",
+      "evidence_times": [
+        5.0,
+        5.2,
+        5.5,
+        5.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the high kick begin and end?",
+        "start": 4.8,
+        "end": 6.0,
+        "alternatives": [
+          "Begins at 5.0 and ends at 6.0 seconds.",
+          "Begins at 4.8 and ends at 5.8 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0008_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "high kick begins and ends",
+          "final_observation": "The left man's high kick begins at about 5.0 seconds, reaches its peak around 5.2-5.5 seconds, and ends by about 5.7 seconds as the leg returns to the stance.",
+          "evidence": "Leg rises at 5.0, fully extended high at 5.2-5.5, descending at 5.7, back in stance at 5.8.",
+          "evidence_times": [
+            5.0,
+            5.2,
+            5.5,
+            5.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arms extended for balance during kick",
+      "final_observation": "During the kick the left man spreads both arms outward horizontally for balance, then brings one arm back up into guard as the leg descends.",
+      "evidence": "Arms extended wide at 5.0-5.5, one arm returning to face guard at 5.7-5.8.",
+      "evidence_times": [
+        5.2,
+        5.5,
+        5.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What do the arms do during the kick?",
+        "start": 4.8,
+        "end": 6.0,
+        "alternatives": [
+          "Arms swing for balance.",
+          "Both arms lift near the head."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0008_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_02",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "arms extended for balance during kick",
+          "final_observation": "During the kick the left man spreads both arms outward horizontally for balance, then brings one arm back up into guard as the leg descends.",
+          "evidence": "Arms extended wide at 5.0-5.5, one arm returning to face guard at 5.7-5.8.",
+          "evidence_times": [
+            5.2,
+            5.5,
+            5.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "high kick begins and ends",
+      "final_observation": "The right man's high kick begins at about 5.0 seconds, reaches its peak around 5.2-5.5 seconds, and ends by about 5.7 seconds as the leg returns to the stance.",
+      "evidence": "Leg rises at 5.0, fully extended high at 5.2-5.5, descending at 5.7, back in stance at 5.8.",
+      "evidence_times": [
+        5.0,
+        5.2,
+        5.5,
+        5.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the high kick begin and end?",
+        "start": 4.8,
+        "end": 6.0,
+        "alternatives": [
+          "Begins at 5.0 and ends at 6.0 seconds.",
+          "Begins at 4.8 and ends at 5.8 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "high kick begins and ends",
+          "final_observation": "The right man's high kick begins at about 5.0 seconds, reaches its peak around 5.2-5.5 seconds, and ends by about 5.7 seconds as the leg returns to the stance.",
+          "evidence": "Leg rises at 5.0, fully extended high at 5.2-5.5, descending at 5.7, back in stance at 5.8.",
+          "evidence_times": [
+            5.0,
+            5.2,
+            5.5,
+            5.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arms extended for balance during kick",
+      "final_observation": "During the kick the right man spreads both arms outward horizontally for balance, then brings one arm back up into guard as the leg descends.",
+      "evidence": "Arms extended wide at 5.0-5.5, one arm returning to face guard at 5.7-5.8.",
+      "evidence_times": [
+        5.2,
+        5.5,
+        5.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What do the arms do during the kick?",
+        "start": 4.8,
+        "end": 6.0,
+        "alternatives": [
+          "Arms swing for balance with torso leaning.",
+          "Both arms come up beside the head."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0009_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_02",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "arms extended for balance during kick",
+          "final_observation": "During the kick the right man spreads both arms outward horizontally for balance, then brings one arm back up into guard as the leg descends.",
+          "evidence": "Arms extended wide at 5.0-5.5, one arm returning to face guard at 5.7-5.8.",
+          "evidence_times": [
+            5.2,
+            5.5,
+            5.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second rocking segment begins and ends",
+      "final_observation": "The center man's second rocking segment begins at about 6.0 seconds after the kick and continues until about 9.4 seconds, when he starts turning sideways again.",
+      "evidence": "Rocking resumes at 6.0 and persists through 9.1, with the side pivot beginning at 9.4-9.6.",
+      "evidence_times": [
+        6.0,
+        7.5,
+        9.1,
+        9.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the second rocking segment begin and end?",
+        "start": 5.8,
+        "end": 9.5,
+        "alternatives": [
+          "Begins at 6.0 and ends at 9.5 seconds.",
+          "Begins at 5.8 and ends at 9.3 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "second rocking segment begins and ends",
+          "final_observation": "The center man's second rocking segment begins at about 6.0 seconds after the kick and continues until about 9.4 seconds, when he starts turning sideways again.",
+          "evidence": "Rocking resumes at 6.0 and persists through 9.1, with the side pivot beginning at 9.4-9.6.",
+          "evidence_times": [
+            6.0,
+            7.5,
+            9.1,
+            9.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "rocking step with guard/extended arm alternation",
+      "final_observation": "During the second rocking step the center man holds one arm bent up protecting the face/shoulder while the other arm extends downward and outward, the arms swinging between guard and extended as the weight shifts side to side.",
+      "evidence": "Frames show P1 with one hand raised near the face and the other arm extended down/out (e.g. 6.5, 7.5, 8.5) and both arms spread wide at the weight-shift extremes (e.g. 7.0, 8.0, 9.4).",
+      "evidence_times": [
+        6.5,
+        7.5,
+        8.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What is the arm configuration during this rocking step?",
+        "start": 5.8,
+        "end": 9.5,
+        "alternatives": [
+          "Hands stay raised in front of the face with arms bent.",
+          "Right forearm across the face in the lunge, both arms extended down and out in the wide stance."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0010_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_02",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "rocking step with guard/extended arm alternation",
+          "final_observation": "During the second rocking step the center man holds one arm bent up protecting the face/shoulder while the other arm extends downward and outward, the arms swinging between guard and extended as the weight shifts side to side.",
+          "evidence": "Frames show P1 with one hand raised near the face and the other arm extended down/out (e.g. 6.5, 7.5, 8.5) and both arms spread wide at the weight-shift extremes (e.g. 7.0, 8.0, 9.4).",
+          "evidence_times": [
+            6.5,
+            7.5,
+            8.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second rocking segment begins and ends",
+      "final_observation": "The left man's second rocking segment begins at about 6.0 seconds after the kick and continues until about 9.4 seconds, when he starts turning sideways again.",
+      "evidence": "Rocking resumes at 6.0 and persists through 9.1, with the side pivot beginning at 9.4-9.6.",
+      "evidence_times": [
+        6.0,
+        7.5,
+        9.1,
+        9.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the second rocking segment begin and end?",
+        "start": 5.8,
+        "end": 9.5,
+        "alternatives": [
+          "Begins at 6.0 and ends at 9.5 seconds.",
+          "Begins at 5.8 and ends at 9.3 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0011_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "second rocking segment begins and ends",
+          "final_observation": "The left man's second rocking segment begins at about 6.0 seconds after the kick and continues until about 9.4 seconds, when he starts turning sideways again.",
+          "evidence": "Rocking resumes at 6.0 and persists through 9.1, with the side pivot beginning at 9.4-9.6.",
+          "evidence_times": [
+            6.0,
+            7.5,
+            9.1,
+            9.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "rocking step with guard/extended arm alternation",
+      "final_observation": "During the second rocking step the left man holds one arm bent up protecting the face/shoulder while the other arm extends downward and outward, the arms swinging between guard and extended as the weight shifts side to side.",
+      "evidence": "Frames show P2 with one hand raised near the face and the other arm extended down/out (e.g. 6.5, 7.5, 8.5) and both arms spread wide at the weight-shift extremes (e.g. 7.0, 8.0, 9.4).",
+      "evidence_times": [
+        6.5,
+        7.5,
+        8.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What is the arm configuration during this rocking step?",
+        "start": 5.8,
+        "end": 9.5,
+        "alternatives": [
+          "Hands raised toward the face with arms bent.",
+          "Right forearm across the face in the lunge, both arms extended down and out in the wide stance."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0011_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_02",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "rocking step with guard/extended arm alternation",
+          "final_observation": "During the second rocking step the left man holds one arm bent up protecting the face/shoulder while the other arm extends downward and outward, the arms swinging between guard and extended as the weight shifts side to side.",
+          "evidence": "Frames show P2 with one hand raised near the face and the other arm extended down/out (e.g. 6.5, 7.5, 8.5) and both arms spread wide at the weight-shift extremes (e.g. 7.0, 8.0, 9.4).",
+          "evidence_times": [
+            6.5,
+            7.5,
+            8.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second rocking segment begins and ends",
+      "final_observation": "The right man's second rocking segment begins at about 6.0 seconds after the kick and continues until about 9.4 seconds, when he starts turning sideways again.",
+      "evidence": "Rocking resumes at 6.0 and persists through 9.1, with the side pivot beginning at 9.4-9.6.",
+      "evidence_times": [
+        6.0,
+        7.5,
+        9.1,
+        9.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the second rocking segment begin and end?",
+        "start": 5.8,
+        "end": 9.5,
+        "alternatives": [
+          "Begins at 6.0 and ends at 9.5 seconds.",
+          "Begins at 5.8 and ends at 9.3 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0012_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "second rocking segment begins and ends",
+          "final_observation": "The right man's second rocking segment begins at about 6.0 seconds after the kick and continues until about 9.4 seconds, when he starts turning sideways again.",
+          "evidence": "Rocking resumes at 6.0 and persists through 9.1, with the side pivot beginning at 9.4-9.6.",
+          "evidence_times": [
+            6.0,
+            7.5,
+            9.1,
+            9.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "rocking step with guard/extended arm alternation",
+      "final_observation": "During the second rocking step the right man holds one arm bent up protecting the face/shoulder while the other arm extends downward and outward, the arms swinging between guard and extended as the weight shifts side to side.",
+      "evidence": "Frames show P3 with one hand raised near the face and the other arm extended down/out (e.g. 6.5, 7.5, 8.5) and both arms spread wide at the weight-shift extremes (e.g. 7.0, 8.0, 9.4).",
+      "evidence_times": [
+        6.5,
+        7.5,
+        8.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What is the arm configuration during this rocking step?",
+        "start": 5.8,
+        "end": 9.5,
+        "alternatives": [
+          "Hands raised in front of the face.",
+          "Right forearm across the face in the lunge, both arms extended down and out in the wide stance."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0012_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0012_02",
+          "event_id": "V0012",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "rocking step with guard/extended arm alternation",
+          "final_observation": "During the second rocking step the right man holds one arm bent up protecting the face/shoulder while the other arm extends downward and outward, the arms swinging between guard and extended as the weight shifts side to side.",
+          "evidence": "Frames show P3 with one hand raised near the face and the other arm extended down/out (e.g. 6.5, 7.5, 8.5) and both arms spread wide at the weight-shift extremes (e.g. 7.0, 8.0, 9.4).",
+          "evidence_times": [
+            6.5,
+            7.5,
+            8.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second pivot",
+      "final_observation": "The center man's second wide-stance pivot/turn begins at about 9.4s and ends at about 10.5s.",
+      "evidence": "At 9.4s the center man opens into a wide stance with both arms extended sideways and the torso rotating; the turn continues through 9.8-10.4s and resolves as he transitions toward the kick.",
+      "evidence_times": [
+        9.4,
+        9.8,
+        10.2,
+        10.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the second pivot begin and end?",
+        "start": 9.3,
+        "end": 10.5,
+        "alternatives": [
+          "Begins at 9.5 and ends at 10.5 seconds.",
+          "Begins at 9.3 and ends at 10.2 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "second pivot",
+          "final_observation": "The center man's second wide-stance pivot/turn begins at about 9.4s and ends at about 10.5s.",
+          "evidence": "At 9.4s the center man opens into a wide stance with both arms extended sideways and the torso rotating; the turn continues through 9.8-10.4s and resolves as he transitions toward the kick.",
+          "evidence_times": [
+            9.4,
+            9.8,
+            10.2,
+            10.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second pivot",
+      "final_observation": "The left man's second wide-stance pivot/turn begins at about 9.4s and ends at about 10.4s.",
+      "evidence": "The left man shows the same wide-stance arms-extended turn from 9.4s through 10.4s, matching the center man's pivot.",
+      "evidence_times": [
+        9.4,
+        9.8,
+        10.2,
+        10.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the second pivot begin and end?",
+        "start": 9.3,
+        "end": 10.5,
+        "alternatives": [
+          "Begins at 9.5 and ends at 10.5 seconds.",
+          "Begins at 9.3 and ends at 10.2 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0014_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "second pivot",
+          "final_observation": "The left man's second wide-stance pivot/turn begins at about 9.4s and ends at about 10.4s.",
+          "evidence": "The left man shows the same wide-stance arms-extended turn from 9.4s through 10.4s, matching the center man's pivot.",
+          "evidence_times": [
+            9.4,
+            9.8,
+            10.2,
+            10.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second pivot",
+      "final_observation": "The right man's second wide-stance pivot/turn begins at about 9.4s and ends at about 10.4s.",
+      "evidence": "The right man is in the wide-stance arms-extended turning posture from 9.4s to 10.4s.",
+      "evidence_times": [
+        9.4,
+        9.8,
+        10.2,
+        10.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the second pivot begin and end?",
+        "start": 9.3,
+        "end": 10.5,
+        "alternatives": [
+          "Begins at 9.5 and ends at 10.5 seconds.",
+          "Begins at 9.3 and ends at 10.2 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0015_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0015_01",
+          "event_id": "V0015",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "second pivot",
+          "final_observation": "The right man's second wide-stance pivot/turn begins at about 9.4s and ends at about 10.4s.",
+          "evidence": "The right man is in the wide-stance arms-extended turning posture from 9.4s to 10.4s.",
+          "evidence_times": [
+            9.4,
+            9.8,
+            10.2,
+            10.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second kick",
+      "final_observation": "The center man's second kick begins at about 10.7s and ends at about 11.3s.",
+      "evidence": "The center man's leg rises into a high side kick at 10.8s, is fully extended at 11.0s, and is lowered back into the rocking stance by 11.2-11.3s.",
+      "evidence_times": [
+        10.8,
+        11.0,
+        11.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the second kick begin and end?",
+        "start": 10.2,
+        "end": 11.5,
+        "alternatives": [
+          "Begins at 10.5 and ends at 11.5 seconds.",
+          "Begins at 10.2 and ends at 11.2 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0016_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "second kick",
+          "final_observation": "The center man's second kick begins at about 10.7s and ends at about 11.3s.",
+          "evidence": "The center man's leg rises into a high side kick at 10.8s, is fully extended at 11.0s, and is lowered back into the rocking stance by 11.2-11.3s.",
+          "evidence_times": [
+            10.8,
+            11.0,
+            11.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arms during kick",
+      "final_observation": "During the kick the center man spreads both arms outward for balance, with one hand raised near the face.",
+      "evidence": "At 10.8-11.0s the center man's arms are extended to the sides, one bent up near the head, while the leg is raised.",
+      "evidence_times": [
+        10.8,
+        11.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What do the arms do during the second kick?",
+        "start": 10.2,
+        "end": 11.5,
+        "alternatives": [
+          "Arms swing for balance with torso leaning back.",
+          "Both arms raised beside the head."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0016_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_02",
+          "event_id": "V0016",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "arms during kick",
+          "final_observation": "During the kick the center man spreads both arms outward for balance, with one hand raised near the face.",
+          "evidence": "At 10.8-11.0s the center man's arms are extended to the sides, one bent up near the head, while the leg is raised.",
+          "evidence_times": [
+            10.8,
+            11.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second kick",
+      "final_observation": "The left man's second kick begins at about 10.7s and ends at about 11.3s.",
+      "evidence": "The left man raises a high side kick at 10.8s, extended at 11.0s, and lowers it by 11.2-11.3s.",
+      "evidence_times": [
+        10.8,
+        11.0,
+        11.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the second kick begin and end?",
+        "start": 10.2,
+        "end": 11.5,
+        "alternatives": [
+          "Begins at 10.5 and ends at 11.5 seconds.",
+          "Begins at 10.2 and ends at 11.2 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0017_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "second kick",
+          "final_observation": "The left man's second kick begins at about 10.7s and ends at about 11.3s.",
+          "evidence": "The left man raises a high side kick at 10.8s, extended at 11.0s, and lowers it by 11.2-11.3s.",
+          "evidence_times": [
+            10.8,
+            11.0,
+            11.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arms during kick",
+      "final_observation": "During the kick the left man spreads his arms outward for balance, one hand raised near the face.",
+      "evidence": "At 10.8-11.0s the left man's arms are extended sideways with one hand up near the head.",
+      "evidence_times": [
+        10.8,
+        11.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What do the arms do during the second kick?",
+        "start": 10.2,
+        "end": 11.5,
+        "alternatives": [
+          "Arms swing for balance.",
+          "Both arms lift near the head."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0017_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0017_02",
+          "event_id": "V0017",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "arms during kick",
+          "final_observation": "During the kick the left man spreads his arms outward for balance, one hand raised near the face.",
+          "evidence": "At 10.8-11.0s the left man's arms are extended sideways with one hand up near the head.",
+          "evidence_times": [
+            10.8,
+            11.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second kick",
+      "final_observation": "The right man's second kick begins at about 10.7s and ends at about 11.3s.",
+      "evidence": "The right man raises a high side kick at 10.8s, extended at 11.0s, and lowers it by 11.2-11.3s.",
+      "evidence_times": [
+        10.8,
+        11.0,
+        11.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the second kick begin and end?",
+        "start": 10.2,
+        "end": 11.5,
+        "alternatives": [
+          "Begins at 10.5 and ends at 11.5 seconds.",
+          "Begins at 10.2 and ends at 11.2 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0018_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "second kick",
+          "final_observation": "The right man's second kick begins at about 10.7s and ends at about 11.3s.",
+          "evidence": "The right man raises a high side kick at 10.8s, extended at 11.0s, and lowers it by 11.2-11.3s.",
+          "evidence_times": [
+            10.8,
+            11.0,
+            11.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arms during kick",
+      "final_observation": "During the kick the right man spreads his arms outward for balance, one hand raised near the face.",
+      "evidence": "At 10.8-11.0s the right man's arms are extended sideways with one hand up near the head.",
+      "evidence_times": [
+        10.8,
+        11.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What do the arms do during the second kick?",
+        "start": 10.2,
+        "end": 11.5,
+        "alternatives": [
+          "Arms swing for balance with torso leaning.",
+          "Both arms come up beside the head."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0018_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0018_02",
+          "event_id": "V0018",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "arms during kick",
+          "final_observation": "During the kick the right man spreads his arms outward for balance, one hand raised near the face.",
+          "evidence": "At 10.8-11.0s the right man's arms are extended sideways with one hand up near the head.",
+          "evidence_times": [
+            10.8,
+            11.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "third rocking segment",
+      "final_observation": "The center man's third rocking segment runs from about 11.2s to about 12.6s, after which he rises.",
+      "evidence": "From 11.2s the center man resumes the side-to-side step with a hand across the face through 12.6s, then stands up at 12.8-13.0s.",
+      "evidence_times": [
+        11.2,
+        12.0,
+        12.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the third rocking segment begin and end?",
+        "start": 11.2,
+        "end": 13.0,
+        "alternatives": [
+          "Begins at 11.5 and ends at 13.0 seconds.",
+          "Begins at 11.2 and ends at 12.6 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0019_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0019_01",
+          "event_id": "V0019",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "third rocking segment",
+          "final_observation": "The center man's third rocking segment runs from about 11.2s to about 12.6s, after which he rises.",
+          "evidence": "From 11.2s the center man resumes the side-to-side step with a hand across the face through 12.6s, then stands up at 12.8-13.0s.",
+          "evidence_times": [
+            11.2,
+            12.0,
+            12.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arm configuration in rocking",
+      "final_observation": "During the rocking the center man holds one hand raised across the face and the other arm extended downward.",
+      "evidence": "At 11.4-12.4s the center man's right hand is bent across his face while the left arm reaches down/back.",
+      "evidence_times": [
+        11.6,
+        12.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What is the arm configuration during this rocking step?",
+        "start": 11.2,
+        "end": 13.0,
+        "alternatives": [
+          "Hands raised near the face.",
+          "Right forearm across the face in the lunge, arms extended down and out in the wide stance."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0019_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0019_02",
+          "event_id": "V0019",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "arm configuration in rocking",
+          "final_observation": "During the rocking the center man holds one hand raised across the face and the other arm extended downward.",
+          "evidence": "At 11.4-12.4s the center man's right hand is bent across his face while the left arm reaches down/back.",
+          "evidence_times": [
+            11.6,
+            12.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0020",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "third rocking segment",
+      "final_observation": "The left man's third rocking segment runs from about 11.2s to about 12.6s.",
+      "evidence": "The left man continues the side-to-side step with a hand near the face from 11.2s to 12.6s.",
+      "evidence_times": [
+        11.2,
+        12.0,
+        12.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the third rocking segment begin and end?",
+        "start": 11.2,
+        "end": 13.0,
+        "alternatives": [
+          "Begins at 11.5 and ends at 13.0 seconds.",
+          "Begins at 11.2 and ends at 12.6 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0020_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0020_01",
+          "event_id": "V0020",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "third rocking segment",
+          "final_observation": "The left man's third rocking segment runs from about 11.2s to about 12.6s.",
+          "evidence": "The left man continues the side-to-side step with a hand near the face from 11.2s to 12.6s.",
+          "evidence_times": [
+            11.2,
+            12.0,
+            12.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0020",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arm configuration in rocking",
+      "final_observation": "During the rocking the left man holds one hand raised near the face and the other arm extended downward.",
+      "evidence": "At 11.4-12.4s the left man's right hand is near his face while the left arm extends down.",
+      "evidence_times": [
+        11.6,
+        12.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What is the arm configuration during this rocking step?",
+        "start": 11.2,
+        "end": 13.0,
+        "alternatives": [
+          "Hands raised near the face.",
+          "Right forearm across the face in the lunge, arms extended down and out in the wide stance."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0020_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0020_02",
+          "event_id": "V0020",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "arm configuration in rocking",
+          "final_observation": "During the rocking the left man holds one hand raised near the face and the other arm extended downward.",
+          "evidence": "At 11.4-12.4s the left man's right hand is near his face while the left arm extends down.",
+          "evidence_times": [
+            11.6,
+            12.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0021",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "third rocking segment",
+      "final_observation": "The right man's third rocking segment runs from about 11.2s to about 12.6s.",
+      "evidence": "The right man continues the side-to-side step with a hand across the face from 11.2s to 12.6s.",
+      "evidence_times": [
+        11.2,
+        12.0,
+        12.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the third rocking segment begin and end?",
+        "start": 11.2,
+        "end": 13.0,
+        "alternatives": [
+          "Begins at 11.5 and ends at 13.0 seconds.",
+          "Begins at 11.2 and ends at 12.6 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0021_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0021_01",
+          "event_id": "V0021",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "third rocking segment",
+          "final_observation": "The right man's third rocking segment runs from about 11.2s to about 12.6s.",
+          "evidence": "The right man continues the side-to-side step with a hand across the face from 11.2s to 12.6s.",
+          "evidence_times": [
+            11.2,
+            12.0,
+            12.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0021",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arm configuration in rocking",
+      "final_observation": "During the rocking the right man holds one hand raised across the face and the other arm extended downward.",
+      "evidence": "At 11.4-12.4s the right man's right hand is across his face while the left arm extends down.",
+      "evidence_times": [
+        11.6,
+        12.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What is the arm configuration during this rocking step?",
+        "start": 11.2,
+        "end": 13.0,
+        "alternatives": [
+          "Hands raised near the face.",
+          "Right forearm across the face in the lunge, arms extended down and out in the wide stance."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0021_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0021_02",
+          "event_id": "V0021",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "arm configuration in rocking",
+          "final_observation": "During the rocking the right man holds one hand raised across the face and the other arm extended downward.",
+          "evidence": "At 11.4-12.4s the right man's right hand is across his face while the left arm extends down.",
+          "evidence_times": [
+            11.6,
+            12.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0022",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "begin rising",
+      "final_observation": "The center man begins rising from the rocking stance at about 12.7s.",
+      "evidence": "At 12.6s he is still low in the step; by 12.8s he is straightening and at 13.0s he is fully upright.",
+      "evidence_times": [
+        12.6,
+        12.8,
+        13.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does P1 begin rising and walking forward?",
+        "start": 12.6,
+        "end": 13.0,
+        "alternatives": [
+          "Begins at 13.0 seconds.",
+          "Begins at 12.6 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0022_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0022_01",
+          "event_id": "V0022",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "begin rising",
+          "final_observation": "The center man begins rising from the rocking stance at about 12.7s.",
+          "evidence": "At 12.6s he is still low in the step; by 12.8s he is straightening and at 13.0s he is fully upright.",
+          "evidence_times": [
+            12.6,
+            12.8,
+            13.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0022",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "finish positioning",
+      "final_observation": "The center man is upright and stationary by about 13.0s and remains standing in place through 14.5s; no distinct forward walk is visible.",
+      "evidence": "From 13.0s to 14.4s the center man stands in the same position with arms at his sides, facing the camera.",
+      "evidence_times": [
+        13.0,
+        13.6,
+        14.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does P1 finish the forward walk?",
+        "start": 13.6,
+        "end": 14.5,
+        "alternatives": [
+          "Ends at 14.5 seconds.",
+          "Ends at 13.6 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0022_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0022_02",
+          "event_id": "V0022",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "finish positioning",
+          "final_observation": "The center man is upright and stationary by about 13.0s and remains standing in place through 14.5s; no distinct forward walk is visible.",
+          "evidence": "From 13.0s to 14.4s the center man stands in the same position with arms at his sides, facing the camera.",
+          "evidence_times": [
+            13.0,
+            13.6,
+            14.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0023",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "gesture",
+      "final_observation": "The hand-to-face action is a gesture: a brief deliberate hand touch to the nose/mouth, not a locomotion motion.",
+      "evidence": "From 12.8s to 13.8s the left man brings his hand up to touch his nose/mouth while standing, then lowers it.",
+      "evidence_times": [
+        12.8,
+        13.4,
+        13.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the hand-to-face action a gesture or a motion?",
+        "start": 12.6,
+        "end": 13.8,
+        "alternatives": [
+          "gesture",
+          "motion"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0023_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0023_01",
+          "event_id": "V0023",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "gesture",
+          "final_observation": "The hand-to-face action is a gesture: a brief deliberate hand touch to the nose/mouth, not a locomotion motion.",
+          "evidence": "From 12.8s to 13.8s the left man brings his hand up to touch his nose/mouth while standing, then lowers it.",
+          "evidence_times": [
+            12.8,
+            13.4,
+            13.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0023",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "begin hand-to-face",
+      "final_observation": "The left man begins raising his hand to his face at about 12.8s.",
+      "evidence": "At 12.6s his hand is in the rocking guard; at 12.8s it moves up to touch the nose/mouth.",
+      "evidence_times": [
+        12.6,
+        12.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does P2 begin raising his hand to his face?",
+        "start": 12.6,
+        "end": 13.0,
+        "alternatives": [
+          "Begins at 13.0 seconds.",
+          "Begins at 12.6 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0023_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0023_02",
+          "event_id": "V0023",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "begin hand-to-face",
+          "final_observation": "The left man begins raising his hand to his face at about 12.8s.",
+          "evidence": "At 12.6s his hand is in the rocking guard; at 12.8s it moves up to touch the nose/mouth.",
+          "evidence_times": [
+            12.6,
+            12.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0023",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "finish hand-to-face",
+      "final_observation": "The left man finishes the hand-to-face action at about 13.8s, lowering his hand.",
+      "evidence": "His hand stays at the mouth through 13.6s and is lowered by 13.8-14.0s.",
+      "evidence_times": [
+        13.6,
+        13.8,
+        14.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does P2 finish the hand-to-face action?",
+        "start": 13.6,
+        "end": 13.8,
+        "alternatives": [
+          "Ends at 13.8 seconds.",
+          "Ends at 13.6 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0023_03",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0023_03",
+          "event_id": "V0023",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "finish hand-to-face",
+          "final_observation": "The left man finishes the hand-to-face action at about 13.8s, lowering his hand.",
+          "evidence": "His hand stays at the mouth through 13.6s and is lowered by 13.8-14.0s.",
+          "evidence_times": [
+            13.6,
+            13.8,
+            14.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0024",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "begin rising",
+      "final_observation": "The right man begins rising from the drill stance at about 12.7s.",
+      "evidence": "At 12.6s he is still low in the step; by 12.8s he straightens and at 13.0s he is upright.",
+      "evidence_times": [
+        12.6,
+        12.8,
+        13.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does P3 begin rising from the drill stance?",
+        "start": 12.6,
+        "end": 13.0,
+        "alternatives": [
+          "Begins at 13.0 seconds.",
+          "Begins at 12.6 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0024_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0024_01",
+          "event_id": "V0024",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "begin rising",
+          "final_observation": "The right man begins rising from the drill stance at about 12.7s.",
+          "evidence": "At 12.6s he is still low in the step; by 12.8s he straightens and at 13.0s he is upright.",
+          "evidence_times": [
+            12.6,
+            12.8,
+            13.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0024",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "looks downward",
+      "final_observation": "Yes, the right man keeps his head tilted downward, looking at the ground, while settling into standing through about 14.5s.",
+      "evidence": "From 13.4s to 14.4s the right man's head is bowed, gaze directed down, as he stands.",
+      "evidence_times": [
+        13.4,
+        14.0,
+        14.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does P3 look downward while settling into standing?",
+        "start": 12.6,
+        "end": 14.5,
+        "alternatives": [
+          "P3 looks down and transfers weight to one leg before taking a small step."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0024_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0024_02",
+          "event_id": "V0024",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "looks downward",
+          "final_observation": "Yes, the right man keeps his head tilted downward, looking at the ground, while settling into standing through about 14.5s.",
+          "evidence": "From 13.4s to 14.4s the right man's head is bowed, gaze directed down, as he stands.",
+          "evidence_times": [
+            13.4,
+            14.0,
+            14.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0025",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "begin speaking",
+      "final_observation": "The center man begins speaking at about 13.5s.",
+      "evidence": "His mouth opens into speech shapes at 13.6s, continuing through 14.4s.",
+      "evidence_times": [
+        13.6,
+        14.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does P1 begin speaking?",
+        "start": 13.5,
+        "end": 13.6,
+        "alternatives": [
+          "Begins at 13.5 seconds.",
+          "Begins at 13.6 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0025_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0025_01",
+          "event_id": "V0025",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "begin speaking",
+          "final_observation": "The center man begins speaking at about 13.5s.",
+          "evidence": "His mouth opens into speech shapes at 13.6s, continuing through 14.4s.",
+          "evidence_times": [
+            13.6,
+            14.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0026",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "upright, arms lowered, looking forward",
+      "final_observation": "The left man stands upright with arms lowered and looks forward by the end of the interval (about 14.0-14.4s).",
+      "evidence": "After lowering his hand from his face, the left man stands with arms at his sides facing forward at 14.0-14.4s.",
+      "evidence_times": [
+        14.0,
+        14.2,
+        14.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 13.6,
+        "end": 14.5
+      },
+      "folder": "V0026_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0026_01",
+          "event_id": "V0026",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "upright, arms lowered, looking forward",
+          "final_observation": "The left man stands upright with arms lowered and looks forward by the end of the interval (about 14.0-14.4s).",
+          "evidence": "After lowering his hand from his face, the left man stands with arms at his sides facing forward at 14.0-14.4s.",
+          "evidence_times": [
+            14.0,
+            14.2,
+            14.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0027",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "hands-on-hips complete",
+      "final_observation": "The left man finishes placing both hands on his hips at about 14.8s.",
+      "evidence": "At 14.6s his hands move toward his waist and by 14.8s they are set on his hips.",
+      "evidence_times": [
+        14.6,
+        14.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the left man finish placing his hands on his hips?",
+        "start": 14.7145,
+        "end": 14.8145,
+        "alternatives": [
+          "Ends at 14.8145 seconds.",
+          "Ends at 14.7145 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0027_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0027_01",
+          "event_id": "V0027",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "hands-on-hips complete",
+          "final_observation": "The left man finishes placing both hands on his hips at about 14.8s.",
+          "evidence": "At 14.6s his hands move toward his waist and by 14.8s they are set on his hips.",
+          "evidence_times": [
+            14.6,
+            14.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0027",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "already positioned",
+      "final_observation": "The left man is already standing in position at 14.5s; he does not step into the frame.",
+      "evidence": "He is upright in his spot at 14.4-14.6s and only raises his hands to his hips.",
+      "evidence_times": [
+        14.4,
+        14.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the left man step into frame or is he already positioned?",
+        "start": 14.5145,
+        "end": 14.7145,
+        "alternatives": [
+          "He is mid-stride and slightly blurred on the left edge, moving into frame.",
+          "One hand is already at his hip while the other arm hangs near his side; he sets the free hand on the opposite hip."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0027_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0027_02",
+          "event_id": "V0027",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "already positioned",
+          "final_observation": "The left man is already standing in position at 14.5s; he does not step into the frame.",
+          "evidence": "He is upright in his spot at 14.4-14.6s and only raises his hands to his hips.",
+          "evidence_times": [
+            14.4,
+            14.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0028",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "speech continues through the end of the clip",
+      "final_observation": "The center man's mouth remains open and moving at the last visible frame (processing 20.514s), and the clip ends at 20.979s, so the speech event runs to its stated end of 20.9145s.",
+      "evidence": "Mouth visibly open and changing shape at local 6.5s (processing 20.514s); no frame shows the mouth closed before the clip ends.",
+      "evidence_times": [
+        20.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the center man's speech end?",
+        "start": 20.8145,
+        "end": 20.9145,
+        "alternatives": [
+          "Ends at 20.8145 seconds.",
+          "Ends at 20.9145 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0028_01",
+      "source_window_seconds": [
+        14.0,
+        20.979292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.979292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0028_01",
+          "event_id": "V0028",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "speech continues through the end of the clip",
+          "final_observation": "The center man's mouth remains open and moving at the last visible frame (processing 20.514s), and the clip ends at 20.979s, so the speech event runs to its stated end of 20.9145s.",
+          "evidence": "Mouth visibly open and changing shape at local 6.5s (processing 20.514s); no frame shows the mouth closed before the clip ends.",
+          "evidence_times": [
+            20.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0028",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "lavalier microphone clipped to collar",
+      "final_observation": "A small black clip-on microphone is visible attached to the center man's collar throughout the clip.",
+      "evidence": "Dark clip-on mic visible at the neckline in frames at processing 14.514s, 16.514s, 18.514s, and 20.514s.",
+      "evidence_times": [
+        14.514,
+        16.514,
+        18.514,
+        20.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is a microphone clipped to the center man's collar?",
+        "start": 14.5145,
+        "end": 20.9145,
+        "alternatives": [
+          "A small microphone is clipped to his collar."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0028_02",
+      "source_window_seconds": [
+        14.0,
+        20.979292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.979292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0028_02",
+          "event_id": "V0028",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "lavalier microphone clipped to collar",
+          "final_observation": "A small black clip-on microphone is visible attached to the center man's collar throughout the clip.",
+          "evidence": "Dark clip-on mic visible at the neckline in frames at processing 14.514s, 16.514s, 18.514s, and 20.514s.",
+          "evidence_times": [
+            14.514,
+            16.514,
+            18.514,
+            20.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0029",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "right man remains standing until clip end",
+      "final_observation": "The right man stays upright with arms at his sides through the last visible frame, so the standing state persists to the event end of 20.9145s.",
+      "evidence": "Right man standing with arms at sides in frames at processing 14.514s, 17.014s, and 20.514s.",
+      "evidence_times": [
+        14.514,
+        17.014,
+        20.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the right man's standing state end?",
+        "start": 20.8145,
+        "end": 20.9145,
+        "alternatives": [
+          "Ends at 20.8145 seconds.",
+          "Ends at 20.9145 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0029_01",
+      "source_window_seconds": [
+        14.0,
+        20.979292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.979292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0029_01",
+          "event_id": "V0029",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "right man remains standing until clip end",
+          "final_observation": "The right man stays upright with arms at his sides through the last visible frame, so the standing state persists to the event end of 20.9145s.",
+          "evidence": "Right man standing with arms at sides in frames at processing 14.514s, 17.014s, and 20.514s.",
+          "evidence_times": [
+            14.514,
+            17.014,
+            20.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0030",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "left man holds hands-on-hips stance throughout",
+      "final_observation": "The left man keeps both hands on his hips from the start of the interval through the last visible frame, confirming the proposed state.",
+      "evidence": "Hands on hips visible in frames at processing 15.014s, 17.514s, 20.014s, and 20.514s.",
+      "evidence_times": [
+        15.014,
+        17.514,
+        20.014,
+        20.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.7145,
+        "end": 20.9145
+      },
+      "folder": "V0030_01",
+      "source_window_seconds": [
+        14.0,
+        20.979292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.979292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0030_01",
+          "event_id": "V0030",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "left man holds hands-on-hips stance throughout",
+          "final_observation": "The left man keeps both hands on his hips from the start of the interval through the last visible frame, confirming the proposed state.",
+          "evidence": "Hands on hips visible in frames at processing 15.014s, 17.514s, 20.014s, and 20.514s.",
+          "evidence_times": [
+            15.014,
+            17.514,
+            20.014,
+            20.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0031",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "right hand",
+      "final_observation": "The center man raises his right hand in his first speaking gesture.",
+      "evidence": "At 14.8-15.2s the center man's right hand lifts off his side in an explanatory gesture.",
+      "evidence_times": [
+        14.8,
+        15.0,
+        15.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which hand does the center man raise in his first gesture?",
+        "start": 14.8145,
+        "end": 15.7145,
+        "alternatives": [
+          "Right hand.",
+          "Left hand."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0031_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0031_01",
+          "event_id": "V0031",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "right hand",
+          "final_observation": "The center man raises his right hand in his first speaking gesture.",
+          "evidence": "At 14.8-15.2s the center man's right hand lifts off his side in an explanatory gesture.",
+          "evidence_times": [
+            14.8,
+            15.0,
+            15.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0031",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "first gesture timing",
+      "final_observation": "The center man's first hand gesture begins at about 14.8s and ends at about 15.6s.",
+      "evidence": "The right hand rises at 14.8s, is held gesturing through 15.2s, and returns toward his side by 15.6s.",
+      "evidence_times": [
+        14.8,
+        15.2,
+        15.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the first hand gesture begin and end?",
+        "start": 14.8145,
+        "end": 15.7145,
+        "alternatives": [
+          "Begins at 14.9145 and ends at 15.4145 seconds.",
+          "Begins at 14.8145 and ends at 15.7145 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0031_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0031_02",
+          "event_id": "V0031",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "first gesture timing",
+          "final_observation": "The center man's first hand gesture begins at about 14.8s and ends at about 15.6s.",
+          "evidence": "The right hand rises at 14.8s, is held gesturing through 15.2s, and returns toward his side by 15.6s.",
+          "evidence_times": [
+            14.8,
+            15.2,
+            15.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0032",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second hand gesture returns to side by 18.9145s",
+      "final_observation": "The raised hand is still extended at processing 18.514s and back at the side by 19.014s, placing the gesture's end within the disputed 18.6145–18.9145s window.",
+      "evidence": "Hand out at local 4.5s (18.514s); hand lowered at local 5.0s (19.014s).",
+      "evidence_times": [
+        18.514,
+        19.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the second hand gesture end?",
+        "start": 18.6145,
+        "end": 18.9145,
+        "alternatives": [
+          "Ends at 18.6145 seconds.",
+          "Ends at 18.9145 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0032_01",
+      "source_window_seconds": [
+        14.0,
+        20.979292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.979292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0032_01",
+          "event_id": "V0032",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "second hand gesture returns to side by 18.9145s",
+          "final_observation": "The raised hand is still extended at processing 18.514s and back at the side by 19.014s, placing the gesture's end within the disputed 18.6145–18.9145s window.",
+          "evidence": "Hand out at local 4.5s (18.514s); hand lowered at local 5.0s (19.014s).",
+          "evidence_times": [
+            18.514,
+            19.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0033",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "both-hands-outward gesture begins around 19.8–20.1s",
+      "final_observation": "Hands are at the sides at processing 19.514s and begin moving outward by 20.014s, matching the disputed start window of 19.8145–20.1145s.",
+      "evidence": "Hands at sides at local 5.5s (19.514s); hands rising outward at local 6.0s (20.014s).",
+      "evidence_times": [
+        19.514,
+        20.014
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "When does the both-hands-outward gesture begin?",
+        "start": 19.8145,
+        "end": 20.1145,
+        "alternatives": [
+          "Begins at 20.1145 seconds.",
+          "Begins at 19.8145 seconds."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0033_01",
+      "source_window_seconds": [
+        14.0,
+        20.979292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.979292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0033_01",
+          "event_id": "V0033",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "both-hands-outward gesture begins around 19.8–20.1s",
+          "final_observation": "Hands are at the sides at processing 19.514s and begin moving outward by 20.014s, matching the disputed start window of 19.8145–20.1145s.",
+          "evidence": "Hands at sides at local 5.5s (19.514s); hands rising outward at local 6.0s (20.014s).",
+          "evidence_times": [
+            19.514,
+            20.014
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0033",
+      "status": "unresolved",
+      "keep_event": true,
+      "final_label": "hand-lowering before clip end not visible",
+      "final_observation": "The last visible frame at processing 20.514s still shows both hands extended outward; no frames are available in the 20.8145–20.9145s window to confirm whether the hands lower before the clip ends.",
+      "evidence": "Hands fully outward at local 6.5s (20.514s); no subsequent frame before clip end at 20.979s.",
+      "evidence_times": [
+        20.514
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the center man lower his hands before the clip ends?",
+        "start": 20.8145,
+        "end": 20.9145,
+        "alternatives": [
+          "The hands are beginning to come back in at the clip end.",
+          "The hands remain spread as the excerpt ends before they are lowered."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0033_02",
+      "source_window_seconds": [
+        14.0,
+        20.979292
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.979292
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0033_02",
+          "event_id": "V0033",
+          "status": "unresolved",
+          "keep_event": true,
+          "final_label": "hand-lowering before clip end not visible",
+          "final_observation": "The last visible frame at processing 20.514s still shows both hands extended outward; no frames are available in the 20.8145–20.9145s window to confirm whether the hands lower before the clip ends.",
+          "evidence": "Hands fully outward at local 6.5s (20.514s); no subsequent frame before clip end at 20.979s.",
+          "evidence_times": [
+            20.514
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

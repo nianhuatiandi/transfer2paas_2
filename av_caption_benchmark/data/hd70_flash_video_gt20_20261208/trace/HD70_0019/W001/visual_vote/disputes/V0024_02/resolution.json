@@ -1,0 +1,59 @@
+{
+  "event_id": "V0024",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "looks downward",
+  "final_observation": "Yes, the right man keeps his head tilted downward, looking at the ground, while settling into standing through about 14.5s.",
+  "evidence": "From 13.4s to 14.4s the right man's head is bowed, gaze directed down, as he stands.",
+  "evidence_times": [
+    13.4,
+    14.0,
+    14.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P3 look downward while settling into standing?",
+    "start": 12.6,
+    "end": 14.5,
+    "alternatives": [
+      "P3 looks down and transfers weight to one leg before taking a small step."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0024_02",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0024_02",
+      "event_id": "V0024",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "looks downward",
+      "final_observation": "Yes, the right man keeps his head tilted downward, looking at the ground, while settling into standing through about 14.5s.",
+      "evidence": "From 13.4s to 14.4s the right man's head is bowed, gaze directed down, as he stands.",
+      "evidence_times": [
+        13.4,
+        14.0,
+        14.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

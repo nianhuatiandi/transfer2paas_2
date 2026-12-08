@@ -1,0 +1,88 @@
+{
+  "audio_links": [
+    {
+      "audio_id": "A0001",
+      "matches": [
+        {
+          "visual_id": "V0001",
+          "temporal_relation": "overlap",
+          "occurrence_status": "supported",
+          "phase": "follow_through",
+          "phase_status": "supported",
+          "source_status": "supported",
+          "timing_conflict": false,
+          "evidence": "The opening shot shows the right arm already extended and then retracting to guard, and a sharp exhalation is heard across that same interval; the sound aligns with the visible punch follow-through rather than an unseen preparation."
+        }
+      ],
+      "unmatched_reason": ""
+    },
+    {
+      "audio_id": "A0002",
+      "matches": [],
+      "unmatched_reason": "Unresolved association: three distinct breath releases are audible while the man performs one visible camera-facing punch and one knee raise, so the number of sounds does not map cleanly onto separate visible strikes."
+    },
+    {
+      "audio_id": "A0003",
+      "matches": [
+        {
+          "visual_id": "V0017",
+          "temporal_relation": "overlap",
+          "occurrence_status": "supported",
+          "phase": "execution",
+          "phase_status": "supported",
+          "source_status": "supported",
+          "timing_conflict": false,
+          "evidence": "One of the two audible breath releases overlaps the first side-facing arm extension toward screen-right."
+        },
+        {
+          "visual_id": "V0018",
+          "temporal_relation": "overlap",
+          "occurrence_status": "supported",
+          "phase": "execution",
+          "phase_status": "supported",
+          "source_status": "supported",
+          "timing_conflict": false,
+          "evidence": "The second audible breath release overlaps the next side-facing arm extension toward screen-right."
+        }
+      ],
+      "unmatched_reason": ""
+    },
+    {
+      "audio_id": "A0004",
+      "matches": [],
+      "unmatched_reason": "Scene-context audio: continuous off-camera instructional speech spans multiple shots and actions without being tied to one specific visible movement or speaker on screen."
+    },
+    {
+      "audio_id": "A0005",
+      "matches": [
+        {
+          "visual_id": "V0023",
+          "temporal_relation": "audio_after",
+          "occurrence_status": "supported",
+          "phase": "recovery",
+          "phase_status": "supported",
+          "source_status": "supported",
+          "timing_conflict": true,
+          "evidence": "The close-up leg shot shows the right knee rising and then lowering; the single breath release begins just after the lift peak and continues into the descent, so it is associated with the knee action but not perfectly contained within the supplied lift interval."
+        }
+      ],
+      "unmatched_reason": ""
+    },
+    {
+      "audio_id": "A0006",
+      "matches": [
+        {
+          "visual_id": "V0027",
+          "temporal_relation": "overlap",
+          "occurrence_status": "supported",
+          "phase": "whole_action",
+          "phase_status": "supported",
+          "source_status": "supported",
+          "timing_conflict": false,
+          "evidence": "In the final wide shot, the man raises his knee while crossing his forearms high in front of his face, and the breath release occurs during that combined upper-body and leg motion."
+        }
+      ],
+      "unmatched_reason": ""
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "event_id": "V0008",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Horizontal forward flight",
+  "final_observation": "In the air (6.1-6.7 s) her body is nearly horizontal with arms stretched overhead reaching for the bar (a forward flight), not a backward swing with the body extended.",
+  "evidence": "Frames 6.2-6.7 s show a flat, horizontal body position with arms overhead mid-flight.",
+  "evidence_times": [
+    6.2,
+    6.5,
+    6.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the body nearly horizontal in the air with arms stretched overhead, or does she swing backward through the air with the body extended?",
+    "start": 6.0,
+    "end": 6.8,
+    "alternatives": [
+      "Trial 1: body nearly horizontal, arms stretched overhead",
+      "Trial 2: swings backward through the air with body extended"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0008_02",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0008_02",
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Horizontal forward flight",
+      "final_observation": "In the air (6.1-6.7 s) her body is nearly horizontal with arms stretched overhead reaching for the bar (a forward flight), not a backward swing with the body extended.",
+      "evidence": "Frames 6.2-6.7 s show a flat, horizontal body position with arms overhead mid-flight.",
+      "evidence_times": [
+        6.2,
+        6.5,
+        6.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

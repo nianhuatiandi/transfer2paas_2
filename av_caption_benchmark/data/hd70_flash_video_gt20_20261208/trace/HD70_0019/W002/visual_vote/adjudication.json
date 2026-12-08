@@ -1,0 +1,534 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 9,
+  "excluded_event_ids": [],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "visible_speech",
+      "final_observation": "The center man continues speaking, with visible mouth movement throughout the clip.",
+      "evidence": "The center man's mouth is open and moving in a speaking pattern at multiple points across the review scope.",
+      "evidence_times": [
+        12.05,
+        14.05,
+        16.05,
+        18.05,
+        20.05
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the center man continue speaking after 12.0 seconds through the end of the clip?",
+        "start": 12.0,
+        "end": 21.0,
+        "alternatives": [
+          "Trial 1 reports speaking from 0.0 to 12.0 only",
+          "Trial 2 reports speaking from 0.0 to 21.0 with continuous mouth movement and changing expressions throughout"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        11.021,
+        21.021
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G004",
+          "source_window_seconds": [
+            11.021,
+            21.021
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G004/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "visible_speech",
+          "final_observation": "The center man continues speaking, with visible mouth movement throughout the clip.",
+          "evidence": "The center man's mouth is open and moving in a speaking pattern at multiple points across the review scope.",
+          "evidence_times": [
+            12.05,
+            14.05,
+            16.05,
+            18.05,
+            20.05
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G004/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "gesture with hands brought together at waist",
+      "final_observation": "Before the gesture begins, the center man's hands are at his sides (arms hanging naturally); he then brings them together at waist level with palms facing each other to perform the gesture.",
+      "evidence": "From 0.2s to 0.8s the hands hang at his sides; at 0.9s they rise and come together at waist level, palms facing inward, marking the start of the gesture.",
+      "evidence_times": [
+        0.5,
+        0.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What is the starting hand position before the gesture begins?",
+        "start": 0.9,
+        "end": 2.0,
+        "alternatives": [
+          "Trial 1: hands held together low in front of the waist",
+          "Trial 2: hands apart at his sides"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "gesture with hands brought together at waist",
+          "final_observation": "Before the gesture begins, the center man's hands are at his sides (arms hanging naturally); he then brings them together at waist level with palms facing each other to perform the gesture.",
+          "evidence": "From 0.2s to 0.8s the hands hang at his sides; at 0.9s they rise and come together at waist level, palms facing inward, marking the start of the gesture.",
+          "evidence_times": [
+            0.5,
+            0.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "right hand extends forward",
+      "final_observation": "During the gesture, the center man's right hand extends forward (toward the camera) with the palm turned upward, then returns to his side.",
+      "evidence": "At 7.9s through 8.2s the right hand moves from his side to a forward-extended position with palm supinated, then retracts by 8.4s.",
+      "evidence_times": [
+        7.9,
+        8.0,
+        8.1,
+        8.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "In which direction does the right hand extend?",
+        "start": 7.6,
+        "end": 8.5,
+        "alternatives": [
+          "Trial 1: out to his right side at waist-to-chest height",
+          "Trial 2: out in front of his body"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "right hand extends forward",
+          "final_observation": "During the gesture, the center man's right hand extends forward (toward the camera) with the palm turned upward, then returns to his side.",
+          "evidence": "At 7.9s through 8.2s the right hand moves from his side to a forward-extended position with palm supinated, then retracts by 8.4s.",
+          "evidence_times": [
+            7.9,
+            8.0,
+            8.1,
+            8.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "center man turns head to his left then back toward center",
+      "final_observation": "The center man rotates his head to look toward his left side (screen right, toward the right man) and then brings it back toward the camera.",
+      "evidence": "At processing ~10.5-11.5 s the center man's face is turned in profile toward screen right; by ~12.0-12.5 s his head rotates back toward center.",
+      "evidence_times": [
+        10.5,
+        11.0,
+        11.5,
+        12.0,
+        12.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 10.4,
+        "end": 12.6
+      },
+      "folder": "V0007_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "center man turns head to his left then back toward center",
+          "final_observation": "The center man rotates his head to look toward his left side (screen right, toward the right man) and then brings it back toward the camera.",
+          "evidence": "At processing ~10.5-11.5 s the center man's face is turned in profile toward screen right; by ~12.0-12.5 s his head rotates back toward center.",
+          "evidence_times": [
+            10.5,
+            11.0,
+            11.5,
+            12.0,
+            12.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "unresolved",
+      "keep_event": true,
+      "final_label": "left man turns to face the right man",
+      "final_observation": "The left man rotates his body from a forward-facing stance into a side profile facing the right man; whether he takes a step into position is not confirmable because his feet are out of frame during most of the turn.",
+      "evidence": "From ~12.0 s he is still facing forward; by ~12.5-13.0 s he is in profile facing screen right, but his lower body/feet are not clearly visible during the rotation to confirm a step.",
+      "evidence_times": [
+        12.5,
+        13.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the left man take a step into position while turning?",
+        "start": 11.4,
+        "end": 13.2,
+        "alternatives": [
+          "Trial 2: steps slightly into position during the turn"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0008_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "status": "unresolved",
+          "keep_event": true,
+          "final_label": "left man turns to face the right man",
+          "final_observation": "The left man rotates his body from a forward-facing stance into a side profile facing the right man; whether he takes a step into position is not confirmable because his feet are out of frame during most of the turn.",
+          "evidence": "From ~12.0 s he is still facing forward; by ~12.5-13.0 s he is in profile facing screen right, but his lower body/feet are not clearly visible during the rotation to confirm a step.",
+          "evidence_times": [
+            12.5,
+            13.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "unresolved",
+      "keep_event": true,
+      "final_label": "right man turns to face the left man",
+      "final_observation": "The right man rotates from a forward-facing stance into a side profile facing the left man; the presence of small stepping movements is uncertain because his feet are not visible for most of the turn.",
+      "evidence": "Around ~12.5 s he begins turning; by ~13.0 s he stands in profile facing screen left, but the footwork during the turn is not clearly observable.",
+      "evidence_times": [
+        12.5,
+        13.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the right man take small steps into position while turning?",
+        "start": 11.9,
+        "end": 13.2,
+        "alternatives": [
+          "Trial 2: taking small steps into a profile stance"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "unresolved",
+          "keep_event": true,
+          "final_label": "right man turns to face the left man",
+          "final_observation": "The right man rotates from a forward-facing stance into a side profile facing the left man; the presence of small stepping movements is uncertain because his feet are not visible for most of the turn.",
+          "evidence": "Around ~12.5 s he begins turning; by ~13.0 s he stands in profile facing screen left, but the footwork during the turn is not clearly observable.",
+          "evidence_times": [
+            12.5,
+            13.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "gesture",
+      "final_observation": "The instructor extends his right arm and hand toward the two facing men.",
+      "evidence": "The center man's right arm is clearly extended outward in a gesture at the start of the interval.",
+      "evidence_times": [
+        15.05,
+        15.55
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 15.0,
+        "end": 16.5
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        11.021,
+        21.021
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G004",
+          "source_window_seconds": [
+            11.021,
+            21.021
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G004/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "gesture",
+          "final_observation": "The instructor extends his right arm and hand toward the two facing men.",
+          "evidence": "The center man's right arm is clearly extended outward in a gesture at the start of the interval.",
+          "evidence_times": [
+            15.05,
+            15.55
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G004/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "continues stepping sideways while swinging arms in rhythm",
+      "final_observation": "The left man continues stepping sideways while swinging his arms in rhythm.",
+      "evidence": "The left man repeatedly shifts his weight between legs and swings his arms in a rhythmic stepping motion throughout the interval.",
+      "evidence_times": [
+        18.5,
+        19.5,
+        20.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 18.4,
+        "end": 21.0
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        14.0,
+        21.021
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            21.021
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "continues stepping sideways while swinging arms in rhythm",
+          "final_observation": "The left man continues stepping sideways while swinging his arms in rhythm.",
+          "evidence": "The left man repeatedly shifts his weight between legs and swings his arms in a rhythmic stepping motion throughout the interval.",
+          "evidence_times": [
+            18.5,
+            19.5,
+            20.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "continues stepping sideways while swinging arms in rhythm",
+      "final_observation": "The right man continues stepping sideways while swinging his arms in rhythm.",
+      "evidence": "The right man mirrors the left man, shifting his weight and swinging his arms in a rhythmic stepping motion throughout the interval.",
+      "evidence_times": [
+        18.5,
+        19.5,
+        20.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 18.4,
+        "end": 21.0
+      },
+      "folder": "V0014_01",
+      "source_window_seconds": [
+        14.0,
+        21.021
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            21.021
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "continues stepping sideways while swinging arms in rhythm",
+          "final_observation": "The right man continues stepping sideways while swinging his arms in rhythm.",
+          "evidence": "The right man mirrors the left man, shifting his weight and swinging his arms in a rhythmic stepping motion throughout the interval.",
+          "evidence_times": [
+            18.5,
+            19.5,
+            20.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

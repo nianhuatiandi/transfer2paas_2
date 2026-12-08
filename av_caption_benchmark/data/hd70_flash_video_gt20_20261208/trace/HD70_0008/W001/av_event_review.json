@@ -1,0 +1,35 @@
+{
+  "audio_reviews": [
+    {
+      "audio_id": "A0001",
+      "association_status": "action_linked",
+      "source_status": "visible",
+      "evidence": "The man is visibly speaking throughout the clip, with his mouth moving in sync with the instructional speech. He demonstrates the described movements (turning, dropping shoulder, kicking legs out) concurrently with the corresponding parts of his narration.",
+      "actions": [
+        {
+          "visual_id": "V0011",
+          "start": 6.0,
+          "end": 13.0,
+          "action": "The man lies on his back and speaks to the camera while gesturing with his hands.",
+          "role": "sound_source",
+          "timing_conflict": false
+        },
+        {
+          "visual_id": "V0017",
+          "start": 16.5,
+          "end": 23.5,
+          "action": "The man lies on his side and continues speaking to the camera.",
+          "role": "sound_source",
+          "timing_conflict": false
+        }
+      ]
+    },
+    {
+      "audio_id": "A0002",
+      "association_status": "scene_context",
+      "source_status": "offscreen",
+      "evidence": "Background music plays continuously throughout the video but does not originate from any visible source or specific action within the scene.",
+      "actions": []
+    }
+  ]
+}

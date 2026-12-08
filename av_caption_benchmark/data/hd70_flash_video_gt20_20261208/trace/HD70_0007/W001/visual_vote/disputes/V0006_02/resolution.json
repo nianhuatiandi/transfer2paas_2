@@ -1,0 +1,59 @@
+{
+  "event_id": "V0006",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Pose continues past 6.2s",
+  "final_observation": "The hands-near-head pose is maintained beyond 6.2s, continuing through approximately 6.5s before she begins to lower her arms.",
+  "evidence": "At 6.2s, 6.4s, and 6.5s her hands remain raised near her head in the same static pose; the lowering only begins around 6.6-6.7s.",
+  "evidence_times": [
+    6.2,
+    6.4,
+    6.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the pose continue beyond 6.2 seconds?",
+    "start": 6.2,
+    "end": 6.6,
+    "alternatives": [
+      "Trial 1 extends the hands-behind-head state to 6.6; Trial 2 ends the pose at 6.2 and begins lowering arms at 6.2."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0006_02",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0006_02",
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pose continues past 6.2s",
+      "final_observation": "The hands-near-head pose is maintained beyond 6.2s, continuing through approximately 6.5s before she begins to lower her arms.",
+      "evidence": "At 6.2s, 6.4s, and 6.5s her hands remain raised near her head in the same static pose; the lowering only begins around 6.6-6.7s.",
+      "evidence_times": [
+        6.2,
+        6.4,
+        6.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,57 @@
+{
+  "event_id": "V0006",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Raises one arm overhead",
+  "final_observation": "She raises only one arm (her right) overhead while the other arm stays lowered at her side.",
+  "evidence": "At 3.7s the arms are out to the sides; at 3.9s the right arm is lifted straight above the head while the left arm remains down and bent.",
+  "evidence_times": [
+    3.7,
+    3.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she raise one arm or both arms overhead?",
+    "start": 3.5,
+    "end": 4.0,
+    "alternatives": [
+      "Trial 1 says she sweeps one arm overhead; Trial 2 says she raises both arms overhead with hands meeting above her head."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0006_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0006_01",
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Raises one arm overhead",
+      "final_observation": "She raises only one arm (her right) overhead while the other arm stays lowered at her side.",
+      "evidence": "At 3.7s the arms are out to the sides; at 3.9s the right arm is lifted straight above the head while the left arm remains down and bent.",
+      "evidence_times": [
+        3.7,
+        3.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

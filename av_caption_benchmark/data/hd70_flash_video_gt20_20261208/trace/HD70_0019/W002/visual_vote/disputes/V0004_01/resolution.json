@@ -1,0 +1,58 @@
+{
+  "event_id": "V0004",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "gesture with hands brought together at waist",
+  "final_observation": "Before the gesture begins, the center man's hands are at his sides (arms hanging naturally); he then brings them together at waist level with palms facing each other to perform the gesture.",
+  "evidence": "From 0.2s to 0.8s the hands hang at his sides; at 0.9s they rise and come together at waist level, palms facing inward, marking the start of the gesture.",
+  "evidence_times": [
+    0.5,
+    0.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What is the starting hand position before the gesture begins?",
+    "start": 0.9,
+    "end": 2.0,
+    "alternatives": [
+      "Trial 1: hands held together low in front of the waist",
+      "Trial 2: hands apart at his sides"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0004_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0004_01",
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "gesture with hands brought together at waist",
+      "final_observation": "Before the gesture begins, the center man's hands are at his sides (arms hanging naturally); he then brings them together at waist level with palms facing each other to perform the gesture.",
+      "evidence": "From 0.2s to 0.8s the hands hang at his sides; at 0.9s they rise and come together at waist level, palms facing inward, marking the start of the gesture.",
+      "evidence_times": [
+        0.5,
+        0.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

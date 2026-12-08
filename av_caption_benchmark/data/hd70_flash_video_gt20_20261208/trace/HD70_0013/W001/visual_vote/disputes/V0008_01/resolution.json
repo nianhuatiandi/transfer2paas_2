@@ -1,0 +1,58 @@
+{
+  "event_id": "V0008",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Catches same high bar",
+  "final_observation": "She catches the same high (cream top) bar she had been standing on, now hanging from it on the opposite side after the forward leap.",
+  "evidence": "At 6.0 s she is on the cream high bar; at 6.8 s she hangs from that same cream top bar.",
+  "evidence_times": [
+    6.0,
+    6.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she catch the same high bar she was standing on, or a different bar?",
+    "start": 6.0,
+    "end": 6.8,
+    "alternatives": [
+      "Trial 1: grips the high bar again",
+      "Trial 2: grips the other bar"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0008_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0008_01",
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Catches same high bar",
+      "final_observation": "She catches the same high (cream top) bar she had been standing on, now hanging from it on the opposite side after the forward leap.",
+      "evidence": "At 6.0 s she is on the cream high bar; at 6.8 s she hangs from that same cream top bar.",
+      "evidence_times": [
+        6.0,
+        6.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

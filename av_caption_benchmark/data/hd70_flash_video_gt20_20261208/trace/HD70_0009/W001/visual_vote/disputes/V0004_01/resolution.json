@@ -1,0 +1,66 @@
+{
+  "event_id": "V0004",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Right arm extended to her right side",
+  "final_observation": "In the second part (2.8–3.3 s) the right arm remains extended out to her right side (viewer's left) while the left hand rests on her thigh; the right arm begins lowering only near 3.2–3.3 s.",
+  "evidence": "Frames 2.8–3.1 clearly show the right arm extended to the viewer's left; 3.2–3.3 show it lowering.",
+  "evidence_times": [
+    2.8,
+    2.9,
+    3.0,
+    3.1,
+    3.2,
+    3.3
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Which arm is extended out to the side in the second part of this motion?",
+    "start": 2.8,
+    "end": 3.3,
+    "alternatives": [
+      "the right arm raised up and out to the side",
+      "the left arm extended out to her left at shoulder height"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0004_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0004_01",
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm extended to her right side",
+      "final_observation": "In the second part (2.8–3.3 s) the right arm remains extended out to her right side (viewer's left) while the left hand rests on her thigh; the right arm begins lowering only near 3.2–3.3 s.",
+      "evidence": "Frames 2.8–3.1 clearly show the right arm extended to the viewer's left; 3.2–3.3 show it lowering.",
+      "evidence_times": [
+        2.8,
+        2.9,
+        3.0,
+        3.1,
+        3.2,
+        3.3
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

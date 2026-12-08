@@ -1,0 +1,54 @@
+{
+  "event_id": "V0029",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "The right arm thrusts forward while the left fist retracts to the chest",
+  "final_observation": "The right arm thrusts straight forward while the left fist pulls back to the chest.",
+  "evidence": "At 10.8s the arms are folded in guard with the right knee raised; by 11.0s the right arm is fully extended forward and the left fist is at the chest.",
+  "evidence_times": [
+    10.807,
+    11.007
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 10.5,
+    "end": 10.8
+  },
+  "folder": "V0029_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0029_01",
+      "event_id": "V0029",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The right arm thrusts forward while the left fist retracts to the chest",
+      "final_observation": "The right arm thrusts straight forward while the left fist pulls back to the chest.",
+      "evidence": "At 10.8s the arms are folded in guard with the right knee raised; by 11.0s the right arm is fully extended forward and the left fist is at the chest.",
+      "evidence_times": [
+        10.807,
+        11.007
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,58 @@
+{
+  "event_id": "V0001",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "racket already lifted at swing start",
+  "final_observation": "At the start of the swing the racket was already raised above P1's head (visible at the top of the frame at 0.0 s), not lifted during 0.0-0.2 s.",
+  "evidence": "Frame 0.0 s shows P1's racket head already high above her head; by 0.2 s it is coming down through the swing.",
+  "evidence_times": [
+    0.0,
+    0.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Did P1 begin the swing by raising the racket above her head, or was the racket already lifted at the start?",
+    "start": 0.0,
+    "end": 0.2,
+    "alternatives": [
+      "P1 raises the racket up over her head and then swings it down and forward",
+      "The racket is already lifted at the start; the arm and racket sweep down and forward through the strike zone"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0001_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0001_01",
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "racket already lifted at swing start",
+      "final_observation": "At the start of the swing the racket was already raised above P1's head (visible at the top of the frame at 0.0 s), not lifted during 0.0-0.2 s.",
+      "evidence": "Frame 0.0 s shows P1's racket head already high above her head; by 0.2 s it is coming down through the swing.",
+      "evidence_times": [
+        0.0,
+        0.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

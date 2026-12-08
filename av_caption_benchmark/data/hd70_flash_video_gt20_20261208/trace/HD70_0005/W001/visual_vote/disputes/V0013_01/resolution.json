@@ -1,0 +1,60 @@
+{
+  "event_id": "V0013",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "wide lunge with one leg extended",
+  "final_observation": "During the sideways swing P1 drops into a low wide lunge with the front leg bent and the back leg extended behind her.",
+  "evidence": "At 10.507 s the legs are spread wide, and at 10.807 s P1 is clearly lunged low with the racket extended sideways and one leg stretched back, before recovering at 11.207 s.",
+  "evidence_times": [
+    10.507,
+    10.807,
+    11.207
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Did P1 drop into a wide lunge with one leg extended during the sideways swing, or was the swing performed from a standing position?",
+    "start": 10.3,
+    "end": 11.1,
+    "alternatives": [
+      "P1 brings the racket back and swings it across to her right side, ending with the racket extended outward",
+      "P1 drops into a wide lunge with one leg extended and sweeps the racket out to the side in a low swing, then rises back to standing"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0013_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "wide lunge with one leg extended",
+      "final_observation": "During the sideways swing P1 drops into a low wide lunge with the front leg bent and the back leg extended behind her.",
+      "evidence": "At 10.507 s the legs are spread wide, and at 10.807 s P1 is clearly lunged low with the racket extended sideways and one leg stretched back, before recovering at 11.207 s.",
+      "evidence_times": [
+        10.507,
+        10.807,
+        11.207
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

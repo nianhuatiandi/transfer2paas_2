@@ -1,0 +1,58 @@
+{
+  "event_id": "V0032",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "second hand gesture returns to side by 18.9145s",
+  "final_observation": "The raised hand is still extended at processing 18.514s and back at the side by 19.014s, placing the gesture's end within the disputed 18.6145–18.9145s window.",
+  "evidence": "Hand out at local 4.5s (18.514s); hand lowered at local 5.0s (19.014s).",
+  "evidence_times": [
+    18.514,
+    19.014
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "When does the second hand gesture end?",
+    "start": 18.6145,
+    "end": 18.9145,
+    "alternatives": [
+      "Ends at 18.6145 seconds.",
+      "Ends at 18.9145 seconds."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0032_01",
+  "source_window_seconds": [
+    14.0,
+    20.979292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.979292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0032_01",
+      "event_id": "V0032",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "second hand gesture returns to side by 18.9145s",
+      "final_observation": "The raised hand is still extended at processing 18.514s and back at the side by 19.014s, placing the gesture's end within the disputed 18.6145–18.9145s window.",
+      "evidence": "Hand out at local 4.5s (18.514s); hand lowered at local 5.0s (19.014s).",
+      "evidence_times": [
+        18.514,
+        19.014
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

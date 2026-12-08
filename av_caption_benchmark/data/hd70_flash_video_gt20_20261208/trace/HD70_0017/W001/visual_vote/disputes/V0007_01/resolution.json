@@ -1,0 +1,57 @@
+{
+  "event_id": "V0007",
+  "status": "unresolved",
+  "keep_event": true,
+  "final_label": "recovery onset ambiguous",
+  "final_observation": "P1 is in the lunge at 4.2 and visibly recovering at 4.4, so the recovery begins between these frames; whether the onset is 4.3 or 4.4 cannot be decided at this sampling rate.",
+  "evidence": "4.2 shows a held deep lunge; 4.4 shows P1's body rising and stepping back, but no frame exists at 4.3 to pin the exact start.",
+  "evidence_times": [
+    4.2,
+    4.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1's recovery begin at 4.3 as trial 1 reports or at 4.4 as trial 2 reports?",
+    "start": 4.3,
+    "end": 4.4,
+    "alternatives": [
+      "Trial 1: recover 4.3–4.8. Trial 2: recover 4.4–5.0."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0007_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0007_01",
+      "event_id": "V0007",
+      "status": "unresolved",
+      "keep_event": true,
+      "final_label": "recovery onset ambiguous",
+      "final_observation": "P1 is in the lunge at 4.2 and visibly recovering at 4.4, so the recovery begins between these frames; whether the onset is 4.3 or 4.4 cannot be decided at this sampling rate.",
+      "evidence": "4.2 shows a held deep lunge; 4.4 shows P1's body rising and stepping back, but no frame exists at 4.3 to pin the exact start.",
+      "evidence_times": [
+        4.2,
+        4.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

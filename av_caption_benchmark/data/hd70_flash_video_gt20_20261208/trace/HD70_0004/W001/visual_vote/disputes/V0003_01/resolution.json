@@ -1,0 +1,60 @@
+{
+  "event_id": "V0003",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Ready stance with racket in left hand",
+  "final_observation": "P2 holds the racket extended on his left side (left hand), with his right arm bent near his chest.",
+  "evidence": "Throughout 1.25s-2.7s, the racket is clearly in P2's left hand, extended to his left (viewer's right), while the right arm is tucked at the torso.",
+  "evidence_times": [
+    1.5,
+    2.0,
+    2.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "On which side of the body is P2 holding the racket?",
+    "start": 1.25,
+    "end": 2.7,
+    "alternatives": [
+      "racket up on his left side",
+      "racket raised on the right side"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0003_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0003_01",
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Ready stance with racket in left hand",
+      "final_observation": "P2 holds the racket extended on his left side (left hand), with his right arm bent near his chest.",
+      "evidence": "Throughout 1.25s-2.7s, the racket is clearly in P2's left hand, extended to his left (viewer's right), while the right arm is tucked at the torso.",
+      "evidence_times": [
+        1.5,
+        2.0,
+        2.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,184 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Man with short dark hair wearing a red short-sleeved T-shirt with white lettering, shown in side and back profile against a brick wall."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Man in red T-shirt",
+      "kind": "motion",
+      "activity": "Repeated forward arm and fist movements in front of a brick wall",
+      "label": "Thrusts fist forward repeatedly",
+      "brief": "The man alternately shoots one fist forward and pulls it back toward his face in a fast repeating cycle.",
+      "detail": "He stands side-on facing right with both fists raised near chest height; he then repeatedly extends one fist straight forward while drawing the other back beside his chin, the rapid cycle of forward thrusts and returns not being resolvable into a definite count; at the end of the segment his fists remain raised near his chest and face.",
+      "start": 0,
+      "end": 1.0,
+      "sequence_group": 1,
+      "execution_time": 0.5,
+      "body_parts": [
+        "right arm",
+        "left arm",
+        "fists",
+        "torso"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Side profile facing right, one fist extended forward blurred, other fist at chest."
+        },
+        {
+          "time": 0.2,
+          "observation": "Both fists drawn back near chest, right hand blurred in motion."
+        },
+        {
+          "time": 0.5,
+          "observation": "Right arm thrust forward, blurred, left fist near face."
+        },
+        {
+          "time": 0.9,
+          "observation": "Fists returned close to face, slight motion blur."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Man in red T-shirt",
+      "kind": "motion",
+      "activity": "Repositioning of the body relative to the camera",
+      "label": "Turns body to face the opposite side",
+      "brief": "The man rotates his torso and head so that his back passes toward the camera and he ends facing left.",
+      "detail": "Starting from a right-facing side profile with fists up, he pivots his torso and head so his back becomes visible to the camera with arms still raised, and continues turning until he is again in profile but now facing left with both fists near his face.",
+      "start": 1.0,
+      "end": 1.6,
+      "sequence_group": 2,
+      "execution_time": 1.3,
+      "body_parts": [
+        "torso",
+        "head",
+        "shoulders"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.1,
+          "observation": "Back more toward camera, right arm moving, head turned away."
+        },
+        {
+          "time": 1.4,
+          "observation": "Back to camera, both fists raised near shoulders."
+        },
+        {
+          "time": 1.6,
+          "observation": "Side profile now facing left, fists near face."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Man in red T-shirt",
+      "kind": "state",
+      "activity": "Held raised-fist posture",
+      "label": "Holds both fists raised near face",
+      "brief": "The man stands facing left with both fists held close to his face and chest without further movement.",
+      "detail": "After completing his turn, he remains in left-facing profile with both fists drawn up beside his chin and chest, holding this raised-fist posture steadily across the interval before his hands come together.",
+      "start": 1.6,
+      "end": 2.6,
+      "sequence_group": 3,
+      "execution_time": 2.1,
+      "body_parts": [
+        "fists",
+        "arms",
+        "head"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.9,
+          "observation": "Facing left, both fists held up near mouth and chest."
+        },
+        {
+          "time": 2.2,
+          "observation": "Same left profile, fists still raised close to face."
+        },
+        {
+          "time": 2.4,
+          "observation": "Fists remain near face, body largely still."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P1",
+      "actor": "Man in red T-shirt",
+      "kind": "motion",
+      "activity": "Bringing the two hands together in front of the face",
+      "label": "Brings both hands together in front of face",
+      "brief": "The man moves his two fists together so the hands meet and rub in front of his face, ending with fingers spread.",
+      "detail": "From the raised-fist posture, he draws both hands toward the center until the palms and fingers touch in front of his face, then keeps them together with a slight rubbing motion, finishing with the hands joined and fingers spread apart as he looks at them.",
+      "start": 2.6,
+      "end": 3.9,
+      "sequence_group": 4,
+      "execution_time": 3.25,
+      "body_parts": [
+        "both hands",
+        "fingers",
+        "forearms"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.7,
+          "observation": "Hands moving together, fingertips touching in front of face."
+        },
+        {
+          "time": 3.0,
+          "observation": "Both hands pressed together in front of chin."
+        },
+        {
+          "time": 3.5,
+          "observation": "Hands still together near face, fingers interlaced."
+        },
+        {
+          "time": 3.8,
+          "observation": "Hands joined with fingers spread, gaze toward them."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [],
+  "uncertainties": [
+    "The exact number of forward fist thrusts during the initial repeating cycle cannot be resolved from the frames.",
+    "Whether the hands are clapping or rubbing together at the end is not fully distinguishable; described as bringing hands together."
+  ]
+}

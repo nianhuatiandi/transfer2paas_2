@@ -1,0 +1,1481 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 26,
+  "excluded_event_ids": [
+    "V0014",
+    "V0015"
+  ],
+  "resolutions": [
+    {
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right-leg knee-raise kick",
+      "final_observation": "He raises his right knee (the near-side leg, consistent with the right-side profile from which the preceding right-arm punch was thrown) and chambers it high before lowering.",
+      "evidence": "In profile facing left, the camera sees his right side (matching the right-arm punch at 0.0); the knee lifted high at 0.2-0.5 is the near/right leg while the left leg stays planted.",
+      "evidence_times": [
+        0.2,
+        0.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which leg is raised in the kick?",
+        "start": 0.2,
+        "end": 0.65,
+        "alternatives": [
+          "Trial 1: one leg (unspecified)",
+          "Trial 2: right leg"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0002_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0002_01",
+          "event_id": "V0002",
+          "actor_id": "C001-P1",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right-leg knee-raise kick",
+          "final_observation": "He raises his right knee (the near-side leg, consistent with the right-side profile from which the preceding right-arm punch was thrown) and chambers it high before lowering.",
+          "evidence": "In profile facing left, the camera sees his right side (matching the right-arm punch at 0.0); the knee lifted high at 0.2-0.5 is the near/right leg while the left leg stays planted.",
+          "evidence_times": [
+            0.2,
+            0.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Single punch",
+      "final_observation": "He throws one punch in this interval; only a single arm extension is visible, not a two-punch combination.",
+      "evidence": "At 1.7 both fists are held in guard; the next frame shows one arm extended forward once, with no second extension within the interval.",
+      "evidence_times": [
+        1.7,
+        2.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Did the man throw one punch or two punches in succession during this interval?",
+        "start": 1.7,
+        "end": 1.95,
+        "alternatives": [
+          "Trial 1: two punches in succession (left arm then right arm)",
+          "Trial 2: one straight right punch"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "actor_id": "C001-P1",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Single punch",
+          "final_observation": "He throws one punch in this interval; only a single arm extension is visible, not a two-punch combination.",
+          "evidence": "At 1.7 both fists are held in guard; the next frame shows one arm extended forward once, with no second extension within the interval.",
+          "evidence_times": [
+            1.7,
+            2.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right-leg knee-raise kick",
+      "final_observation": "He again lifts the right (near-side) knee high and chambers it before lowering.",
+      "evidence": "Same right-side profile as before; the raised knee at 2.9 is the near/right leg while the far leg remains planted.",
+      "evidence_times": [
+        2.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which leg is raised in the kick?",
+        "start": 2.7,
+        "end": 3.1,
+        "alternatives": [
+          "Trial 1: one leg (unspecified)",
+          "Trial 2: right leg"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0005_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "actor_id": "C001-P1",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right-leg knee-raise kick",
+          "final_observation": "He again lifts the right (near-side) knee high and chambers it before lowering.",
+          "evidence": "Same right-side profile as before; the raised knee at 2.9 is the near/right leg while the far leg remains planted.",
+          "evidence_times": [
+            2.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Two-fist guard stance",
+      "final_observation": "He holds both fists raised in front of his face in a static guard without striking.",
+      "evidence": "Frames at 3.5 and 3.8 show elbows bent and both fists up near the chin with no arm extension.",
+      "evidence_times": [
+        3.5,
+        3.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 3.3,
+        "end": 3.8
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "actor_id": "C001-P1",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Two-fist guard stance",
+          "final_observation": "He holds both fists raised in front of his face in a static guard without striking.",
+          "evidence": "Frames at 3.5 and 3.8 show elbows bent and both fists up near the chin with no arm extension.",
+          "evidence_times": [
+            3.5,
+            3.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Cross-body punch with torso rotation",
+      "final_observation": "The punch travels across the body with clear torso rotation rather than a straight forward thrust.",
+      "evidence": "At 4.1 the arm is extended diagonally across the chest while the shoulders and torso turn, unlike the earlier straight punches.",
+      "evidence_times": [
+        4.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Was the punch a cross-body punch with torso rotation or a straight forward punch?",
+        "start": 3.9,
+        "end": 4.05,
+        "alternatives": [
+          "Trial 1: punch across the body while rotating shoulders and hips",
+          "Trial 2: straight right punch from the guard"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0007_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "actor_id": "C001-P1",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Cross-body punch with torso rotation",
+          "final_observation": "The punch travels across the body with clear torso rotation rather than a straight forward thrust.",
+          "evidence": "At 4.1 the arm is extended diagonally across the chest while the shoulders and torso turn, unlike the earlier straight punches.",
+          "evidence_times": [
+            4.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Mouth moves as if talking",
+      "final_observation": "Facing the camera, his mouth changes shape (open at 4.7) as if speaking, and a lavalier mic is visible on his shirt.",
+      "evidence": "At 4.7 he is square to the camera with mouth open in a speaking shape; a clip-on mic is visible on the collar.",
+      "evidence_times": [
+        4.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 4.5,
+        "end": 4.8
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "actor_id": "C001-P1",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Mouth moves as if talking",
+          "final_observation": "Facing the camera, his mouth changes shape (open at 4.7) as if speaking, and a lavalier mic is visible on his shirt.",
+          "evidence": "At 4.7 he is square to the camera with mouth open in a speaking shape; a clip-on mic is visible on the collar.",
+          "evidence_times": [
+            4.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Curls open hands into fists",
+      "final_observation": "He closes both open palms into fists in front of his chest.",
+      "evidence": "At 5.6 the hands are partly open and at 5.9 both are clenched into fists at chest height.",
+      "evidence_times": [
+        5.6,
+        5.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 5.5,
+        "end": 5.9
+      },
+      "folder": "V0011_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "actor_id": "C001-P1",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Curls open hands into fists",
+          "final_observation": "He closes both open palms into fists in front of his chest.",
+          "evidence": "At 5.6 the hands are partly open and at 5.9 both are clenched into fists at chest height.",
+          "evidence_times": [
+            5.6,
+            5.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right-leg knee-raise kick",
+      "final_observation": "He lifts the right (near-side) knee and chambers it before lowering.",
+      "evidence": "Still in the right-side profile, the raised knee at 6.8 is the near/right leg with the far leg planted.",
+      "evidence_times": [
+        6.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which leg is raised in the kick?",
+        "start": 6.5,
+        "end": 7.1,
+        "alternatives": [
+          "Trial 1: one leg (unspecified)",
+          "Trial 2: right leg"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "actor_id": "C001-P1",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right-leg knee-raise kick",
+          "final_observation": "He lifts the right (near-side) knee and chambers it before lowering.",
+          "evidence": "Still in the right-side profile, the raised knee at 6.8 is the near/right leg with the far leg planted.",
+          "evidence_times": [
+            6.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "The wide-angle camera shift occurs only at 8.3, after this interval; within 7.2-8.1 the shot is still close-up and the knee at 7.7 is merely chambered, not extended forward, so the described post-shift kick does not occur here.",
+      "evidence_times": [
+        7.7,
+        8.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 7.2,
+        "end": 8.1
+      },
+      "folder": "V0014_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "actor_id": "C001-P1",
+          "status": "resolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "The wide-angle camera shift occurs only at 8.3, after this interval; within 7.2-8.1 the shot is still close-up and the knee at 7.7 is merely chambered, not extended forward, so the described post-shift kick does not occur here.",
+          "evidence_times": [
+            7.7,
+            8.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0015",
+      "status": "unresolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "At 8.0 the close-up is cropped at the shoulders so the arm position is not clearly visible, and by 8.3 he is mid-kick rather than standing upright; the upright-with-arms-lifted state cannot be confirmed.",
+      "evidence_times": [
+        8.0,
+        8.3
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 8.0,
+        "end": 8.3
+      },
+      "folder": "V0015_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0015_01",
+          "event_id": "V0015",
+          "actor_id": "C001-P1",
+          "status": "unresolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "At 8.0 the close-up is cropped at the shoulders so the arm position is not clearly visible, and by 8.3 he is mid-kick rather than standing upright; the upright-with-arms-lifted state cannot be confirmed.",
+          "evidence_times": [
+            8.0,
+            8.3
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "front kick",
+      "final_observation": "The foot extends forward at hip height in a front kick.",
+      "evidence": "At 9.0s, the right foot is extended forward at hip height.",
+      "evidence_times": [
+        9.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Did the foot extend upward (high kick) or forward at hip height (front kick)?",
+        "start": 8.383,
+        "end": 9.283,
+        "alternatives": [
+          "Trial 1: foot rises toward upper right (high kick)",
+          "Trial 2: leg extends forward to roughly hip height (front kick)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0016_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "front kick",
+          "final_observation": "The foot extends forward at hip height in a front kick.",
+          "evidence": "At 9.0s, the right foot is extended forward at hip height.",
+          "evidence_times": [
+            9.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "right leg",
+      "final_observation": "The right leg is used for the kick.",
+      "evidence": "At 9.0s, the right leg is raised and extended forward.",
+      "evidence_times": [
+        9.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which leg is used for the kick?",
+        "start": 8.383,
+        "end": 9.283,
+        "alternatives": [
+          "Trial 1: free leg (unspecified)",
+          "Trial 2: right leg"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0016_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_02",
+          "event_id": "V0016",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "right leg",
+          "final_observation": "The right leg is used for the kick.",
+          "evidence": "At 9.0s, the right leg is raised and extended forward.",
+          "evidence_times": [
+            9.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "right leg",
+      "final_observation": "The right leg is used for the kick.",
+      "evidence": "At 10.0s, the right leg is raised and extended forward.",
+      "evidence_times": [
+        10.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which leg is used for the second kick?",
+        "start": 9.483,
+        "end": 10.283,
+        "alternatives": [
+          "Trial 1: the other leg (implying left)",
+          "Trial 2: right leg"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0017_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "right leg",
+          "final_observation": "The right leg is used for the kick.",
+          "evidence": "At 10.0s, the right leg is raised and extended forward.",
+          "evidence_times": [
+            10.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "forward",
+      "final_observation": "The foot extends forward at hip height.",
+      "evidence": "At 10.0s, the right foot is extended forward.",
+      "evidence_times": [
+        10.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Did the foot extend upward or forward?",
+        "start": 9.483,
+        "end": 10.283,
+        "alternatives": [
+          "Trial 1: foot extends outward (high kick)",
+          "Trial 2: leg extends forward at hip height (front kick)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0017_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0017_02",
+          "event_id": "V0017",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "forward",
+          "final_observation": "The foot extends forward at hip height.",
+          "evidence": "At 10.0s, the right foot is extended forward.",
+          "evidence_times": [
+            10.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "upward",
+      "final_observation": "The foot is extended upward in a high knee raise.",
+      "evidence": "At 13.0s, the left knee is raised high with the foot tucked downward.",
+      "evidence_times": [
+        13.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Did the foot extend upward or forward?",
+        "start": 12.283,
+        "end": 13.183,
+        "alternatives": [
+          "Trial 1: foot kicks up toward the right (high kick)",
+          "Trial 2: leg extends forward to about hip height (front kick)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0019_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0019_01",
+          "event_id": "V0019",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "upward",
+          "final_observation": "The foot is extended upward in a high knee raise.",
+          "evidence": "At 13.0s, the left knee is raised high with the foot tucked downward.",
+          "evidence_times": [
+            13.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "left leg",
+      "final_observation": "The left leg is used for the kick.",
+      "evidence": "At 13.0s, the left knee is raised high.",
+      "evidence_times": [
+        13.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which leg is used for the kick?",
+        "start": 12.283,
+        "end": 13.183,
+        "alternatives": [
+          "Trial 1: one leg (unspecified)",
+          "Trial 2: right leg"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0019_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0019_02",
+          "event_id": "V0019",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "left leg",
+          "final_observation": "The left leg is used for the kick.",
+          "evidence": "At 13.0s, the left knee is raised high.",
+          "evidence_times": [
+            13.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0020",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "left leg",
+      "final_observation": "The left leg is used for the kick.",
+      "evidence": "At 13.5s, the left leg is extended forward.",
+      "evidence_times": [
+        13.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which leg is used for the kick?",
+        "start": 13.383,
+        "end": 14.183,
+        "alternatives": [
+          "Trial 1: the other leg (implying left)",
+          "Trial 2: right leg"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0020_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0020_01",
+          "event_id": "V0020",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "left leg",
+          "final_observation": "The left leg is used for the kick.",
+          "evidence": "At 13.5s, the left leg is extended forward.",
+          "evidence_times": [
+            13.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0020",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "forward",
+      "final_observation": "The foot extends forward at hip height.",
+      "evidence": "At 13.5s, the left foot is extended forward.",
+      "evidence_times": [
+        13.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Did the foot extend upward or forward?",
+        "start": 13.383,
+        "end": 14.183,
+        "alternatives": [
+          "Trial 1: foot kicks out to the right side of frame (high kick)",
+          "Trial 2: leg extends forward at hip height (front kick)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0020_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0020_02",
+          "event_id": "V0020",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "forward",
+          "final_observation": "The foot extends forward at hip height.",
+          "evidence": "At 13.5s, the left foot is extended forward.",
+          "evidence_times": [
+            13.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0021",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "forward",
+      "final_observation": "The foot extends forward at hip height.",
+      "evidence": "At 15.0s, the right foot is extended forward.",
+      "evidence_times": [
+        15.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Did the foot extend upward or forward?",
+        "start": 14.383,
+        "end": 15.283,
+        "alternatives": [
+          "Trial 1: foot kicks up toward the right (high kick)",
+          "Trial 2: leg extends forward at hip height (front kick)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0021_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0021_01",
+          "event_id": "V0021",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "forward",
+          "final_observation": "The foot extends forward at hip height.",
+          "evidence": "At 15.0s, the right foot is extended forward.",
+          "evidence_times": [
+            15.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0021",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "right leg",
+      "final_observation": "The right leg is used for the kick.",
+      "evidence": "At 15.0s, the right leg is extended forward.",
+      "evidence_times": [
+        15.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which leg is used for the kick?",
+        "start": 14.383,
+        "end": 15.283,
+        "alternatives": [
+          "Trial 1: one leg (unspecified)",
+          "Trial 2: right leg"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0021_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0021_02",
+          "event_id": "V0021",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "right leg",
+          "final_observation": "The right leg is used for the kick.",
+          "evidence": "At 15.0s, the right leg is extended forward.",
+          "evidence_times": [
+            15.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0022",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pivots from right-facing profile to face the camera in guard",
+      "final_observation": "He pivots his body from a right-facing profile to face the camera with hands in guard.",
+      "evidence": "At local 0.5s (14.5s) he is in right-facing profile with hands up; by local 0.8s (14.8s) his torso has rotated to face the camera with both hands raised in a guard position.",
+      "evidence_times": [
+        14.5,
+        14.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 15.383,
+        "end": 15.883
+      },
+      "folder": "V0022_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0022_01",
+          "event_id": "V0022",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pivots from right-facing profile to face the camera in guard",
+          "final_observation": "He pivots his body from a right-facing profile to face the camera with hands in guard.",
+          "evidence": "At local 0.5s (14.5s) he is in right-facing profile with hands up; by local 0.8s (14.8s) his torso has rotated to face the camera with both hands raised in a guard position.",
+          "evidence_times": [
+            14.5,
+            14.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0023",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Angled side-on during the footwork",
+      "final_observation": "The man is angled side-on during the footwork.",
+      "evidence": "Throughout local 1.0s-4.0s (15.0s-18.0s) he faces left in profile while doing small stepping/bouncing footwork with hands in guard, not facing the camera.",
+      "evidence_times": [
+        15.0,
+        16.5,
+        18.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the man facing the camera or angled side-on during the footwork?",
+        "start": 15.883,
+        "end": 18.883,
+        "alternatives": [
+          "Trial 1: facing camera (front-facing stance)",
+          "Trial 2: body angled side-on"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0023_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0023_01",
+          "event_id": "V0023",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Angled side-on during the footwork",
+          "final_observation": "The man is angled side-on during the footwork.",
+          "evidence": "Throughout local 1.0s-4.0s (15.0s-18.0s) he faces left in profile while doing small stepping/bouncing footwork with hands in guard, not facing the camera.",
+          "evidence_times": [
+            15.0,
+            16.5,
+            18.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0024",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Drops rear hand toward thigh then raises it back to guard",
+      "final_observation": "The man drops his rear hand down toward his thigh and then raises it back to the guard.",
+      "evidence": "At local 5.0s-5.5s (19.0s-19.5s) his rear (right) hand drops down along his thigh while the front hand stays up, and by local 6.0s (20.0s) the hand is raised back to the guard.",
+      "evidence_times": [
+        19.0,
+        19.5,
+        20.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 18.883,
+        "end": 19.683
+      },
+      "folder": "V0024_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0024_01",
+          "event_id": "V0024",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Drops rear hand toward thigh then raises it back to guard",
+          "final_observation": "The man drops his rear hand down toward his thigh and then raises it back to the guard.",
+          "evidence": "At local 5.0s-5.5s (19.0s-19.5s) his rear (right) hand drops down along his thigh while the front hand stays up, and by local 6.0s (20.0s) the hand is raised back to the guard.",
+          "evidence_times": [
+            19.0,
+            19.5,
+            20.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0025",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Returns both hands to face and continues small bouncing steps in stance",
+      "final_observation": "The man returns both hands to his face and continues small bouncing steps in stance.",
+      "evidence": "From local 6.0s-6.9s (20.0s-20.9s) both hands are held up at face level in guard while he performs small bouncing steps in his stance.",
+      "evidence_times": [
+        20.0,
+        20.5,
+        20.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 19.683,
+        "end": 20.983
+      },
+      "folder": "V0025_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0025_01",
+          "event_id": "V0025",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Returns both hands to face and continues small bouncing steps in stance",
+          "final_observation": "The man returns both hands to his face and continues small bouncing steps in stance.",
+          "evidence": "From local 6.0s-6.9s (20.0s-20.9s) both hands are held up at face level in guard while he performs small bouncing steps in his stance.",
+          "evidence_times": [
+            20.0,
+            20.5,
+            20.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0027",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hands separate during the kick",
+      "final_observation": "The hands separate during the kick.",
+      "evidence": "At local 7.7s (21.7s) the palms are together in front of the face; at local 7.9s-8.1s (21.9s-22.1s) as the leg rises the palms open and move apart, so the hands separate rather than staying together.",
+      "evidence_times": [
+        21.7,
+        21.9,
+        22.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Do the hands separate or stay together during the kick?",
+        "start": 21.529,
+        "end": 22.029,
+        "alternatives": [
+          "Trial 1: hands in front of the body (clapping continues per V0024)",
+          "Trial 2: arms swing apart from a clasped position during the kick"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0027_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0027_01",
+          "event_id": "V0027",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Hands separate during the kick",
+          "final_observation": "The hands separate during the kick.",
+          "evidence": "At local 7.7s (21.7s) the palms are together in front of the face; at local 7.9s-8.1s (21.9s-22.1s) as the leg rises the palms open and move apart, so the hands separate rather than staying together.",
+          "evidence_times": [
+            21.7,
+            21.9,
+            22.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0029",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hands swing outward during the kick",
+      "final_observation": "During the kick the hands do not stay together; they swing outward and apart, with one arm raised high and the other bent near the chest, before coming back together at the end of the motion.",
+      "evidence": "At processing ~24.0s and ~24.2s the man's leg is extended forward in a kick while his arms are clearly separated (one palm raised high, the other held low near the torso); the palms only reunite near his face around ~24.4s, showing an outward swing rather than a sustained together position.",
+      "evidence_times": [
+        24.0,
+        24.2,
+        24.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Do the hands stay together or swing outward during the kick?",
+        "start": 24.029,
+        "end": 24.429,
+        "alternatives": [
+          "Trial 1: hands raised (position not further specified)",
+          "Trial 2: hands open and swing outward to the sides during the kick"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0029_01",
+      "source_window_seconds": [
+        21.0,
+        26.151125
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G004",
+          "source_window_seconds": [
+            21.0,
+            26.151125
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G004/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0029_01",
+          "event_id": "V0029",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Hands swing outward during the kick",
+          "final_observation": "During the kick the hands do not stay together; they swing outward and apart, with one arm raised high and the other bent near the chest, before coming back together at the end of the motion.",
+          "evidence": "At processing ~24.0s and ~24.2s the man's leg is extended forward in a kick while his arms are clearly separated (one palm raised high, the other held low near the torso); the palms only reunite near his face around ~24.4s, showing an outward swing rather than a sustained together position.",
+          "evidence_times": [
+            24.0,
+            24.2,
+            24.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G004/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

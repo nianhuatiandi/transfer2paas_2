@@ -1,0 +1,984 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 17,
+  "excluded_event_ids": [],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hands hovering near the knees",
+      "final_observation": "In the crouched starting position, both hands hover near the knees rather than resting on the thighs.",
+      "evidence": "At 0.0s the right hand is positioned just above the right knee and the left hand near the left knee, neither resting on the thigh surface.",
+      "evidence_times": [
+        0.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Are the hands resting close to the thighs or hovering near the knees?",
+        "start": 0.0,
+        "end": 0.3,
+        "alternatives": [
+          "Trial 1: hands resting close to the thighs",
+          "Trial 2: hands hovering near the knees"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Hands hovering near the knees",
+          "final_observation": "In the crouched starting position, both hands hover near the knees rather than resting on the thighs.",
+          "evidence": "At 0.0s the right hand is positioned just above the right knee and the left hand near the left knee, neither resting on the thigh surface.",
+          "evidence_times": [
+            0.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "One knee remains near the ground during hand placement",
+      "final_observation": "As the hands descend to the floor, the left knee stays close to or touching the ground while the right hand is being placed.",
+      "evidence": "At 0.6s and 0.9s the left knee is visibly near or on the floor while the right hand reaches down and makes contact.",
+      "evidence_times": [
+        0.6,
+        0.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does one knee remain near the ground during the hand placement?",
+        "start": 0.3,
+        "end": 1.0,
+        "alternatives": [
+          "Trial 1: one knee remains near the ground",
+          "Trial 2: not mentioned"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0002_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0002_01",
+          "event_id": "V0002",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "One knee remains near the ground during hand placement",
+          "final_observation": "As the hands descend to the floor, the left knee stays close to or touching the ground while the right hand is being placed.",
+          "evidence": "At 0.6s and 0.9s the left knee is visibly near or on the floor while the right hand reaches down and makes contact.",
+          "evidence_times": [
+            0.6,
+            0.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Legs extended one after the other",
+      "final_observation": "The right leg extends backward first while the left leg remains bent, then both legs reach full extension sequentially.",
+      "evidence": "At 1.2s the right leg is extended while the left is still bent; by 1.5s both legs are fully extended in the plank.",
+      "evidence_times": [
+        1.2,
+        1.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Are both legs extended simultaneously or one after the other?",
+        "start": 1.0,
+        "end": 1.5,
+        "alternatives": [
+          "Trial 1: drives both legs backward simultaneously",
+          "Trial 2: kicks one leg back then the other (left then right)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Legs extended one after the other",
+          "final_observation": "The right leg extends backward first while the left leg remains bent, then both legs reach full extension sequentially.",
+          "evidence": "At 1.2s the right leg is extended while the left is still bent; by 1.5s both legs are fully extended in the plank.",
+          "evidence_times": [
+            1.2,
+            1.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 raises the right hand and reaches it forward while holding the plank",
+      "final_observation": "While maintaining the plank position, P1 lifts the right hand off the floor and extends it forward.",
+      "evidence": "At 1.8s the right hand begins to lift off the floor; at 2.1s the right hand is raised and reaching forward above the floor.",
+      "evidence_times": [
+        1.8,
+        2.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 1.8,
+        "end": 2.2
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 raises the right hand and reaches it forward while holding the plank",
+          "final_observation": "While maintaining the plank position, P1 lifts the right hand off the floor and extends it forward.",
+          "evidence": "At 1.8s the right hand begins to lift off the floor; at 2.1s the right hand is raised and reaching forward above the floor.",
+          "evidence_times": [
+            1.8,
+            2.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Dancer maintains the plank and lifts the head to look toward the camera while speaking",
+      "final_observation": "The plank is held steady while the head rises to face the camera and the mouth moves as if speaking.",
+      "evidence": "From 2.7s through 3.3s the body remains in plank, the head lifts to face the camera, and the mouth is open and moving.",
+      "evidence_times": [
+        2.7,
+        3.0,
+        3.3
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 2.0,
+        "end": 3.5
+      },
+      "folder": "V0005_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Dancer maintains the plank and lifts the head to look toward the camera while speaking",
+          "final_observation": "The plank is held steady while the head rises to face the camera and the mouth moves as if speaking.",
+          "evidence": "From 2.7s through 3.3s the body remains in plank, the head lifts to face the camera, and the mouth is open and moving.",
+          "evidence_times": [
+            2.7,
+            3.0,
+            3.3
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 places the lifted hand back down, re-establishing two-hand support",
+      "final_observation": "The raised right hand returns to the floor, restoring two-hand plank support.",
+      "evidence": "At 2.4s the right hand is descending toward the floor; by 2.7s both hands are planted on the floor.",
+      "evidence_times": [
+        2.4,
+        2.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 2.2,
+        "end": 2.7
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 places the lifted hand back down, re-establishing two-hand support",
+          "final_observation": "The raised right hand returns to the floor, restoring two-hand plank support.",
+          "evidence": "At 2.4s the right hand is descending toward the floor; by 2.7s both hands are planted on the floor.",
+          "evidence_times": [
+            2.4,
+            2.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 raises the left leg horizontally off the floor while the hands stay planted",
+      "final_observation": "The left leg lifts horizontally off the floor while both hands remain planted in the plank.",
+      "evidence": "At 3.3s the left leg begins to rise; at 3.6s the left leg is extended horizontally off the floor with hands still on the ground.",
+      "evidence_times": [
+        3.3,
+        3.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 3.3,
+        "end": 3.7
+      },
+      "folder": "V0007_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 raises the left leg horizontally off the floor while the hands stay planted",
+          "final_observation": "The left leg lifts horizontally off the floor while both hands remain planted in the plank.",
+          "evidence": "At 3.3s the left leg begins to rise; at 3.6s the left leg is extended horizontally off the floor with hands still on the ground.",
+          "evidence_times": [
+            3.3,
+            3.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 pulls the lifted leg back toward the body as the torso starts to rotate",
+      "final_observation": "The raised left leg is drawn back toward the torso while the body begins rotating toward the floor.",
+      "evidence": "At 3.9s the left leg is pulling back and the torso is rotating; at 4.2s rotation continues with the leg closer to the body.",
+      "evidence_times": [
+        3.9,
+        4.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 3.7,
+        "end": 4.2
+      },
+      "folder": "V0008_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 pulls the lifted leg back toward the body as the torso starts to rotate",
+          "final_observation": "The raised left leg is drawn back toward the torso while the body begins rotating toward the floor.",
+          "evidence": "At 3.9s the left leg is pulling back and the torso is rotating; at 4.2s rotation continues with the leg closer to the body.",
+          "evidence_times": [
+            3.9,
+            4.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Legs sweep around the body in a general arc",
+      "final_observation": "The legs sweep in a rotational arc around the body as the dancer transitions from plank to supine, rather than a simple lateral sweep to the left.",
+      "evidence": "From 4.5s to 5.1s the legs travel in a curving arc over the body as the torso rotates from face-down to face-up.",
+      "evidence_times": [
+        4.5,
+        4.8,
+        5.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Do the legs sweep laterally to the left or around the body in a general arc?",
+        "start": 4.2,
+        "end": 5.2,
+        "alternatives": [
+          "Trial 1: whips both legs around the body",
+          "Trial 2: lifts and sweeps the legs laterally to the left"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Legs sweep around the body in a general arc",
+          "final_observation": "The legs sweep in a rotational arc around the body as the dancer transitions from plank to supine, rather than a simple lateral sweep to the left.",
+          "evidence": "From 4.5s to 5.1s the legs travel in a curving arc over the body as the torso rotates from face-down to face-up.",
+          "evidence_times": [
+            4.5,
+            4.8,
+            5.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "One leg slightly bent while the other is extended",
+      "final_observation": "While supine with legs raised, one leg is slightly bent at the knee while the other is more fully extended.",
+      "evidence": "At 5.7s and 6.3s the left leg shows a visible knee bend while the right leg is more straight and extended upward.",
+      "evidence_times": [
+        5.7,
+        6.3
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is one leg slightly bent while the other is extended?",
+        "start": 5.5,
+        "end": 6.5,
+        "alternatives": [
+          "Trial 1: both legs raised and slightly apart, no bending mentioned",
+          "Trial 2: legs extended upward at an angle, the right leg slightly bent"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "One leg slightly bent while the other is extended",
+          "final_observation": "While supine with legs raised, one leg is slightly bent at the knee while the other is more fully extended.",
+          "evidence": "At 5.7s and 6.3s the left leg shows a visible knee bend while the right leg is more straight and extended upward.",
+          "evidence_times": [
+            5.7,
+            6.3
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Visible speech continuing past 13.0 seconds",
+      "final_observation": "The man's mouth stays open in a talking configuration beyond 13.0 seconds, so the visible speech continues past the original 13.0s endpoint and runs through the end of the reviewed scope.",
+      "evidence": "From local ~7.7s onward (processing ~13.2s) the supine man's face is clearly visible with the mouth open in a speech posture; this open-mouth talking expression persists at local 8.3, 8.8, 9.3 and 9.7s (processing 13.8, 14.3, 14.8, 15.2s), confirming speech continues past 13.0s.",
+      "evidence_times": [
+        13.2,
+        13.8,
+        14.3,
+        14.8,
+        15.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the speech continue past 13.0 seconds?",
+        "start": 6.0,
+        "end": 15.0,
+        "alternatives": [
+          "Trial 1: speech continues to 15.0",
+          "Trial 2: speech reported through 13.0 only"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0011_01",
+      "source_window_seconds": [
+        5.5,
+        15.5
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G004",
+          "source_window_seconds": [
+            5.5,
+            15.5
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G004/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Visible speech continuing past 13.0 seconds",
+          "final_observation": "The man's mouth stays open in a talking configuration beyond 13.0 seconds, so the visible speech continues past the original 13.0s endpoint and runs through the end of the reviewed scope.",
+          "evidence": "From local ~7.7s onward (processing ~13.2s) the supine man's face is clearly visible with the mouth open in a speech posture; this open-mouth talking expression persists at local 8.3, 8.8, 9.3 and 9.7s (processing 13.8, 14.3, 14.8, 15.2s), confirming speech continues past 13.0s.",
+          "evidence_times": [
+            13.2,
+            13.8,
+            14.3,
+            14.8,
+            15.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G004/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Both arms extended straight up above the head while supine",
+      "final_observation": "P1, lying on the back with legs raised, extends both arms straight up above the head with hands together.",
+      "evidence": "At local ~5.0-5.8s (processing 12.0-12.8s) the supine man's arms are fully raised vertically above his head, palms meeting overhead, matching the proposed action.",
+      "evidence_times": [
+        12.0,
+        12.5,
+        12.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 12.3,
+        "end": 12.8
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Both arms extended straight up above the head while supine",
+          "final_observation": "P1, lying on the back with legs raised, extends both arms straight up above the head with hands together.",
+          "evidence": "At local ~5.0-5.8s (processing 12.0-12.8s) the supine man's arms are fully raised vertically above his head, palms meeting overhead, matching the proposed action.",
+          "evidence_times": [
+            12.0,
+            12.5,
+            12.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms lowered with hands gesturing near face and chest",
+      "final_observation": "P1 lowers the arms from the overhead position and gestures with open hands near the face and chest while lying on the back.",
+      "evidence": "From local ~6.0s to ~8.0s (processing 13.0-15.0s) the arms come down from overhead and the open hands move around the chest and beside the face, consistent with the described gesture.",
+      "evidence_times": [
+        13.0,
+        14.0,
+        15.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 13.0,
+        "end": 15.0
+      },
+      "folder": "V0014_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Arms lowered with hands gesturing near face and chest",
+          "final_observation": "P1 lowers the arms from the overhead position and gestures with open hands near the face and chest while lying on the back.",
+          "evidence": "From local ~6.0s to ~8.0s (processing 13.0-15.0s) the arms come down from overhead and the open hands move around the chest and beside the face, consistent with the described gesture.",
+          "evidence_times": [
+            13.0,
+            14.0,
+            15.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Rolls onto his right side",
+      "final_observation": "P1 rolls from supine onto his right side, ending with his right shoulder and arm on the floor and his face turned downward toward the camera side.",
+      "evidence": "At local 1.8 (15.8s) he is still supine; by local 2.2-2.5 (16.2-16.5s) his torso has rotated so the right shoulder/arm is on the floor and his face points down-left, confirming a roll onto the right side.",
+      "evidence_times": [
+        16.2,
+        16.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which side does P1 roll onto?",
+        "start": 15.2,
+        "end": 16.2,
+        "alternatives": [
+          "Trial 1: one side (unspecified)",
+          "Trial 2: the right side"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0015_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0015_01",
+          "event_id": "V0015",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Rolls onto his right side",
+          "final_observation": "P1 rolls from supine onto his right side, ending with his right shoulder and arm on the floor and his face turned downward toward the camera side.",
+          "evidence": "At local 1.8 (15.8s) he is still supine; by local 2.2-2.5 (16.2-16.5s) his torso has rotated so the right shoulder/arm is on the floor and his face points down-left, confirming a roll onto the right side.",
+          "evidence_times": [
+            16.2,
+            16.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Left leg raised, right leg on floor",
+      "final_observation": "While on his right side, his left leg is raised and bent with the sneaker in the air, and his right leg is extended along the floor.",
+      "evidence": "From local 2.5 to 9.9 (16.5-23.9s) the upper (left) leg stays vertical with the shoe sole up, while the lower (right) leg lies extended on the floor to the right.",
+      "evidence_times": [
+        16.5,
+        19.5,
+        22.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Which leg is raised and which is along the floor?",
+        "start": 16.5,
+        "end": 23.8,
+        "alternatives": [
+          "Trial 1: one leg bent with foot raised, the other extended along the floor (sides unspecified)",
+          "Trial 2: left leg raised vertically with the knee slightly bent, right leg extended along the floor"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0016_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Left leg raised, right leg on floor",
+          "final_observation": "While on his right side, his left leg is raised and bent with the sneaker in the air, and his right leg is extended along the floor.",
+          "evidence": "From local 2.5 to 9.9 (16.5-23.9s) the upper (left) leg stays vertical with the shoe sole up, while the lower (right) leg lies extended on the floor to the right.",
+          "evidence_times": [
+            16.5,
+            19.5,
+            22.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Speech continues past 23.5s",
+      "final_observation": "His mouth remains open and moving in speech past 23.5 seconds, continuing through the end of the excerpt.",
+      "evidence": "At local 9.5 (23.5s) and 9.9 (23.9s) his mouth is open in a talking configuration, indicating visible speech persists beyond the 23.5s boundary.",
+      "evidence_times": [
+        23.5,
+        23.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the speech continue past 23.5 seconds?",
+        "start": 16.5,
+        "end": 24.0,
+        "alternatives": [
+          "Trial 1: speech through 23.5",
+          "Trial 2: speech through 24.0"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0017_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Speech continues past 23.5s",
+          "final_observation": "His mouth remains open and moving in speech past 23.5 seconds, continuing through the end of the excerpt.",
+          "evidence": "At local 9.5 (23.5s) and 9.9 (23.9s) his mouth is open in a talking configuration, indicating visible speech persists beyond the 23.5s boundary.",
+          "evidence_times": [
+            23.5,
+            23.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Both hands gesturing",
+      "final_observation": "Both hands gesture: one rests open on the floor while the other moves near the chest and floor throughout.",
+      "evidence": "Across local 3.0-9.5 (17.0-23.5s) two hands are visible and active, one flat on the floor and the other opening/closing near the chest, showing both hands gesture.",
+      "evidence_times": [
+        17.0,
+        20.0,
+        23.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is one hand or both hands gesturing?",
+        "start": 16.8,
+        "end": 23.5,
+        "alternatives": [
+          "Trial 1: the free hand gestures near the face and floor",
+          "Trial 2: both hands are in front of the chest, palms facing each other, making small explanatory gestures"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0018_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Both hands gesturing",
+          "final_observation": "Both hands gesture: one rests open on the floor while the other moves near the chest and floor throughout.",
+          "evidence": "Across local 3.0-9.5 (17.0-23.5s) two hands are visible and active, one flat on the floor and the other opening/closing near the chest, showing both hands gesture.",
+          "evidence_times": [
+            17.0,
+            20.0,
+            23.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

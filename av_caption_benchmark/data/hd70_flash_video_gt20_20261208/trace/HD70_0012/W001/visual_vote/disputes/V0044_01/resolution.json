@@ -1,0 +1,56 @@
+{
+  "event_id": "V0044",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Pink girl backward flip",
+  "final_observation": "The pink-tank-top girl bends, places her hands on the grass and kicks her legs over her head to flip backward.",
+  "evidence": "Bending at 15.1, squat at 15.4, hands on grass inverted at 15.9.",
+  "evidence_times": [
+    15.1,
+    15.6,
+    15.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 14.947466666666667,
+    "end": 16.047466666666665
+  },
+  "folder": "V0044_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0044_01",
+      "event_id": "V0044",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pink girl backward flip",
+      "final_observation": "The pink-tank-top girl bends, places her hands on the grass and kicks her legs over her head to flip backward.",
+      "evidence": "Bending at 15.1, squat at 15.4, hands on grass inverted at 15.9.",
+      "evidence_times": [
+        15.1,
+        15.6,
+        15.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

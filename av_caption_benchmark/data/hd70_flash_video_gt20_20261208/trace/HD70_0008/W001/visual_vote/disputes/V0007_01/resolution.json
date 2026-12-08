@@ -1,0 +1,54 @@
+{
+  "event_id": "V0007",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P1 raises the left leg horizontally off the floor while the hands stay planted",
+  "final_observation": "The left leg lifts horizontally off the floor while both hands remain planted in the plank.",
+  "evidence": "At 3.3s the left leg begins to rise; at 3.6s the left leg is extended horizontally off the floor with hands still on the ground.",
+  "evidence_times": [
+    3.3,
+    3.6
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 3.3,
+    "end": 3.7
+  },
+  "folder": "V0007_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0007_01",
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 raises the left leg horizontally off the floor while the hands stay planted",
+      "final_observation": "The left leg lifts horizontally off the floor while both hands remain planted in the plank.",
+      "evidence": "At 3.3s the left leg begins to rise; at 3.6s the left leg is extended horizontally off the floor with hands still on the ground.",
+      "evidence_times": [
+        3.3,
+        3.6
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

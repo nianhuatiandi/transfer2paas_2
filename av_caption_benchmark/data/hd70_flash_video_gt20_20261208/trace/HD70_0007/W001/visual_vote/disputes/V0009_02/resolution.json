@@ -1,0 +1,59 @@
+{
+  "event_id": "V0009",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "She begins bending her upper body forward at the end of the arm raise",
+  "final_observation": "At the end of the arm raise, she folds her torso forward, dropping her head and hair toward the floor.",
+  "evidence": "At 9.2 she is upright with arms in arch; by 9.5 her torso tilts forward and head drops; at 9.7 she is deeply bent forward with hair hanging toward the floor.",
+  "evidence_times": [
+    9.2,
+    9.5,
+    9.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she begin bending her upper body forward at the end of the arm raise?",
+    "start": 9.0,
+    "end": 9.6,
+    "alternatives": [
+      "Trial 1 reports she begins to drop her upper body forward by 9.3; Trial 2 reports she holds the arched-frame pose until 9.6."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0009_02",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0009_02",
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "She begins bending her upper body forward at the end of the arm raise",
+      "final_observation": "At the end of the arm raise, she folds her torso forward, dropping her head and hair toward the floor.",
+      "evidence": "At 9.2 she is upright with arms in arch; by 9.5 her torso tilts forward and head drops; at 9.7 she is deeply bent forward with hair hanging toward the floor.",
+      "evidence_times": [
+        9.2,
+        9.5,
+        9.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

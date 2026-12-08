@@ -1,0 +1,62 @@
+{
+  "event_id": "V0004",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Struck as an overhead hit above the net",
+  "final_observation": "P2 contacts the shuttle at head/shoulder level well above the net tape, swinging forward in an overhead-style stroke rather than a low net shot.",
+  "evidence": "At 2.8s the shuttle is above the net cord; at 3.0s-3.2s the racket meets the shuttle at head height, clearly above the net tape, and the shuttle travels forward at that elevated level.",
+  "evidence_times": [
+    2.8,
+    3.0,
+    3.2,
+    3.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the shuttle struck as a low net shot or as an overhead hit?",
+    "start": 2.7,
+    "end": 3.7,
+    "alternatives": [
+      "lunges forward and plays a net shot at the net tape",
+      "raises the racket overhead and strikes the shuttle at the top of the swing"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0004_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0004_01",
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Struck as an overhead hit above the net",
+      "final_observation": "P2 contacts the shuttle at head/shoulder level well above the net tape, swinging forward in an overhead-style stroke rather than a low net shot.",
+      "evidence": "At 2.8s the shuttle is above the net cord; at 3.0s-3.2s the racket meets the shuttle at head height, clearly above the net tape, and the shuttle travels forward at that elevated level.",
+      "evidence_times": [
+        2.8,
+        3.0,
+        3.2,
+        3.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

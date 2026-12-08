@@ -1,0 +1,56 @@
+{
+  "event_id": "V0013",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "back handspring",
+  "final_observation": "She bends her knees and swings her arms back, arches her torso backward to place her hands on the grass, kicks her legs overhead into an inverted position, and pushes back down to land on her feet.",
+  "evidence": "At 7.0 s crouch, 7.5 s inverted, 7.7 s split inversion, 8.1 s landing.",
+  "evidence_times": [
+    7.0,
+    7.5,
+    8.1
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 6.636566666666667,
+    "end": 8.436566666666668
+  },
+  "folder": "V0013_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "back handspring",
+      "final_observation": "She bends her knees and swings her arms back, arches her torso backward to place her hands on the grass, kicks her legs overhead into an inverted position, and pushes back down to land on her feet.",
+      "evidence": "At 7.0 s crouch, 7.5 s inverted, 7.7 s split inversion, 8.1 s landing.",
+      "evidence_times": [
+        7.0,
+        7.5,
+        8.1
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,60 @@
+{
+  "event_id": "V0027",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Hands separate during the kick",
+  "final_observation": "The hands separate during the kick.",
+  "evidence": "At local 7.7s (21.7s) the palms are together in front of the face; at local 7.9s-8.1s (21.9s-22.1s) as the leg rises the palms open and move apart, so the hands separate rather than staying together.",
+  "evidence_times": [
+    21.7,
+    21.9,
+    22.1
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Do the hands separate or stay together during the kick?",
+    "start": 21.529,
+    "end": 22.029,
+    "alternatives": [
+      "Trial 1: hands in front of the body (clapping continues per V0024)",
+      "Trial 2: arms swing apart from a clasped position during the kick"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0027_01",
+  "source_window_seconds": [
+    14.0,
+    24.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0027_01",
+      "event_id": "V0027",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hands separate during the kick",
+      "final_observation": "The hands separate during the kick.",
+      "evidence": "At local 7.7s (21.7s) the palms are together in front of the face; at local 7.9s-8.1s (21.9s-22.1s) as the leg rises the palms open and move apart, so the hands separate rather than staying together.",
+      "evidence_times": [
+        21.7,
+        21.9,
+        22.1
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

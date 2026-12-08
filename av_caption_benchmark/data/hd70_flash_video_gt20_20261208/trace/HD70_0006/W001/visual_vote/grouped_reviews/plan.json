@@ -1,0 +1,314 @@
+{
+  "model": "qwen3.8-flash",
+  "source_sha256": "ee1b3d8055838e5c641b23ff690b3e166dee774b27deea0b1800b9792be1a477",
+  "duration": 24.0,
+  "max_seconds": 10,
+  "fps": 10,
+  "overlap_seconds": 3,
+  "windows": [
+    {
+      "id": "G001",
+      "start": 0.0,
+      "end": 10.0,
+      "issues": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0003",
+            "actor_id": "C001-P1",
+            "actor": "Man with short dark hair wearing a black long-sleeved shirt, black trousers and black shoes",
+            "kind": "gesture",
+            "start": 1.0,
+            "end": 2.2
+          },
+          "disputed_point": {
+            "question": "During the raised-hand portion of this gesture, is the palm open and flat, or are the fingers curled with a small up-and-down shaking motion?",
+            "start": 1.1,
+            "end": 2.0
+          },
+          "review_scope": {
+            "start": 1.1,
+            "end": 2.0
+          }
+        },
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0005",
+            "actor_id": "C001-P1",
+            "actor": "Man with short dark hair wearing a black long-sleeved shirt, black trousers and black shoes",
+            "kind": "motion",
+            "start": 4.6,
+            "end": 5.5,
+            "proposed_action": "P1 tilts his head sideways so his face comes close to P2's head."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 4.6,
+            "end": 5.5
+          },
+          "review_scope": {
+            "start": 4.6,
+            "end": 5.5
+          }
+        },
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "actor_id": "unknown",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0006",
+            "actor_id": "unknown",
+            "actor": "unknown",
+            "kind": "motion",
+            "start": 5.5,
+            "end": 8.0
+          },
+          "disputed_point": {
+            "question": "Does the turn begin at 5.2 or 5.5 seconds?",
+            "start": 5.2,
+            "end": 5.5
+          },
+          "review_scope": {
+            "start": 5.2,
+            "end": 5.5
+          }
+        },
+        {
+          "issue_id": "V0006_02",
+          "event_id": "V0006",
+          "actor_id": "unknown",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0006",
+            "actor_id": "unknown",
+            "actor": "unknown",
+            "kind": "motion",
+            "start": 5.5,
+            "end": 8.0
+          },
+          "disputed_point": {
+            "question": "Does the turn end at 8.0 or 9.0 seconds?",
+            "start": 8.0,
+            "end": 9.0
+          },
+          "review_scope": {
+            "start": 8.0,
+            "end": 9.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "G002",
+      "start": 7.0,
+      "end": 17.0,
+      "issues": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "actor_id": "C001-P2",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0008",
+            "actor_id": "C001-P2",
+            "actor": "Woman with dark hair in a ponytail wearing a maroon short dress with a black waistband, black capri leggings and black high-heeled sandals",
+            "kind": "motion",
+            "start": 9.8,
+            "end": 11.6,
+            "proposed_action": "P2 shifts her feet, lifting and repositioning one foot slightly while remaining in the hold."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 9.8,
+            "end": 11.6
+          },
+          "review_scope": {
+            "start": 9.8,
+            "end": 11.6
+          }
+        }
+      ]
+    },
+    {
+      "id": "G003",
+      "start": 14.0,
+      "end": 24.0,
+      "issues": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0010",
+            "actor_id": "C001-P1",
+            "actor": "Man with short dark hair wearing a black long-sleeved shirt, black trousers and black shoes",
+            "kind": "state",
+            "start": 16.2,
+            "end": 18.5,
+            "proposed_action": "P1 stands still facing the camera with P2's back toward it, right hand on P2's back, left hands clasped and raised."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 16.2,
+            "end": 18.5
+          },
+          "review_scope": {
+            "start": 16.2,
+            "end": 18.5
+          }
+        },
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "actor_id": "unknown",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0012",
+            "actor_id": "unknown",
+            "actor": "unknown",
+            "kind": "motion",
+            "start": 18.5,
+            "end": 21.5
+          },
+          "disputed_point": {
+            "question": "Is the turn completed fully, or is it interrupted by the close-up cut?",
+            "start": 21.0,
+            "end": 21.5
+          },
+          "review_scope": {
+            "start": 21.0,
+            "end": 21.5
+          }
+        },
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "actor_id": "unknown",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0013",
+            "actor_id": "unknown",
+            "actor": "unknown",
+            "kind": "motion",
+            "start": 22.2,
+            "end": 23.2
+          },
+          "disputed_point": {
+            "question": "Does the foot close-up begin at 21.6 or 22.2 seconds?",
+            "start": 21.6,
+            "end": 22.2
+          },
+          "review_scope": {
+            "start": 21.6,
+            "end": 22.2
+          }
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "issue_id": "V0003_01",
+      "fragment_id": "V0003_01",
+      "window_id": "G001",
+      "review_scope": [
+        1.1,
+        2.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0005_01",
+      "fragment_id": "V0005_01",
+      "window_id": "G001",
+      "review_scope": [
+        4.6,
+        5.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0006_01",
+      "fragment_id": "V0006_01",
+      "window_id": "G001",
+      "review_scope": [
+        5.2,
+        5.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0006_02",
+      "fragment_id": "V0006_02",
+      "window_id": "G001",
+      "review_scope": [
+        8.0,
+        9.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 2.0
+    },
+    {
+      "issue_id": "V0008_01",
+      "fragment_id": "V0008_01",
+      "window_id": "G002",
+      "review_scope": [
+        9.8,
+        11.6
+      ],
+      "missing_left_context_seconds": 0.1999999999999993,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0010_01",
+      "fragment_id": "V0010_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.2,
+        18.5
+      ],
+      "missing_left_context_seconds": 0.8000000000000007,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0012_01",
+      "fragment_id": "V0012_01",
+      "window_id": "G003",
+      "review_scope": [
+        21.0,
+        21.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0013_01",
+      "fragment_id": "V0013_01",
+      "window_id": "G003",
+      "review_scope": [
+        21.6,
+        22.2
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    }
+  ],
+  "issue_count": 8,
+  "request_count": 3,
+  "prior_verdicts_supplied": false,
+  "input": "native_silent_video",
+  "timestamp_basis": "processing_video_seconds",
+  "all_pending_issues_included": true
+}

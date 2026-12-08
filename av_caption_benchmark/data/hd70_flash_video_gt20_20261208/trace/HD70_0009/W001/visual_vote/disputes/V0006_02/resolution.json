@@ -1,0 +1,62 @@
+{
+  "event_id": "V0006",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Left leg steps out to her left, widening the stance",
+  "final_observation": "During 4.3–4.7 s the left leg moves from a feet-together position outward to her left side (viewer's right), creating the wide stance that accompanies the right-arm extension.",
+  "evidence": "At 4.3–4.5 feet are together; at 4.6–4.7 the left leg is clearly extended to the viewer's right in a wide stance.",
+  "evidence_times": [
+    4.3,
+    4.5,
+    4.6,
+    4.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What does the left leg do during the step-out?",
+    "start": 4.3,
+    "end": 4.7,
+    "alternatives": [
+      "kicks the left leg out into a wide stance",
+      "raises the left foot behind her"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0006_02",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0006_02",
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Left leg steps out to her left, widening the stance",
+      "final_observation": "During 4.3–4.7 s the left leg moves from a feet-together position outward to her left side (viewer's right), creating the wide stance that accompanies the right-arm extension.",
+      "evidence": "At 4.3–4.5 feet are together; at 4.6–4.7 the left leg is clearly extended to the viewer's right in a wide stance.",
+      "evidence_times": [
+        4.3,
+        4.5,
+        4.6,
+        4.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

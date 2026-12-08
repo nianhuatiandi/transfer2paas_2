@@ -1,0 +1,458 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Man in a white long-sleeved top with a black side panel, dark shorts and white shoes, seen at the net in the first shot."
+    },
+    {
+      "id": "P2",
+      "appearance": "Young man in a dark maroon short-sleeved shirt with red trim, dark shorts and white shoes, performing repeated net shots in the second shot."
+    },
+    {
+      "id": "P3",
+      "appearance": "Man in a white long-sleeved top with a black side panel and dark shorts, standing on the right side of the court feeding shuttles in the wider second shot."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Man in white long-sleeved top with black panel",
+      "kind": "motion",
+      "activity": "Playing a shot at the net",
+      "label": "Plays a net shot with racket extended",
+      "brief": "The player in white reaches the shuttle just over the net with his racket extended and swings it forward to send the shuttle away.",
+      "detail": "Standing side-on close to the net with his racket arm stretched forward, the shuttle is in front of the racket face; he then swings the racket forward and downward, the shuttle leaves the frame, and he ends with the racket lowered beside his body.",
+      "start": 0.0,
+      "end": 1.0,
+      "sequence_group": 1,
+      "execution_time": 0.5,
+      "body_parts": ["right arm", "racket", "legs"],
+      "movement_roles": ["strike", "follow-through"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 0.0, "observation": "racket extended toward shuttle at net height"},
+        {"time": 0.5, "observation": "shuttle just in front of racket face"},
+        {"time": 0.8, "observation": "racket swung forward/down, shuttle gone"},
+        {"time": 1.0, "observation": "racket lowered at side, standing upright"}
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P2",
+      "actor": "Young man in maroon shirt",
+      "kind": "state",
+      "activity": "Waiting in ready position during a net-shot drill",
+      "label": "Holds ready stance at the net",
+      "brief": "The player in maroon stands with knees bent and racket raised, waiting for the next shuttle.",
+      "detail": "Facing the camera near the net with feet apart and knees flexed, he holds the racket up on his left side with the other hand near his chest, remaining largely still in this prepared posture.",
+      "start": 1.25,
+      "end": 2.7,
+      "sequence_group": 2,
+      "execution_time": 2.0,
+      "body_parts": ["legs", "left arm", "racket"],
+      "movement_roles": ["ready posture"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 1.25, "observation": "knees bent, racket raised at left side"},
+        {"time": 2.5, "observation": "same prepared stance held"}
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P2",
+      "actor": "Young man in maroon shirt",
+      "kind": "motion",
+      "activity": "Playing a net shot",
+      "label": "Lunges forward and plays a net shot",
+      "brief": "The player in maroon steps forward into a lunge and swings the racket to push the shuttle over the net.",
+      "detail": "From the ready stance he moves forward, lowering his body into a lunge with the racket arm extended toward the incoming shuttle; he swings the racket through the shuttle near the net tape and the shuttle travels away, after which he begins to rise out of the lunge.",
+      "start": 2.8,
+      "end": 3.6,
+      "sequence_group": 2,
+      "execution_time": 3.2,
+      "body_parts": ["legs", "right arm", "racket"],
+      "movement_roles": ["lunge", "strike"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 2.8, "observation": "shuttle high at right, racket raised"},
+        {"time": 3.0, "observation": "body dropping into forward lunge"},
+        {"time": 3.5, "observation": "racket extended at net, shuttle leaving"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P2",
+      "actor": "Young man in maroon shirt",
+      "kind": "motion",
+      "activity": "Returning to ready position",
+      "label": "Pushes back to centre ready stance",
+      "brief": "The player in maroon steps back from the net and re-establishes his bent-knee ready stance.",
+      "detail": "He rises out of the lunge, takes steps backward toward the centre of his court area, and settles again with feet apart, knees flexed and racket held up to the side.",
+      "start": 3.7,
+      "end": 5.7,
+      "sequence_group": 2,
+      "execution_time": 4.7,
+      "body_parts": ["legs", "racket"],
+      "movement_roles": ["recovery locomotion"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 3.7, "observation": "stepping back from net"},
+        {"time": 4.5, "observation": "back near centre, knees bending"},
+        {"time": 5.5, "observation": "ready stance held"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P2",
+      "actor": "Young man in maroon shirt",
+      "kind": "motion",
+      "activity": "Playing a net shot",
+      "label": "Lunges forward and plays a net shot",
+      "brief": "The player in maroon again moves into a forward lunge and swings the racket to push the shuttle over the net.",
+      "detail": "As the shuttle arrives he steps forward into a lunge, extends the racket arm toward the shuttle at the net, swings through it so the shuttle travels away, and then starts to recover.",
+      "start": 5.9,
+      "end": 6.8,
+      "sequence_group": 2,
+      "execution_time": 6.35,
+      "body_parts": ["legs", "right arm", "racket"],
+      "movement_roles": ["lunge", "strike"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 6.0, "observation": "shuttle incoming, body preparing"},
+        {"time": 6.4, "observation": "lunge with racket toward shuttle"},
+        {"time": 6.7, "observation": "shuttle leaving, follow-through"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0006",
+      "actor_id": "P2",
+      "actor": "Young man in maroon shirt",
+      "kind": "motion",
+      "activity": "Returning to ready position",
+      "label": "Pushes back to centre ready stance",
+      "brief": "The player in maroon steps back from the net and resumes his bent-knee ready stance.",
+      "detail": "He straightens from the lunge, moves backward toward the centre, and re-adopts the prepared posture with knees flexed and racket raised at his side.",
+      "start": 6.9,
+      "end": 10.2,
+      "sequence_group": 2,
+      "execution_time": 8.5,
+      "body_parts": ["legs", "racket"],
+      "movement_roles": ["recovery locomotion"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 7.0, "observation": "stepping back from net"},
+        {"time": 8.5, "observation": "ready stance held"},
+        {"time": 10.0, "observation": "still in prepared stance"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0007",
+      "actor_id": "P2",
+      "actor": "Young man in maroon shirt",
+      "kind": "motion",
+      "activity": "Playing a net shot",
+      "label": "Lunges forward and plays a net shot",
+      "brief": "The player in maroon moves into a forward lunge and swings the racket to push the shuttle over the net.",
+      "detail": "He steps forward and lowers into a lunge as the shuttle arrives, extends the racket to the shuttle at the net, swings through it so the shuttle travels away, and begins to rise.",
+      "start": 10.4,
+      "end": 11.5,
+      "sequence_group": 2,
+      "execution_time": 10.95,
+      "body_parts": ["legs", "right arm", "racket"],
+      "movement_roles": ["lunge", "strike"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 10.4, "observation": "shuttle high, racket raised"},
+        {"time": 11.1, "observation": "deep lunge, racket at shuttle"},
+        {"time": 11.4, "observation": "shuttle leaving, follow-through"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0008",
+      "actor_id": "P2",
+      "actor": "Young man in maroon shirt",
+      "kind": "motion",
+      "activity": "Returning to ready position",
+      "label": "Pushes back to centre ready stance",
+      "brief": "The player in maroon steps back from the net and resumes his bent-knee ready stance.",
+      "detail": "He rises from the lunge, moves backward toward the centre of his area, and settles into the prepared posture with feet apart, knees flexed and racket raised.",
+      "start": 11.6,
+      "end": 13.1,
+      "sequence_group": 2,
+      "execution_time": 12.35,
+      "body_parts": ["legs", "racket"],
+      "movement_roles": ["recovery locomotion"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 11.6, "observation": "stepping back"},
+        {"time": 12.5, "observation": "ready stance held"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0009",
+      "actor_id": "P2",
+      "actor": "Young man in maroon shirt",
+      "kind": "motion",
+      "activity": "Playing a net shot",
+      "label": "Lunges forward and plays a net shot",
+      "brief": "The player in maroon moves into a forward lunge and swings the racket to push the shuttle over the net.",
+      "detail": "He steps forward into a lunge as the shuttle arrives, extends the racket toward it at the net, swings through so the shuttle travels away, and begins to recover.",
+      "start": 13.3,
+      "end": 14.0,
+      "sequence_group": 2,
+      "execution_time": 13.65,
+      "body_parts": ["legs", "right arm", "racket"],
+      "movement_roles": ["lunge", "strike"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 13.3, "observation": "shuttle incoming, body lowering"},
+        {"time": 13.9, "observation": "lunge with racket extended at net"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0010",
+      "actor_id": "P2",
+      "actor": "Young man in maroon shirt",
+      "kind": "motion",
+      "activity": "Returning to ready position",
+      "label": "Pushes back to centre ready stance",
+      "brief": "The player in maroon steps back from the net and resumes his bent-knee ready stance.",
+      "detail": "He straightens from the lunge, moves backward toward the centre, and re-adopts the prepared posture with knees flexed and racket raised at his side.",
+      "start": 14.1,
+      "end": 15.4,
+      "sequence_group": 2,
+      "execution_time": 14.75,
+      "body_parts": ["legs", "racket"],
+      "movement_roles": ["recovery locomotion"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 14.1, "observation": "rising and stepping back"},
+        {"time": 15.0, "observation": "ready stance held"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0011",
+      "actor_id": "P3",
+      "actor": "Man in white long-sleeved top with black panel",
+      "kind": "state",
+      "activity": "Standing on the opposite side as feeder",
+      "label": "Stands at right holding racket",
+      "brief": "The player in white stands on the right side of the court holding his racket, feeding shuttles to the drill player.",
+      "detail": "In the wider view he is visible at the far right edge of the court, upright and facing the drill player, holding his racket in front of him while shuttles are sent over the net.",
+      "start": 15.6,
+      "end": 20.9,
+      "sequence_group": 2,
+      "execution_time": 18.0,
+      "body_parts": ["arms", "racket"],
+      "movement_roles": ["waiting/feeding posture"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 15.6, "observation": "white-jacket player at right edge with racket"},
+        {"time": 20.5, "observation": "still standing at right holding racket"}
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0012",
+      "actor_id": "P3",
+      "actor": "Man in white long-sleeved top with black panel",
+      "kind": "motion",
+      "activity": "Feeding a shuttle",
+      "label": "Swings racket to feed a shuttle",
+      "brief": "The feeder at the right brings his racket forward to send a shuttle over the net.",
+      "detail": "With the racket raised he moves it forward and downward, releasing a shuttle that travels across the net toward the drill player.",
+      "start": 15.6,
+      "end": 15.8,
+      "sequence_group": 2,
+      "execution_time": 15.7,
+      "body_parts": ["right arm", "racket"],
+      "movement_roles": ["feed"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 15.6, "observation": "feeder's racket up and shuttle in air near him"}
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0013",
+      "actor_id": "P2",
+      "actor": "Young man in maroon shirt",
+      "kind": "motion",
+      "activity": "Playing a net shot",
+      "label": "Lunges forward and plays a net shot",
+      "brief": "The player in maroon moves into a forward lunge and swings the racket to push the shuttle over the net.",
+      "detail": "He steps forward into a lunge as the fed shuttle arrives, extends the racket toward it at the net, swings through so the shuttle travels away, and begins to recover.",
+      "start": 15.8,
+      "end": 16.3,
+      "sequence_group": 2,
+      "execution_time": 16.05,
+      "body_parts": ["legs", "right arm", "racket"],
+      "movement_roles": ["lunge", "strike"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 15.8, "observation": "shuttle incoming from right"},
+        {"time": 16.2, "observation": "lunge with racket at shuttle"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0014",
+      "actor_id": "P2",
+      "actor": "Young man in maroon shirt",
+      "kind": "motion",
+      "activity": "Returning to ready position",
+      "label": "Pushes back to centre ready stance",
+      "brief": "The player in maroon steps back from the net and resumes his bent-knee ready stance.",
+      "detail": "He rises from the lunge, moves backward toward the centre, and re-adopts the prepared posture with knees flexed and racket raised at his side.",
+      "start": 16.4,
+      "end": 18.6,
+      "sequence_group": 2,
+      "execution_time": 17.5,
+      "body_parts": ["legs", "racket"],
+      "movement_roles": ["recovery locomotion"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 16.4, "observation": "stepping back from net"},
+        {"time": 18.0, "observation": "ready stance held"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0015",
+      "actor_id": "P3",
+      "actor": "Man in white long-sleeved top with black panel",
+      "kind": "motion",
+      "activity": "Feeding a shuttle",
+      "label": "Swings racket to feed a shuttle",
+      "brief": "The feeder at the right brings his racket forward to send a shuttle over the net.",
+      "detail": "With the racket raised he moves it forward, releasing a shuttle that travels across the net toward the drill player.",
+      "start": 18.6,
+      "end": 19.0,
+      "sequence_group": 2,
+      "execution_time": 18.8,
+      "body_parts": ["right arm", "racket"],
+      "movement_roles": ["feed"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 18.8, "observation": "feeder's racket forward and shuttle in air"}
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0016",
+      "actor_id": "P2",
+      "actor": "Young man in maroon shirt",
+      "kind": "motion",
+      "activity": "Playing a net shot",
+      "label": "Lunges forward and plays a net shot",
+      "brief": "The player in maroon moves into a forward lunge and swings the racket to push the shuttle over the net.",
+      "detail": "He steps forward into a lunge as the fed shuttle arrives, extends the racket toward it at the net, swings through so the shuttle travels away, and begins to recover.",
+      "start": 18.8,
+      "end": 19.7,
+      "sequence_group": 2,
+      "execution_time": 19.25,
+      "body_parts": ["legs", "right arm", "racket"],
+      "movement_roles": ["lunge", "strike"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 19.0, "observation": "shuttle incoming, body lowering"},
+        {"time": 19.6, "observation": "deep lunge, racket at shuttle"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0017",
+      "actor_id": "P2",
+      "actor": "Young man in maroon shirt",
+      "kind": "motion",
+      "activity": "Returning to ready position",
+      "label": "Pushes back to centre ready stance",
+      "brief": "The player in maroon steps back from the net and resumes his bent-knee ready stance.",
+      "detail": "He rises from the lunge, moves backward toward the centre, and re-adopts the prepared posture with knees flexed and racket raised at his side.",
+      "start": 19.8,
+      "end": 20.9,
+      "sequence_group": 2,
+      "execution_time": 20.35,
+      "body_parts": ["legs", "racket"],
+      "movement_roles": ["recovery locomotion"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 19.8, "observation": "stepping back from net"},
+        {"time": 20.5, "observation": "ready stance held"}
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0011",
+      "right_id": "V0013",
+      "evidence": "Feeder stands at right holding racket while the drill player lunges and strikes."
+    },
+    {
+      "left_id": "V0011",
+      "right_id": "V0014",
+      "evidence": "Feeder remains in standing posture during the drill player's recovery."
+    },
+    {
+      "left_id": "V0015",
+      "right_id": "V0016",
+      "evidence": "Feeder's racket swing overlaps the drill player beginning his lunge to the same shuttle."
+    },
+    {
+      "left_id": "V0011",
+      "right_id": "V0017",
+      "evidence": "Feeder stands at right while the drill player recovers to ready."
+    }
+  ],
+  "uncertainties": [
+    "The white-jacket player in the first shot (P1) and the white-jacket feeder in the second shot (P3) look identical but are separated by a camera cut, so their being the same person is not confirmed.",
+    "Before the wider view at about 15.6 seconds the feeder is off-screen, so the source of the earlier arriving shuttles is not directly visible.",
+    "Exact frame of racket-shuttle contact for each stroke is approximate due to motion blur."
+  ]
+}

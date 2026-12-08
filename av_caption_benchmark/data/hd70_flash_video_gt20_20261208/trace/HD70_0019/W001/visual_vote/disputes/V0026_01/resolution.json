@@ -1,0 +1,56 @@
+{
+  "event_id": "V0026",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "upright, arms lowered, looking forward",
+  "final_observation": "The left man stands upright with arms lowered and looks forward by the end of the interval (about 14.0-14.4s).",
+  "evidence": "After lowering his hand from his face, the left man stands with arms at his sides facing forward at 14.0-14.4s.",
+  "evidence_times": [
+    14.0,
+    14.2,
+    14.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 13.6,
+    "end": 14.5
+  },
+  "folder": "V0026_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0026_01",
+      "event_id": "V0026",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "upright, arms lowered, looking forward",
+      "final_observation": "The left man stands upright with arms lowered and looks forward by the end of the interval (about 14.0-14.4s).",
+      "evidence": "After lowering his hand from his face, the left man stands with arms at his sides facing forward at 14.0-14.4s.",
+      "evidence_times": [
+        14.0,
+        14.2,
+        14.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

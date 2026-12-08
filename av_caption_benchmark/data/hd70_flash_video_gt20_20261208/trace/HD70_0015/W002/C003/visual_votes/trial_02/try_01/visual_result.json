@@ -1,0 +1,373 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Adult man with short light-brown hair, wearing a black short-sleeved polo shirt with white shoulder stripes and red track pants, a dark watch on his left wrist; standing beneath the parallel bars."
+    },
+    {
+      "id": "P2",
+      "appearance": "Gymnast in a red leotard with a white and black striped chest panel, barefoot; head is above the camera frame, only torso, arms and legs visible on the parallel bars."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P2",
+      "actor": "Gymnast in red leotard on the bars",
+      "kind": "motion",
+      "activity": "Leg movement on parallel bars during a coached drill",
+      "label": "Swings legs down from a raised position to hang below the bar",
+      "brief": "The gymnast's legs descend from a high blurred position to a vertical hang beneath the bar.",
+      "detail": "At the start the legs are raised and motion-blurred above the bar level; they then sweep downward past the coach's torso, with one foot passing behind him, and finish hanging straight down below the bar.",
+      "start": 0,
+      "end": 1.0,
+      "sequence_group": 1,
+      "execution_time": 0.5,
+      "body_parts": [
+        "legs",
+        "feet"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Legs blurred and elevated beside the coach's head"
+        },
+        {
+          "time": 0.5,
+          "observation": "Legs mid-descent, blurred, swinging down"
+        },
+        {
+          "time": 1.0,
+          "observation": "Legs hanging down, one foot behind the coach's torso"
+        }
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Coach in black shirt and red pants",
+      "kind": "gesture",
+      "activity": "Explaining while standing at the bars",
+      "label": "Lowers raised right arm to rest on the metal support post",
+      "brief": "The coach brings his open right hand down from beside the bar to rest on the vertical chrome post.",
+      "detail": "The right hand begins raised at shoulder height with the palm open near the bar; the arm then lowers until the hand rests on the metal upright post beside the blue mat block.",
+      "start": 0,
+      "end": 0.7,
+      "sequence_group": 1,
+      "execution_time": 0.35,
+      "body_parts": [
+        "right arm",
+        "right hand"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Right hand raised with open palm beside the bar"
+        },
+        {
+          "time": 0.5,
+          "observation": "Right arm extended downward, hand on the support post"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Coach in black shirt and red pants",
+      "kind": "state",
+      "activity": "Standing at the parallel bars",
+      "label": "Holds the bar with the left hand overhead",
+      "brief": "The coach keeps his left arm raised with the hand in contact with the wooden bar for the whole excerpt.",
+      "detail": "Throughout the clip the coach stands beneath the bar with his left arm extended overhead and his hand touching the bar, while his body leans slightly against the blue mat block.",
+      "start": 0,
+      "end": 5.0,
+      "sequence_group": 1,
+      "execution_time": 2.5,
+      "body_parts": [
+        "left arm",
+        "left hand"
+      ],
+      "movement_roles": [
+        "holder"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Left hand on the bar, arm raised"
+        },
+        {
+          "time": 2.5,
+          "observation": "Left hand still on the bar"
+        },
+        {
+          "time": 5.0,
+          "observation": "Left hand still on the bar"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P2",
+      "actor": "Gymnast in red leotard on the bars",
+      "kind": "state",
+      "activity": "Supporting on the parallel bars",
+      "label": "Grips the bar with both hands",
+      "brief": "The gymnast maintains a two-hand grip on the bar throughout the excerpt.",
+      "detail": "Both hands stay placed on the wooden bar, supporting the gymnast's torso above it while the legs move below.",
+      "start": 0,
+      "end": 5.0,
+      "sequence_group": 1,
+      "execution_time": 2.5,
+      "body_parts": [
+        "hands",
+        "arms"
+      ],
+      "movement_roles": [
+        "holder"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Both hands visible on the bar"
+        },
+        {
+          "time": 5.0,
+          "observation": "Both hands still on the bar"
+        }
+      ],
+      "posture": "seated",
+      "evidence": ""
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P1",
+      "actor": "Coach in black shirt and red pants",
+      "kind": "visible_speech",
+      "activity": "Coaching explanation at the bars",
+      "label": "Speaks continuously facing the camera",
+      "brief": "The coach's mouth is open and moving throughout, indicating he is talking.",
+      "detail": "From the first to the last frame the coach faces the camera with his mouth open and changing shape, consistent with continuous speech while gesturing.",
+      "start": 0,
+      "end": 5.0,
+      "sequence_group": 1,
+      "execution_time": 2.5,
+      "body_parts": [
+        "mouth",
+        "head"
+      ],
+      "movement_roles": [
+        "speaker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.5,
+          "observation": "Mouth open mid-speech"
+        },
+        {
+          "time": 2.5,
+          "observation": "Mouth open, facing camera"
+        },
+        {
+          "time": 4.5,
+          "observation": "Mouth open, facing camera"
+        }
+      ],
+      "posture": "standing",
+      "evidence": "Mouth visibly open and changing shape across all sampled frames while the coach faces the camera."
+    },
+    {
+      "id": "V0006",
+      "actor_id": "P1",
+      "actor": "Coach in black shirt and red pants",
+      "kind": "gesture",
+      "activity": "Explaining while standing at the bars",
+      "label": "Sweeps right arm across the torso",
+      "brief": "The coach moves his right arm from the support post across in front of his body.",
+      "detail": "The right hand leaves the metal post and swings across the front of the torso, blurring at mid-chest, ending with the hand raised toward the chest.",
+      "start": 1.2,
+      "end": 1.8,
+      "sequence_group": 2,
+      "execution_time": 1.5,
+      "body_parts": [
+        "right arm",
+        "right hand"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.5,
+          "observation": "Right arm blurred crossing the torso"
+        },
+        {
+          "time": 1.8,
+          "observation": "Right hand rising toward the chest"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0007",
+      "actor_id": "P2",
+      "actor": "Gymnast in red leotard on the bars",
+      "kind": "motion",
+      "activity": "Leg movement on parallel bars during a coached drill",
+      "label": "Lifts legs forward and bends the knees",
+      "brief": "The gymnast raises both legs from a vertical hang into a forward position with bent knees.",
+      "detail": "Starting from legs hanging straight down, the gymnast lifts both legs forward, bending the knees so the thighs come up and the feet draw together in front of the body.",
+      "start": 1.6,
+      "end": 2.6,
+      "sequence_group": 2,
+      "execution_time": 2.1,
+      "body_parts": [
+        "legs",
+        "feet"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.5,
+          "observation": "Legs hanging straight down"
+        },
+        {
+          "time": 2.0,
+          "observation": "Legs lifting forward, knees bending"
+        },
+        {
+          "time": 2.5,
+          "observation": "Legs raised with knees bent, feet together"
+        }
+      ],
+      "posture": "seated",
+      "evidence": ""
+    },
+    {
+      "id": "V0008",
+      "actor_id": "P2",
+      "actor": "Gymnast in red leotard on the bars",
+      "kind": "state",
+      "activity": "Supporting on the parallel bars",
+      "label": "Holds legs lifted with knees bent",
+      "brief": "The gymnast keeps both legs raised forward with bent knees for the remainder of the excerpt.",
+      "detail": "After the lift, the legs remain held in front of the body with knees bent and feet together at roughly chest height, unchanged through the end of the clip.",
+      "start": 2.6,
+      "end": 5.0,
+      "sequence_group": 3,
+      "execution_time": 3.8,
+      "body_parts": [
+        "legs",
+        "feet"
+      ],
+      "movement_roles": [
+        "holder"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 3.0,
+          "observation": "Bent legs held in front of the coach"
+        },
+        {
+          "time": 5.0,
+          "observation": "Same bent-leg position still held"
+        }
+      ],
+      "posture": "seated",
+      "evidence": ""
+    },
+    {
+      "id": "V0009",
+      "actor_id": "P1",
+      "actor": "Coach in black shirt and red pants",
+      "kind": "gesture",
+      "activity": "Explaining while standing at the bars",
+      "label": "Repeatedly points at his chest with the right hand",
+      "brief": "The coach gestures toward his own chest with the right hand several times in an unresolved repeated pattern.",
+      "detail": "The right hand rises to the chest with the index finger extended, then moves slightly outward and returns to the chest repeatedly; the individual repetitions cannot be cleanly counted, so it is a continuous pointing/tapping gesture at the chest.",
+      "start": 2.0,
+      "end": 5.0,
+      "sequence_group": 3,
+      "execution_time": 3.5,
+      "body_parts": [
+        "right arm",
+        "right hand",
+        "finger"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.0,
+          "observation": "Right hand at chest, finger extended"
+        },
+        {
+          "time": 3.5,
+          "observation": "Right arm extended outward then returning"
+        },
+        {
+          "time": 4.5,
+          "observation": "Right hand pointing at chest again"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0001",
+      "right_id": "V0002",
+      "evidence": "The gymnast's legs swing down while the coach lowers his right arm to the post between the same frames."
+    },
+    {
+      "left_id": "V0006",
+      "right_id": "V0007",
+      "evidence": "The coach sweeps his right arm across his torso at the same time the gymnast begins lifting her legs."
+    },
+    {
+      "left_id": "V0008",
+      "right_id": "V0009",
+      "evidence": "The gymnast holds the bent-leg position while the coach repeatedly points at his chest."
+    },
+    {
+      "left_id": "V0005",
+      "right_id": "V0009",
+      "evidence": "The coach's mouth remains open in speech while his right hand gestures at his chest."
+    },
+    {
+      "left_id": "V0003",
+      "right_id": "V0001",
+      "evidence": "The coach's left hand stays on the bar throughout the gymnast's leg swing."
+    }
+  ],
+  "uncertainties": [
+    "The gymnast's head and face are above the camera frame, so her identity and upper-body posture cannot be confirmed.",
+    "The video is silent; speech is inferred only from the coach's continuously open and moving mouth.",
+    "The exact number of chest-pointing gesture repetitions is not resolvable at the available frame rate."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "event_id": "V0010",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Takes several normal steps",
+  "final_observation": "She takes several normal steps across the studio floor rather than a single step.",
+  "evidence": "Frames 6.0-6.8 show repeated alternating footfalls moving her across the floor, with the trailing foot lifting and stepping down multiple times.",
+  "evidence_times": [
+    6.0,
+    6.4,
+    6.6,
+    6.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she take a single step forward, or several normal steps across the studio floor?",
+    "start": 6.0,
+    "end": 6.8,
+    "alternatives": [
+      "Trial 1: takes a step forward (V0009) then several normal steps across the wooden floor (V0010)",
+      "Trial 2: takes steps across the floor (single event V0009)"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0010_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Takes several normal steps",
+      "final_observation": "She takes several normal steps across the studio floor rather than a single step.",
+      "evidence": "Frames 6.0-6.8 show repeated alternating footfalls moving her across the floor, with the trailing foot lifting and stepping down multiple times.",
+      "evidence_times": [
+        6.0,
+        6.4,
+        6.6,
+        6.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

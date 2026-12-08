@@ -1,0 +1,131 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Shirtless male gymnast wearing red shorts and wristbands, with dark shoes"
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Shirtless male gymnast in red shorts",
+      "kind": "motion",
+      "activity": "Pommel horse routine",
+      "label": "Continuous circular swinging of the legs around the pommel horse",
+      "brief": "The gymnast keeps both legs together and sweeps them in a continuous circle around the horse while his torso rotates with them.",
+      "detail": "The gymnast is balanced over the pommel horse with his hands on the handles and his legs extended together. Throughout the excerpt he sweeps the straight legs in a full circle around the body of the horse, the legs passing to one side, then behind, then the other side, then in front, while his torso and hips rotate in the same direction to follow them. The motion repeats as a steady ongoing circle; the individual cycles are rapid and continuous and are not resolved into separate counts here.",
+      "start": 0,
+      "end": 10.4,
+      "sequence_group": 1,
+      "execution_time": 10.4,
+      "body_parts": [
+        "legs",
+        "hips",
+        "torso"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "legs extended to the left side of the horse, torso leaning right"
+        },
+        {
+          "time": 0.5,
+          "observation": "legs swung to the right side of the horse"
+        },
+        {
+          "time": 0.9,
+          "observation": "legs back to the left, extended outward"
+        },
+        {
+          "time": 2.2,
+          "observation": "legs to the right again"
+        },
+        {
+          "time": 3.7,
+          "observation": "legs to the left"
+        },
+        {
+          "time": 5.0,
+          "observation": "legs to the right"
+        },
+        {
+          "time": 6.5,
+          "observation": "legs to the left"
+        },
+        {
+          "time": 8.0,
+          "observation": "legs to the right"
+        },
+        {
+          "time": 9.6,
+          "observation": "legs to the right"
+        },
+        {
+          "time": 10.2,
+          "observation": "legs to the left"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Shirtless male gymnast in red shorts",
+      "kind": "state",
+      "activity": "Pommel horse routine",
+      "label": "Sustained support on the pommel horse handles",
+      "brief": "The gymnast holds his upper body up by keeping both hands placed on the two handles of the horse for the whole excerpt.",
+      "detail": "From the start to the end of the clip the gymnast's arms remain extended downward with both hands gripping the pommels, holding his torso above the horse. This supporting arrangement is maintained continuously while the legs circle beneath it.",
+      "start": 0,
+      "end": 10.4,
+      "sequence_group": 1,
+      "execution_time": 10.4,
+      "body_parts": [
+        "arms",
+        "hands"
+      ],
+      "movement_roles": [
+        "support"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "both hands on the handles, arms straight"
+        },
+        {
+          "time": 4.0,
+          "observation": "hands still on the handles supporting the body"
+        },
+        {
+          "time": 8.0,
+          "observation": "hands on the handles, arms extended"
+        },
+        {
+          "time": 10.2,
+          "observation": "hands remain on the handles"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0001",
+      "right_id": "V0002",
+      "evidence": "The hand support on the handles is held throughout the same interval in which the legs circle around the horse."
+    }
+  ],
+  "uncertainties": [
+    "The exact number of circular leg cycles is not counted because the swings form a continuous rapid repetition that cannot be cleanly segmented at this resolution."
+  ]
+}

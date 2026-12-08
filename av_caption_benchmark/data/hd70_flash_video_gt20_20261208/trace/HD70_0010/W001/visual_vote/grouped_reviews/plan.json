@@ -1,0 +1,964 @@
+{
+  "model": "qwen3.8-flash",
+  "source_sha256": "1d947dbb3c2a17b24f012a14242c678a41274302100e2c4ac2d67c406811f528",
+  "duration": 23.84,
+  "max_seconds": 10,
+  "fps": 10,
+  "overlap_seconds": 3,
+  "windows": [
+    {
+      "id": "G001",
+      "start": 0.0,
+      "end": 10.0,
+      "issues": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0001",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "state",
+            "start": 0.0,
+            "end": 0.4,
+            "proposed_action": "She stands upright with one foot stretched forward touching the floor and one hand resting on her hip."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 0.0,
+            "end": 0.4
+          },
+          "review_scope": {
+            "start": 0.0,
+            "end": 0.4
+          }
+        },
+        {
+          "issue_id": "V0002_01",
+          "event_id": "V0002",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0002",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 0.4,
+            "end": 0.9
+          },
+          "disputed_point": {
+            "question": "Does she end the arm sweep in a wide stance with the opposite toe pointed, or does the extended leg simply trail during the turn?",
+            "start": 0.6,
+            "end": 0.9
+          },
+          "review_scope": {
+            "start": 0.6,
+            "end": 0.9
+          }
+        },
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0003",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 0.6,
+            "end": 1.1,
+            "proposed_action": "While arms stay extended, she raises the free leg with the knee bent behind her."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 0.6,
+            "end": 1.1
+          },
+          "review_scope": {
+            "start": 0.6,
+            "end": 1.1
+          }
+        },
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0004",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 0.9,
+            "end": 1.6
+          },
+          "disputed_point": {
+            "question": "Does she hop and land with feet apart, or does she complete the turn with feet coming together?",
+            "start": 1.1,
+            "end": 1.6
+          },
+          "review_scope": {
+            "start": 1.1,
+            "end": 1.6
+          }
+        },
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0005",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 1.2,
+            "end": 2.1
+          },
+          "disputed_point": {
+            "question": "Are the palms facing outward at shoulder height, or raised at the sides near the shoulders?",
+            "start": 1.6,
+            "end": 2.1
+          },
+          "review_scope": {
+            "start": 1.6,
+            "end": 2.1
+          }
+        },
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0006",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 2.0,
+            "end": 2.8
+          },
+          "disputed_point": {
+            "question": "Does she lift the left leg forward to roughly hip height while rising, or does she simply extend one leg with the toe pointed?",
+            "start": 2.1,
+            "end": 2.7
+          },
+          "review_scope": {
+            "start": 2.1,
+            "end": 2.7
+          }
+        },
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0007",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 2.7,
+            "end": 3.5
+          },
+          "disputed_point": {
+            "question": "Does the raised leg go forward and upward to hip height, or does the foot draw up to the inner thigh of the standing leg?",
+            "start": 2.9,
+            "end": 3.5
+          },
+          "review_scope": {
+            "start": 2.9,
+            "end": 3.5
+          }
+        },
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0008",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 3.2,
+            "end": 4.5
+          },
+          "disputed_point": {
+            "question": "Is the leg already at the inner thigh and simply held there, or is it actively bending and drawing in during this interval?",
+            "start": 3.2,
+            "end": 3.9
+          },
+          "review_scope": {
+            "start": 3.2,
+            "end": 3.9
+          }
+        },
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0009",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 3.9,
+            "end": 5.8
+          },
+          "disputed_point": {
+            "question": "Do the hands move outward and downward to hang at the sides, or travel past the waist to rest at the sides?",
+            "start": 4.6,
+            "end": 5.8
+          },
+          "review_scope": {
+            "start": 4.6,
+            "end": 5.8
+          }
+        },
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0010",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 5.9,
+            "end": 6.8
+          },
+          "disputed_point": {
+            "question": "Does she take a single step forward, or several normal steps across the studio floor?",
+            "start": 6.0,
+            "end": 6.8
+          },
+          "review_scope": {
+            "start": 6.0,
+            "end": 6.8
+          }
+        },
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0011",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 6.6,
+            "end": 7.4,
+            "proposed_action": "She takes several normal steps across the wooden floor."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 6.6,
+            "end": 7.4
+          },
+          "review_scope": {
+            "start": 6.6,
+            "end": 7.4
+          }
+        },
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0012",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 6.9,
+            "end": 7.9
+          },
+          "disputed_point": {
+            "question": "Does she lift one leg off the floor during the spin, or does she simply fold downward into a crouch?",
+            "start": 7.4,
+            "end": 7.9
+          },
+          "review_scope": {
+            "start": 7.4,
+            "end": 7.9
+          }
+        },
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0013",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 7.9,
+            "end": 8.4
+          },
+          "disputed_point": {
+            "question": "Does she simply lower to a seated position, or does she roll her torso back before ending seated?",
+            "start": 7.9,
+            "end": 8.4
+          },
+          "review_scope": {
+            "start": 7.9,
+            "end": 8.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "G002",
+      "start": 7.0,
+      "end": 17.0,
+      "issues": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0014",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 8.4,
+            "end": 9.5
+          },
+          "disputed_point": {
+            "question": "Does she lift one arm overhead while raising hips into the bridge simultaneously, or does she first push up onto hands and feet and then raise the arm in a separate step?",
+            "start": 8.4,
+            "end": 9.4
+          },
+          "review_scope": {
+            "start": 8.4,
+            "end": 9.4
+          }
+        },
+        {
+          "issue_id": "V0015_01",
+          "event_id": "V0015",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0015",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "state",
+            "start": 9.4,
+            "end": 10.0,
+            "proposed_action": "She maintains the bridge position with one arm reaching upward."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 9.4,
+            "end": 10.0
+          },
+          "review_scope": {
+            "start": 9.4,
+            "end": 10.0
+          }
+        },
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0016",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 9.6,
+            "end": 11.0
+          },
+          "disputed_point": {
+            "question": "Does she end in a low position with a leg extended sideways, or does she settle into a prone position with a leg extended?",
+            "start": 10.0,
+            "end": 11.0
+          },
+          "review_scope": {
+            "start": 10.0,
+            "end": 11.0
+          }
+        },
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0017",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 10.6,
+            "end": 12.2
+          },
+          "disputed_point": {
+            "question": "Does she push up into a seated straddle and then separately tilt her head back, or does the head tilt occur as part of coming up into the straddle?",
+            "start": 11.0,
+            "end": 12.2
+          },
+          "review_scope": {
+            "start": 11.0,
+            "end": 12.2
+          }
+        },
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0018",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 12.0,
+            "end": 13.1
+          },
+          "disputed_point": {
+            "question": "Does she end curled on the floor with legs bent, or does she roll through onto her stomach ending prone with limbs drawing in?",
+            "start": 12.2,
+            "end": 13.1
+          },
+          "review_scope": {
+            "start": 12.2,
+            "end": 13.1
+          }
+        },
+        {
+          "issue_id": "V0019_01",
+          "event_id": "V0019",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0019",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 12.8,
+            "end": 15.6
+          },
+          "disputed_point": {
+            "question": "Does she extend one leg while rolling through, or do her legs bend and draw in beside her as she extends her arms?",
+            "start": 13.2,
+            "end": 14.0
+          },
+          "review_scope": {
+            "start": 13.2,
+            "end": 14.0
+          }
+        },
+        {
+          "issue_id": "V0020_01",
+          "event_id": "V0020",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0020",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 14.0,
+            "end": 14.6,
+            "proposed_action": "Lying face down, she brings her arms in beneath her head."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 14.0,
+            "end": 14.6
+          },
+          "review_scope": {
+            "start": 14.0,
+            "end": 14.6
+          }
+        }
+      ]
+    },
+    {
+      "id": "G003",
+      "start": 14.0,
+      "end": 23.84,
+      "issues": [
+        {
+          "issue_id": "V0021_01",
+          "event_id": "V0021",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0021",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 14.6,
+            "end": 17.4
+          },
+          "disputed_point": {
+            "question": "Does she roll onto her back first and then lift the legs, or does she lift both legs vertically from a prone-to-back transition in one continuous motion?",
+            "start": 15.6,
+            "end": 17.2
+          },
+          "review_scope": {
+            "start": 15.6,
+            "end": 17.2
+          }
+        },
+        {
+          "issue_id": "V0022_01",
+          "event_id": "V0022",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0022",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 17.3,
+            "end": 18.6
+          },
+          "disputed_point": {
+            "question": "Does she land on her knees in a forward-folded position with head down, or does she come down on hands and knees with legs passing overhead?",
+            "start": 17.4,
+            "end": 18.6
+          },
+          "review_scope": {
+            "start": 17.4,
+            "end": 18.6
+          }
+        },
+        {
+          "issue_id": "V0023_01",
+          "event_id": "V0023",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0023",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 18.6,
+            "end": 19.9
+          },
+          "disputed_point": {
+            "question": "Does she settle back on her heels, or does she simply raise her upper body to an upright kneeling position?",
+            "start": 18.6,
+            "end": 19.4
+          },
+          "review_scope": {
+            "start": 18.6,
+            "end": 19.4
+          }
+        },
+        {
+          "issue_id": "V0025_01",
+          "event_id": "V0025",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0025",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 20.1,
+            "end": 20.6,
+            "proposed_action": "She brings her hands down from overhead to the chest again."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 20.1,
+            "end": 20.6
+          },
+          "review_scope": {
+            "start": 20.1,
+            "end": 20.6
+          }
+        },
+        {
+          "issue_id": "V0026_01",
+          "event_id": "V0026",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0026",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 20.3,
+            "end": 22.4
+          },
+          "disputed_point": {
+            "question": "Does she kick up into a one-leg inverted balance with the other foot briefly on the floor, or does she push up into a full vertical handstand with both legs up?",
+            "start": 21.0,
+            "end": 22.2
+          },
+          "review_scope": {
+            "start": 21.0,
+            "end": 22.2
+          }
+        },
+        {
+          "issue_id": "V0027_01",
+          "event_id": "V0027",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0027",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 22.3,
+            "end": 23.6
+          },
+          "disputed_point": {
+            "question": "Does she land seated with one hand planted behind and the other arm raised, or does she settle seated with knees bent and one hand supporting?",
+            "start": 22.4,
+            "end": 23.6
+          },
+          "review_scope": {
+            "start": 22.4,
+            "end": 23.6
+          }
+        },
+        {
+          "issue_id": "V0028_01",
+          "event_id": "V0028",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0028",
+            "actor_id": "C001-P1",
+            "actor": "woman with blonde hair tied back in a ponytail, wearing a black sleeveless crop top and black shorts, barefoot",
+            "kind": "motion",
+            "start": 23.2,
+            "end": 23.8,
+            "proposed_action": "Seated with one hand on the floor, she lifts the other arm above her head."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 23.2,
+            "end": 23.8
+          },
+          "review_scope": {
+            "start": 23.2,
+            "end": 23.8
+          }
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "issue_id": "V0001_01",
+      "fragment_id": "V0001_01",
+      "window_id": "G001",
+      "review_scope": [
+        0.0,
+        0.4
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0002_01",
+      "fragment_id": "V0002_01",
+      "window_id": "G001",
+      "review_scope": [
+        0.6,
+        0.9
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0003_01",
+      "fragment_id": "V0003_01",
+      "window_id": "G001",
+      "review_scope": [
+        0.6,
+        1.1
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0004_01",
+      "fragment_id": "V0004_01",
+      "window_id": "G001",
+      "review_scope": [
+        1.1,
+        1.6
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0005_01",
+      "fragment_id": "V0005_01",
+      "window_id": "G001",
+      "review_scope": [
+        1.6,
+        2.1
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0006_01",
+      "fragment_id": "V0006_01",
+      "window_id": "G001",
+      "review_scope": [
+        2.1,
+        2.7
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0007_01",
+      "fragment_id": "V0007_01",
+      "window_id": "G001",
+      "review_scope": [
+        2.9,
+        3.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0008_01",
+      "fragment_id": "V0008_01",
+      "window_id": "G001",
+      "review_scope": [
+        3.2,
+        3.9
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0009_01",
+      "fragment_id": "V0009_01",
+      "window_id": "G001",
+      "review_scope": [
+        4.6,
+        5.8
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0010_01",
+      "fragment_id": "V0010_01",
+      "window_id": "G001",
+      "review_scope": [
+        6.0,
+        6.8
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0011_01",
+      "fragment_id": "V0011_01",
+      "window_id": "G001",
+      "review_scope": [
+        6.6,
+        7.4
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.40000000000000036
+    },
+    {
+      "issue_id": "V0012_01",
+      "fragment_id": "V0012_01",
+      "window_id": "G001",
+      "review_scope": [
+        7.4,
+        7.9
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.9000000000000004
+    },
+    {
+      "issue_id": "V0013_01",
+      "fragment_id": "V0013_01",
+      "window_id": "G001",
+      "review_scope": [
+        7.9,
+        8.4
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 1.4000000000000004
+    },
+    {
+      "issue_id": "V0014_01",
+      "fragment_id": "V0014_01",
+      "window_id": "G002",
+      "review_scope": [
+        8.4,
+        9.4
+      ],
+      "missing_left_context_seconds": 1.5999999999999996,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0015_01",
+      "fragment_id": "V0015_01",
+      "window_id": "G002",
+      "review_scope": [
+        9.4,
+        10.0
+      ],
+      "missing_left_context_seconds": 0.5999999999999996,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0016_01",
+      "fragment_id": "V0016_01",
+      "window_id": "G002",
+      "review_scope": [
+        10.0,
+        11.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0017_01",
+      "fragment_id": "V0017_01",
+      "window_id": "G002",
+      "review_scope": [
+        11.0,
+        12.2
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0018_01",
+      "fragment_id": "V0018_01",
+      "window_id": "G002",
+      "review_scope": [
+        12.2,
+        13.1
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0019_01",
+      "fragment_id": "V0019_01",
+      "window_id": "G002",
+      "review_scope": [
+        13.2,
+        14.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0020_01",
+      "fragment_id": "V0020_01",
+      "window_id": "G002",
+      "review_scope": [
+        14.0,
+        14.6
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.6000000000000014
+    },
+    {
+      "issue_id": "V0021_01",
+      "fragment_id": "V0021_01",
+      "window_id": "G003",
+      "review_scope": [
+        15.6,
+        17.2
+      ],
+      "missing_left_context_seconds": 1.4000000000000004,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0022_01",
+      "fragment_id": "V0022_01",
+      "window_id": "G003",
+      "review_scope": [
+        17.4,
+        18.6
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0023_01",
+      "fragment_id": "V0023_01",
+      "window_id": "G003",
+      "review_scope": [
+        18.6,
+        19.4
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0025_01",
+      "fragment_id": "V0025_01",
+      "window_id": "G003",
+      "review_scope": [
+        20.1,
+        20.6
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0026_01",
+      "fragment_id": "V0026_01",
+      "window_id": "G003",
+      "review_scope": [
+        21.0,
+        22.2
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0027_01",
+      "fragment_id": "V0027_01",
+      "window_id": "G003",
+      "review_scope": [
+        22.4,
+        23.6
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0028_01",
+      "fragment_id": "V0028_01",
+      "window_id": "G003",
+      "review_scope": [
+        23.2,
+        23.8
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    }
+  ],
+  "issue_count": 27,
+  "request_count": 3,
+  "prior_verdicts_supplied": false,
+  "input": "native_silent_video",
+  "timestamp_basis": "processing_video_seconds",
+  "all_pending_issues_included": true
+}

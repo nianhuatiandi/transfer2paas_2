@@ -1,0 +1,56 @@
+{
+  "event_id": "V0019",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "state",
+  "final_observation": "He keeps both open palms held in front of his face with fingers spread.",
+  "evidence": "Frames in this window show open hands with spread fingers held vertically in front of the face as a barrier.",
+  "evidence_times": [
+    10.2,
+    10.4,
+    10.6
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 10.05825,
+    "end": 10.75825
+  },
+  "folder": "V0019_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0019_01",
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "state",
+      "final_observation": "He keeps both open palms held in front of his face with fingers spread.",
+      "evidence": "Frames in this window show open hands with spread fingers held vertically in front of the face as a barrier.",
+      "evidence_times": [
+        10.2,
+        10.4,
+        10.6
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

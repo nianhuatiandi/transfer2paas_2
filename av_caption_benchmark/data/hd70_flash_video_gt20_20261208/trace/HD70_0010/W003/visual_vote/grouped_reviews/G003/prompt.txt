@@ -1,0 +1,54 @@
+Review the listed visual issues using only the attached silent video excerpt.
+The request uses native video input with API fps=10. This review window is at most
+10 seconds. The excerpt player starts at local time zero. The task's video_clock
+specifies video_time_zero_on_processing_clock: add this offset to an excerpt-local
+time to obtain its processing-video time. All task intervals, final evidence_times,
+and times mentioned in your evidence must use the PROCESSING-VIDEO clock.
+For example, if the supplied offset is 7.0, local 2.0 seconds means processing
+9.0 seconds. Use the actual supplied offset, not this example. Do not add any
+parent recording offset. Preserve all issue IDs and stored event intervals.
+
+Answer every supplied issue_id exactly once and independently. Several questions
+share this video excerpt to avoid repeating the same input. Do not invent new issues or
+merge separate occurrences. Actor descriptions and nearby_actions are fallible
+context, not evidence. No previous reviewer verdict is supplied. Inspect the video.
+The draft interval may be imprecise: identify the SAME occurrence, without
+substituting another repetition. Do not change target IDs or stored intervals.
+
+For review_type="presence", confirm whether the proposed action occurs. Use
+keep_event=true and status="resolved" only with visible support. If ruled out use
+keep_event=false and status="resolved". If inconclusive use keep_event=false and
+status="unresolved". For review_type="detail", keep_event=true because the two
+observations share an action; resolve only the questioned detail. If uncertain,
+preserve the shared action, state the uncertainty, and use status="unresolved".
+
+An issue longer than the maximum window can be split into review fragments.
+When fragment_of is present, judge ONLY the supplied review_scope portion of the
+same occurrence. Do not claim that unseen portions occurred. Preserve uncertainty
+when a boundary prevents deciding. Final wording must be restricted to this portion.
+
+A swing alone does not prove racket contact. Track the small object's visible
+positions before and after the action when available. Distinguish a strike, a
+release/drop, a miss, and insufficient evidence. Do not invent contact or a
+trajectory hidden between frames. Do not infer sound, speech, intent or unseen actions.
+Return concise final wording that can replace the disputed observation directly.
+
+Return only an English JSON object:
+{"window_id":"supplied window_id","resolutions":[
+ {"issue_id":"supplied issue_id","event_id":"supplied event_id",
+  "status":"resolved or unresolved","keep_event":true,
+  "final_label":"short replacement label",
+  "final_observation":"replacement wording for this action and reviewed detail",
+  "evidence":"visible cues on the supplied clock",
+  "evidence_times":[0.0]}]}
+When keep_event=false, final_label and final_observation must be empty strings.
+evidence_times must contain at most six approximate times of visible evidence,
+converted to the processing-video clock and inside video_clock.evidence_time_bounds
+(start inclusive, end exclusive). There are no separately supplied image labels;
+do not invent frame numbers or claim exact frame-label alignment. Leave the list
+empty if no relevant visual evidence exists. Every resolution must include evidence,
+including when keep_event=false or status="unresolved".
+Never return Markdown. All final wording and evidence must be English.
+
+SOURCE OBSERVATIONS:
+{"window_id": "G003", "source_window_start": 14.0, "source_window_end": 23.84, "issues": [{"issue_id": "V0021_01", "event_id": "V0021", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0021", "actor_id": "C001-P1", "actor": "young woman with light brown hair in a ponytail, barefoot, wearing a black sports bra and black shorts", "kind": "motion", "start": 20.0, "end": 20.9}, "disputed_point": {"question": "Does she arch her torso backward after sitting up?", "start": 20.0, "end": 20.9}, "review_scope": {"start": 20.0, "end": 20.9}}, {"issue_id": "V0023_01", "event_id": "V0023", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0023", "actor_id": "C001-P1", "actor": "young woman with light brown hair in a ponytail, barefoot, wearing a black sports bra and black shorts", "kind": "motion", "start": 21.8, "end": 23.0}, "disputed_point": {"question": "Does the roll pass over the head or across the back?", "start": 21.8, "end": 23.0}, "review_scope": {"start": 21.8, "end": 23.0}}], "timestamp_basis": "processing_video_seconds", "nearby_actions": [{"id": "V0017", "actor_id": "C001-P1", "actor": "young woman with light brown hair in a ponytail, barefoot, wearing a black sports bra and black shorts", "shot_id": "C001", "kind": "motion", "start": 12.6, "end": 15.0, "label": "spins and leaps with an extended leg", "brief": "She rotates on one foot sweeping an extended leg and outstretched arms, then springs into a leap with one leg stretched out.", "detail": "After the turn she pivots her body, lifting one leg out to the side with arms extended, completing a spin, then pushes off into a leap stretching one leg forward and upward while the other trails, arms held wide for balance."}, {"id": "V0018", "actor_id": "C001-P1", "actor": "young woman with light brown hair in a ponytail, barefoot, wearing a black sports bra and black shorts", "shot_id": "C001", "kind": "motion", "start": 14.6, "end": 16.6, "label": "drops to a low one-handed support", "brief": "She bends deeply, places one palm on the floor, and swings a leg around low to the ground.", "detail": "Landing from the leap she drops into a wide low lunge with one hand planted, one leg stretched out to the side sweeping around the body close to the floor while the other stays bent beneath her."}, {"id": "V0019", "actor_id": "C001-P1", "actor": "young woman with light brown hair in a ponytail, barefoot, wearing a black sports bra and black shorts", "shot_id": "C001", "kind": "motion", "start": 16.5, "end": 18.2, "label": "sweeps legs around to a seated position", "brief": "She brings the extended leg in and lowers her hips to the floor, ending seated with both legs extended ahead.", "detail": "From the low hand-supported shape she shifts weight back, swings the straight leg around to meet the other, and settles onto the floor seated with legs stretched out in front, hands resting near her thighs."}, {"id": "V0020", "actor_id": "C001-P1", "actor": "young woman with light brown hair in a ponytail, barefoot, wearing a black sports bra and black shorts", "shot_id": "C001", "kind": "motion", "start": 18.0, "end": 20.2, "label": "folds forward over straight legs while seated", "brief": "Seated with legs extended she rounds her back and reaches her hands down along her shins toward her toes, holding the forward lean.", "detail": "Keeping both legs straight on the floor she hinges at the hips, lowering her head toward her knees and sliding her hands down the length of her legs in a sustained forward fold."}, {"id": "V0022", "actor_id": "C001-P1", "actor": "young woman with light brown hair in a ponytail, barefoot, wearing a black sports bra and black shorts", "shot_id": "C001", "kind": "motion", "start": 20.9, "end": 21.8, "label": "folds forward again, tucking the head", "brief": "Seated upright she hinges forward once more, curling her spine and lowering her head toward her legs.", "detail": "From the upright seated position she again folds her upper body forward toward her legs, gathering her body into a compact tucked shape as she prepares to roll."}, {"id": "V0024", "actor_id": "C001-P1", "actor": "young woman with light brown hair in a ponytail, barefoot, wearing a black sports bra and black shorts", "shot_id": "C001", "kind": "motion", "start": 23.0, "end": 23.8, "label": "finishes prone with hands braced", "brief": "She completes the roll and settles face down on the floor with hands placed beside her shoulders.", "detail": "Coming out of the end-over-end rotation her legs drop to the floor behind her and she rests prone, torso low, forearms and hands supporting her upper body beside her shoulders as the clip ends."}], "video_clock": {"video_time_zero_on_processing_clock": 14.0, "video_duration_seconds": 9.84, "evidence_time_bounds": [14.0, 23.84]}}

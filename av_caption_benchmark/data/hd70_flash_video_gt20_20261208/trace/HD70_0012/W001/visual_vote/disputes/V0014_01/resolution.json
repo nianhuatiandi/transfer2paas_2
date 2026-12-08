@@ -1,0 +1,56 @@
+{
+  "event_id": "V0014",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "back handspring",
+  "final_observation": "She lowers her arms, bends into a crouch with arms swung back, arches backward onto her hands, rotates her legs through a split inversion, and lands bent forward.",
+  "evidence": "At 6.8 s crouch arms back, 7.5 s hands down inverted, 7.7 s split, 8.1 s bent landing.",
+  "evidence_times": [
+    6.8,
+    7.5,
+    8.1
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 6.636566666666667,
+    "end": 8.136566666666667
+  },
+  "folder": "V0014_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0014_01",
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "back handspring",
+      "final_observation": "She lowers her arms, bends into a crouch with arms swung back, arches backward onto her hands, rotates her legs through a split inversion, and lands bent forward.",
+      "evidence": "At 6.8 s crouch arms back, 7.5 s hands down inverted, 7.7 s split, 8.1 s bent landing.",
+      "evidence_times": [
+        6.8,
+        7.5,
+        8.1
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

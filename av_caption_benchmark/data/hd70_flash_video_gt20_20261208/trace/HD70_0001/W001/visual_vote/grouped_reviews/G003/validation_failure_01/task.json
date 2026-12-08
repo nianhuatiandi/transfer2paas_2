@@ -1,0 +1,173 @@
+{
+  "window_id": "G003",
+  "source_window_start": 14.0,
+  "source_window_end": 24.0,
+  "issues": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "actor_id": "C001-P1",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0013",
+        "actor_id": "C001-P1",
+        "actor": "Adult man wearing a black short-sleeved shirt with green stripes on the sleeves, red shorts with a blue side stripe, and dark sneakers with blue soles; holds a badminton racket and shuttlecock.",
+        "kind": "state",
+        "start": 15.5,
+        "end": 16.5,
+        "proposed_action": "The man stands holding the shuttlecock in front of him, preparing to toss it."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 15.5,
+        "end": 16.5
+      },
+      "review_scope": {
+        "start": 15.5,
+        "end": 16.5
+      }
+    },
+    {
+      "issue_id": "V0014_01",
+      "event_id": "V0014",
+      "actor_id": "C001-P1",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0014",
+        "actor_id": "C001-P1",
+        "actor": "Adult man wearing a black short-sleeved shirt with green stripes on the sleeves, red shorts with a blue side stripe, and dark sneakers with blue soles; holds a badminton racket and shuttlecock.",
+        "kind": "motion",
+        "start": 16.6,
+        "end": 17.2
+      },
+      "disputed_point": {
+        "question": "Did the man hit the shuttlecock with his racket or throw it underhand from his hand?",
+        "start": 16.6,
+        "end": 17.2
+      },
+      "review_scope": {
+        "start": 16.6,
+        "end": 17.2
+      }
+    },
+    {
+      "issue_id": "V0017_01",
+      "event_id": "V0017",
+      "actor_id": "C001-P2",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0017",
+        "actor_id": "C001-P2",
+        "actor": "Small girl wearing a white sleeveless top, light patterned shorts, a polka-dot headband, and white sneakers; holds a badminton racket.",
+        "kind": "state",
+        "start": 19.2,
+        "end": 22.5,
+        "proposed_action": "The girl stands holding the shuttlecock out with racket drawn back, ready to serve."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 19.2,
+        "end": 22.5
+      },
+      "review_scope": {
+        "start": 19.2,
+        "end": 22.5
+      }
+    },
+    {
+      "issue_id": "V0019_01",
+      "event_id": "V0019",
+      "actor_id": "C001-P2",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0019",
+        "actor_id": "C001-P2",
+        "actor": "Small girl wearing a white sleeveless top, light patterned shorts, a polka-dot headband, and white sneakers; holds a badminton racket.",
+        "kind": "motion",
+        "start": 23.2,
+        "end": 24.0,
+        "proposed_action": "The girl walks after the shuttlecock as it falls."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 23.2,
+        "end": 24.0
+      },
+      "review_scope": {
+        "start": 23.2,
+        "end": 24.0
+      }
+    }
+  ],
+  "timestamp_basis": "processing_video_seconds",
+  "nearby_actions": [
+    {
+      "id": "V0011",
+      "actor_id": "C001-P1",
+      "actor": "Adult man wearing a black short-sleeved shirt with green stripes on the sleeves, red shorts with a blue side stripe, and dark sneakers with blue soles; holds a badminton racket and shuttlecock.",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 13.5,
+      "end": 14.1,
+      "label": "walks toward shuttlecock",
+      "brief": "The man steps toward where the shuttlecock landed.",
+      "detail": "The man shifts his position and walks a few steps toward the shuttlecock that has come down near the playground structure."
+    },
+    {
+      "id": "V0012",
+      "actor_id": "C001-P1",
+      "actor": "Adult man wearing a black short-sleeved shirt with green stripes on the sleeves, red shorts with a blue side stripe, and dark sneakers with blue soles; holds a badminton racket and shuttlecock.",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 14.2,
+      "end": 15.4,
+      "label": "bends to pick up shuttlecock",
+      "brief": "The man bends down and lifts the shuttlecock.",
+      "detail": "The man bends at the waist with one leg extended back, reaches down to the shuttlecock on the ground, and straightens up holding it."
+    },
+    {
+      "id": "V0015",
+      "actor_id": "C001-P2",
+      "actor": "Small girl wearing a white sleeveless top, light patterned shorts, a polka-dot headband, and white sneakers; holds a badminton racket.",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 17.4,
+      "end": 18.0,
+      "label": "swings racket at shuttlecock",
+      "brief": "The girl swings her racket at the incoming shuttlecock.",
+      "detail": "The girl raises and swings her racket as the shuttlecock arrives; the shuttlecock drops to the ground in front of her."
+    },
+    {
+      "id": "V0016",
+      "actor_id": "C001-P2",
+      "actor": "Small girl wearing a white sleeveless top, light patterned shorts, a polka-dot headband, and white sneakers; holds a badminton racket.",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 18.4,
+      "end": 19.2,
+      "label": "crouches to pick up shuttlecock",
+      "brief": "The girl bends down to lift the shuttlecock.",
+      "detail": "The girl crouches, reaches down to the shuttlecock on the ground, and rises holding it with racket in the other hand."
+    },
+    {
+      "id": "V0018",
+      "actor_id": "C001-P2",
+      "actor": "Small girl wearing a white sleeveless top, light patterned shorts, a polka-dot headband, and white sneakers; holds a badminton racket.",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 22.5,
+      "end": 23.2,
+      "label": "hits shuttlecock toward man",
+      "brief": "The girl swings her racket to send the shuttlecock across.",
+      "detail": "After holding the shuttlecock out, the girl swings her racket; the shuttlecock travels toward the man."
+    }
+  ],
+  "video_clock": {
+    "video_time_zero_on_processing_clock": 14.0,
+    "video_duration_seconds": 10.0,
+    "evidence_time_bounds": [
+      14.0,
+      24.0
+    ]
+  }
+}

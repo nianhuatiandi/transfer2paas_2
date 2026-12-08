@@ -1,0 +1,61 @@
+{
+  "event_id": "V0009",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Arms raised with elbows bent and hands forming an arch over the head",
+  "final_observation": "She raises her arms with elbows bent, hands meeting above her head to form an arch, rather than extending them straight out into a wide V.",
+  "evidence": "Frames at 8.4-9.2 show both elbows bent upward with hands positioned above the head forming a circular arch shape; the arms are not extended laterally in a V.",
+  "evidence_times": [
+    8.4,
+    8.6,
+    8.9,
+    9.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Are the arms raised straight out into a wide V, or are the elbows bent with hands forming an arch over the head?",
+    "start": 8.2,
+    "end": 9.3,
+    "alternatives": [
+      "Trial 1 reports arms lifted up and out into a wide V; Trial 2 reports elbows bent with hands coming up beside and over the head forming an arched frame."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0009_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0009_01",
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms raised with elbows bent and hands forming an arch over the head",
+      "final_observation": "She raises her arms with elbows bent, hands meeting above her head to form an arch, rather than extending them straight out into a wide V.",
+      "evidence": "Frames at 8.4-9.2 show both elbows bent upward with hands positioned above the head forming a circular arch shape; the arms are not extended laterally in a V.",
+      "evidence_times": [
+        8.4,
+        8.6,
+        8.9,
+        9.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,59 @@
+{
+  "event_id": "V0019",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "begin lowering sword",
+  "final_observation": "P2's blade is still held high at 17.3 s and only starts dropping near 17.6 s, so the lowering begins at the later time.",
+  "evidence": "At 17.31 the weapon arm is raised with the blade angled up; at 17.51 the arm/blade begins to fall; at 17.71 the blade points down toward the floor.",
+  "evidence_times": [
+    17.31,
+    17.51,
+    17.71
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P2 begin lowering the sword at 17.3 as trial 1 reports or at 17.6 as trial 2 reports?",
+    "start": 17.3,
+    "end": 17.6,
+    "alternatives": [
+      "Trial 1: lower 17.3–19.0. Trial 2: lower 17.6–18.6."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0019_01",
+  "source_window_seconds": [
+    12.8,
+    22.8
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G005",
+      "source_window_seconds": [
+        12.8,
+        22.8
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G005/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0019_01",
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "begin lowering sword",
+      "final_observation": "P2's blade is still held high at 17.3 s and only starts dropping near 17.6 s, so the lowering begins at the later time.",
+      "evidence": "At 17.31 the weapon arm is raised with the blade angled up; at 17.51 the arm/blade begins to fall; at 17.71 the blade points down toward the floor.",
+      "evidence_times": [
+        17.31,
+        17.51,
+        17.71
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G005/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

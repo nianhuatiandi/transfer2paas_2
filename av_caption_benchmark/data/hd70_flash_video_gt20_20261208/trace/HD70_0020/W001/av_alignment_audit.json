@@ -1,0 +1,45 @@
+{
+  "passed": false,
+  "errors": [
+    "A0005/V0023: timing conflict must remain uncertain"
+  ],
+  "warnings": [],
+  "pairs": [
+    {
+      "audio_id": "A0001",
+      "visual_id": "V0001",
+      "recorded_relation": "overlap",
+      "model_relation": "overlap",
+      "coupled_storyline_reference": true
+    },
+    {
+      "audio_id": "A0003",
+      "visual_id": "V0017",
+      "recorded_relation": "overlap",
+      "model_relation": "overlap",
+      "coupled_storyline_reference": true
+    },
+    {
+      "audio_id": "A0003",
+      "visual_id": "V0018",
+      "recorded_relation": "overlap",
+      "model_relation": "overlap",
+      "coupled_storyline_reference": true
+    },
+    {
+      "audio_id": "A0005",
+      "visual_id": "V0023",
+      "recorded_relation": "audio_after",
+      "model_relation": "audio_after",
+      "coupled_storyline_reference": false
+    },
+    {
+      "audio_id": "A0006",
+      "visual_id": "V0027",
+      "recorded_relation": "overlap",
+      "model_relation": "overlap",
+      "coupled_storyline_reference": true
+    }
+  ],
+  "scope": "Schema, recorded interval consistency and coupled references only; prose order, phase and causation require semantic review."
+}

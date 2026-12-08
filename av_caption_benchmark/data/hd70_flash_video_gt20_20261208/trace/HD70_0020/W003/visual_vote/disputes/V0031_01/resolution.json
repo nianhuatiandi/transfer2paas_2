@@ -1,0 +1,55 @@
+{
+  "event_id": "V0031",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Kicks with the right leg",
+  "final_observation": "The man lifts and extends his right leg forward again to perform the second kick.",
+  "evidence": "At local time 3.2s (processing time 17.214s), the man is balancing on his left leg while extending his right leg forward in a kick.",
+  "evidence_times": [
+    17.214
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Which leg is used for the second kick in this shot?",
+    "start": 16.66275,
+    "end": 17.66275,
+    "alternatives": [
+      "Trial 1 specifies the left leg; Trial 2 says 'one leg' without specifying."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0031_01",
+  "source_window_seconds": [
+    14.0,
+    21.896875
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        21.896875
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0031_01",
+      "event_id": "V0031",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Kicks with the right leg",
+      "final_observation": "The man lifts and extends his right leg forward again to perform the second kick.",
+      "evidence": "At local time 3.2s (processing time 17.214s), the man is balancing on his left leg while extending his right leg forward in a kick.",
+      "evidence_times": [
+        17.214
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,58 @@
+{
+  "event_id": "V0027",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "hands-on-hips complete",
+  "final_observation": "The left man finishes placing both hands on his hips at about 14.8s.",
+  "evidence": "At 14.6s his hands move toward his waist and by 14.8s they are set on his hips.",
+  "evidence_times": [
+    14.6,
+    14.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "When does the left man finish placing his hands on his hips?",
+    "start": 14.7145,
+    "end": 14.8145,
+    "alternatives": [
+      "Ends at 14.8145 seconds.",
+      "Ends at 14.7145 seconds."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0027_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0027_01",
+      "event_id": "V0027",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "hands-on-hips complete",
+      "final_observation": "The left man finishes placing both hands on his hips at about 14.8s.",
+      "evidence": "At 14.6s his hands move toward his waist and by 14.8s they are set on his hips.",
+      "evidence_times": [
+        14.6,
+        14.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

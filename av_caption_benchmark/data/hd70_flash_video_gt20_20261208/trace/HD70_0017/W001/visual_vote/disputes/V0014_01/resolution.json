@@ -1,0 +1,59 @@
+{
+  "event_id": "V0014",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P2 begins lowering the sword around 11.6",
+  "final_observation": "P2's blade stays vertical in the raised guard through 11.4 and is angled downward toward the floor by 11.7, so the lowering begins around 11.6 (trial 2), not 11.3.",
+  "evidence": "Processing 11.1 and 11.4 show P2's sword held upright with the tip high; processing 11.7 shows the blade sweeping down to a low diagonal, placing the start of the descent just before 11.6-11.7.",
+  "evidence_times": [
+    11.107,
+    11.407,
+    11.707
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P2 begin lowering the sword at 11.3 as trial 1 reports or at 11.6 as trial 2 reports?",
+    "start": 11.3,
+    "end": 11.6,
+    "alternatives": [
+      "Trial 1: lower 11.3–12.5. Trial 2: lower 11.6–12.6."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0014_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0014_01",
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P2 begins lowering the sword around 11.6",
+      "final_observation": "P2's blade stays vertical in the raised guard through 11.4 and is angled downward toward the floor by 11.7, so the lowering begins around 11.6 (trial 2), not 11.3.",
+      "evidence": "Processing 11.1 and 11.4 show P2's sword held upright with the tip high; processing 11.7 shows the blade sweeping down to a low diagonal, placing the start of the descent just before 11.6-11.7.",
+      "evidence_times": [
+        11.107,
+        11.407,
+        11.707
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

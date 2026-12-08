@@ -1,0 +1,54 @@
+{
+  "event_id": "V0049",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Right arm extends down and out while left fist stays at waist",
+  "final_observation": "The right arm extends down and out to the side while the left fist stays at the waist.",
+  "evidence": "At local 4.8-4.9s (processing 18.8-18.9s) the right arm is extended downward and outward while the left hand is at the waist area.",
+  "evidence_times": [
+    18.8,
+    18.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 18.1,
+    "end": 18.9
+  },
+  "folder": "V0049_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0049_01",
+      "event_id": "V0049",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm extends down and out while left fist stays at waist",
+      "final_observation": "The right arm extends down and out to the side while the left fist stays at the waist.",
+      "evidence": "At local 4.8-4.9s (processing 18.8-18.9s) the right arm is extended downward and outward while the left hand is at the waist area.",
+      "evidence_times": [
+        18.8,
+        18.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

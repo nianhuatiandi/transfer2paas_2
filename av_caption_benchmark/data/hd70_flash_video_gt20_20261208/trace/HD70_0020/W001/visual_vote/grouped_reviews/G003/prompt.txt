@@ -1,0 +1,54 @@
+Review the listed visual issues using only the attached silent video excerpt.
+The request uses native video input with API fps=10. This review window is at most
+10 seconds. The excerpt player starts at local time zero. The task's video_clock
+specifies video_time_zero_on_processing_clock: add this offset to an excerpt-local
+time to obtain its processing-video time. All task intervals, final evidence_times,
+and times mentioned in your evidence must use the PROCESSING-VIDEO clock.
+For example, if the supplied offset is 7.0, local 2.0 seconds means processing
+9.0 seconds. Use the actual supplied offset, not this example. Do not add any
+parent recording offset. Preserve all issue IDs and stored event intervals.
+
+Answer every supplied issue_id exactly once and independently. Several questions
+share this video excerpt to avoid repeating the same input. Do not invent new issues or
+merge separate occurrences. Actor descriptions and nearby_actions are fallible
+context, not evidence. No previous reviewer verdict is supplied. Inspect the video.
+The draft interval may be imprecise: identify the SAME occurrence, without
+substituting another repetition. Do not change target IDs or stored intervals.
+
+For review_type="presence", confirm whether the proposed action occurs. Use
+keep_event=true and status="resolved" only with visible support. If ruled out use
+keep_event=false and status="resolved". If inconclusive use keep_event=false and
+status="unresolved". For review_type="detail", keep_event=true because the two
+observations share an action; resolve only the questioned detail. If uncertain,
+preserve the shared action, state the uncertainty, and use status="unresolved".
+
+An issue longer than the maximum window can be split into review fragments.
+When fragment_of is present, judge ONLY the supplied review_scope portion of the
+same occurrence. Do not claim that unseen portions occurred. Preserve uncertainty
+when a boundary prevents deciding. Final wording must be restricted to this portion.
+
+A swing alone does not prove racket contact. Track the small object's visible
+positions before and after the action when available. Distinguish a strike, a
+release/drop, a miss, and insufficient evidence. Do not invent contact or a
+trajectory hidden between frames. Do not infer sound, speech, intent or unseen actions.
+Return concise final wording that can replace the disputed observation directly.
+
+Return only an English JSON object:
+{"window_id":"supplied window_id","resolutions":[
+ {"issue_id":"supplied issue_id","event_id":"supplied event_id",
+  "status":"resolved or unresolved","keep_event":true,
+  "final_label":"short replacement label",
+  "final_observation":"replacement wording for this action and reviewed detail",
+  "evidence":"visible cues on the supplied clock",
+  "evidence_times":[0.0]}]}
+When keep_event=false, final_label and final_observation must be empty strings.
+evidence_times must contain at most six approximate times of visible evidence,
+converted to the processing-video clock and inside video_clock.evidence_time_bounds
+(start inclusive, end exclusive). There are no separately supplied image labels;
+do not invent frame numbers or claim exact frame-label alignment. Leave the list
+empty if no relevant visual evidence exists. Every resolution must include evidence,
+including when keep_event=false or status="unresolved".
+Never return Markdown. All final wording and evidence must be English.
+
+SOURCE OBSERVATIONS:
+{"window_id": "G003", "source_window_start": 14.0, "source_window_end": 23.940583, "issues": [{"issue_id": "V0025_01", "event_id": "V0025", "actor_id": "C003-P1", "review_type": "detail", "target_event": {"id": "V0025", "actor_id": "C003-P1", "actor": "Barefoot person wearing black athletic shorts; a red shirt with white block lettering reading 'FIGHT' becomes visible when the camera frames the torso.", "kind": "motion", "start": 19.058, "end": 20.358}, "disputed_point": {"question": "Is the movement a continuous bounce with alternating foot lifts, or a single sustained right-heel raise with the left foot staying flat?", "start": 19.058, "end": 20.358}, "review_scope": {"start": 19.058, "end": 20.358}}, {"issue_id": "V0027_01", "event_id": "V0027", "actor_id": "C004-P1", "review_type": "detail", "target_event": {"id": "V0027", "actor_id": "C004-P1", "actor": "Barefoot man wearing a red t-shirt printed with 'WORK TRAIN FIGHT' and black athletic shorts, in a gym with red floor mats, exposed brick walls and dumbbell/kettlebell racks.", "kind": "motion", "start": 21.478, "end": 21.978}, "disputed_point": {"question": "Is the leg action a knee raise (thigh up, lower leg hanging) or a kick (lower leg extending forward at hip height)?", "start": 21.478, "end": 22.378}, "review_scope": {"start": 21.478, "end": 22.378}}, {"issue_id": "V0027_02", "event_id": "V0027", "actor_id": "C004-P1", "review_type": "detail", "target_event": {"id": "V0027", "actor_id": "C004-P1", "actor": "Barefoot man wearing a red t-shirt printed with 'WORK TRAIN FIGHT' and black athletic shorts, in a gym with red floor mats, exposed brick walls and dumbbell/kettlebell racks.", "kind": "motion", "start": 21.478, "end": 21.978}, "disputed_point": {"question": "Are the crossed forearms positioned in front of the chest or in front of the face?", "start": 21.478, "end": 21.978}, "review_scope": {"start": 21.478, "end": 21.978}}], "timestamp_basis": "processing_video_seconds", "nearby_actions": [{"id": "V0022", "actor_id": "C002-P1", "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks.", "shot_id": "C002", "kind": "state", "start": 13.103, "end": 16.903, "label": "Maintains camera-facing guard with continuous bouncing", "brief": "The man holds his fists up facing the camera, bouncing and shifting weight without throwing further resolvable strikes.", "detail": "Feet on the mat, knees bent, both hands clenched at face height directed toward the camera; the body rises and falls in small repeated bounces and slight weight shifts. The rapid bounce cycles are continuous and not separately resolvable."}, {"id": "V0023", "actor_id": "C003-P1", "actor": "Barefoot person wearing black athletic shorts; a red shirt with white block lettering reading 'FIGHT' becomes visible when the camera frames the torso.", "shot_id": "C003", "kind": "motion", "start": 17.358, "end": 17.758, "label": "Raises right knee off the floor", "brief": "The right leg is lifted until the knee is bent and the foot is raised off the ground.", "detail": "Initially both bare feet are near the red floor; the right leg then bends at the knee and swings upward so the foot rises while the left foot stays planted, ending with the right knee raised and the right foot in the air."}, {"id": "V0024", "actor_id": "C003-P1", "actor": "Barefoot person wearing black athletic shorts; a red shirt with white block lettering reading 'FIGHT' becomes visible when the camera frames the torso.", "shot_id": "C003", "kind": "motion", "start": 17.858, "end": 18.258, "label": "Lowers right leg back to the floor", "brief": "The raised right leg is brought back down until the foot returns to the ground.", "detail": "From the raised right-knee position, the right leg extends and descends, the foot swinging down toward the floor, until both feet are again placed on the red mat in a standing stance."}, {"id": "V0026", "actor_id": "C004-P1", "actor": "Barefoot man wearing a red t-shirt printed with 'WORK TRAIN FIGHT' and black athletic shorts, in a gym with red floor mats, exposed brick walls and dumbbell/kettlebell racks.", "shot_id": "C004", "kind": "state", "start": 20.478, "end": 21.478, "label": "Holds fists raised in front of face", "brief": "The man stands with knees slightly bent and both closed fists held up near his chin.", "detail": "He faces the camera with feet apart and knees softly bent, both hands clenched and raised so the fists sit just in front of his chin; this upright guarded posture is maintained with only small shifts of weight."}, {"id": "V0028", "actor_id": "C004-P1", "actor": "Barefoot man wearing a red t-shirt printed with 'WORK TRAIN FIGHT' and black athletic shorts, in a gym with red floor mats, exposed brick walls and dumbbell/kettlebell racks.", "shot_id": "C004", "kind": "motion", "start": 21.978, "end": 22.378, "label": "Lowers the raised knee and reopens the arms", "brief": "He brings the lifted foot back down to the floor and uncrosses his arms back toward the chin.", "detail": "The raised knee descends as the foot returns to the mat, and the crossed forearms separate and rise again so the fists come back up near the face, ending in the same upright guarded stance he held before the lift."}, {"id": "V0029", "actor_id": "C004-P1", "actor": "Barefoot man wearing a red t-shirt printed with 'WORK TRAIN FIGHT' and black athletic shorts, in a gym with red floor mats, exposed brick walls and dumbbell/kettlebell racks.", "shot_id": "C004", "kind": "motion", "start": 22.378, "end": 22.878, "label": "Turns to face sideways", "brief": "He rotates his torso and feet so his body now faces the side instead of the camera.", "detail": "From the forward-facing guard he twists his upper body and shifts his feet, ending with his chest and fists oriented to one side of the frame in a sideways standing posture, hands still held up near his face."}, {"id": "V0030", "actor_id": "C004-P1", "actor": "Barefoot man wearing a red t-shirt printed with 'WORK TRAIN FIGHT' and black athletic shorts, in a gym with red floor mats, exposed brick walls and dumbbell/kettlebell racks.", "shot_id": "C004", "kind": "motion", "start": 22.878, "end": 23.878, "label": "Steps forward in side stance", "brief": "He walks forward with alternating bare feet while keeping his hands raised in the sideways posture.", "detail": "Maintaining the side-facing guard with fists near his face, he advances by moving one foot then the other across the red mat, his legs passing through a wider stride as he progresses toward the right side of the frame."}], "video_clock": {"video_time_zero_on_processing_clock": 14.014, "video_duration_seconds": 9.926583, "evidence_time_bounds": [14.014, 23.940583]}}

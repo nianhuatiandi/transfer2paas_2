@@ -1,0 +1,105 @@
+Provide a detailed description of the video.
+
+Make sure your description covers every one of the following dimensions:
+
+Visual
+- Subjects and characters: appearance, clothing, gender/age cues, identity, distinctive features
+- Actions and events in chronological order, and how the scene evolves over time
+- Setting and background: location, environment, time of day
+- Spatial layout and relations between subjects/objects; counts and quantities
+- On-screen text: captions, titles, subtitles, logos, UI — exact content and appearance
+- Visual style: colors, lighting, camera shots, angles, and camera movement
+
+Audio
+- Speech: the exact spoken content, transcribed verbatim
+- Speakers: who is speaking (mapped to the on-screen person or voice-over), with accent, tone, gender/age cues
+- Speaking state: prosody, emotion, volume, and speaking style
+- Music: presence, genre/mood, and lyrics if any
+- Sound effects and ambient/background sounds
+- Non-speech vocalizations: laughter, crying, applause, etc.
+
+Audio-visual correspondence
+- Which speech or sound aligns with which on-screen person or visual event
+- The timing of each event, expressed with timestamps
+
+It should explicitly include three sections:
+
+1. A structured chronological storyline of **every noticeable audio and visual details**
+2. A structured list of all visible text. For each text element, include start timestamp, end timestamp, the exact text content, the appearance characteristics. If no text appears, explicitly state so.
+3. A structured speech-to-text transcription, include speaker（Corresponding to the character or voice‑over in Section 1, including their accent and tone）, exact spoken content, start timestamp, end timestamp, and speaking state (prosody, emotion, and style). If no speech appears, explicitly state so.
+
+Aside from these three required sections, you are free to organize any additional content in any way you find helpful. This additional content can include global information about the entire video or localized information about specific moments. You may choose the topic of this extra content freely.
+
+Rules:
+
+- Add as much descriptive detail as possible.
+- Do not use Markdown bold formatting.
+- Carefully look at frames and listen to the audio, making sure no detail is overlooked.
+
+Output Format:
+
+```
+## Storyline
+
+<xx:xx.xxx> - <xx:xx.xxx>
+<an unstructured long paragraph in natural language describing what happened during this period, blending both audio and video details.>
+
+<xx:xx.xxx> - <xx:xx.xxx>
+<an unstructured long paragraph in natural language describing what happened during this period, blending both audio and video details.>
+
+<xx:xx.xxx> - <xx:xx.xxx>
+<an unstructured long paragraph in natural language describing what happened during this period, blending both audio and video details.>
+
+...
+
+## Visible Text
+
+<xx:xx.xxx> - <xx:xx.xxx>
+“<element>”: <appearance>
+“<element>”: <appearance>
+
+<xx:xx.xxx> - <xx:xx.xxx>
+“<element>”: <appearance>
+“<element>”: <appearance>
+“<element>”: <appearance>
+
+<xx:xx.xxx> - <xx:xx.xxx>
+“<element>”: <appearance>
+
+...
+
+## Speakers and Transcript
+
+Speaker profiles:
+<speaker> - <profile>
+<speaker> - <profile>
+<speaker> - <profile>
+...
+
+<xx:xx.xxx> - <xx:xx.xxx>
+Speaker: <speaker>
+State: <description>
+Content: “<content>”
+
+<xx:xx.xxx> - <xx:xx.xxx>
+Speaker: <speaker>
+State: <description>
+Content: “<content>”
+
+<xx:xx.xxx> - <xx:xx.xxx>
+Speaker: <speaker>
+State: <description>
+Content: “<content>”
+
+...
+
+## <another section>
+
+<paragraphs>
+
+## <another section>
+
+<paragraphs>
+
+...
+```

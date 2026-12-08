@@ -1,0 +1,58 @@
+{
+  "event_id": "V0023",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "begin hand-to-face",
+  "final_observation": "The left man begins raising his hand to his face at about 12.8s.",
+  "evidence": "At 12.6s his hand is in the rocking guard; at 12.8s it moves up to touch the nose/mouth.",
+  "evidence_times": [
+    12.6,
+    12.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "When does P2 begin raising his hand to his face?",
+    "start": 12.6,
+    "end": 13.0,
+    "alternatives": [
+      "Begins at 13.0 seconds.",
+      "Begins at 12.6 seconds."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0023_02",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0023_02",
+      "event_id": "V0023",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "begin hand-to-face",
+      "final_observation": "The left man begins raising his hand to his face at about 12.8s.",
+      "evidence": "At 12.6s his hand is in the rocking guard; at 12.8s it moves up to touch the nose/mouth.",
+      "evidence_times": [
+        12.6,
+        12.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

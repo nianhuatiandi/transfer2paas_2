@@ -1,0 +1,821 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 14,
+  "excluded_event_ids": [
+    "V0010",
+    "V0026"
+  ],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Speech continues through end of clip",
+      "final_observation": "The man's mouth remains open and moving from 6.5 s through 8.2 s, indicating speech continues past 6.5 s to the end of the clip.",
+      "evidence": "Mouth visibly open and moving in frames at 6.5, 6.8, 7.0, 7.2, 7.5, 7.8, 8.0, and 8.2 s, consistent with continued talking.",
+      "evidence_times": [
+        6.5,
+        7.0,
+        7.5,
+        8.0,
+        8.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the man's speech continue past 6.5 s to the end of the clip at 8.2 s?",
+        "start": 6.5,
+        "end": 8.2,
+        "alternatives": [
+          "Trial 2 reports continuous speech through 8.2 s; Trial 1 bounds speech at 6.5 s."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Speech continues through end of clip",
+          "final_observation": "The man's mouth remains open and moving from 6.5 s through 8.2 s, indicating speech continues past 6.5 s to the end of the clip.",
+          "evidence": "Mouth visibly open and moving in frames at 6.5, 6.8, 7.0, 7.2, 7.5, 7.8, 8.0, and 8.2 s, consistent with continued talking.",
+          "evidence_times": [
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Body rotation with thumb-point near shoulder",
+      "final_observation": "Between 2.5 and 3.5 s the man rotates his torso to face the camera while his right hand points with the thumb toward his shoulder.",
+      "evidence": "At 2.5 s the body is angled away; by 3.0–3.5 s the torso faces the camera and the right hand is raised with the thumb pointing toward the shoulder.",
+      "evidence_times": [
+        2.5,
+        3.0,
+        3.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 2.5,
+        "end": 3.5
+      },
+      "folder": "V0005_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Body rotation with thumb-point near shoulder",
+          "final_observation": "Between 2.5 and 3.5 s the man rotates his torso to face the camera while his right hand points with the thumb toward his shoulder.",
+          "evidence": "At 2.5 s the body is angled away; by 3.0–3.5 s the torso faces the camera and the right hand is raised with the thumb pointing toward the shoulder.",
+          "evidence_times": [
+            2.5,
+            3.0,
+            3.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm lowering begins before 7.0 s",
+      "final_observation": "The right arm, previously held overhead, begins descending at approximately 6.8 s, before the 7.0 s mark.",
+      "evidence": "At 6.7 s the arm is still fully raised; at 6.8 s the elbow is bending and the fist is dropping; by 7.0 s the arm is at the side.",
+      "evidence_times": [
+        6.7,
+        6.8,
+        7.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the lowering of the right arm begin before 7.0 s?",
+        "start": 6.7,
+        "end": 7.0,
+        "alternatives": [
+          "Trial 2 reports the arm begins lowering at 6.7 s; Trial 1 places the start at 7.0 s."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0008_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Right arm lowering begins before 7.0 s",
+          "final_observation": "The right arm, previously held overhead, begins descending at approximately 6.8 s, before the 7.0 s mark.",
+          "evidence": "At 6.7 s the arm is still fully raised; at 6.8 s the elbow is bending and the fist is dropping; by 7.0 s the arm is at the side.",
+          "evidence_times": [
+            6.7,
+            6.8,
+            7.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Standing with both arms down",
+      "final_observation": "From 7.2 to 8.2 s the man remains standing beside the parallel bars with both arms hanging at his sides.",
+      "evidence": "Frames at 7.2, 7.5, 7.8, 8.0, and 8.2 s all show the man upright between the bars with both arms lowered and no raised limb.",
+      "evidence_times": [
+        7.2,
+        7.5,
+        7.8,
+        8.0,
+        8.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 7.2,
+        "end": 8.2
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Standing with both arms down",
+          "final_observation": "From 7.2 to 8.2 s the man remains standing beside the parallel bars with both arms hanging at his sides.",
+          "evidence": "Frames at 7.2, 7.5, 7.8, 8.0, and 8.2 s all show the man upright between the bars with both arms lowered and no raised limb.",
+          "evidence_times": [
+            7.2,
+            7.5,
+            7.8,
+            8.0,
+            8.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "At 8.0 and 8.2 s the man remains stationary in the same spot beside the bars with no forward or lateral stepping; no walking motion is visible within this interval.",
+      "evidence_times": [
+        8.0,
+        8.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 8.0,
+        "end": 8.2
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "At 8.0 and 8.2 s the man remains stationary in the same spot beside the bars with no forward or lateral stepping; no walking motion is visible within this interval.",
+          "evidence_times": [
+            8.0,
+            8.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Points toward the far end of the bar",
+      "final_observation": "The coach extends his right arm horizontally to the right, pointing toward the far end of the bar rather than toward the gymnast who is on the left side of the frame.",
+      "evidence": "At local ~3.5-3.8s the coach's right arm is fully extended horizontally to the right (toward the far bar end), while the gymnast is on the left jumping to the bar.",
+      "evidence_times": [
+        10.5,
+        10.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the coach pointing toward the far end of the bar or toward the gymnast?",
+        "start": 10.441566666666667,
+        "end": 10.841566666666667,
+        "alternatives": [
+          "Trial 1 describes pointing toward the right/far end of the bar.",
+          "Trial 2 describes pointing toward the gymnast as she swings."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0015_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0015_01",
+          "event_id": "V0015",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Points toward the far end of the bar",
+          "final_observation": "The coach extends his right arm horizontally to the right, pointing toward the far end of the bar rather than toward the gymnast who is on the left side of the frame.",
+          "evidence": "At local ~3.5-3.8s the coach's right arm is fully extended horizontally to the right (toward the far bar end), while the gymnast is on the left jumping to the bar.",
+          "evidence_times": [
+            10.5,
+            10.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0020",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Ends in a horizontal L-support on straight arms",
+      "final_observation": "After the coach releases her, the gymnast holds a horizontal L-support position with arms fully extended and legs stretched out parallel to the bar, not a seated position.",
+      "evidence": "At local ~7.0-7.2s (processing ~14.0-14.2s) the gymnast's body is horizontal above the bar with straight arms and legs extended forward in an L-support; the seated position does not appear until later.",
+      "evidence_times": [
+        14.0,
+        14.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the gymnast end in a seated-on-bar position or a horizontal L-support on straight arms?",
+        "start": 13.241566666666667,
+        "end": 14.441566666666667,
+        "alternatives": [
+          "Trial 1 describes her ending resting on the bar with legs out in front.",
+          "Trial 2 describes an L-shaped support on straight arms with legs extended horizontally ahead."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0020_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0020_01",
+          "event_id": "V0020",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Ends in a horizontal L-support on straight arms",
+          "final_observation": "After the coach releases her, the gymnast holds a horizontal L-support position with arms fully extended and legs stretched out parallel to the bar, not a seated position.",
+          "evidence": "At local ~7.0-7.2s (processing ~14.0-14.2s) the gymnast's body is horizontal above the bar with straight arms and legs extended forward in an L-support; the seated position does not appear until later.",
+          "evidence_times": [
+            14.0,
+            14.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0024",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "left hand is placed onto the bar",
+      "final_observation": "The left hand is being placed onto the bar during the interval.",
+      "evidence": "The left hand moves upward and makes contact with the bar around 1.7s local time.",
+      "evidence_times": [
+        15.714
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the left hand already gripping the bar at 15.58 s, or is it being placed onto the bar during 15.58–16.08 s?",
+        "start": 15.582233333333333,
+        "end": 16.082233333333335,
+        "alternatives": [
+          "Trial 1 reports the left hand is not touching the bar at the start and closes onto it by 16.08 s.",
+          "Trial 2 reports the left hand is already in contact with the bar throughout the entire excerpt."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0024_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0024_01",
+          "event_id": "V0024",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "left hand is placed onto the bar",
+          "final_observation": "The left hand is being placed onto the bar during the interval.",
+          "evidence": "The left hand moves upward and makes contact with the bar around 1.7s local time.",
+          "evidence_times": [
+            15.714
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0026",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "The gymnast's hands remain stationary on the bar and do not move progressively to the left.",
+      "evidence_times": [
+        15.582,
+        18.082,
+        20.582
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 15.582233333333333,
+        "end": 20.582233333333335
+      },
+      "folder": "V0026_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0026_01",
+          "event_id": "V0026",
+          "status": "resolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "The gymnast's hands remain stationary on the bar and do not move progressively to the left.",
+          "evidence_times": [
+            15.582,
+            18.082,
+            20.582
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0027",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "maintains two-hand grip",
+      "final_observation": "The gymnast maintains a two-hand grip on the bar throughout the excerpt.",
+      "evidence": "Both hands are visibly gripping the bar continuously from 1.5s to 6.5s local time.",
+      "evidence_times": [
+        15.582,
+        18.082,
+        20.582
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 15.582233333333333,
+        "end": 20.582233333333335
+      },
+      "folder": "V0027_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0027_01",
+          "event_id": "V0027",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "maintains two-hand grip",
+          "final_observation": "The gymnast maintains a two-hand grip on the bar throughout the excerpt.",
+          "evidence": "Both hands are visibly gripping the bar continuously from 1.5s to 6.5s local time.",
+          "evidence_times": [
+            15.582,
+            18.082,
+            20.582
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0028",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "right hand lowers onto the post",
+      "final_observation": "The right hand starts raised and lowers onto the post.",
+      "evidence": "The right hand is initially raised and then comes down to rest on the blue block around 1.7s local time.",
+      "evidence_times": [
+        15.714
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the right hand start on the support post and move away, or does it start raised and lower onto the post?",
+        "start": 15.582233333333333,
+        "end": 16.582233333333335,
+        "alternatives": [
+          "Trial 1 reports the right hand begins on the post and is removed to hang at the side (16.08–16.58 s).",
+          "Trial 2 reports the right hand begins raised beside the bar and lowers to rest on the post (15.58–16.28 s)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0028_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0028_01",
+          "event_id": "V0028",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "right hand lowers onto the post",
+          "final_observation": "The right hand starts raised and lowers onto the post.",
+          "evidence": "The right hand is initially raised and then comes down to rest on the blue block around 1.7s local time.",
+          "evidence_times": [
+            15.714
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0030",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "hanging by the hands",
+      "final_observation": "The gymnast's posture is hanging by the hands during the leg lift.",
+      "evidence": "The gymnast's body is suspended from the bar by her hands while she lifts her legs, not resting her weight on the bar.",
+      "evidence_times": [
+        17.182,
+        18.082
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the gymnast's posture hanging by the hands or seated on the bar during the leg lift?",
+        "start": 17.182233333333333,
+        "end": 18.082233333333335,
+        "alternatives": [
+          "Trial 1 describes the posture as hanging.",
+          "Trial 2 describes the posture as seated."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0030_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0030_01",
+          "event_id": "V0030",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "hanging by the hands",
+          "final_observation": "The gymnast's posture is hanging by the hands during the leg lift.",
+          "evidence": "The gymnast's body is suspended from the bar by her hands while she lifts her legs, not resting her weight on the bar.",
+          "evidence_times": [
+            17.182,
+            18.082
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0031",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "continuous repeated pointing/tapping pattern",
+      "final_observation": "The right hand performs one continuous repeated pointing/tapping pattern.",
+      "evidence": "The right hand repeatedly moves in a pointing/tapping motion continuously from 4.0s to 6.5s local time.",
+      "evidence_times": [
+        18.082,
+        19.582,
+        20.582
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the right hand performing a single open-palm sweep across the chest (18.08–19.58 s) followed by a separate point (20.08–20.58 s), or one continuous repeated pointing/tapping pattern from 17.58 s onward?",
+        "start": 18.082233333333335,
+        "end": 20.582233333333335,
+        "alternatives": [
+          "Trial 1 describes a sweep across the chest (18.08–19.58 s) then a distinct point at the chest (20.08–20.58 s).",
+          "Trial 2 describes a single unresolved repeated pointing/tapping pattern from 17.58 s to 20.58 s."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0031_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0031_01",
+          "event_id": "V0031",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "continuous repeated pointing/tapping pattern",
+          "final_observation": "The right hand performs one continuous repeated pointing/tapping pattern.",
+          "evidence": "The right hand repeatedly moves in a pointing/tapping motion continuously from 4.0s to 6.5s local time.",
+          "evidence_times": [
+            18.082,
+            19.582,
+            20.582
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0032",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "hanging by the hands",
+      "final_observation": "The gymnast is hanging by the hands during the bent-knee hold.",
+      "evidence": "The gymnast's body remains suspended from the bar by her hands while holding her knees bent.",
+      "evidence_times": [
+        18.182,
+        20.582
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the gymnast hanging by the hands or seated on the bar during the bent-knee hold?",
+        "start": 18.182233333333333,
+        "end": 20.582233333333335,
+        "alternatives": [
+          "Trial 1 describes the posture as hanging.",
+          "Trial 2 describes the posture as seated."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0032_01",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.887533
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0032_01",
+          "event_id": "V0032",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "hanging by the hands",
+          "final_observation": "The gymnast is hanging by the hands during the bent-knee hold.",
+          "evidence": "The gymnast's body remains suspended from the bar by her hands while holding her knees bent.",
+          "evidence_times": [
+            18.182,
+            20.582
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "event_id": "V0005",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "lunge held until 4.2",
+  "final_observation": "P1's lunge reaches full extension by 3.6 and the deep lunge posture is maintained through 4.2 before recovery begins, supporting trial 1.",
+  "evidence": "Frames 3.6, 3.8, 4.0 and 4.2 all show P1 in the same extended lunge with blades crossed; only at 4.4 does P1 step back.",
+  "evidence_times": [
+    3.6,
+    3.8,
+    4.0,
+    4.2,
+    4.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1's first lunge extend until 4.2 as trial 1 reports, or is the lunge complete by 3.6 as trial 2 reports?",
+    "start": 3.6,
+    "end": 4.2,
+    "alternatives": [
+      "Trial 1: lunge 3.0–4.2. Trial 2: lunge 3.0–3.6."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0005_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0005_01",
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "lunge held until 4.2",
+      "final_observation": "P1's lunge reaches full extension by 3.6 and the deep lunge posture is maintained through 4.2 before recovery begins, supporting trial 1.",
+      "evidence": "Frames 3.6, 3.8, 4.0 and 4.2 all show P1 in the same extended lunge with blades crossed; only at 4.4 does P1 step back.",
+      "evidence_times": [
+        3.6,
+        3.8,
+        4.0,
+        4.2,
+        4.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

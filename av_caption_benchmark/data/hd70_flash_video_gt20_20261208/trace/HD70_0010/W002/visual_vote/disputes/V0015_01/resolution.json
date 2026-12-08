@@ -1,0 +1,63 @@
+{
+  "event_id": "V0015",
+  "status": "unresolved",
+  "keep_event": true,
+  "final_label": "Swing the leg in a circular arc from hands and knees",
+  "final_observation": "The leg-swinging action occurs just before the reviewed window (processing 9.5-10.5): she kicks one leg up behind with a hand on the floor (9.5) and then swings the leg in a circular arc while staying low on hands and knee (10.0-10.2); the stored scope 10.5-12.0 shows only the follow-through roll into a kneeling lunge, so the two alternatives cannot be discriminated within the scope.",
+  "evidence": "Local 2.5 (processing 9.5) shows the leg kicked up behind with a hand on the floor; local 3.0-3.1 (processing 10.0-10.1) shows the leg sweeping around in an arc from hands-and-knees; local 3.5-4.0 (processing 10.5-11.0) shows the roll and rise to a kneeling lunge.",
+  "evidence_times": [
+    9.5,
+    10.0,
+    10.1,
+    10.5,
+    10.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she achieve a one-hand support with the leg kicked behind, or remain on hands and knees while swinging the leg in a circular arc?",
+    "start": 10.5,
+    "end": 12.0,
+    "alternatives": [
+      "Trial 1 says she pushes through the arms and kicks one leg up behind into a brief one-hand support; Trial 2 says she is on hands and one knee planted and swings the free leg in a wide circular arc similar to a cartwheel leg motion."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0015_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0015_01",
+      "event_id": "V0015",
+      "status": "unresolved",
+      "keep_event": true,
+      "final_label": "Swing the leg in a circular arc from hands and knees",
+      "final_observation": "The leg-swinging action occurs just before the reviewed window (processing 9.5-10.5): she kicks one leg up behind with a hand on the floor (9.5) and then swings the leg in a circular arc while staying low on hands and knee (10.0-10.2); the stored scope 10.5-12.0 shows only the follow-through roll into a kneeling lunge, so the two alternatives cannot be discriminated within the scope.",
+      "evidence": "Local 2.5 (processing 9.5) shows the leg kicked up behind with a hand on the floor; local 3.0-3.1 (processing 10.0-10.1) shows the leg sweeping around in an arc from hands-and-knees; local 3.5-4.0 (processing 10.5-11.0) shows the roll and rise to a kneeling lunge.",
+      "evidence_times": [
+        9.5,
+        10.0,
+        10.1,
+        10.5,
+        10.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,563 @@
+```json
+{
+  "events": [
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 0.0,
+      "end": 0.5,
+      "label": "Rotating from back-to-camera to a left-facing guard stance",
+      "brief": "The man pivots from facing away with arms extended forward to a left-side profile with hands coming together in front of his chest.",
+      "detail": "At the start he stands with his back to the camera, feet apart, both arms stretched forward/outward at shoulder height. He then rotates his torso and feet to his left until he is in a left-side profile, with his hands coming together in front of his chest.",
+      "support": [[1, "V0001"], [2, "V0001"], [2, "V0002"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 0.5,
+      "end": 1.5,
+      "label": "Holding a side-on guard stance with fists raised",
+      "brief": "He stands in left profile with both fists held up near his face and knees slightly bent, shifting his weight.",
+      "detail": "From hands together at the chest he lifts both hands upward until they sit near his face/chin. He holds this guard while shifting his weight between his feet, bare feet on the mat, knees softly bent.",
+      "support": [[1, "V0002"], [2, "V0003"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 1.7,
+      "end": 2.5,
+      "label": "Forward leg kick",
+      "brief": "He lifts one knee and snaps that leg out to a near-horizontal forward extension while keeping his hands raised, then brings it back down.",
+      "detail": "From the guard stance he raises his hands overhead, lifts one knee, and extends that leg forward and up to a near-horizontal position with the other foot planted. He then bends the kicking leg to bring it back toward the ground.",
+      "support": [[1, "V0003"], [2, "V0004"]],
+      "disputes": [
+        {
+          "question": "Which leg is used for this first kick?",
+          "start": 1.7,
+          "end": 2.5,
+          "alternatives": ["Trial 2 specifies the right leg; Trial 1 says 'one leg' without specifying."]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 2.9,
+      "end": 3.5,
+      "label": "Forward leg kick with the opposite leg",
+      "brief": "He lifts the other knee and extends that leg forward and up to a near-horizontal line, then draws it back down.",
+      "detail": "After landing the first kick he re-raises his hands, lifts the opposite knee, and extends that leg forward and up to a near-horizontal line, the previously kicking foot now planted as support. He then draws the leg back down.",
+      "support": [[1, "V0004"], [2, "V0005"]],
+      "disputes": [
+        {
+          "question": "Which leg is used for this second kick?",
+          "start": 2.9,
+          "end": 3.5,
+          "alternatives": ["Trial 2 specifies the left leg; Trial 1 says 'the other leg' without naming it."]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 3.9,
+      "end": 4.5,
+      "label": "Forward leg kick",
+      "brief": "He again lifts one knee and snaps it out forward and upward, then bends the kicking leg back toward the floor.",
+      "detail": "From the guard he raises his hands, lifts one knee, and extends that leg forward and up to a near-horizontal position with the other foot planted, then bends the kicking leg back toward the floor.",
+      "support": [[1, "V0005"], [2, "V0006"]],
+      "disputes": [
+        {
+          "question": "Which leg is used for this third kick?",
+          "start": 3.9,
+          "end": 4.5,
+          "alternatives": ["Trial 2 specifies the right leg; Trial 1 says 'one leg' without specifying."]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 4.9,
+      "end": 5.5,
+      "label": "Forward leg kick with the opposite leg",
+      "brief": "He lifts the other knee and extends that leg forward and up to a near-horizontal line, then draws it back down as his body begins to turn.",
+      "detail": "After landing, he raises his hands and lifts the opposite knee, extending that leg forward and up to a near-horizontal line with the other foot as support, then draws the leg back down as his body begins to turn.",
+      "support": [[1, "V0006"], [2, "V0007"]],
+      "disputes": [
+        {
+          "question": "Which leg is used for this fourth kick?",
+          "start": 4.9,
+          "end": 5.5,
+          "alternatives": ["Trial 2 specifies the left leg; Trial 1 says 'the other leg' without naming it."]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 5.7,
+      "end": 6.1,
+      "label": "Turning to face the camera",
+      "brief": "He rotates from a left profile to face the camera directly, bringing his hands up into a guard in front of his chest.",
+      "detail": "After the last kick he lands and pivots his body so that his front, previously angled away, now faces the camera, bringing his hands up into a guard in front of his chest.",
+      "support": [[1, "V0007"], [2, "V0008"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 6.1,
+      "end": 7.9,
+      "label": "Holding a facing-camera guard stance",
+      "brief": "He maintains a front-facing fighting guard with hands near his face while lightly bouncing and shifting weight.",
+      "detail": "Facing the camera, he keeps both hands raised beside his chin, elbows tucked, knees slightly bent and feet apart, shifting his weight with small bounces/step adjustments and holding this posture through the end of the clip.",
+      "support": [[1, "V0008"], [2, "V0009"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "state",
+      "start": 8.25825,
+      "end": 8.35825,
+      "label": "Standing with fists raised in guard",
+      "brief": "He stands facing forward holding both fists up near his chin and chest in a still defensive posture.",
+      "detail": "Torso upright, both arms bent with closed fists held close to the chin and chest. He holds this position with minimal movement.",
+      "support": [[1, "V0009"], [2, "V0010"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 8.35825,
+      "end": 8.55825,
+      "label": "Extends right arm forward in a punch",
+      "brief": "He drives his right arm straight out in front while the left fist stays at his chin.",
+      "detail": "From the guard, his right arm uncoils and stretches forward toward the camera as a punch, the left hand remaining raised beside his face.",
+      "support": [[2, "V0011"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 8.65825,
+      "end": 8.85825,
+      "label": "Crossing both hands in a chopping motion in front of the chest",
+      "brief": "He sweeps his open hands across each other in front of his chest/face, forming a vertical barrier.",
+      "detail": "Both hands come together crossed in front of his torso and lower face, hands open, forming a vertical barrier. Trial 1 describes them sweeping diagonally across one another in front of the chest.",
+      "support": [[1, "V0010"], [2, "V0012"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 8.85825,
+      "end": 9.05825,
+      "label": "Extends right arm forward again",
+      "brief": "He again shoots his right arm straight ahead from the crossed position while the left hand returns to guard his chin.",
+      "detail": "The right arm extends forward in a punch while the left hand returns to guard his chin.",
+      "support": [[2, "V0013"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 9.05825,
+      "end": 9.35825,
+      "label": "Draws both fists back to the face",
+      "brief": "He pulls the right arm back and re-forms the two-fist guard in front of his face and chest.",
+      "detail": "Both closed fists come back up together in front of his face and chest.",
+      "support": [[2, "V0014"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 9.35825,
+      "end": 9.55825,
+      "label": "Raising both open hands overhead/to either side of the head",
+      "brief": "He lifts both arms above his head with open hands and spread elbows, palms facing inward beside the head.",
+      "detail": "From the guard he raises both forearms and open hands up over his head, elbows flared outward, framing the top of his head. Trial 1 describes lifting both open palms up beside his head.",
+      "support": [[1, "V0011"], [2, "V0015"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 9.55825,
+      "end": 9.95825,
+      "label": "Lifting one knee upward",
+      "brief": "He raises one leg with the knee up toward the chest while his torso stays upright.",
+      "detail": "One thigh lifts so the knee rises toward the chest. Trial 2 specifies the right leg; Trial 1 says 'one leg.' The leg then lowers.",
+      "support": [[1, "V0012"], [2, "V0016"]],
+      "disputes": [
+        {
+          "question": "Which leg is raised for the knee lift?",
+          "start": 9.55825,
+          "end": 9.95825,
+          "alternatives": ["Trial 2 specifies the right leg; Trial 1 says 'one leg' without specifying."]
+        },
+        {
+          "question": "What does the hand do during the knee lift?",
+          "start": 9.55825,
+          "end": 9.95825,
+          "alternatives": ["Trial 1 reports a hand moving down to the forehead; Trial 2 reports the right hand raised beside the temple with thumb and forefinger pinched (a pinch gesture)."]
+        }
+      ]
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "gesture",
+      "start": 9.55825,
+      "end": 9.95825,
+      "label": "Pinches fingers near the head during the knee lift",
+      "brief": "He holds his right hand up by his temple with thumb and forefinger pinched while the left arm hangs down.",
+      "detail": "While the right knee is up, his right hand is raised beside his head forming a small pinch gesture, left arm hanging down.",
+      "support": [[2, "V0017"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 9.95825,
+      "end": 10.15825,
+      "label": "Resets to two-fist guard",
+      "brief": "He lowers the leg and brings both closed fists back up in front of his chin and chest.",
+      "detail": "The right leg drops and both closed fists are raised again in front of his chin and chest.",
+      "support": [[2, "V0018"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "state",
+      "start": 10.05825,
+      "end": 10.75825,
+      "label": "Holding open hands in front of the face",
+      "brief": "He keeps both open palms held in front of his face with fingers spread.",
+      "detail": "Both hands move to an open position in front of the face, palms inward, held steady.",
+      "support": [[1, "V0013"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 10.15825,
+      "end": 11.55825,
+      "label": "Alternating open-hand parries and right punches",
+      "brief": "He rapidly alternates open-hand blocks/parries at his face with straight right punches in a fast cycle.",
+      "detail": "His hands repeatedly come up open to deflect or block in front of his face and he periodically extends the right arm forward in a punch; the cycle is fast and the exact number of repetitions cannot be resolved from the frames.",
+      "support": [[2, "V0019"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 10.85825,
+      "end": 11.35825,
+      "label": "Crossing hands in a chopping motion again",
+      "brief": "He sweeps his open hands across each other in front of his chest once more.",
+      "detail": "Hands move diagonally across one another in front of the chest with visible motion blur.",
+      "support": [[1, "V0014"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 11.55825,
+      "end": 11.85825,
+      "label": "Raising both open hands overhead again",
+      "brief": "He lifts both open palms up on either side of his head with elbows wide.",
+      "detail": "Both arms rise above his head with open palms and flared elbows, repeating the overhead frame. Trial 1 describes lifting both open palms up on either side of his head.",
+      "support": [[1, "V0015"], [2, "V0020"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 11.85825,
+      "end": 12.25825,
+      "label": "Lifting one knee upward again",
+      "brief": "He raises one leg with the knee up while his hands stay in front of his face, then the leg begins to lower.",
+      "detail": "One thigh lifts so the knee rises toward the chest while the open hands remain in front of the face. Trial 2 specifies the right leg lifts and the left hand is raised open-palmed beside the head.",
+      "support": [[1, "V0016"], [2, "V0021"]],
+      "disputes": [
+        {
+          "question": "Which leg is raised for the second knee lift?",
+          "start": 11.85825,
+          "end": 12.25825,
+          "alternatives": ["Trial 2 specifies the right leg; Trial 1 says 'one leg' without specifying."]
+        },
+        {
+          "question": "What is the hand configuration during the second knee lift?",
+          "start": 11.85825,
+          "end": 12.25825,
+          "alternatives": ["Trial 1 says both open hands stay in front of the face; Trial 2 says the left hand is raised open-palmed beside the head while the right hand is drawn back near the face."]
+        }
+      ]
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "gesture",
+      "start": 11.85825,
+      "end": 12.35825,
+      "label": "Raises left open hand beside the head during the kick",
+      "brief": "He holds his left hand up open-palmed beside his head while the right leg kicks.",
+      "detail": "While the right leg kicks, his left arm is raised with an open palm near his head and his right hand is drawn back near his face.",
+      "support": [[2, "V0022"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "motion",
+      "start": 12.35825,
+      "end": 12.55825,
+      "label": "Resets hands to guard at the end",
+      "brief": "He lowers the leg and brings both hands back up in front of his face.",
+      "detail": "The right leg comes down and both hands return to a raised open/fist guard position before the clip ends.",
+      "support": [[1, "V0017"], [2, "V0023"]],
+      "disputes": [
+        {
+          "question": "Are the hands open or in fists at the end?",
+          "start": 12.35825,
+          "end": 12.55825,
+          "alternatives": ["Trial 1 describes open palms held in front of the face with fingers spread; Trial 2 describes a raised open/fist guard position."]
+        }
+      ]
+    },
+    {
+      "actor_id": "C002-P1",
+      "shot_id": "C002",
+      "kind": "visible_speech",
+      "start": 8.25825,
+      "end": 12.55825,
+      "label": "Mouth moves as if speaking",
+      "brief": "His mouth changes shape across the clip in a manner consistent with talking.",
+      "detail": "Throughout the demonstration his lips open, purse and move between frames, suggesting continuous spoken narration accompanying the movements.",
+      "support": [[2, "V0024"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C003-P1",
+      "shot_id": "C003",
+      "kind": "state",
+      "start": 12.76275,
+      "end": 13.16275,
+      "label": "Standing with hands raised near face, facing the camera",
+      "brief": "He stands facing forward with both hands held up beside his face in a guard posture, shifting weight slightly.",
+      "detail": "P1 stands roughly centered on the red mat, feet apart, knees slightly bent, both hands raised to cheek height in front of his face. He shifts his weight and bobs slightly but keeps the hands-up guard, ending still facing the camera.",
+      "support": [[1, "V0018"], [2, "V0025"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C003-P1",
+      "shot_id": "C003",
+      "kind": "motion",
+      "start": 13.16275,
+      "end": 13.76275,
+      "label": "Turning while sweeping both arms across the body",
+      "brief": "He rotates his torso to one side and swings both hands across in front of him, then turns back to face the camera.",
+      "detail": "From the hands-up guard, P1 turns his body to his right, bringing both hands together and sweeping them across the front of his chest as if executing a strike or parry. He then rotates back to face the camera, hands returning to the guard position.",
+      "support": [[1, "V0019"], [2, "V0026"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C003-P1",
+      "shot_id": "C003",
+      "kind": "motion",
+      "start": 13.96275,
+      "end": 14.66275,
+      "label": "Holding a side stance with hands up",
+      "brief": "He stands in profile with both hands held up near his face, feet staggered.",
+      "detail": "P1 shifts into a sideways stance, body turned to his left, feet staggered, both fists held up in front of his chin. He holds this guard for the interval, preparing for the next movement.",
+      "support": [[1, "V0020"], [2, "V0027"]],
+      "disputes": [
+        {
+          "question": "Does he remain static in the side stance or take forward steps?",
+          "start": 13.96275,
+          "end": 14.66275,
+          "alternatives": ["Trial 1 describes holding the side stance with no movement; Trial 2 describes advancing with short alternating steps while in the side profile."]
+        }
+      ]
+    },
+    {
+      "actor_id": "C003-P1",
+      "shot_id": "C003",
+      "kind": "motion",
+      "start": 14.66275,
+      "end": 15.66275,
+      "label": "Extending an arm forward in a punch",
+      "brief": "From the side stance he thrusts one arm straight out in front of him, then withdraws it.",
+      "detail": "While in the sideways guard, P1 drives his leading arm forward until the hand is fully extended at shoulder height, the other hand staying near his face. He holds the extended-arm position across several frames before withdrawing.",
+      "support": [[1, "V0021"], [2, "V0028"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C003-P1",
+      "shot_id": "C003",
+      "kind": "motion",
+      "start": 15.76275,
+      "end": 16.66275,
+      "label": "Raising one leg and kicking",
+      "brief": "He lifts one leg off the mat and extends it outward at about hip height while his arms stay raised near his face, then lowers it.",
+      "detail": "P1 turns, lifts one leg high with the knee bent, then snaps the lower leg outward so the foot extends forward at about hip height while his arms stay raised near his face. He then lowers the leg back toward the mat.",
+      "support": [[1, "V0022"], [2, "V0029"]],
+      "disputes": [
+        {
+          "question": "Which leg is used for the first kick in this shot?",
+          "start": 15.76275,
+          "end": 16.66275,
+          "alternatives": ["Trial 1 specifies the right leg; Trial 2 says 'one leg' without specifying."]
+        }
+      ]
+    },
+    {
+      "actor_id": "C003-P1",
+      "shot_id": "C003",
+      "kind": "motion",
+      "start": 16.66275,
+      "end": 17.66275,
+      "label": "Raising the other leg and kicking",
+      "brief": "He lifts his opposite leg and extends it forward and upward to about hip height while his hands remain up by his face, then brings the leg down.",
+      "detail": "After landing the kick, P1 turns again and raises his left leg, extending the foot forward and upward to about hip height while his hands remain up by his face. He then brings the leg down.",
+      "support": [[1, "V0023"], [2, "V0030"]],
+      "disputes": [
+        {
+          "question": "Which leg is used for the second kick in this shot?",
+          "start": 16.66275,
+          "end": 17.66275,
+          "alternatives": ["Trial 1 specifies the left leg; Trial 2 says 'one leg' without specifying."]
+        }
+      ]
+    },
+    {
+      "actor_id": "C003-P1",
+      "shot_id": "C003",
+      "kind": "state",
+      "start": 17.66275,
+      "end": 17.93275,
+      "label": "Returning to a hands-up guard",
+      "brief": "He settles back into a stance with both hands raised near his face, ending the sequence in the guard posture.",
+      "detail": "After the second kick lands, P1 returns to a squared stance with both fists held up in front of his chin, ending the sequence in the guard posture.",
+      "support": [[1, "V0024"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C004-P1",
+      "shot_id": "C004",
+      "kind": "motion",
+      "start": 17.934583333333332,
+      "end": 18.534583333333334,
+      "label": "Throws a punch with the right arm",
+      "brief": "The man's right arm extends forward and then retracts back toward his face.",
+      "detail": "Starting with the right fist already driving forward past his chest while the left fist stays at his chin, the right arm remains extended through the early frames with visible motion blur, then pulls back so both fists end raised near his face.",
+      "support": [[1, "V0025"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C004-P1",
+      "shot_id": "C004",
+      "kind": "motion",
+      "start": 17.934583333333332,
+      "end": 18.934583333333332,
+      "label": "Thrusts fist forward repeatedly",
+      "brief": "The man alternately shoots one fist forward and pulls it back toward his face in a fast repeating cycle.",
+      "detail": "He stands side-on facing right with both fists raised near chest height; he then repeatedly extends one fist straight forward while drawing the other back beside his chin, the rapid cycle not being resolvable into a definite count.",
+      "support": [[2, "V0031"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C004-P1",
+      "shot_id": "C004",
+      "kind": "motion",
+      "start": 18.83458333333333,
+      "end": 19.534583333333334,
+      "label": "Turns torso away and back",
+      "brief": "The man pivots so his back faces the camera, then rotates back to his original side profile.",
+      "detail": "From a side profile with fists at his face, the man rotates his torso until his back is toward the camera with arms at his sides, then continues turning back until he is again in side profile with fists raised near his chin.",
+      "support": [[1, "V0026"], [2, "V0032"]],
+      "disputes": [
+        {
+          "question": "What is the arm position when the back faces the camera?",
+          "start": 18.934583333333332,
+          "end": 19.2,
+          "alternatives": ["Trial 1 reports arms at his sides; Trial 2 reports arms still raised."]
+        }
+      ]
+    },
+    {
+      "actor_id": "C004-P1",
+      "shot_id": "C004",
+      "kind": "state",
+      "start": 19.534583333333334,
+      "end": 20.13458333333333,
+      "label": "Holds both fists raised at the face",
+      "brief": "The man keeps his clenched fists held up beside his chin and mouth in a static guard.",
+      "detail": "In side profile the man maintains a static guard with both fists clenched and raised to the level of his chin and mouth, with no extension or retraction of the arms during this interval.",
+      "support": [[1, "V0027"], [2, "V0033"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C004-P1",
+      "shot_id": "C004",
+      "kind": "gesture",
+      "start": 20.13458333333333,
+      "end": 20.934583333333332,
+      "label": "Opens hands and brings them together at the face",
+      "brief": "The man unclenches his fists and moves his open hands to meet in front of his mouth.",
+      "detail": "From the clenched-fist guard, the man opens both hands so the fingers point upward, then draws the two open hands together in front of his face until the fingertips and palms touch near his mouth.",
+      "support": [[1, "V0028"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C004-P1",
+      "shot_id": "C004",
+      "kind": "motion",
+      "start": 20.534583333333334,
+      "end": 21.83458333333333,
+      "label": "Brings both hands together in front of face with a rubbing motion",
+      "brief": "The man moves his two fists together so the hands meet and rub in front of his face, ending with fingers spread.",
+      "detail": "From the raised-fist posture, he draws both hands toward the center until the palms and fingers touch in front of his face, then keeps them together with a slight rubbing motion, finishing with the hands joined and fingers spread apart as he looks at them.",
+      "support": [[2, "V0034"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C004-P1",
+      "shot_id": "C004",
+      "kind": "state",
+      "start": 20.934583333333332,
+      "end": 21.734583333333333,
+      "label": "Holds open hands together in front of the face",
+      "brief": "The man keeps his open hands pressed together beside his mouth, fingers interlaced or touching, posture unchanged.",
+      "detail": "After bringing the open hands together, the man holds them in that position in front of his mouth and chin, fingers interlaced or touching, with the posture remaining essentially unchanged through the end of the clip.",
+      "support": [[1, "V0029"]],
+      "disputes": []
+    }
+  ]
+}
+```

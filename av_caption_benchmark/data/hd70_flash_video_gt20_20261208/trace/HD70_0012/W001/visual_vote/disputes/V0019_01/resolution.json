@@ -1,0 +1,56 @@
+{
+  "event_id": "V0019",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Arms lifted into wide V",
+  "final_observation": "She straightens from the bent position and lifts both arms out and up into a wide V overhead.",
+  "evidence": "Upright with arms down at 10.3, arms swept out and up into a wide V at 10.6, approaching overhead at 10.8.",
+  "evidence_times": [
+    10.3,
+    10.6,
+    10.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 10.336566666666666,
+    "end": 10.836566666666666
+  },
+  "folder": "V0019_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0019_01",
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms lifted into wide V",
+      "final_observation": "She straightens from the bent position and lifts both arms out and up into a wide V overhead.",
+      "evidence": "Upright with arms down at 10.3, arms swept out and up into a wide V at 10.6, approaching overhead at 10.8.",
+      "evidence_times": [
+        10.3,
+        10.6,
+        10.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

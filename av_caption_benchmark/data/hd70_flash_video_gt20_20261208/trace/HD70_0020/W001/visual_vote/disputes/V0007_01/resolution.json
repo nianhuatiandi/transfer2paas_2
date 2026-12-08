@@ -1,0 +1,54 @@
+{
+  "event_id": "V0007",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Camera-facing bounce with fists at chin",
+  "final_observation": "Between 3.903 s and 4.403 s the man faces the camera and rhythmically bounces on his feet with both fists held at his chin.",
+  "evidence": "At 4.0 s and 4.2 s the torso is squared to the camera with fists at chin level and a visible bounce.",
+  "evidence_times": [
+    4.0,
+    4.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 3.903,
+    "end": 4.403
+  },
+  "folder": "V0007_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0007_01",
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Camera-facing bounce with fists at chin",
+      "final_observation": "Between 3.903 s and 4.403 s the man faces the camera and rhythmically bounces on his feet with both fists held at his chin.",
+      "evidence": "At 4.0 s and 4.2 s the torso is squared to the camera with fists at chin level and a visible bounce.",
+      "evidence_times": [
+        4.0,
+        4.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

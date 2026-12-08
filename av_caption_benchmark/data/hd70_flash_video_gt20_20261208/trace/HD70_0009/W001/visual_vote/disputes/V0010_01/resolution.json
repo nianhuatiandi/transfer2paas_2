@@ -1,0 +1,64 @@
+{
+  "event_id": "V0010",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Right hand raised at chest/shoulder height in a call-me/shaka gesture",
+  "final_observation": "Throughout the segment the woman repeatedly raises her right hand to about chest-to-shoulder height in front of her torso, forming a gesture with the thumb and little finger extended while the middle fingers are curled (a 'call-me'/shaka-style sign), rather than an open palm or a fist.",
+  "evidence": "In the supplied frames the right hand (her right, image-left) is lifted in front of the chest/shoulder with thumb and pinky out and other fingers curled at multiple moments (e.g., local ~1.0s, ~2.0s, ~4.5s, ~6.5s, ~9.0s), confirming the raised position and shaka/call-me hand form.",
+  "evidence_times": [
+    9.41,
+    10.41,
+    12.91,
+    14.91,
+    17.41
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What is the position and form of the raised right hand?",
+    "start": 9.0,
+    "end": 17.8,
+    "alternatives": [
+      "hand raised up toward the face/cheek",
+      "index finger pointing upward near shoulder height, held steadily"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0010_01",
+  "source_window_seconds": [
+    8.4,
+    18.4
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G004",
+      "source_window_seconds": [
+        8.4,
+        18.4
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G004/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right hand raised at chest/shoulder height in a call-me/shaka gesture",
+      "final_observation": "Throughout the segment the woman repeatedly raises her right hand to about chest-to-shoulder height in front of her torso, forming a gesture with the thumb and little finger extended while the middle fingers are curled (a 'call-me'/shaka-style sign), rather than an open palm or a fist.",
+      "evidence": "In the supplied frames the right hand (her right, image-left) is lifted in front of the chest/shoulder with thumb and pinky out and other fingers curled at multiple moments (e.g., local ~1.0s, ~2.0s, ~4.5s, ~6.5s, ~9.0s), confirming the raised position and shaka/call-me hand form.",
+      "evidence_times": [
+        9.41,
+        10.41,
+        12.91,
+        14.91,
+        17.41
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G004/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

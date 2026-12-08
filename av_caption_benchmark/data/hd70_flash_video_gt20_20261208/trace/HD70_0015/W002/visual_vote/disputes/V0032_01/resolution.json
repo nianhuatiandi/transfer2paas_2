@@ -1,0 +1,58 @@
+{
+  "event_id": "V0032",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "hanging by the hands",
+  "final_observation": "The gymnast is hanging by the hands during the bent-knee hold.",
+  "evidence": "The gymnast's body remains suspended from the bar by her hands while holding her knees bent.",
+  "evidence_times": [
+    18.182,
+    20.582
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the gymnast hanging by the hands or seated on the bar during the bent-knee hold?",
+    "start": 18.182233333333333,
+    "end": 20.582233333333335,
+    "alternatives": [
+      "Trial 1 describes the posture as hanging.",
+      "Trial 2 describes the posture as seated."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0032_01",
+  "source_window_seconds": [
+    14.0,
+    20.887533
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0032_01",
+      "event_id": "V0032",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "hanging by the hands",
+      "final_observation": "The gymnast is hanging by the hands during the bent-knee hold.",
+      "evidence": "The gymnast's body remains suspended from the bar by her hands while holding her knees bent.",
+      "evidence_times": [
+        18.182,
+        20.582
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

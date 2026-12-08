@@ -1,0 +1,5467 @@
+{
+  "new_api_responses_with_usage": 324,
+  "input_tokens": 12087548,
+  "video_tokens": 10786088,
+  "output_tokens": 1749681,
+  "estimated_cny": 4.504649870000002,
+  "token_plan_payg_equivalent_cny": 8.5771515,
+  "token_plan_actual_credits": null,
+  "billing_details": "cost.json",
+  "historical_rates_not_invoice": true,
+  "unmetered_failed_metadata": [
+    "HD70_0019\\W001\\visual_vote\\transport_failure_01\\metadata.json"
+  ],
+  "responses": {
+    "chatcmpl-43258697-c4a6-9a40-a2c7-3fbe9c79f4f1": {
+      "path": "HD70_0001\\W001\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 774,
+        "total_tokens": 1074,
+        "completion_tokens": 300,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "text_tokens": 604
+        },
+        "completion_tokens_details": {
+          "text_tokens": 300
+        }
+      }
+    },
+    "chatcmpl-d020fde7-bccf-9c37-be3b-99af2996c4f5": {
+      "path": "HD70_0001\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 75941,
+        "total_tokens": 76012,
+        "completion_tokens": 71,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 4489
+        },
+        "completion_tokens_details": {
+          "text_tokens": 71
+        }
+      }
+    },
+    "chatcmpl-3bdf380b-d6e1-9376-a300-45382cd1722e": {
+      "path": "HD70_0001\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 73429,
+        "total_tokens": 79522,
+        "completion_tokens": 6093,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 72310,
+          "text_tokens": 1119
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2573,
+          "text_tokens": 3519
+        }
+      }
+    },
+    "chatcmpl-f8c08660-043c-938e-8cde-68c5bd924a62": {
+      "path": "HD70_0001\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 73429,
+        "total_tokens": 79289,
+        "completion_tokens": 5860,
+        "prompt_tokens_details": {
+          "cached_tokens": 73216,
+          "video_tokens": 72310,
+          "text_tokens": 1119
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1424,
+          "text_tokens": 4435
+        }
+      }
+    },
+    "chatcmpl-db679635-2021-9a28-8a1b-3011fd0cd3e0": {
+      "path": "HD70_0001\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 80414,
+        "total_tokens": 83818,
+        "completion_tokens": 3404,
+        "prompt_tokens_details": {
+          "cached_tokens": 64512,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 8962
+        },
+        "completion_tokens_details": {
+          "text_tokens": 3404
+        }
+      }
+    },
+    "chatcmpl-5480564c-89a8-9295-89b6-26f0c079cf0f": {
+      "path": "HD70_0001\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 5251,
+        "total_tokens": 13138,
+        "completion_tokens": 7887,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 5251
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5552,
+          "text_tokens": 7887
+        }
+      }
+    },
+    "chatcmpl-f6612407-3519-9f93-af76-cea5bc981f11": {
+      "path": "HD70_0001\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32207,
+        "total_tokens": 36061,
+        "completion_tokens": 3854,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2107
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3168,
+          "text_tokens": 685
+        }
+      }
+    },
+    "chatcmpl-bddbc77a-8cae-9f5c-9684-90cba7eb3769": {
+      "path": "HD70_0001\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32551,
+        "total_tokens": 34461,
+        "completion_tokens": 1910,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2451
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1712,
+          "text_tokens": 197
+        }
+      }
+    },
+    "chatcmpl-b0b69130-4f6f-966f-b63b-0d58868971b6": {
+      "path": "HD70_0001\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32559,
+        "total_tokens": 35710,
+        "completion_tokens": 3151,
+        "prompt_tokens_details": {
+          "cached_tokens": 32512,
+          "video_tokens": 30100,
+          "text_tokens": 2459
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2562,
+          "text_tokens": 588
+        }
+      }
+    },
+    "chatcmpl-ef7f8388-7703-99c0-9162-d1868f817b9b": {
+      "path": "HD70_0001\\W001\\visual_vote\\grouped_reviews\\G003\\validation_failure_01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32559,
+        "total_tokens": 34754,
+        "completion_tokens": 2195,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2459
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1564,
+          "text_tokens": 630
+        }
+      }
+    },
+    "chatcmpl-1c181bc5-f111-9430-81a2-cc26a58fac83": {
+      "path": "HD70_0002\\W001\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 1575,
+        "total_tokens": 4964,
+        "completion_tokens": 3389,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "text_tokens": 1405
+        },
+        "completion_tokens_details": {
+          "text_tokens": 3389
+        }
+      }
+    },
+    "chatcmpl-f07c8c42-1feb-94a0-af50-59594ff91383": {
+      "path": "HD70_0002\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 84925,
+        "total_tokens": 86891,
+        "completion_tokens": 1966,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 13473
+        },
+        "completion_tokens_details": {
+          "text_tokens": 1966
+        }
+      }
+    },
+    "chatcmpl-96d53767-9a13-9906-9661-666f209a8a96": {
+      "path": "HD70_0002\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 22823,
+        "total_tokens": 29349,
+        "completion_tokens": 6526,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 21672,
+          "text_tokens": 1151
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3189,
+          "text_tokens": 3336
+        }
+      }
+    },
+    "chatcmpl-228d5710-23c4-936f-bd0c-15866ce8ada7": {
+      "path": "HD70_0002\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 22823,
+        "total_tokens": 31224,
+        "completion_tokens": 8401,
+        "prompt_tokens_details": {
+          "cached_tokens": 22784,
+          "video_tokens": 21672,
+          "text_tokens": 1151
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4452,
+          "text_tokens": 3948
+        }
+      }
+    },
+    "chatcmpl-769d5e7b-ae0d-9bb9-b2ef-184839ecc4d2": {
+      "path": "HD70_0002\\W001\\C002\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 26386,
+        "total_tokens": 31918,
+        "completion_tokens": 5532,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 25284,
+          "text_tokens": 1102
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2901,
+          "text_tokens": 2630
+        }
+      }
+    },
+    "chatcmpl-1fbd1e39-2de9-9cdd-919c-a79907afbc3f": {
+      "path": "HD70_0002\\W001\\C002\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 26386,
+        "total_tokens": 29945,
+        "completion_tokens": 3559,
+        "prompt_tokens_details": {
+          "cached_tokens": 26368,
+          "video_tokens": 25284,
+          "text_tokens": 1102
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1861,
+          "text_tokens": 1697
+        }
+      }
+    },
+    "chatcmpl-5042c867-a061-9741-9432-d19897c696f7": {
+      "path": "HD70_0002\\W001\\C003\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 25795,
+        "total_tokens": 34131,
+        "completion_tokens": 8336,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 24682,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4036,
+          "text_tokens": 4299
+        }
+      }
+    },
+    "chatcmpl-6b046d9f-fe3e-9cce-937e-002a48cf8777": {
+      "path": "HD70_0002\\W001\\C003\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 25795,
+        "total_tokens": 35377,
+        "completion_tokens": 9582,
+        "prompt_tokens_details": {
+          "cached_tokens": 25600,
+          "video_tokens": 24682,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5043,
+          "text_tokens": 4538
+        }
+      }
+    },
+    "chatcmpl-34d493a1-4dbb-978a-afd9-2a743e8cdf40": {
+      "path": "HD70_0002\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 95482,
+        "total_tokens": 103083,
+        "completion_tokens": 7601,
+        "prompt_tokens_details": {
+          "cached_tokens": 64512,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 24030
+        },
+        "completion_tokens_details": {
+          "text_tokens": 7601
+        }
+      }
+    },
+    "chatcmpl-50769993-6e28-9d4a-9d84-c6ccc7ad8bd3": {
+      "path": "HD70_0002\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 13474,
+        "total_tokens": 31178,
+        "completion_tokens": 17704,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 13474
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 17704
+        }
+      }
+    },
+    "chatcmpl-46ed04fb-966e-95b4-8f47-1a26112e16ab": {
+      "path": "HD70_0002\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 34082,
+        "total_tokens": 37356,
+        "completion_tokens": 3274,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3982
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2314,
+          "text_tokens": 959
+        }
+      }
+    },
+    "chatcmpl-2aed820b-6526-9f27-884f-a8e7de64a98c": {
+      "path": "HD70_0002\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 37247,
+        "total_tokens": 47607,
+        "completion_tokens": 10360,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 7147
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 2167
+        }
+      }
+    },
+    "chatcmpl-b2168c8d-7441-963c-8d78-b3573991626b": {
+      "path": "HD70_0003\\W001\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 602,
+        "total_tokens": 916,
+        "completion_tokens": 314,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 44,
+          "text_tokens": 558
+        },
+        "completion_tokens_details": {
+          "text_tokens": 314
+        }
+      }
+    },
+    "chatcmpl-ea59666b-d2e7-9c63-9041-1e40af159872": {
+      "path": "HD70_0003\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 22759,
+        "total_tokens": 22965,
+        "completion_tokens": 206,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 44,
+          "video_tokens": 19604,
+          "text_tokens": 3111
+        },
+        "completion_tokens_details": {
+          "text_tokens": 206
+        }
+      }
+    },
+    "chatcmpl-612a385b-3df2-9866-807d-4fe6617bca7f": {
+      "path": "HD70_0003\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 20979,
+        "total_tokens": 29162,
+        "completion_tokens": 8183,
+        "prompt_tokens_details": {
+          "cached_tokens": 20736,
+          "video_tokens": 19866,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5026,
+          "text_tokens": 3156
+        }
+      }
+    },
+    "chatcmpl-f6e1cc2d-04dc-9719-843d-6f6bd7305cce": {
+      "path": "HD70_0003\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 20979,
+        "total_tokens": 27061,
+        "completion_tokens": 6082,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 19866,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4078,
+          "text_tokens": 2003
+        }
+      }
+    },
+    "chatcmpl-10d0486a-11be-937e-ab3b-558a74e52c7a": {
+      "path": "HD70_0003\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 27102,
+        "total_tokens": 29885,
+        "completion_tokens": 2783,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 44,
+          "video_tokens": 19604,
+          "text_tokens": 7454
+        },
+        "completion_tokens_details": {
+          "text_tokens": 2783
+        }
+      }
+    },
+    "chatcmpl-260e44a4-ff4e-9f7c-8e0b-6a44c6232501": {
+      "path": "HD70_0003\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 3899,
+        "total_tokens": 13320,
+        "completion_tokens": 9421,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 3899
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 6413,
+          "text_tokens": 9421
+        }
+      }
+    },
+    "chatcmpl-7aec3c1e-8752-9849-b2e8-f98023c50bfd": {
+      "path": "HD70_0003\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 23484,
+        "total_tokens": 29041,
+        "completion_tokens": 5557,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 19866,
+          "text_tokens": 3618
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4068,
+          "text_tokens": 1488
+        }
+      }
+    },
+    "chatcmpl-aec09a5a-a8a8-98c5-8bab-6c4c2908faf7": {
+      "path": "HD70_0003\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 22864,
+        "total_tokens": 25180,
+        "completion_tokens": 2316,
+        "prompt_tokens_details": {
+          "cached_tokens": 22784,
+          "video_tokens": 19866,
+          "text_tokens": 2998
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2152,
+          "text_tokens": 163
+        }
+      }
+    },
+    "chatcmpl-a6559cfb-5100-9a00-9063-a8020aedadde": {
+      "path": "HD70_0003\\W001\\visual_vote\\grouped_reviews\\G002\\validation_failure_01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 22864,
+        "total_tokens": 24373,
+        "completion_tokens": 1509,
+        "prompt_tokens_details": {
+          "cached_tokens": 20480,
+          "video_tokens": 19866,
+          "text_tokens": 2998
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1318,
+          "text_tokens": 190
+        }
+      }
+    },
+    "chatcmpl-2add3fa7-a4c1-98f4-8e9b-2a69d3efad96": {
+      "path": "HD70_0004\\W002\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 1400,
+        "total_tokens": 6445,
+        "completion_tokens": 5045,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 296,
+          "text_tokens": 1104
+        },
+        "completion_tokens_details": {
+          "text_tokens": 5045
+        }
+      }
+    },
+    "chatcmpl-1b77d3d0-22d9-9549-898b-bca191dbacf1": {
+      "path": "HD70_0004\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 69736,
+        "total_tokens": 71210,
+        "completion_tokens": 1474,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 149,
+          "video_tokens": 62372,
+          "text_tokens": 7215
+        },
+        "completion_tokens_details": {
+          "text_tokens": 1474
+        }
+      }
+    },
+    "chatcmpl-dc8978a0-cbc1-93ad-a398-7d4cfc6e47e3": {
+      "path": "HD70_0004\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 64369,
+        "total_tokens": 74649,
+        "completion_tokens": 10280,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 63265,
+          "text_tokens": 1104
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4562,
+          "text_tokens": 5717
+        }
+      }
+    },
+    "chatcmpl-4234786c-e8ca-9950-8852-8ee71137f257": {
+      "path": "HD70_0004\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 64369,
+        "total_tokens": 72197,
+        "completion_tokens": 7828,
+        "prompt_tokens_details": {
+          "cached_tokens": 64256,
+          "video_tokens": 63265,
+          "text_tokens": 1104
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3239,
+          "text_tokens": 4588
+        }
+      }
+    },
+    "chatcmpl-d2541d41-0439-9b06-8fb3-e4b3d2a8a268": {
+      "path": "HD70_0004\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 76689,
+        "total_tokens": 82845,
+        "completion_tokens": 6156,
+        "prompt_tokens_details": {
+          "cached_tokens": 48384,
+          "audio_tokens": 149,
+          "video_tokens": 62372,
+          "text_tokens": 14168
+        },
+        "completion_tokens_details": {
+          "text_tokens": 6156
+        }
+      }
+    },
+    "chatcmpl-e6d5182b-cdc7-9a6b-8406-7a30e289e2c9": {
+      "path": "HD70_0004\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 6016,
+        "total_tokens": 17601,
+        "completion_tokens": 11585,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 6016
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7741,
+          "text_tokens": 11585
+        }
+      }
+    },
+    "chatcmpl-8797aa2a-3cbf-92cb-ad13-0bae7cf34107": {
+      "path": "HD70_0004\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32338,
+        "total_tokens": 35336,
+        "completion_tokens": 2998,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2238
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2301,
+          "text_tokens": 696
+        }
+      }
+    },
+    "chatcmpl-85c2e0c1-4c47-9aca-b250-04fd3b8a8870": {
+      "path": "HD70_0004\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32424,
+        "total_tokens": 34646,
+        "completion_tokens": 2222,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2324
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1924,
+          "text_tokens": 297
+        }
+      }
+    },
+    "chatcmpl-88c9d489-a8d8-9319-a9ed-889706dc8c13": {
+      "path": "HD70_0004\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 23362,
+        "total_tokens": 31430,
+        "completion_tokens": 8068,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 21070,
+          "text_tokens": 2292
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7256,
+          "text_tokens": 811
+        }
+      }
+    },
+    "chatcmpl-3142524f-9cc2-927f-97bc-afadea21681a": {
+      "path": "HD70_0004\\W002\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 69451,
+        "total_tokens": 71109,
+        "completion_tokens": 1658,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 149,
+          "video_tokens": 62372,
+          "text_tokens": 6930
+        },
+        "completion_tokens_details": {
+          "text_tokens": 1658
+        }
+      }
+    },
+    "chatcmpl-9f675668-883a-96e9-ab3b-9916e9d776d4": {
+      "path": "HD70_0004\\W002\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 64365,
+        "total_tokens": 75421,
+        "completion_tokens": 11056,
+        "prompt_tokens_details": {
+          "cached_tokens": 64256,
+          "video_tokens": 63265,
+          "text_tokens": 1100
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7623,
+          "text_tokens": 3432
+        }
+      }
+    },
+    "chatcmpl-d2570ade-4323-917b-91da-81b01b7e7146": {
+      "path": "HD70_0004\\W002\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 64365,
+        "total_tokens": 74703,
+        "completion_tokens": 10338,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 63265,
+          "text_tokens": 1100
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5938,
+          "text_tokens": 4399
+        }
+      }
+    },
+    "chatcmpl-73601f82-482e-972b-9111-b20c00955235": {
+      "path": "HD70_0004\\W002\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 76150,
+        "total_tokens": 81538,
+        "completion_tokens": 5388,
+        "prompt_tokens_details": {
+          "cached_tokens": 48384,
+          "audio_tokens": 149,
+          "video_tokens": 62372,
+          "text_tokens": 13629
+        },
+        "completion_tokens_details": {
+          "text_tokens": 5388
+        }
+      }
+    },
+    "chatcmpl-bcfd0302-15f7-95fd-9b18-ba7ac7cf85ea": {
+      "path": "HD70_0004\\W002\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 5497,
+        "total_tokens": 16285,
+        "completion_tokens": 10788,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 5497
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 10788
+        }
+      }
+    },
+    "chatcmpl-a4a9d79c-657f-93f0-90f5-2a3646a80623": {
+      "path": "HD70_0004\\W002\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32312,
+        "total_tokens": 39142,
+        "completion_tokens": 6830,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2212
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 6003,
+          "text_tokens": 826
+        }
+      }
+    },
+    "chatcmpl-d5bc3f4e-708b-9af9-9c90-bce30a0f1b8c": {
+      "path": "HD70_0004\\W002\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 23271,
+        "total_tokens": 26097,
+        "completion_tokens": 2826,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 21070,
+          "text_tokens": 2201
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2256,
+          "text_tokens": 569
+        }
+      }
+    },
+    "chatcmpl-a72cc3da-33d7-945c-b9d6-63acdc3882eb": {
+      "path": "HD70_0005\\W002\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 1119,
+        "total_tokens": 3604,
+        "completion_tokens": 2485,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 296,
+          "text_tokens": 823
+        },
+        "completion_tokens_details": {
+          "text_tokens": 2485
+        }
+      }
+    },
+    "chatcmpl-0cf32cd2-3670-97ac-b659-bf29dd1396af": {
+      "path": "HD70_0005\\W002\\audio_legacy\\whole_source\\listen\\attempt2\\metadata.json",
+      "usage": {
+        "prompt_tokens": 1143,
+        "total_tokens": 2465,
+        "completion_tokens": 1322,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 296,
+          "text_tokens": 847
+        },
+        "completion_tokens_details": {
+          "text_tokens": 1322
+        }
+      }
+    },
+    "chatcmpl-73175c73-405b-9c0b-8c5c-c4e4377bd293": {
+      "path": "HD70_0005\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 67992,
+        "total_tokens": 68570,
+        "completion_tokens": 578,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 142,
+          "video_tokens": 62372,
+          "text_tokens": 5478
+        },
+        "completion_tokens_details": {
+          "text_tokens": 578
+        }
+      }
+    },
+    "chatcmpl-2f66d261-393b-99f6-9e37-aa2208c5d1ca": {
+      "path": "HD70_0005\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 64378,
+        "total_tokens": 71172,
+        "completion_tokens": 6794,
+        "prompt_tokens_details": {
+          "cached_tokens": 64256,
+          "video_tokens": 63265,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2028,
+          "text_tokens": 4765
+        }
+      }
+    },
+    "chatcmpl-9227f92c-8587-9001-a32f-6343620205dd": {
+      "path": "HD70_0005\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 64378,
+        "total_tokens": 70720,
+        "completion_tokens": 6342,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 63265,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2239,
+          "text_tokens": 4102
+        }
+      }
+    },
+    "chatcmpl-6162380d-cd8e-9e7e-8e11-b10a5c48be00": {
+      "path": "HD70_0005\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 73031,
+        "total_tokens": 77161,
+        "completion_tokens": 4130,
+        "prompt_tokens_details": {
+          "cached_tokens": 48384,
+          "audio_tokens": 142,
+          "video_tokens": 62372,
+          "text_tokens": 10517
+        },
+        "completion_tokens_details": {
+          "text_tokens": 4130
+        }
+      }
+    },
+    "chatcmpl-d287610f-0b19-9c7c-ac0d-fa6a7cedd35f": {
+      "path": "HD70_0005\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 5630,
+        "total_tokens": 17597,
+        "completion_tokens": 11967,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 5630
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 11967
+        }
+      }
+    },
+    "chatcmpl-50dacd9f-2b44-9587-8b12-ae71649779de": {
+      "path": "HD70_0005\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33475,
+        "total_tokens": 39855,
+        "completion_tokens": 6380,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3375
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4932,
+          "text_tokens": 1447
+        }
+      }
+    },
+    "chatcmpl-8258a4d7-9953-944d-9a19-87fa057ff63b": {
+      "path": "HD70_0005\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33214,
+        "total_tokens": 38801,
+        "completion_tokens": 5587,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4618,
+          "text_tokens": 968
+        }
+      }
+    },
+    "chatcmpl-b67fc008-fcdf-94db-89a7-30d69fa5eb44": {
+      "path": "HD70_0005\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 23793,
+        "total_tokens": 31278,
+        "completion_tokens": 7485,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 21070,
+          "text_tokens": 2723
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 6178,
+          "text_tokens": 1306
+        }
+      }
+    },
+    "chatcmpl-4fb50d2b-1fa7-9c97-b60e-f1eda9df29f3": {
+      "path": "HD70_0005\\W002\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 67307,
+        "total_tokens": 67782,
+        "completion_tokens": 475,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 149,
+          "video_tokens": 62372,
+          "text_tokens": 4786
+        },
+        "completion_tokens_details": {
+          "text_tokens": 475
+        }
+      }
+    },
+    "chatcmpl-b038b62c-b024-9054-810a-e373784ee1d6": {
+      "path": "HD70_0005\\W002\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 64367,
+        "total_tokens": 72812,
+        "completion_tokens": 8445,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 63265,
+          "text_tokens": 1102
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5045,
+          "text_tokens": 3399
+        }
+      }
+    },
+    "chatcmpl-e04d7e37-e74d-9c05-abc8-185cd9cade46": {
+      "path": "HD70_0005\\W002\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 64367,
+        "total_tokens": 71059,
+        "completion_tokens": 6692,
+        "prompt_tokens_details": {
+          "cached_tokens": 64256,
+          "video_tokens": 63265,
+          "text_tokens": 1102
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2396,
+          "text_tokens": 4295
+        }
+      }
+    },
+    "chatcmpl-a6f6fcd9-087e-916f-822f-7b7786966ab8": {
+      "path": "HD70_0005\\W002\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 72197,
+        "total_tokens": 76025,
+        "completion_tokens": 3828,
+        "prompt_tokens_details": {
+          "cached_tokens": 48384,
+          "audio_tokens": 149,
+          "video_tokens": 62372,
+          "text_tokens": 9676
+        },
+        "completion_tokens_details": {
+          "text_tokens": 3828
+        }
+      }
+    },
+    "chatcmpl-1b4e57b8-cb3c-9596-8ab9-e157e472e328": {
+      "path": "HD70_0005\\W002\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 5080,
+        "total_tokens": 17128,
+        "completion_tokens": 12048,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 5080
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 12048
+        }
+      }
+    },
+    "chatcmpl-7b9d8f7b-62f5-9841-9ff0-d27a827709ed": {
+      "path": "HD70_0005\\W002\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33091,
+        "total_tokens": 35101,
+        "completion_tokens": 2010,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2991
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1184,
+          "text_tokens": 825
+        }
+      }
+    },
+    "chatcmpl-a6feba29-34d3-9242-8707-acae20e83534": {
+      "path": "HD70_0005\\W002\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 31900,
+        "total_tokens": 34573,
+        "completion_tokens": 2673,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 1800
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2449,
+          "text_tokens": 223
+        }
+      }
+    },
+    "chatcmpl-def38748-e791-9634-9cae-f52feafb0f97": {
+      "path": "HD70_0005\\W002\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 23135,
+        "total_tokens": 31171,
+        "completion_tokens": 8036,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 21070,
+          "text_tokens": 2065
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7576,
+          "text_tokens": 459
+        }
+      }
+    },
+    "chatcmpl-69f24d1d-a1c7-9f61-a175-1a2d1dc2e3b2": {
+      "path": "HD70_0006\\W001\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 1832,
+        "total_tokens": 2866,
+        "completion_tokens": 1034,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "text_tokens": 1662
+        },
+        "completion_tokens_details": {
+          "text_tokens": 1034
+        }
+      }
+    },
+    "chatcmpl-bdf0c8ed-f58e-9dd3-962e-6904457eea5d": {
+      "path": "HD70_0006\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 76766,
+        "total_tokens": 77769,
+        "completion_tokens": 1003,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 5314
+        },
+        "completion_tokens_details": {
+          "text_tokens": 1003
+        }
+      }
+    },
+    "chatcmpl-e44f2408-5f49-93f0-bbf5-8e1b89459a20": {
+      "path": "HD70_0006\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 73435,
+        "total_tokens": 81640,
+        "completion_tokens": 8205,
+        "prompt_tokens_details": {
+          "cached_tokens": 73216,
+          "video_tokens": 72310,
+          "text_tokens": 1125
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4803,
+          "text_tokens": 3401
+        }
+      }
+    },
+    "chatcmpl-ba285b8b-830c-9e4d-9830-f948b16c807f": {
+      "path": "HD70_0006\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 73435,
+        "total_tokens": 86874,
+        "completion_tokens": 13439,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 72310,
+          "text_tokens": 1125
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7682,
+          "text_tokens": 5756
+        }
+      }
+    },
+    "chatcmpl-6e56e1e0-41bb-9b4b-aa0e-2e15d16e0adf": {
+      "path": "HD70_0006\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 82731,
+        "total_tokens": 87107,
+        "completion_tokens": 4376,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 11279
+        },
+        "completion_tokens_details": {
+          "text_tokens": 4376
+        }
+      }
+    },
+    "chatcmpl-5a485a72-df5a-9be8-82d8-9711be906d37": {
+      "path": "HD70_0006\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 5941,
+        "total_tokens": 17581,
+        "completion_tokens": 11640,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 5941
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 11640
+        }
+      }
+    },
+    "chatcmpl-87ea5667-b286-9c61-b3c6-5eaf654a1723": {
+      "path": "HD70_0006\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32458,
+        "total_tokens": 34356,
+        "completion_tokens": 1898,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2358
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1240,
+          "text_tokens": 657
+        }
+      }
+    },
+    "chatcmpl-92b89cb7-5c4a-9dd5-8ae7-4a17987713d5": {
+      "path": "HD70_0006\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32005,
+        "total_tokens": 33426,
+        "completion_tokens": 1421,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 1905
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1182,
+          "text_tokens": 238
+        }
+      }
+    },
+    "chatcmpl-2090ddaf-bf8f-95a2-8fa3-b5d073b1a6db": {
+      "path": "HD70_0006\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32001,
+        "total_tokens": 35355,
+        "completion_tokens": 3354,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 1901
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2817,
+          "text_tokens": 536
+        }
+      }
+    },
+    "chatcmpl-ea559a1f-f36e-91a5-b0e4-3ff04dc8cf80": {
+      "path": "HD70_0007\\W001\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 2005,
+        "total_tokens": 2126,
+        "completion_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "text_tokens": 1835
+        },
+        "completion_tokens_details": {
+          "text_tokens": 121
+        }
+      }
+    },
+    "chatcmpl-ae862000-20a4-922f-b033-8e10e1cc4d34": {
+      "path": "HD70_0007\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 76539,
+        "total_tokens": 76604,
+        "completion_tokens": 65,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 5087
+        },
+        "completion_tokens_details": {
+          "text_tokens": 65
+        }
+      }
+    },
+    "chatcmpl-3ed9c4f8-abbb-9b9b-aea6-56945e1a156c": {
+      "path": "HD70_0007\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 73414,
+        "total_tokens": 81067,
+        "completion_tokens": 7653,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 72310,
+          "text_tokens": 1104
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2187,
+          "text_tokens": 5465
+        }
+      }
+    },
+    "chatcmpl-cc0bc0de-4de6-9d38-ab07-c3b9a1978b26": {
+      "path": "HD70_0007\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 73414,
+        "total_tokens": 80424,
+        "completion_tokens": 7010,
+        "prompt_tokens_details": {
+          "cached_tokens": 73216,
+          "video_tokens": 72310,
+          "text_tokens": 1104
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3538,
+          "text_tokens": 3471
+        }
+      }
+    },
+    "chatcmpl-1220c367-ae84-99f3-afb6-0f8d392f3c6d": {
+      "path": "HD70_0007\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 80940,
+        "total_tokens": 83787,
+        "completion_tokens": 2847,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 9488
+        },
+        "completion_tokens_details": {
+          "text_tokens": 2847
+        }
+      }
+    },
+    "chatcmpl-c854b456-10ac-92e3-874e-c5d848e5b8a9": {
+      "path": "HD70_0007\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 5762,
+        "total_tokens": 18691,
+        "completion_tokens": 12929,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 5762
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 12929
+        }
+      }
+    },
+    "chatcmpl-cdf49b9c-3fa6-9a68-9519-f60ef1cd2c60": {
+      "path": "HD70_0007\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33373,
+        "total_tokens": 37755,
+        "completion_tokens": 4382,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3273
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3008,
+          "text_tokens": 1373
+        }
+      }
+    },
+    "chatcmpl-407e20c7-f31c-9966-8153-bb0aaea2edca": {
+      "path": "HD70_0007\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32637,
+        "total_tokens": 37025,
+        "completion_tokens": 4388,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2537
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3625,
+          "text_tokens": 762
+        }
+      }
+    },
+    "chatcmpl-e4fed48d-60b7-9be6-9e5e-ab3a6b45e865": {
+      "path": "HD70_0007\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32445,
+        "total_tokens": 35475,
+        "completion_tokens": 3030,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2345
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2057,
+          "text_tokens": 972
+        }
+      }
+    },
+    "chatcmpl-e458f4e1-bc6f-9fb0-b449-c99beaf68024": {
+      "path": "HD70_0008\\W001\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 1378,
+        "total_tokens": 1506,
+        "completion_tokens": 128,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "text_tokens": 1208
+        },
+        "completion_tokens_details": {
+          "text_tokens": 128
+        }
+      }
+    },
+    "chatcmpl-7d914a84-9d23-990c-a3ac-e327704a1f7f": {
+      "path": "HD70_0008\\W001\\audio_legacy\\whole_source\\listen\\attempt2\\metadata.json",
+      "usage": {
+        "prompt_tokens": 1407,
+        "total_tokens": 1950,
+        "completion_tokens": 543,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "text_tokens": 1237
+        },
+        "completion_tokens_details": {
+          "text_tokens": 543
+        }
+      }
+    },
+    "chatcmpl-9965fed9-04d1-95cd-b45e-eb732bf561be": {
+      "path": "HD70_0008\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 75962,
+        "total_tokens": 76231,
+        "completion_tokens": 269,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 4510
+        },
+        "completion_tokens_details": {
+          "text_tokens": 269
+        }
+      }
+    },
+    "chatcmpl-fb3c67d1-3887-95d1-b02e-dc05275836fc": {
+      "path": "HD70_0008\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 73410,
+        "total_tokens": 82152,
+        "completion_tokens": 8742,
+        "prompt_tokens_details": {
+          "cached_tokens": 73216,
+          "video_tokens": 72310,
+          "text_tokens": 1100
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3313,
+          "text_tokens": 5428
+        }
+      }
+    },
+    "chatcmpl-c29b5acc-532d-9dd0-874d-0a6f47cb9864": {
+      "path": "HD70_0008\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 73410,
+        "total_tokens": 76740,
+        "completion_tokens": 3330,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 72310,
+          "text_tokens": 1100
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1443,
+          "text_tokens": 1886
+        }
+      }
+    },
+    "chatcmpl-fe705e5f-49f2-9951-8877-611a6bec9e34": {
+      "path": "HD70_0008\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 80939,
+        "total_tokens": 83893,
+        "completion_tokens": 2954,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 9487
+        },
+        "completion_tokens_details": {
+          "text_tokens": 2954
+        }
+      }
+    },
+    "chatcmpl-459d7537-562d-9d1b-be16-f852198afec6": {
+      "path": "HD70_0008\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 4476,
+        "total_tokens": 15839,
+        "completion_tokens": 11363,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 4476
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 11363
+        }
+      }
+    },
+    "chatcmpl-691cf124-d8f8-98e6-b065-13867dc5a375": {
+      "path": "HD70_0008\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33216,
+        "total_tokens": 36014,
+        "completion_tokens": 2798,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3116
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1581,
+          "text_tokens": 1216
+        }
+      }
+    },
+    "chatcmpl-4505067a-80c3-9ff5-b5e0-932650621631": {
+      "path": "HD70_0008\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32325,
+        "total_tokens": 33271,
+        "completion_tokens": 946,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2225
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 638,
+          "text_tokens": 307
+        }
+      }
+    },
+    "chatcmpl-9ea6d92f-1e7b-9971-bf7f-fb5fdcfe9359": {
+      "path": "HD70_0008\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 31859,
+        "total_tokens": 35740,
+        "completion_tokens": 3881,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 1759
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3278,
+          "text_tokens": 602
+        }
+      }
+    },
+    "chatcmpl-0871d624-92bc-92d4-9a18-0f0ddc345f40": {
+      "path": "HD70_0008\\W001\\visual_vote\\grouped_reviews\\G004\\metadata.json",
+      "usage": {
+        "prompt_tokens": 31920,
+        "total_tokens": 34146,
+        "completion_tokens": 2226,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 1820
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1985,
+          "text_tokens": 240
+        }
+      }
+    },
+    "chatcmpl-b68e5c7c-5396-9294-be5c-67db074a94a9": {
+      "path": "HD70_0009\\W002\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 1504,
+        "total_tokens": 1691,
+        "completion_tokens": 187,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 296,
+          "text_tokens": 1208
+        },
+        "completion_tokens_details": {
+          "text_tokens": 187
+        }
+      }
+    },
+    "chatcmpl-97f0e7ef-30f1-9a94-9366-1ba7e3fff9de": {
+      "path": "HD70_0009\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 67541,
+        "total_tokens": 67602,
+        "completion_tokens": 61,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 149,
+          "video_tokens": 63947,
+          "text_tokens": 3445
+        },
+        "completion_tokens_details": {
+          "text_tokens": 61
+        }
+      }
+    },
+    "chatcmpl-826272e7-dda2-97fa-80f2-8c4f6250da4c": {
+      "path": "HD70_0009\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 65954,
+        "total_tokens": 74200,
+        "completion_tokens": 8246,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 64840,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4149,
+          "text_tokens": 4096
+        }
+      }
+    },
+    "chatcmpl-ed671943-8f79-9fc2-be6a-6c4195aff2ea": {
+      "path": "HD70_0009\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 65954,
+        "total_tokens": 78369,
+        "completion_tokens": 12415,
+        "prompt_tokens_details": {
+          "cached_tokens": 65792,
+          "video_tokens": 64840,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7675,
+          "text_tokens": 4739
+        }
+      }
+    },
+    "chatcmpl-b2b2af9e-963f-93a5-b2e4-012e10e9b263": {
+      "path": "HD70_0009\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 71682,
+        "total_tokens": 74642,
+        "completion_tokens": 2960,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 149,
+          "video_tokens": 63947,
+          "text_tokens": 7586
+        },
+        "completion_tokens_details": {
+          "text_tokens": 2960
+        }
+      }
+    },
+    "chatcmpl-10f7ed99-a68f-9fdf-8b07-c71c5ce12285": {
+      "path": "HD70_0009\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 4862,
+        "total_tokens": 15536,
+        "completion_tokens": 10674,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 4862
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7867,
+          "text_tokens": 10674
+        }
+      }
+    },
+    "chatcmpl-54209125-c66f-9a84-8666-5a62efa9d92c": {
+      "path": "HD70_0009\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33850,
+        "total_tokens": 38568,
+        "completion_tokens": 4718,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30850,
+          "text_tokens": 3000
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3797,
+          "text_tokens": 920
+        }
+      }
+    },
+    "chatcmpl-76aa6093-a052-98a4-a909-0cb7c98e5b95": {
+      "path": "HD70_0009\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32307,
+        "total_tokens": 36813,
+        "completion_tokens": 4506,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30850,
+          "text_tokens": 1457
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4271,
+          "text_tokens": 234
+        }
+      }
+    },
+    "chatcmpl-3713cb13-e06e-9033-9b68-6cff138dabee": {
+      "path": "HD70_0009\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 22882,
+        "total_tokens": 26168,
+        "completion_tokens": 3286,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 21595,
+          "text_tokens": 1287
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3006,
+          "text_tokens": 279
+        }
+      }
+    },
+    "chatcmpl-f5f4687e-baf2-9cf4-a23d-f08bff301413": {
+      "path": "HD70_0009\\W001\\visual_vote\\grouped_reviews\\G004\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32075,
+        "total_tokens": 33580,
+        "completion_tokens": 1505,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30850,
+          "text_tokens": 1225
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1253,
+          "text_tokens": 251
+        }
+      }
+    },
+    "chatcmpl-ee9ef662-3047-9aff-ab08-ac8ca1b22b24": {
+      "path": "HD70_0009\\W002\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 68469,
+        "total_tokens": 68537,
+        "completion_tokens": 68,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 142,
+          "video_tokens": 63947,
+          "text_tokens": 4380
+        },
+        "completion_tokens_details": {
+          "text_tokens": 68
+        }
+      }
+    },
+    "chatcmpl-145e7b23-aad0-9797-8264-e612b7a9767a": {
+      "path": "HD70_0009\\W002\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 65954,
+        "total_tokens": 74425,
+        "completion_tokens": 8471,
+        "prompt_tokens_details": {
+          "cached_tokens": 65792,
+          "video_tokens": 64840,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5287,
+          "text_tokens": 3183
+        }
+      }
+    },
+    "chatcmpl-6b4c3942-86cf-94c8-b4be-72109d7a1d07": {
+      "path": "HD70_0009\\W002\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 65954,
+        "total_tokens": 77341,
+        "completion_tokens": 11387,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 64840,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4525,
+          "text_tokens": 6861
+        }
+      }
+    },
+    "chatcmpl-15e171fa-f64b-9fe3-9d47-6aac22f61cd6": {
+      "path": "HD70_0009\\W002\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 72832,
+        "total_tokens": 76035,
+        "completion_tokens": 3203,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 142,
+          "video_tokens": 63947,
+          "text_tokens": 8743
+        },
+        "completion_tokens_details": {
+          "text_tokens": 3203
+        }
+      }
+    },
+    "chatcmpl-b9c7445d-f8ff-99e8-a590-b68e3fbf9846": {
+      "path": "HD70_0009\\W002\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 5700,
+        "total_tokens": 18000,
+        "completion_tokens": 12300,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 5700
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 12300
+        }
+      }
+    },
+    "chatcmpl-766b4cf2-975e-9818-bdba-91553546ec0c": {
+      "path": "HD70_0009\\W002\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33809,
+        "total_tokens": 37635,
+        "completion_tokens": 3826,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30850,
+          "text_tokens": 2959
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2762,
+          "text_tokens": 1063
+        }
+      }
+    },
+    "chatcmpl-e9e6b98b-fcff-9c3d-af72-46d7eea20801": {
+      "path": "HD70_0009\\W002\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 34023,
+        "total_tokens": 43350,
+        "completion_tokens": 9327,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30850,
+          "text_tokens": 3173
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 1134
+        }
+      }
+    },
+    "chatcmpl-78c5f3b1-6d07-9d80-b3d0-5b01a6024061": {
+      "path": "HD70_0009\\W002\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 23909,
+        "total_tokens": 27899,
+        "completion_tokens": 3990,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 21595,
+          "text_tokens": 2314
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3180,
+          "text_tokens": 809
+        }
+      }
+    },
+    "chatcmpl-11e7dfb1-595e-92bc-a4a8-bf33fc9e7511": {
+      "path": "HD70_0010\\W003\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 1016,
+        "total_tokens": 1458,
+        "completion_tokens": 442,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 499,
+          "text_tokens": 517
+        },
+        "completion_tokens_details": {
+          "text_tokens": 442
+        }
+      }
+    },
+    "chatcmpl-241900c5-31b0-95c3-bcc0-d41aa92a1d45": {
+      "path": "HD70_0010\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 76655,
+        "total_tokens": 76785,
+        "completion_tokens": 130,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 163,
+          "video_tokens": 70688,
+          "text_tokens": 5804
+        },
+        "completion_tokens_details": {
+          "text_tokens": 130
+        }
+      }
+    },
+    "chatcmpl-9025db63-804d-979e-9caa-b5b6d617e406": {
+      "path": "HD70_0010\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 72808,
+        "total_tokens": 88463,
+        "completion_tokens": 15655,
+        "prompt_tokens_details": {
+          "cached_tokens": 72704,
+          "video_tokens": 71707,
+          "text_tokens": 1101
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 7462
+        }
+      }
+    },
+    "chatcmpl-3da40f3f-105e-90f3-bcbb-34490ab2bf90": {
+      "path": "HD70_0010\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 72808,
+        "total_tokens": 82792,
+        "completion_tokens": 9984,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 71707,
+          "text_tokens": 1101
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2420,
+          "text_tokens": 7563
+        }
+      }
+    },
+    "chatcmpl-8e4e5bc0-586c-9a67-9241-c945a0822dc5": {
+      "path": "HD70_0010\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 82013,
+        "total_tokens": 85212,
+        "completion_tokens": 3199,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 163,
+          "video_tokens": 70688,
+          "text_tokens": 11162
+        },
+        "completion_tokens_details": {
+          "text_tokens": 3199
+        }
+      }
+    },
+    "chatcmpl-26b25d64-c1d1-97fd-954e-13b6c36baab1": {
+      "path": "HD70_0010\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 9033,
+        "total_tokens": 22494,
+        "completion_tokens": 13461,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 9033
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 13461
+        }
+      }
+    },
+    "chatcmpl-be381a94-f8cd-9ceb-b723-d050b701db5e": {
+      "path": "HD70_0010\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33892,
+        "total_tokens": 43826,
+        "completion_tokens": 9934,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3792
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 1741
+        }
+      }
+    },
+    "chatcmpl-d23eb90b-8833-9ac9-b790-433e247c861d": {
+      "path": "HD70_0010\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32957,
+        "total_tokens": 37985,
+        "completion_tokens": 5028,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2857
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3913,
+          "text_tokens": 1114
+        }
+      }
+    },
+    "chatcmpl-b5120d80-cc0e-9bfd-b9c4-49b752d94f93": {
+      "path": "HD70_0010\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32193,
+        "total_tokens": 36109,
+        "completion_tokens": 3916,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 29498,
+          "text_tokens": 2695
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3155,
+          "text_tokens": 760
+        }
+      }
+    },
+    "chatcmpl-72f0faa8-c628-9b65-bcf0-764d7bb3d86d": {
+      "path": "HD70_0010\\W002\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 76454,
+        "total_tokens": 76591,
+        "completion_tokens": 137,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 163,
+          "video_tokens": 70688,
+          "text_tokens": 5603
+        },
+        "completion_tokens_details": {
+          "text_tokens": 137
+        }
+      }
+    },
+    "chatcmpl-3bf2cb31-59e8-9393-b772-bd33c10dc4ce": {
+      "path": "HD70_0010\\W002\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 72808,
+        "total_tokens": 81141,
+        "completion_tokens": 8333,
+        "prompt_tokens_details": {
+          "cached_tokens": 72704,
+          "video_tokens": 71707,
+          "text_tokens": 1101
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1829,
+          "text_tokens": 6503
+        }
+      }
+    },
+    "chatcmpl-6373ca2a-b90a-917b-b377-0c01562c6c1c": {
+      "path": "HD70_0010\\W002\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 72808,
+        "total_tokens": 89253,
+        "completion_tokens": 16445,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 71707,
+          "text_tokens": 1101
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7611,
+          "text_tokens": 8833
+        }
+      }
+    },
+    "chatcmpl-18219612-7127-971d-8b97-2d52ffe5e9b3": {
+      "path": "HD70_0010\\W002\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 81704,
+        "total_tokens": 85217,
+        "completion_tokens": 3513,
+        "prompt_tokens_details": {
+          "cached_tokens": 64512,
+          "audio_tokens": 163,
+          "video_tokens": 70688,
+          "text_tokens": 10853
+        },
+        "completion_tokens_details": {
+          "text_tokens": 3513
+        }
+      }
+    },
+    "chatcmpl-1ca56390-83ae-9b94-9e70-643c54a2c5df": {
+      "path": "HD70_0010\\W002\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 8188,
+        "total_tokens": 20733,
+        "completion_tokens": 12545,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 8188
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 12545
+        }
+      }
+    },
+    "chatcmpl-2f4d9e2c-69ab-93ff-8973-35bf2faa4b41": {
+      "path": "HD70_0010\\W002\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33367,
+        "total_tokens": 39869,
+        "completion_tokens": 6502,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3267
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5084,
+          "text_tokens": 1417
+        }
+      }
+    },
+    "chatcmpl-b73a74f3-c35f-9703-a297-f01f1c04b9d9": {
+      "path": "HD70_0010\\W002\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32330,
+        "total_tokens": 41362,
+        "completion_tokens": 9032,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2230
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 839
+        }
+      }
+    },
+    "chatcmpl-7df672f5-9f35-9f10-96dd-0590a62fc700": {
+      "path": "HD70_0010\\W002\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 31662,
+        "total_tokens": 39376,
+        "completion_tokens": 7714,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 29498,
+          "text_tokens": 2164
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 6901,
+          "text_tokens": 812
+        }
+      }
+    },
+    "chatcmpl-d89fd46a-89d4-9f4d-9c54-12e45b58847d": {
+      "path": "HD70_0010\\W003\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 76035,
+        "total_tokens": 76189,
+        "completion_tokens": 154,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 163,
+          "video_tokens": 70688,
+          "text_tokens": 5184
+        },
+        "completion_tokens_details": {
+          "text_tokens": 154
+        }
+      }
+    },
+    "chatcmpl-8c1c0bcb-26c7-99d6-87b3-133ac0ec2f30": {
+      "path": "HD70_0010\\W003\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 72808,
+        "total_tokens": 81236,
+        "completion_tokens": 8428,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 71707,
+          "text_tokens": 1101
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2642,
+          "text_tokens": 5785
+        }
+      }
+    },
+    "chatcmpl-95a7e00c-02a5-90b0-a6ef-70a1183573f3": {
+      "path": "HD70_0010\\W003\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 72808,
+        "total_tokens": 81922,
+        "completion_tokens": 9114,
+        "prompt_tokens_details": {
+          "cached_tokens": 72704,
+          "video_tokens": 71707,
+          "text_tokens": 1101
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2908,
+          "text_tokens": 6205
+        }
+      }
+    },
+    "chatcmpl-098b42c2-95be-99f5-8a96-1d8ab7339571": {
+      "path": "HD70_0010\\W003\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 81181,
+        "total_tokens": 84706,
+        "completion_tokens": 3525,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 163,
+          "video_tokens": 70688,
+          "text_tokens": 10330
+        },
+        "completion_tokens_details": {
+          "text_tokens": 3525
+        }
+      }
+    },
+    "chatcmpl-b057007a-224a-945d-adec-af3d433628c6": {
+      "path": "HD70_0010\\W003\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 7412,
+        "total_tokens": 19492,
+        "completion_tokens": 12080,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 7412
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 12080
+        }
+      }
+    },
+    "chatcmpl-33439d81-16ac-924d-bebe-361a3d9f4721": {
+      "path": "HD70_0010\\W003\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33424,
+        "total_tokens": 36023,
+        "completion_tokens": 2599,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3324
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1675,
+          "text_tokens": 923
+        }
+      }
+    },
+    "chatcmpl-60270fe5-adff-9230-8c78-21ea2c202e1b": {
+      "path": "HD70_0010\\W003\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32792,
+        "total_tokens": 36481,
+        "completion_tokens": 3689,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2692
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3213,
+          "text_tokens": 475
+        }
+      }
+    },
+    "chatcmpl-e23ba690-91bb-9254-ab49-03f3e48e00d9": {
+      "path": "HD70_0010\\W003\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 31705,
+        "total_tokens": 38712,
+        "completion_tokens": 7007,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 29498,
+          "text_tokens": 2207
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 6667,
+          "text_tokens": 339
+        }
+      }
+    },
+    "chatcmpl-75060d34-21f5-9f06-963e-ade7dca3873f": {
+      "path": "HD70_0011\\W001\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 1483,
+        "total_tokens": 3198,
+        "completion_tokens": 1715,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "text_tokens": 1313
+        },
+        "completion_tokens_details": {
+          "text_tokens": 1715
+        }
+      }
+    },
+    "chatcmpl-810a2e2e-9ae0-9a1b-bdb8-f07bb32ce8bd": {
+      "path": "HD70_0011\\W001\\audio_legacy\\whole_source\\listen\\attempt2\\metadata.json",
+      "usage": {
+        "prompt_tokens": 1507,
+        "total_tokens": 2402,
+        "completion_tokens": 895,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "text_tokens": 1337
+        },
+        "completion_tokens_details": {
+          "text_tokens": 895
+        }
+      }
+    },
+    "chatcmpl-04783a97-5c2a-967e-860f-b6a6129cba39": {
+      "path": "HD70_0011\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 77662,
+        "total_tokens": 78709,
+        "completion_tokens": 1047,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 6210
+        },
+        "completion_tokens_details": {
+          "text_tokens": 1047
+        }
+      }
+    },
+    "chatcmpl-7fa19512-c1e1-91e7-8696-b4e66eed77d3": {
+      "path": "HD70_0011\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 30639,
+        "total_tokens": 35336,
+        "completion_tokens": 4697,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 29498,
+          "text_tokens": 1141
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2108,
+          "text_tokens": 2588
+        }
+      }
+    },
+    "chatcmpl-136670a8-8904-9399-954b-cc98199ab25c": {
+      "path": "HD70_0011\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 30639,
+        "total_tokens": 36140,
+        "completion_tokens": 5501,
+        "prompt_tokens_details": {
+          "cached_tokens": 30464,
+          "video_tokens": 29498,
+          "text_tokens": 1141
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2359,
+          "text_tokens": 3141
+        }
+      }
+    },
+    "chatcmpl-37236f1c-6690-9694-9258-814fa3c42d74": {
+      "path": "HD70_0011\\W001\\C002\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 13755,
+        "total_tokens": 18538,
+        "completion_tokens": 4783,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 12642,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3881,
+          "text_tokens": 901
+        }
+      }
+    },
+    "chatcmpl-b93c49ff-b029-93a0-bb01-293c15783d20": {
+      "path": "HD70_0011\\W001\\C002\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 13755,
+        "total_tokens": 16930,
+        "completion_tokens": 3175,
+        "prompt_tokens_details": {
+          "cached_tokens": 13568,
+          "video_tokens": 12642,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2006,
+          "text_tokens": 1168
+        }
+      }
+    },
+    "chatcmpl-0d0e4a87-5200-9f23-909e-2e7c5233554a": {
+      "path": "HD70_0011\\W001\\C003\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 21581,
+        "total_tokens": 24642,
+        "completion_tokens": 3061,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 20468,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1801,
+          "text_tokens": 1259
+        }
+      }
+    },
+    "chatcmpl-2d2765eb-9ed6-96ab-9a7e-bc1b7001b366": {
+      "path": "HD70_0011\\W001\\C003\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 21581,
+        "total_tokens": 25012,
+        "completion_tokens": 3431,
+        "prompt_tokens_details": {
+          "cached_tokens": 21504,
+          "video_tokens": 20468,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1910,
+          "text_tokens": 1520
+        }
+      }
+    },
+    "chatcmpl-f8ab0853-a7dd-9a94-81fc-e5eea93371fd": {
+      "path": "HD70_0011\\W001\\C004\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 10131,
+        "total_tokens": 12082,
+        "completion_tokens": 1951,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 9030,
+          "text_tokens": 1101
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1281,
+          "text_tokens": 669
+        }
+      }
+    },
+    "chatcmpl-050e76ee-6f64-90b9-9823-383e18de2b3f": {
+      "path": "HD70_0011\\W001\\C004\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 10131,
+        "total_tokens": 12387,
+        "completion_tokens": 2256,
+        "prompt_tokens_details": {
+          "cached_tokens": 9984,
+          "video_tokens": 9030,
+          "text_tokens": 1101
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1339,
+          "text_tokens": 916
+        }
+      }
+    },
+    "chatcmpl-4eed9e8b-999d-95a0-858d-509f50e7bd7d": {
+      "path": "HD70_0011\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 84614,
+        "total_tokens": 89207,
+        "completion_tokens": 4593,
+        "prompt_tokens_details": {
+          "cached_tokens": 64512,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 13162
+        },
+        "completion_tokens_details": {
+          "text_tokens": 4593
+        }
+      }
+    },
+    "chatcmpl-14335fed-ca25-99e9-b0ec-ac9cc701bcd7": {
+      "path": "HD70_0011\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 7406,
+        "total_tokens": 19779,
+        "completion_tokens": 12373,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 7406
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 12373
+        }
+      }
+    },
+    "chatcmpl-f9d5d2c9-cc16-99d7-b399-86f35df52da2": {
+      "path": "HD70_0011\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32710,
+        "total_tokens": 33957,
+        "completion_tokens": 1247,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2610
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 697,
+          "text_tokens": 549
+        }
+      }
+    },
+    "chatcmpl-91d0b064-5fa6-9edd-a993-bee084f7dc81": {
+      "path": "HD70_0011\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32558,
+        "total_tokens": 38389,
+        "completion_tokens": 5831,
+        "prompt_tokens_details": {
+          "cached_tokens": 32512,
+          "video_tokens": 30100,
+          "text_tokens": 2458
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5585,
+          "text_tokens": 245
+        }
+      }
+    },
+    "chatcmpl-edd66508-424e-9ecb-83e2-b9270329ddef": {
+      "path": "HD70_0011\\W001\\visual_vote\\grouped_reviews\\G002\\validation_failure_01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32558,
+        "total_tokens": 36644,
+        "completion_tokens": 4086,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2458
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3931,
+          "text_tokens": 154
+        }
+      }
+    },
+    "chatcmpl-f070ee9d-11fb-9a00-a300-65b27cfefa1b": {
+      "path": "HD70_0011\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32786,
+        "total_tokens": 41627,
+        "completion_tokens": 8841,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2686
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 648
+        }
+      }
+    },
+    "chatcmpl-08897362-c1b2-9fc9-88b6-cb13a135a71c": {
+      "path": "HD70_0012\\W001\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 966,
+        "total_tokens": 1119,
+        "completion_tokens": 153,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "text_tokens": 796
+        },
+        "completion_tokens_details": {
+          "text_tokens": 153
+        }
+      }
+    },
+    "chatcmpl-39845d25-3990-9d2a-abe4-41f2297a5cad": {
+      "path": "HD70_0012\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 84094,
+        "total_tokens": 84150,
+        "completion_tokens": 56,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 12642
+        },
+        "completion_tokens_details": {
+          "text_tokens": 56
+        }
+      }
+    },
+    "chatcmpl-d9400a07-5864-995d-a576-2fb5a4a0d81b": {
+      "path": "HD70_0012\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 10803,
+        "total_tokens": 15583,
+        "completion_tokens": 4780,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 9632,
+          "text_tokens": 1171
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3142,
+          "text_tokens": 1637
+        }
+      }
+    },
+    "chatcmpl-cd69234f-f15b-986f-8c2b-6efdffb9299b": {
+      "path": "HD70_0012\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 10803,
+        "total_tokens": 14511,
+        "completion_tokens": 3708,
+        "prompt_tokens_details": {
+          "cached_tokens": 10752,
+          "video_tokens": 9632,
+          "text_tokens": 1171
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2061,
+          "text_tokens": 1646
+        }
+      }
+    },
+    "chatcmpl-629d7d87-85b1-9189-8226-170931fbd3b4": {
+      "path": "HD70_0012\\W001\\C002\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 24608,
+        "total_tokens": 31415,
+        "completion_tokens": 6807,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 23478,
+          "text_tokens": 1130
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4215,
+          "text_tokens": 2591
+        }
+      }
+    },
+    "chatcmpl-d1e13cbe-fbc6-95c9-84b8-6c9d548752f8": {
+      "path": "HD70_0012\\W001\\C002\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 24608,
+        "total_tokens": 29057,
+        "completion_tokens": 4449,
+        "prompt_tokens_details": {
+          "cached_tokens": 24576,
+          "video_tokens": 23478,
+          "text_tokens": 1130
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2814,
+          "text_tokens": 1634
+        }
+      }
+    },
+    "chatcmpl-1b40a675-622f-90b0-a2d2-7938ab3aa8cb": {
+      "path": "HD70_0012\\W001\\C003\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 10745,
+        "total_tokens": 14506,
+        "completion_tokens": 3761,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 9632,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1081,
+          "text_tokens": 2679
+        }
+      }
+    },
+    "chatcmpl-a0acf4ca-7917-9aeb-b942-b394f8ced963": {
+      "path": "HD70_0012\\W001\\C003\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 10745,
+        "total_tokens": 14641,
+        "completion_tokens": 3896,
+        "prompt_tokens_details": {
+          "cached_tokens": 10496,
+          "video_tokens": 9632,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1334,
+          "text_tokens": 2561
+        }
+      }
+    },
+    "chatcmpl-b14de574-ec87-9b87-b008-058a8c01b908": {
+      "path": "HD70_0012\\W001\\C004\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 30664,
+        "total_tokens": 34656,
+        "completion_tokens": 3992,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 29498,
+          "text_tokens": 1166
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1399,
+          "text_tokens": 2592
+        }
+      }
+    },
+    "chatcmpl-f64178ad-f3d3-9c2b-b949-0f549e21d1ad": {
+      "path": "HD70_0012\\W001\\C004\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 30664,
+        "total_tokens": 39608,
+        "completion_tokens": 8944,
+        "prompt_tokens_details": {
+          "cached_tokens": 30464,
+          "video_tokens": 29498,
+          "text_tokens": 1166
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4050,
+          "text_tokens": 4893
+        }
+      }
+    },
+    "chatcmpl-27c12450-3c89-9553-8157-5a3acf92c7c5": {
+      "path": "HD70_0012\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 90826,
+        "total_tokens": 96767,
+        "completion_tokens": 5941,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 19374
+        },
+        "completion_tokens_details": {
+          "text_tokens": 5941
+        }
+      }
+    },
+    "chatcmpl-0b262433-7cb3-99bd-a416-33a93953dbcd": {
+      "path": "HD70_0012\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 13165,
+        "total_tokens": 29604,
+        "completion_tokens": 16439,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 13165
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 16439
+        }
+      }
+    },
+    "chatcmpl-4ca82239-e3eb-9943-b757-ecfe2cda3387": {
+      "path": "HD70_0012\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 35200,
+        "total_tokens": 41656,
+        "completion_tokens": 6456,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 5100
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4738,
+          "text_tokens": 1717
+        }
+      }
+    },
+    "chatcmpl-9a7cbfa1-d79f-937c-9a17-73570fc7da50": {
+      "path": "HD70_0012\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 39716,
+        "total_tokens": 50905,
+        "completion_tokens": 11189,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 9616
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7918,
+          "text_tokens": 3270
+        }
+      }
+    },
+    "chatcmpl-5ecc55f5-8ee9-9f69-b46c-42bb0113c410": {
+      "path": "HD70_0012\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 38283,
+        "total_tokens": 48981,
+        "completion_tokens": 10698,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 8183
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 2505
+        }
+      }
+    },
+    "chatcmpl-b3c52fec-aa74-9403-80e1-9995813dfc48": {
+      "path": "HD70_0012\\W001\\visual_vote\\schema_retry_01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 13240,
+        "total_tokens": 21755,
+        "completion_tokens": 8515,
+        "prompt_tokens_details": {
+          "cached_tokens": 12288,
+          "text_tokens": 13240
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 8515
+        }
+      }
+    },
+    "chatcmpl-f8bab652-344f-952a-8e4f-cd0e0a935c61": {
+      "path": "HD70_0013\\W001\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 1022,
+        "total_tokens": 1520,
+        "completion_tokens": 498,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 100,
+          "text_tokens": 922
+        },
+        "completion_tokens_details": {
+          "text_tokens": 498
+        }
+      }
+    },
+    "chatcmpl-1acc531d-52b7-935c-bbd7-d1ec0ac5d2dc": {
+      "path": "HD70_0013\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 46059,
+        "total_tokens": 46199,
+        "completion_tokens": 140,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 100,
+          "video_tokens": 42176,
+          "text_tokens": 3783
+        },
+        "completion_tokens_details": {
+          "text_tokens": 140
+        }
+      }
+    },
+    "chatcmpl-a8d9e730-1c2d-9886-bfae-1294243c403b": {
+      "path": "HD70_0013\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 22808,
+        "total_tokens": 29966,
+        "completion_tokens": 7158,
+        "prompt_tokens_details": {
+          "cached_tokens": 22784,
+          "video_tokens": 21672,
+          "text_tokens": 1136
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4644,
+          "text_tokens": 2513
+        }
+      }
+    },
+    "chatcmpl-38343138-8975-9ed6-af8a-38059f197b27": {
+      "path": "HD70_0013\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 22808,
+        "total_tokens": 28807,
+        "completion_tokens": 5999,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 21672,
+          "text_tokens": 1136
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3743,
+          "text_tokens": 2255
+        }
+      }
+    },
+    "chatcmpl-9ec3424f-3a18-9f7e-89d6-ce3ac030dd5e": {
+      "path": "HD70_0013\\W001\\C002\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 22183,
+        "total_tokens": 24062,
+        "completion_tokens": 1879,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 21070,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1078,
+          "text_tokens": 800
+        }
+      }
+    },
+    "chatcmpl-5bbe7d05-8f2f-9a60-b88f-89b0d60e8ab3": {
+      "path": "HD70_0013\\W001\\C002\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 22183,
+        "total_tokens": 30529,
+        "completion_tokens": 8346,
+        "prompt_tokens_details": {
+          "cached_tokens": 22016,
+          "video_tokens": 21070,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7755,
+          "text_tokens": 590
+        }
+      }
+    },
+    "chatcmpl-011d665b-4bf5-98fa-8ca0-ae855c336802": {
+      "path": "HD70_0013\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 50923,
+        "total_tokens": 53708,
+        "completion_tokens": 2785,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 100,
+          "video_tokens": 42176,
+          "text_tokens": 8647
+        },
+        "completion_tokens_details": {
+          "text_tokens": 2785
+        }
+      }
+    },
+    "chatcmpl-8f82981f-8fd6-9b72-b343-c8a4d018b064": {
+      "path": "HD70_0013\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 3608,
+        "total_tokens": 13994,
+        "completion_tokens": 10386,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 3608
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 10386
+        }
+      }
+    },
+    "chatcmpl-89960a5e-bf51-9592-ace0-c43b2709f34b": {
+      "path": "HD70_0013\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33334,
+        "total_tokens": 40149,
+        "completion_tokens": 6815,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3234
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5556,
+          "text_tokens": 1258
+        }
+      }
+    },
+    "chatcmpl-cfeee0e8-1494-95eb-b252-97363cbce484": {
+      "path": "HD70_0013\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 23138,
+        "total_tokens": 26069,
+        "completion_tokens": 2931,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 21672,
+          "text_tokens": 1466
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2512,
+          "text_tokens": 418
+        }
+      }
+    },
+    "chatcmpl-afaba05f-be7f-9854-87e7-7e6907549255": {
+      "path": "HD70_0014\\W002\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 1006,
+        "total_tokens": 1274,
+        "completion_tokens": 268,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 296,
+          "text_tokens": 710
+        },
+        "completion_tokens_details": {
+          "text_tokens": 268
+        }
+      }
+    },
+    "chatcmpl-a5c5aee5-fd1c-93be-9465-8406089a9139": {
+      "path": "HD70_0014\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 58238,
+        "total_tokens": 58304,
+        "completion_tokens": 66,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 128,
+          "video_tokens": 54650,
+          "text_tokens": 3460
+        },
+        "completion_tokens_details": {
+          "text_tokens": 66
+        }
+      }
+    },
+    "chatcmpl-2be45f92-8cc0-937f-9f10-8883661658b7": {
+      "path": "HD70_0014\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 22201,
+        "total_tokens": 24585,
+        "completion_tokens": 2384,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 21070,
+          "text_tokens": 1131
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 924,
+          "text_tokens": 1459
+        }
+      }
+    },
+    "chatcmpl-9eafc61a-02cb-9676-ba86-5e17b5d1d2ef": {
+      "path": "HD70_0014\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 22201,
+        "total_tokens": 25290,
+        "completion_tokens": 3089,
+        "prompt_tokens_details": {
+          "cached_tokens": 22016,
+          "video_tokens": 21070,
+          "text_tokens": 1131
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1736,
+          "text_tokens": 1352
+        }
+      }
+    },
+    "chatcmpl-367769f7-0d65-9343-b447-d7ebec7ec90a": {
+      "path": "HD70_0014\\W001\\C002\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 17367,
+        "total_tokens": 19181,
+        "completion_tokens": 1814,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 16254,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1131,
+          "text_tokens": 682
+        }
+      }
+    },
+    "chatcmpl-3ac8bf7f-8916-9ff4-9469-442b1f875221": {
+      "path": "HD70_0014\\W001\\C002\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 17367,
+        "total_tokens": 18977,
+        "completion_tokens": 1610,
+        "prompt_tokens_details": {
+          "cached_tokens": 17152,
+          "video_tokens": 16254,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 849,
+          "text_tokens": 760
+        }
+      }
+    },
+    "chatcmpl-321ed700-2b17-90bd-9225-55519ccae05e": {
+      "path": "HD70_0014\\W001\\C003\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 19775,
+        "total_tokens": 21992,
+        "completion_tokens": 2217,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 18662,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1544,
+          "text_tokens": 672
+        }
+      }
+    },
+    "chatcmpl-c43ebd83-7e87-956c-810c-17a443339fba": {
+      "path": "HD70_0014\\W001\\C003\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 19775,
+        "total_tokens": 24036,
+        "completion_tokens": 4261,
+        "prompt_tokens_details": {
+          "cached_tokens": 19712,
+          "video_tokens": 18662,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1846,
+          "text_tokens": 2414
+        }
+      }
+    },
+    "chatcmpl-accf4a50-ad11-9a71-b1ae-ae2a63299e61": {
+      "path": "HD70_0014\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 62818,
+        "total_tokens": 65326,
+        "completion_tokens": 2508,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 128,
+          "video_tokens": 54650,
+          "text_tokens": 8040
+        },
+        "completion_tokens_details": {
+          "text_tokens": 2508
+        }
+      }
+    },
+    "chatcmpl-0ed1f7dc-6667-9aa8-903f-ec9abcb340e2": {
+      "path": "HD70_0014\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 4227,
+        "total_tokens": 13141,
+        "completion_tokens": 8914,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 4227
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 6786,
+          "text_tokens": 8914
+        }
+      }
+    },
+    "chatcmpl-9d782938-fd16-92e1-b9bf-95d28ef06ca3": {
+      "path": "HD70_0014\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 31746,
+        "total_tokens": 33040,
+        "completion_tokens": 1294,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 1646
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1020,
+          "text_tokens": 273
+        }
+      }
+    },
+    "chatcmpl-6429c7f2-a6f7-9c74-a7c6-f269109ac4c8": {
+      "path": "HD70_0014\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32496,
+        "total_tokens": 35028,
+        "completion_tokens": 2532,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2396
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2273,
+          "text_tokens": 258
+        }
+      }
+    },
+    "chatcmpl-2081825b-d10a-9810-9a2d-b3be3116483c": {
+      "path": "HD70_0014\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 15423,
+        "total_tokens": 20022,
+        "completion_tokens": 4599,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 13244,
+          "text_tokens": 2179
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4405,
+          "text_tokens": 193
+        }
+      }
+    },
+    "chatcmpl-d06b72b7-6eec-9cad-8872-8bde7e5b5b01": {
+      "path": "HD70_0014\\W001\\visual_vote\\grouped_reviews\\G004\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33145,
+        "total_tokens": 39006,
+        "completion_tokens": 5861,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3045
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5165,
+          "text_tokens": 695
+        }
+      }
+    },
+    "chatcmpl-a897ca02-20a0-9ee9-bf74-a6c10d3dc2bf": {
+      "path": "HD70_0014\\W002\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 71881,
+        "total_tokens": 72020,
+        "completion_tokens": 139,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 163,
+          "video_tokens": 69500,
+          "text_tokens": 2218
+        },
+        "completion_tokens_details": {
+          "text_tokens": 139
+        }
+      }
+    },
+    "chatcmpl-ec0b3fca-5e33-9880-9ab1-4404517e1bd3": {
+      "path": "HD70_0014\\W002\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32420,
+        "total_tokens": 34551,
+        "completion_tokens": 2131,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 31306,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1086,
+          "text_tokens": 1044
+        }
+      }
+    },
+    "chatcmpl-a8fa75d1-1017-9754-933c-5685571e5cc8": {
+      "path": "HD70_0014\\W002\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32420,
+        "total_tokens": 35053,
+        "completion_tokens": 2633,
+        "prompt_tokens_details": {
+          "cached_tokens": 32256,
+          "video_tokens": 31306,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1703,
+          "text_tokens": 929
+        }
+      }
+    },
+    "chatcmpl-3d9851cb-0cdc-928d-98e0-8a9999de3f4a": {
+      "path": "HD70_0014\\W002\\C002\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 40247,
+        "total_tokens": 49266,
+        "completion_tokens": 9019,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 39145,
+          "text_tokens": 1102
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 826
+        }
+      }
+    },
+    "chatcmpl-1a44093d-ee38-9e9c-a293-f51d78ddade0": {
+      "path": "HD70_0014\\W002\\C002\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 40247,
+        "total_tokens": 44666,
+        "completion_tokens": 4419,
+        "prompt_tokens_details": {
+          "cached_tokens": 40192,
+          "video_tokens": 39145,
+          "text_tokens": 1102
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3362,
+          "text_tokens": 1056
+        }
+      }
+    },
+    "chatcmpl-6e877080-c870-93c9-b864-5a0cd0e1fabc": {
+      "path": "HD70_0014\\W002\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 76149,
+        "total_tokens": 78104,
+        "completion_tokens": 1955,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 163,
+          "video_tokens": 69500,
+          "text_tokens": 6486
+        },
+        "completion_tokens_details": {
+          "text_tokens": 1955
+        }
+      }
+    },
+    "chatcmpl-d1631edc-24de-96e4-80b3-9638709c0c5c": {
+      "path": "HD70_0014\\W002\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 2161,
+        "total_tokens": 6321,
+        "completion_tokens": 4160,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 2161
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3158,
+          "text_tokens": 4160
+        }
+      }
+    },
+    "chatcmpl-2bdbecf3-ad8c-9d47-86f5-e205ece5639c": {
+      "path": "HD70_0014\\W002\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 29787,
+        "total_tokens": 30931,
+        "completion_tokens": 1144,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 28294,
+          "text_tokens": 1493
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 892,
+          "text_tokens": 251
+        }
+      }
+    },
+    "chatcmpl-9e8244c8-1975-9bf3-9b5f-eaa7728ba989": {
+      "path": "HD70_0014\\W002\\visual_vote\\grouped_reviews\\G004\\metadata.json",
+      "usage": {
+        "prompt_tokens": 31631,
+        "total_tokens": 32964,
+        "completion_tokens": 1333,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 1531
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1135,
+          "text_tokens": 197
+        }
+      }
+    },
+    "chatcmpl-0966dab0-cc36-9288-aa7a-270aa48f3396": {
+      "path": "HD70_0015\\W002\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 2522,
+        "total_tokens": 3322,
+        "completion_tokens": 800,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 289,
+          "text_tokens": 2233
+        },
+        "completion_tokens_details": {
+          "text_tokens": 800
+        }
+      }
+    },
+    "chatcmpl-4419d07e-bc0f-97f8-8212-038e20bfc89b": {
+      "path": "HD70_0015\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 67067,
+        "total_tokens": 67997,
+        "completion_tokens": 930,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 142,
+          "video_tokens": 61778,
+          "text_tokens": 5147
+        },
+        "completion_tokens_details": {
+          "text_tokens": 930
+        }
+      }
+    },
+    "chatcmpl-2df77c23-e858-9fa4-ab25-b19c117370c5": {
+      "path": "HD70_0015\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 51113,
+        "total_tokens": 56549,
+        "completion_tokens": 5436,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 49999,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2258,
+          "text_tokens": 3177
+        }
+      }
+    },
+    "chatcmpl-0e414ab0-ccfe-9e85-944a-ec8d446bb26d": {
+      "path": "HD70_0015\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 51113,
+        "total_tokens": 54498,
+        "completion_tokens": 3385,
+        "prompt_tokens_details": {
+          "cached_tokens": 50944,
+          "video_tokens": 49999,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1604,
+          "text_tokens": 1780
+        }
+      }
+    },
+    "chatcmpl-2f6c43ed-c9c8-9af2-8e3f-dc26eb31d176": {
+      "path": "HD70_0015\\W001\\C002\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 14357,
+        "total_tokens": 18385,
+        "completion_tokens": 4028,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 13244,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1709,
+          "text_tokens": 2318
+        }
+      }
+    },
+    "chatcmpl-736955f9-1907-9796-9fea-8379266c3c93": {
+      "path": "HD70_0015\\W001\\C002\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 14357,
+        "total_tokens": 20545,
+        "completion_tokens": 6188,
+        "prompt_tokens_details": {
+          "cached_tokens": 14336,
+          "video_tokens": 13244,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3230,
+          "text_tokens": 2957
+        }
+      }
+    },
+    "chatcmpl-fee20a70-d34e-9f07-a798-15ee38376dd6": {
+      "path": "HD70_0015\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 72558,
+        "total_tokens": 76903,
+        "completion_tokens": 4345,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 142,
+          "video_tokens": 61778,
+          "text_tokens": 10638
+        },
+        "completion_tokens_details": {
+          "text_tokens": 4345
+        }
+      }
+    },
+    "chatcmpl-5bcbc668-8e92-97b0-afb5-a5ab846092fd": {
+      "path": "HD70_0015\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 6759,
+        "total_tokens": 19595,
+        "completion_tokens": 12836,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 6759
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 12836
+        }
+      }
+    },
+    "chatcmpl-49793568-96e9-9d9b-9d90-c5df8b1513a5": {
+      "path": "HD70_0015\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32171,
+        "total_tokens": 32891,
+        "completion_tokens": 720,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2071
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 414,
+          "text_tokens": 305
+        }
+      }
+    },
+    "chatcmpl-10f6e6eb-a7de-9243-9bda-2e7d3692d793": {
+      "path": "HD70_0015\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32940,
+        "total_tokens": 36009,
+        "completion_tokens": 3069,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2840
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2899,
+          "text_tokens": 169
+        }
+      }
+    },
+    "chatcmpl-f0bdbae2-a177-94f5-a012-300ac46adbc3": {
+      "path": "HD70_0015\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 24626,
+        "total_tokens": 33741,
+        "completion_tokens": 9115,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 20468,
+          "text_tokens": 4158
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7627,
+          "text_tokens": 1487
+        }
+      }
+    },
+    "chatcmpl-8ba36d39-d7ec-91a2-a326-529b99c424d5": {
+      "path": "HD70_0015\\W002\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 70579,
+        "total_tokens": 71078,
+        "completion_tokens": 499,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 142,
+          "video_tokens": 61778,
+          "text_tokens": 8659
+        },
+        "completion_tokens_details": {
+          "text_tokens": 499
+        }
+      }
+    },
+    "chatcmpl-ba74920c-5c11-9aa9-b417-5239bc4872b2": {
+      "path": "HD70_0015\\W002\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 25795,
+        "total_tokens": 30345,
+        "completion_tokens": 4550,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 24682,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1788,
+          "text_tokens": 2761
+        }
+      }
+    },
+    "chatcmpl-5e8b1aba-fece-9a43-b639-82a6fdb5f1a6": {
+      "path": "HD70_0015\\W002\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 25795,
+        "total_tokens": 29719,
+        "completion_tokens": 3924,
+        "prompt_tokens_details": {
+          "cached_tokens": 25600,
+          "video_tokens": 24682,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1689,
+          "text_tokens": 2234
+        }
+      }
+    },
+    "chatcmpl-2d0f102c-dfa1-9952-bbf2-f3f98479eed2": {
+      "path": "HD70_0015\\W002\\C002\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 23387,
+        "total_tokens": 28621,
+        "completion_tokens": 5234,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 22274,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2068,
+          "text_tokens": 3165
+        }
+      }
+    },
+    "chatcmpl-b2b648b5-3d39-9de6-bd89-624cfb795c4a": {
+      "path": "HD70_0015\\W002\\C002\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 23387,
+        "total_tokens": 27594,
+        "completion_tokens": 4207,
+        "prompt_tokens_details": {
+          "cached_tokens": 23296,
+          "video_tokens": 22274,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1304,
+          "text_tokens": 2902
+        }
+      }
+    },
+    "chatcmpl-c733f85d-a6bd-9235-840f-f1d310c87c79": {
+      "path": "HD70_0015\\W002\\C003\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 16765,
+        "total_tokens": 22426,
+        "completion_tokens": 5661,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 15652,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2377,
+          "text_tokens": 3283
+        }
+      }
+    },
+    "chatcmpl-a6858d0d-39e5-9157-b96a-a1bdb09e6041": {
+      "path": "HD70_0015\\W002\\C003\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 16765,
+        "total_tokens": 23350,
+        "completion_tokens": 6585,
+        "prompt_tokens_details": {
+          "cached_tokens": 16640,
+          "video_tokens": 15652,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3818,
+          "text_tokens": 2766
+        }
+      }
+    },
+    "chatcmpl-ee7889e4-bc86-9242-a12f-f5a8a19cafef": {
+      "path": "HD70_0015\\W002\\fusion\\attempts\\02\\metadata.json",
+      "usage": {
+        "prompt_tokens": 76558,
+        "total_tokens": 82100,
+        "completion_tokens": 5542,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 142,
+          "video_tokens": 61778,
+          "text_tokens": 14638
+        },
+        "completion_tokens_details": {
+          "text_tokens": 5542
+        }
+      }
+    },
+    "chatcmpl-2c73d108-61f6-9506-b2a3-7998db356023": {
+      "path": "HD70_0015\\W002\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 76558,
+        "total_tokens": 83163,
+        "completion_tokens": 6605,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 142,
+          "video_tokens": 61778,
+          "text_tokens": 14638
+        },
+        "completion_tokens_details": {
+          "text_tokens": 6605
+        }
+      }
+    },
+    "chatcmpl-49d892ce-a1b4-9309-8b6b-38eb2d2abd12": {
+      "path": "HD70_0015\\W002\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 11458,
+        "total_tokens": 27745,
+        "completion_tokens": 16287,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 11458
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 16287
+        }
+      }
+    },
+    "chatcmpl-6233baba-8abf-9741-b3b2-94a3a91ed57d": {
+      "path": "HD70_0015\\W002\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33420,
+        "total_tokens": 35493,
+        "completion_tokens": 2073,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3320
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1383,
+          "text_tokens": 689
+        }
+      }
+    },
+    "chatcmpl-3e4f29d0-3dde-9558-9ba0-e07fedb630b6": {
+      "path": "HD70_0015\\W002\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 35817,
+        "total_tokens": 37447,
+        "completion_tokens": 1630,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 5717
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1316,
+          "text_tokens": 313
+        }
+      }
+    },
+    "chatcmpl-525f0981-9d2b-977d-a0b6-1107fa381743": {
+      "path": "HD70_0015\\W002\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 24843,
+        "total_tokens": 29953,
+        "completion_tokens": 5110,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 20468,
+          "text_tokens": 4375
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4265,
+          "text_tokens": 844
+        }
+      }
+    },
+    "chatcmpl-22fcca0e-75ae-9b6e-b02d-7fc61344ac32": {
+      "path": "HD70_0016\\W001\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 687,
+        "total_tokens": 827,
+        "completion_tokens": 140,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "text_tokens": 517
+        },
+        "completion_tokens_details": {
+          "text_tokens": 140
+        }
+      }
+    },
+    "chatcmpl-670661a1-ccbd-9b14-8bbb-c2d48fcab0d4": {
+      "path": "HD70_0016\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 77221,
+        "total_tokens": 77280,
+        "completion_tokens": 59,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 73082,
+          "text_tokens": 3969
+        },
+        "completion_tokens_details": {
+          "text_tokens": 59
+        }
+      }
+    },
+    "chatcmpl-2731d971-3537-9109-aedc-43923984a73d": {
+      "path": "HD70_0016\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 75223,
+        "total_tokens": 83886,
+        "completion_tokens": 8663,
+        "prompt_tokens_details": {
+          "cached_tokens": 75008,
+          "video_tokens": 74110,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3262,
+          "text_tokens": 5400
+        }
+      }
+    },
+    "chatcmpl-b63f1843-8920-9e2f-a573-f56c50a720eb": {
+      "path": "HD70_0016\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 75223,
+        "total_tokens": 82965,
+        "completion_tokens": 7742,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 74110,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3701,
+          "text_tokens": 4040
+        }
+      }
+    },
+    "chatcmpl-16f2caff-779c-9d21-a060-5b97257d3933": {
+      "path": "HD70_0016\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 81542,
+        "total_tokens": 84623,
+        "completion_tokens": 3081,
+        "prompt_tokens_details": {
+          "cached_tokens": 64512,
+          "audio_tokens": 170,
+          "video_tokens": 73082,
+          "text_tokens": 8290
+        },
+        "completion_tokens_details": {
+          "text_tokens": 3081
+        }
+      }
+    },
+    "chatcmpl-55461b90-3ff7-9ffd-97c2-90b0cd4831cf": {
+      "path": "HD70_0016\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 5300,
+        "total_tokens": 17945,
+        "completion_tokens": 12645,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 5300
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 12645
+        }
+      }
+    },
+    "chatcmpl-d50c71f3-44e2-9417-a0b4-78191657dac4": {
+      "path": "HD70_0016\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33910,
+        "total_tokens": 36981,
+        "completion_tokens": 3071,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30850,
+          "text_tokens": 3060
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1708,
+          "text_tokens": 1362
+        }
+      }
+    },
+    "chatcmpl-26d76774-e76e-92d3-b2b4-f9e351d24ce6": {
+      "path": "HD70_0016\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33160,
+        "total_tokens": 35282,
+        "completion_tokens": 2122,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30850,
+          "text_tokens": 2310
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1119,
+          "text_tokens": 1002
+        }
+      }
+    },
+    "chatcmpl-f9207480-7791-9ea6-aa8b-aa537a5e1e1b": {
+      "path": "HD70_0016\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33573,
+        "total_tokens": 37180,
+        "completion_tokens": 3607,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30850,
+          "text_tokens": 2723
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2738,
+          "text_tokens": 868
+        }
+      }
+    },
+    "chatcmpl-6cbf3bf4-7545-9a9a-9bb9-2dda3b7a42a4": {
+      "path": "HD70_0017\\W001\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 924,
+        "total_tokens": 2867,
+        "completion_tokens": 1943,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "text_tokens": 754
+        },
+        "completion_tokens_details": {
+          "text_tokens": 1943
+        }
+      }
+    },
+    "chatcmpl-72a7e06a-83d8-91b6-9279-8b026c226695": {
+      "path": "HD70_0017\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 80338,
+        "total_tokens": 81936,
+        "completion_tokens": 1598,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 8886
+        },
+        "completion_tokens_details": {
+          "text_tokens": 1598
+        }
+      }
+    },
+    "chatcmpl-6093867c-16f1-9ad7-b3e1-ff61bd1a1574": {
+      "path": "HD70_0017\\W001\\av_event_review_recovery\\group_01\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 78369,
+        "total_tokens": 78545,
+        "completion_tokens": 176,
+        "prompt_tokens_details": {
+          "cached_tokens": 64512,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 6917
+        },
+        "completion_tokens_details": {
+          "text_tokens": 176
+        }
+      }
+    },
+    "chatcmpl-da98b693-7fbc-9774-b639-9adb705559e6": {
+      "path": "HD70_0017\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 73423,
+        "total_tokens": 80852,
+        "completion_tokens": 7429,
+        "prompt_tokens_details": {
+          "cached_tokens": 73216,
+          "video_tokens": 72310,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2212,
+          "text_tokens": 5216
+        }
+      }
+    },
+    "chatcmpl-cb8b9092-b91c-9d06-ab63-9b3413ef60c1": {
+      "path": "HD70_0017\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 73423,
+        "total_tokens": 81041,
+        "completion_tokens": 7618,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 72310,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3211,
+          "text_tokens": 4406
+        }
+      }
+    },
+    "chatcmpl-60bb386c-1194-929c-80fa-8095aab1b37e": {
+      "path": "HD70_0017\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 87550,
+        "total_tokens": 92859,
+        "completion_tokens": 5309,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 16098
+        },
+        "completion_tokens_details": {
+          "text_tokens": 5309
+        }
+      }
+    },
+    "chatcmpl-f57487ee-febd-94b7-9e35-dc13850f90c1": {
+      "path": "HD70_0017\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 6944,
+        "total_tokens": 21104,
+        "completion_tokens": 14160,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 6944
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 14160
+        }
+      }
+    },
+    "chatcmpl-e6e4f3cf-af15-9eba-8681-b9a63568a16c": {
+      "path": "HD70_0017\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33227,
+        "total_tokens": 38541,
+        "completion_tokens": 5314,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3127
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4433,
+          "text_tokens": 880
+        }
+      }
+    },
+    "chatcmpl-3d8bb6ca-e93b-9fb5-b4e4-1caebd13197f": {
+      "path": "HD70_0017\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32753,
+        "total_tokens": 41947,
+        "completion_tokens": 9194,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2653
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 1001
+        }
+      }
+    },
+    "chatcmpl-e99dfda4-2f9e-9c6f-af3e-03a8eb789b10": {
+      "path": "HD70_0017\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33277,
+        "total_tokens": 42875,
+        "completion_tokens": 9598,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3177
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 1405
+        }
+      }
+    },
+    "chatcmpl-dd616573-b8dd-9a74-aabe-b288da386186": {
+      "path": "HD70_0017\\W001\\visual_vote\\grouped_reviews\\G004\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33236,
+        "total_tokens": 42516,
+        "completion_tokens": 9280,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3136
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 1087
+        }
+      }
+    },
+    "chatcmpl-5bffb09f-11a8-9a5c-8e7d-4d20153a7719": {
+      "path": "HD70_0017\\W001\\visual_vote\\grouped_reviews\\G005\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32905,
+        "total_tokens": 38026,
+        "completion_tokens": 5121,
+        "prompt_tokens_details": {
+          "cached_tokens": 32768,
+          "video_tokens": 30100,
+          "text_tokens": 2805
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4072,
+          "text_tokens": 1048
+        }
+      }
+    },
+    "chatcmpl-94195d99-eab4-93bd-a429-57cac324f518": {
+      "path": "HD70_0017\\W001\\visual_vote\\grouped_reviews\\G005\\validation_failure_01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32905,
+        "total_tokens": 37235,
+        "completion_tokens": 4330,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2805
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3313,
+          "text_tokens": 1016
+        }
+      }
+    },
+    "chatcmpl-84ee1016-b870-9b16-bd3a-ed6c1f9569ec": {
+      "path": "HD70_0018\\W001\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 2480,
+        "total_tokens": 2607,
+        "completion_tokens": 127,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "text_tokens": 2310
+        },
+        "completion_tokens_details": {
+          "text_tokens": 127
+        }
+      }
+    },
+    "chatcmpl-f4fc9cca-d7be-9a9d-a4aa-e32d4577c1df": {
+      "path": "HD70_0018\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 81239,
+        "total_tokens": 81306,
+        "completion_tokens": 67,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 9787
+        },
+        "completion_tokens_details": {
+          "text_tokens": 67
+        }
+      }
+    },
+    "chatcmpl-a8f61e9e-897d-947e-87f6-27ad6245fd19": {
+      "path": "HD70_0018\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 73424,
+        "total_tokens": 83164,
+        "completion_tokens": 9740,
+        "prompt_tokens_details": {
+          "cached_tokens": 73216,
+          "video_tokens": 72310,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2442,
+          "text_tokens": 7297
+        }
+      }
+    },
+    "chatcmpl-1b0ea528-4571-9976-9b3f-963e93db827c": {
+      "path": "HD70_0018\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 73424,
+        "total_tokens": 90644,
+        "completion_tokens": 17220,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 72310,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 9027
+        }
+      }
+    },
+    "chatcmpl-1faf55b5-f303-9b1e-9259-aa5b5c2a8cf0": {
+      "path": "HD70_0018\\W001\\fusion\\attempts\\02\\metadata.json",
+      "usage": {
+        "prompt_tokens": 86445,
+        "total_tokens": 91662,
+        "completion_tokens": 5217,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 14993
+        },
+        "completion_tokens_details": {
+          "text_tokens": 5217
+        }
+      }
+    },
+    "chatcmpl-bea94c7b-ae6e-950b-b3a5-4ab04e8dc6d3": {
+      "path": "HD70_0018\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 86445,
+        "total_tokens": 92278,
+        "completion_tokens": 5833,
+        "prompt_tokens_details": {
+          "cached_tokens": 64512,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 14993
+        },
+        "completion_tokens_details": {
+          "text_tokens": 5833
+        }
+      }
+    },
+    "chatcmpl-d49b537d-7368-9e73-814d-4cb07e216027": {
+      "path": "HD70_0018\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 11328,
+        "total_tokens": 29837,
+        "completion_tokens": 18509,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 11328
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 18509
+        }
+      }
+    },
+    "chatcmpl-99e6f911-8f15-90c4-a6b1-28f4d963f1c6": {
+      "path": "HD70_0018\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 35184,
+        "total_tokens": 39479,
+        "completion_tokens": 4295,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 5084
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3301,
+          "text_tokens": 993
+        }
+      }
+    },
+    "chatcmpl-2e89896a-6485-9899-8352-4e8699c2d2c0": {
+      "path": "HD70_0018\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 36351,
+        "total_tokens": 46954,
+        "completion_tokens": 10603,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 6251
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 2410
+        }
+      }
+    },
+    "chatcmpl-ef3f8e87-31ab-99af-bd99-74c376fbdb0b": {
+      "path": "HD70_0018\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 34138,
+        "total_tokens": 43668,
+        "completion_tokens": 9530,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 4038
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 1337
+        }
+      }
+    },
+    "chatcmpl-01c5e48e-6a04-90bd-becd-72fb9dab53c5": {
+      "path": "HD70_0018\\W001\\visual_vote\\schema_retry_01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 11403,
+        "total_tokens": 28849,
+        "completion_tokens": 17446,
+        "prompt_tokens_details": {
+          "cached_tokens": 11264,
+          "text_tokens": 11403
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 17446
+        }
+      }
+    },
+    "chatcmpl-fb759765-a0cf-988d-be0b-d50dc0fef5a7": {
+      "path": "HD70_0019\\W002\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 2334,
+        "total_tokens": 2991,
+        "completion_tokens": 657,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 296,
+          "text_tokens": 2038
+        },
+        "completion_tokens_details": {
+          "text_tokens": 657
+        }
+      }
+    },
+    "chatcmpl-7b821c92-c859-95e9-a604-8f34cf956963": {
+      "path": "HD70_0019\\W002\\audio_legacy\\whole_source\\listen\\attempt2\\metadata.json",
+      "usage": {
+        "prompt_tokens": 2358,
+        "total_tokens": 2913,
+        "completion_tokens": 555,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 296,
+          "text_tokens": 2062
+        },
+        "completion_tokens_details": {
+          "text_tokens": 555
+        }
+      }
+    },
+    "chatcmpl-3af9b352-1db8-9150-8457-e03d700370e3": {
+      "path": "HD70_0019\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 71705,
+        "total_tokens": 72457,
+        "completion_tokens": 752,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 142,
+          "video_tokens": 62372,
+          "text_tokens": 9191
+        },
+        "completion_tokens_details": {
+          "text_tokens": 752
+        }
+      }
+    },
+    "chatcmpl-b8a976eb-5c32-99d3-94c4-9beed9e61c64": {
+      "path": "HD70_0019\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 44469,
+        "total_tokens": 54758,
+        "completion_tokens": 10289,
+        "prompt_tokens_details": {
+          "cached_tokens": 44288,
+          "video_tokens": 43366,
+          "text_tokens": 1103
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1582,
+          "text_tokens": 8706
+        }
+      }
+    },
+    "chatcmpl-be7bc3d3-7960-9b26-b3ae-2ccaa0a76a5e": {
+      "path": "HD70_0019\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 44469,
+        "total_tokens": 54294,
+        "completion_tokens": 9825,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 43366,
+          "text_tokens": 1103
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3207,
+          "text_tokens": 6617
+        }
+      }
+    },
+    "chatcmpl-9ec060c1-4e12-93b3-b9de-b8083bcb71ae": {
+      "path": "HD70_0019\\W001\\C002\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 20377,
+        "total_tokens": 23325,
+        "completion_tokens": 2948,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 19264,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1228,
+          "text_tokens": 1719
+        }
+      }
+    },
+    "chatcmpl-8ae6da5d-b2d3-9ce8-b84a-534a2da16d3f": {
+      "path": "HD70_0019\\W001\\C002\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 20377,
+        "total_tokens": 25561,
+        "completion_tokens": 5184,
+        "prompt_tokens_details": {
+          "cached_tokens": 20224,
+          "video_tokens": 19264,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2192,
+          "text_tokens": 2991
+        }
+      }
+    },
+    "chatcmpl-391fac5d-a6a7-9130-8775-09a58f10d68f": {
+      "path": "HD70_0019\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 79040,
+        "total_tokens": 83801,
+        "completion_tokens": 4761,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 142,
+          "video_tokens": 62372,
+          "text_tokens": 16526
+        },
+        "completion_tokens_details": {
+          "text_tokens": 4761
+        }
+      }
+    },
+    "chatcmpl-63c9d00a-4821-9591-9584-16d9ca3fabbc": {
+      "path": "HD70_0019\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 10956,
+        "total_tokens": 29095,
+        "completion_tokens": 18139,
+        "prompt_tokens_details": {
+          "cached_tokens": 10240,
+          "text_tokens": 10956
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 18139
+        }
+      }
+    },
+    "chatcmpl-b74a1826-49c4-987f-a36e-266d2fe50ef0": {
+      "path": "HD70_0019\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 34807,
+        "total_tokens": 38988,
+        "completion_tokens": 4181,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 4707
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1448,
+          "text_tokens": 2732
+        }
+      }
+    },
+    "chatcmpl-de575f82-ae45-9f4d-9457-2ce5556643f0": {
+      "path": "HD70_0019\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 37453,
+        "total_tokens": 49040,
+        "completion_tokens": 11587,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 7353
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 3394
+        }
+      }
+    },
+    "chatcmpl-b2a62da1-70af-98b3-9b87-cf6d017835f7": {
+      "path": "HD70_0019\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 24409,
+        "total_tokens": 33644,
+        "completion_tokens": 9235,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 21070,
+          "text_tokens": 3339
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7841,
+          "text_tokens": 1393
+        }
+      }
+    },
+    "chatcmpl-7b0de63b-5e11-9c74-a99d-4019c0abd974": {
+      "path": "HD70_0019\\W002\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 66928,
+        "total_tokens": 67804,
+        "completion_tokens": 876,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 149,
+          "video_tokens": 62372,
+          "text_tokens": 4407
+        },
+        "completion_tokens_details": {
+          "text_tokens": 876
+        }
+      }
+    },
+    "chatcmpl-2fe24a15-2c01-99d4-a06b-ec247dace5b7": {
+      "path": "HD70_0019\\W002\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 64388,
+        "total_tokens": 72370,
+        "completion_tokens": 7982,
+        "prompt_tokens_details": {
+          "cached_tokens": 64256,
+          "video_tokens": 63265,
+          "text_tokens": 1123
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2891,
+          "text_tokens": 5090
+        }
+      }
+    },
+    "chatcmpl-626c0dc9-82db-9441-afb2-19491e3febca": {
+      "path": "HD70_0019\\W002\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 64388,
+        "total_tokens": 68505,
+        "completion_tokens": 4117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 63265,
+          "text_tokens": 1123
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 946,
+          "text_tokens": 3170
+        }
+      }
+    },
+    "chatcmpl-7c8855a5-b8de-9e0e-8847-ded2400bea42": {
+      "path": "HD70_0019\\W002\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 72625,
+        "total_tokens": 75879,
+        "completion_tokens": 3254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 149,
+          "video_tokens": 62372,
+          "text_tokens": 10104
+        },
+        "completion_tokens_details": {
+          "text_tokens": 3254
+        }
+      }
+    },
+    "chatcmpl-1293dce7-917f-912f-b307-fd7c5bfd5da1": {
+      "path": "HD70_0019\\W002\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 4774,
+        "total_tokens": 13154,
+        "completion_tokens": 8380,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 4774
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5957,
+          "text_tokens": 8380
+        }
+      }
+    },
+    "chatcmpl-ce2ed414-6bdc-983d-890a-4fa5e4d9d9ad": {
+      "path": "HD70_0019\\W002\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32073,
+        "total_tokens": 33783,
+        "completion_tokens": 1710,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 1973
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1415,
+          "text_tokens": 294
+        }
+      }
+    },
+    "chatcmpl-a4a0bbba-26ae-958b-a382-c1e300a5aeea": {
+      "path": "HD70_0019\\W002\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32454,
+        "total_tokens": 35497,
+        "completion_tokens": 3043,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2354
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2441,
+          "text_tokens": 601
+        }
+      }
+    },
+    "chatcmpl-e1201430-1ed2-9e74-8b51-7ed9bdba7fac": {
+      "path": "HD70_0019\\W002\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 23056,
+        "total_tokens": 24470,
+        "completion_tokens": 1414,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 21070,
+          "text_tokens": 1986
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1072,
+          "text_tokens": 341
+        }
+      }
+    },
+    "chatcmpl-d29c979a-246f-98a3-adca-f9389142064f": {
+      "path": "HD70_0019\\W002\\visual_vote\\grouped_reviews\\G004\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32899,
+        "total_tokens": 35016,
+        "completion_tokens": 2117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2799
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1824,
+          "text_tokens": 292
+        }
+      }
+    },
+    "chatcmpl-60e54c61-62cf-92ee-a007-742171396cf9": {
+      "path": "HD70_0020\\W003\\audio_legacy\\whole_source\\listen\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 3058,
+        "total_tokens": 6339,
+        "completion_tokens": 3281,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 506,
+          "text_tokens": 2552
+        },
+        "completion_tokens_details": {
+          "text_tokens": 3281
+        }
+      }
+    },
+    "chatcmpl-5d600179-2e83-9bc7-a9e9-9020b088b4ce": {
+      "path": "HD70_0020\\W001\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 79128,
+        "total_tokens": 79840,
+        "completion_tokens": 712,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 163,
+          "video_tokens": 70688,
+          "text_tokens": 8277
+        },
+        "completion_tokens_details": {
+          "text_tokens": 712
+        }
+      }
+    },
+    "chatcmpl-64789b9d-1f84-91fd-a943-9544c6a1688a": {
+      "path": "HD70_0020\\W001\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 10131,
+        "total_tokens": 15197,
+        "completion_tokens": 5066,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 9030,
+          "text_tokens": 1101
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3329,
+          "text_tokens": 1736
+        }
+      }
+    },
+    "chatcmpl-38c30ff0-d7bb-99a4-96b3-bf6e380bef77": {
+      "path": "HD70_0020\\W001\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 10131,
+        "total_tokens": 12544,
+        "completion_tokens": 2413,
+        "prompt_tokens_details": {
+          "cached_tokens": 9984,
+          "video_tokens": 9030,
+          "text_tokens": 1101
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1158,
+          "text_tokens": 1254
+        }
+      }
+    },
+    "chatcmpl-ddb29e7e-137e-9ce2-81cd-a7b475f59531": {
+      "path": "HD70_0020\\W001\\C002\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 43274,
+        "total_tokens": 51165,
+        "completion_tokens": 7891,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 42160,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3632,
+          "text_tokens": 4258
+        }
+      }
+    },
+    "chatcmpl-27a015da-3aa4-9526-8794-6f915563ff96": {
+      "path": "HD70_0020\\W001\\C002\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 43274,
+        "total_tokens": 52073,
+        "completion_tokens": 8799,
+        "prompt_tokens_details": {
+          "cached_tokens": 43264,
+          "video_tokens": 42160,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3715,
+          "text_tokens": 5083
+        }
+      }
+    },
+    "chatcmpl-e866815e-0d60-9b7d-af34-8eaaa5d42efc": {
+      "path": "HD70_0020\\W001\\C003\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 11348,
+        "total_tokens": 13636,
+        "completion_tokens": 2288,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 10234,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1053,
+          "text_tokens": 1234
+        }
+      }
+    },
+    "chatcmpl-24ddcafc-3fc3-9676-9559-ebb7ea087136": {
+      "path": "HD70_0020\\W001\\C003\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 11348,
+        "total_tokens": 14360,
+        "completion_tokens": 3012,
+        "prompt_tokens_details": {
+          "cached_tokens": 11264,
+          "video_tokens": 10234,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1721,
+          "text_tokens": 1290
+        }
+      }
+    },
+    "chatcmpl-b4f37c0e-8867-9a74-ba66-6abdf136b171": {
+      "path": "HD70_0020\\W001\\C004\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 11348,
+        "total_tokens": 15181,
+        "completion_tokens": 3833,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 10234,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1978,
+          "text_tokens": 1854
+        }
+      }
+    },
+    "chatcmpl-4543e790-f2fc-9843-8d4b-cbf24a3053d8": {
+      "path": "HD70_0020\\W001\\C004\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 11348,
+        "total_tokens": 14850,
+        "completion_tokens": 3502,
+        "prompt_tokens_details": {
+          "cached_tokens": 11264,
+          "video_tokens": 10234,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1924,
+          "text_tokens": 1577
+        }
+      }
+    },
+    "chatcmpl-29dbcf49-4614-960f-878e-6c4f38af227d": {
+      "path": "HD70_0020\\W001\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 85032,
+        "total_tokens": 90850,
+        "completion_tokens": 5818,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 163,
+          "video_tokens": 70688,
+          "text_tokens": 14181
+        },
+        "completion_tokens_details": {
+          "text_tokens": 5818
+        }
+      }
+    },
+    "chatcmpl-f8bf23a5-b60c-9539-84ce-9ada9f4d0b05": {
+      "path": "HD70_0020\\W001\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 9936,
+        "total_tokens": 18553,
+        "completion_tokens": 8617,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 9936
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 8617
+        }
+      }
+    },
+    "chatcmpl-c991ad0b-7f8e-9896-817e-e605b7a897fd": {
+      "path": "HD70_0020\\W001\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 34431,
+        "total_tokens": 38881,
+        "completion_tokens": 4450,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 4331
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3442,
+          "text_tokens": 1007
+        }
+      }
+    },
+    "chatcmpl-b7a99141-026e-9dcb-9c83-d3396972866e": {
+      "path": "HD70_0020\\W001\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 33224,
+        "total_tokens": 41860,
+        "completion_tokens": 8636,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3124
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7827,
+          "text_tokens": 808
+        }
+      }
+    },
+    "chatcmpl-1231bf19-5ee2-99d3-9aa0-c5a42e144833": {
+      "path": "HD70_0020\\W001\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32322,
+        "total_tokens": 35308,
+        "completion_tokens": 2986,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 29498,
+          "text_tokens": 2824
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2438,
+          "text_tokens": 547
+        }
+      }
+    },
+    "chatcmpl-a457464a-f03b-98de-9f32-b5054efc66ed": {
+      "path": "HD70_0020\\W001\\visual_vote\\schema_retry_01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 10011,
+        "total_tokens": 24958,
+        "completion_tokens": 14947,
+        "prompt_tokens_details": {
+          "cached_tokens": 9216,
+          "text_tokens": 10011
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 14947
+        }
+      }
+    },
+    "chatcmpl-f7a0915b-4509-95eb-891d-81d314794fac": {
+      "path": "HD70_0020\\W002\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 85964,
+        "total_tokens": 87229,
+        "completion_tokens": 1265,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 184,
+          "video_tokens": 77816,
+          "text_tokens": 7964
+        },
+        "completion_tokens_details": {
+          "text_tokens": 1265
+        }
+      }
+    },
+    "chatcmpl-6fe35c58-8bc0-9afc-a2d5-d8e3b6b91eca": {
+      "path": "HD70_0020\\W002\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 26388,
+        "total_tokens": 33209,
+        "completion_tokens": 6821,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 25284,
+          "text_tokens": 1104
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3371,
+          "text_tokens": 3449
+        }
+      }
+    },
+    "chatcmpl-69098f7f-0737-9ddb-98a6-628ca1c79205": {
+      "path": "HD70_0020\\W002\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 26388,
+        "total_tokens": 31912,
+        "completion_tokens": 5524,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 25284,
+          "text_tokens": 1104
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1532,
+          "text_tokens": 3991
+        }
+      }
+    },
+    "chatcmpl-9b31657c-3628-9795-b890-cff9dc1245dd": {
+      "path": "HD70_0020\\W002\\C002\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 39656,
+        "total_tokens": 46375,
+        "completion_tokens": 6719,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 38542,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3172,
+          "text_tokens": 3546
+        }
+      }
+    },
+    "chatcmpl-2240d29b-256f-999b-81ee-1c6d19afd57e": {
+      "path": "HD70_0020\\W002\\C002\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 39656,
+        "total_tokens": 44559,
+        "completion_tokens": 4903,
+        "prompt_tokens_details": {
+          "cached_tokens": 39424,
+          "video_tokens": 38542,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2406,
+          "text_tokens": 2496
+        }
+      }
+    },
+    "chatcmpl-fb953649-ce91-99c6-9f1b-37a8d269e23e": {
+      "path": "HD70_0020\\W002\\C003\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 15561,
+        "total_tokens": 22217,
+        "completion_tokens": 6656,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 14448,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4423,
+          "text_tokens": 2232
+        }
+      }
+    },
+    "chatcmpl-cd87c9d2-ccb8-917c-8915-1f8f589c7e52": {
+      "path": "HD70_0020\\W002\\C003\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 15561,
+        "total_tokens": 23541,
+        "completion_tokens": 7980,
+        "prompt_tokens_details": {
+          "cached_tokens": 15360,
+          "video_tokens": 14448,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5882,
+          "text_tokens": 2097
+        }
+      }
+    },
+    "chatcmpl-5e96d07a-c91d-9848-9b80-932b6a5787db": {
+      "path": "HD70_0020\\W002\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 92782,
+        "total_tokens": 97960,
+        "completion_tokens": 5178,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 184,
+          "video_tokens": 77816,
+          "text_tokens": 14782
+        },
+        "completion_tokens_details": {
+          "text_tokens": 5178
+        }
+      }
+    },
+    "chatcmpl-cc560c8e-38f3-958c-8b9c-70c170599a42": {
+      "path": "HD70_0020\\W002\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 9747,
+        "total_tokens": 24551,
+        "completion_tokens": 14804,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 9747
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 14804
+        }
+      }
+    },
+    "chatcmpl-64ad6cd8-a4b4-93fa-a107-f335d9418b73": {
+      "path": "HD70_0020\\W002\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 34072,
+        "total_tokens": 43464,
+        "completion_tokens": 9392,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3972
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 1199
+        }
+      }
+    },
+    "chatcmpl-2f892a65-113a-9879-9be6-f42492012780": {
+      "path": "HD70_0020\\W002\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 34043,
+        "total_tokens": 41623,
+        "completion_tokens": 7580,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3943
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 6553,
+          "text_tokens": 1026
+        }
+      }
+    },
+    "chatcmpl-281c0164-dfd1-9329-8ce6-92d5160e80de": {
+      "path": "HD70_0020\\W002\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 32802,
+        "total_tokens": 41723,
+        "completion_tokens": 8921,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2702
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 728
+        }
+      }
+    },
+    "chatcmpl-d7d0a2d6-abd0-96a8-8efd-a95d97a1133b": {
+      "path": "HD70_0020\\W002\\visual_vote\\grouped_reviews\\G004\\metadata.json",
+      "usage": {
+        "prompt_tokens": 16881,
+        "total_tokens": 18022,
+        "completion_tokens": 1141,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 15050,
+          "text_tokens": 1831
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 946,
+          "text_tokens": 194
+        }
+      }
+    },
+    "chatcmpl-ad0e4171-f41d-9242-b315-7bed0717314d": {
+      "path": "HD70_0020\\W003\\av_event_review\\metadata.json",
+      "usage": {
+        "prompt_tokens": 75226,
+        "total_tokens": 76386,
+        "completion_tokens": 1160,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 149,
+          "video_tokens": 64748,
+          "text_tokens": 10329
+        },
+        "completion_tokens_details": {
+          "text_tokens": 1160
+        }
+      }
+    },
+    "chatcmpl-09732199-b50d-94ff-b683-a3195eb6d14e": {
+      "path": "HD70_0020\\W003\\C001\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 25785,
+        "total_tokens": 31351,
+        "completion_tokens": 5566,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 24682,
+          "text_tokens": 1103
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2762,
+          "text_tokens": 2803
+        }
+      }
+    },
+    "chatcmpl-7548e448-96d3-9e32-a017-37f5430cff4f": {
+      "path": "HD70_0020\\W003\\C001\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 25785,
+        "total_tokens": 30089,
+        "completion_tokens": 4304,
+        "prompt_tokens_details": {
+          "cached_tokens": 25600,
+          "video_tokens": 24682,
+          "text_tokens": 1103
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2162,
+          "text_tokens": 2141
+        }
+      }
+    },
+    "chatcmpl-9fbae3fc-9943-9cf2-a938-33a65e29dc68": {
+      "path": "HD70_0020\\W003\\C002\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 14346,
+        "total_tokens": 19514,
+        "completion_tokens": 5168,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 13244,
+          "text_tokens": 1102
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2219,
+          "text_tokens": 2948
+        }
+      }
+    },
+    "chatcmpl-fc3bec04-7eaf-9429-857b-cd3652cee670": {
+      "path": "HD70_0020\\W003\\C002\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 14346,
+        "total_tokens": 22815,
+        "completion_tokens": 8469,
+        "prompt_tokens_details": {
+          "cached_tokens": 14336,
+          "video_tokens": 13244,
+          "text_tokens": 1102
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3967,
+          "text_tokens": 4501
+        }
+      }
+    },
+    "chatcmpl-843c028f-2b28-90c6-85d2-051f513cb1e1": {
+      "path": "HD70_0020\\W003\\C003\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 16765,
+        "total_tokens": 20327,
+        "completion_tokens": 3562,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 15652,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1282,
+          "text_tokens": 2279
+        }
+      }
+    },
+    "chatcmpl-f1e9f746-8426-9d6e-aadc-b1f87bbf6973": {
+      "path": "HD70_0020\\W003\\C003\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 16765,
+        "total_tokens": 21027,
+        "completion_tokens": 4262,
+        "prompt_tokens_details": {
+          "cached_tokens": 16640,
+          "video_tokens": 15652,
+          "text_tokens": 1113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2057,
+          "text_tokens": 2204
+        }
+      }
+    },
+    "chatcmpl-c11a6296-5ec0-9f3d-92aa-879443529c86": {
+      "path": "HD70_0020\\W003\\C004\\visual_votes\\trial_01\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 13154,
+        "total_tokens": 16578,
+        "completion_tokens": 3424,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 12040,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2166,
+          "text_tokens": 1257
+        }
+      }
+    },
+    "chatcmpl-569786b8-5e3a-9893-abff-c648e12d68cb": {
+      "path": "HD70_0020\\W003\\C004\\visual_votes\\trial_02\\try_01\\inventory\\attempt1\\metadata.json",
+      "usage": {
+        "prompt_tokens": 13154,
+        "total_tokens": 16655,
+        "completion_tokens": 3501,
+        "prompt_tokens_details": {
+          "cached_tokens": 13056,
+          "video_tokens": 12040,
+          "text_tokens": 1114
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1898,
+          "text_tokens": 1602
+        }
+      }
+    },
+    "chatcmpl-022e8f56-afd4-9422-8db1-0ef76cb0841c": {
+      "path": "HD70_0020\\W003\\fusion\\attempts\\01\\metadata.json",
+      "usage": {
+        "prompt_tokens": 83208,
+        "total_tokens": 88769,
+        "completion_tokens": 5561,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 149,
+          "video_tokens": 64748,
+          "text_tokens": 18311
+        },
+        "completion_tokens_details": {
+          "text_tokens": 5561
+        }
+      }
+    },
+    "chatcmpl-12ff6ed8-0c33-94af-af13-f90af01f504f": {
+      "path": "HD70_0020\\W003\\visual_vote\\metadata.json",
+      "usage": {
+        "prompt_tokens": 11865,
+        "total_tokens": 28416,
+        "completion_tokens": 16551,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 11865
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 16551
+        }
+      }
+    },
+    "chatcmpl-474715fa-1be0-9597-8c2a-fe3564f32648": {
+      "path": "HD70_0020\\W003\\visual_vote\\grouped_reviews\\G001\\metadata.json",
+      "usage": {
+        "prompt_tokens": 34184,
+        "total_tokens": 40005,
+        "completion_tokens": 5821,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 4084
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4977,
+          "text_tokens": 843
+        }
+      }
+    },
+    "chatcmpl-1967b7b5-abed-903c-a892-061fa4a7ea67": {
+      "path": "HD70_0020\\W003\\visual_vote\\grouped_reviews\\G002\\metadata.json",
+      "usage": {
+        "prompt_tokens": 36589,
+        "total_tokens": 46325,
+        "completion_tokens": 9736,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 6489
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 1543
+        }
+      }
+    },
+    "chatcmpl-dd183a63-632f-90ec-be34-f51d1ebb5a48": {
+      "path": "HD70_0020\\W003\\visual_vote\\grouped_reviews\\G003\\metadata.json",
+      "usage": {
+        "prompt_tokens": 27381,
+        "total_tokens": 32922,
+        "completion_tokens": 5541,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 23478,
+          "text_tokens": 3903
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4333,
+          "text_tokens": 1208
+        }
+      }
+    }
+  }
+}

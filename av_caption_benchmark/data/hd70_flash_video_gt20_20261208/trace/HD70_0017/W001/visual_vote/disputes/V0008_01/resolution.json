@@ -1,0 +1,59 @@
+{
+  "event_id": "V0008",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "lowering begins ~5.0",
+  "final_observation": "P2's sword is still raised at 4.8 and 5.0 and only points down by 5.2, so the lowering starts around 5.0, not 4.8, supporting trial 2.",
+  "evidence": "At 4.8 and 5.0 the blade is upright; at 5.2-5.4 the blade is angled down toward the floor.",
+  "evidence_times": [
+    4.8,
+    5.0,
+    5.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P2 begin lowering the sword at 4.8 as trial 1 reports or at 5.0 as trial 2 reports?",
+    "start": 4.8,
+    "end": 5.0,
+    "alternatives": [
+      "Trial 1: lower sword 4.8–6.0. Trial 2: lower sword 5.0–6.0."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0008_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0008_01",
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "lowering begins ~5.0",
+      "final_observation": "P2's sword is still raised at 4.8 and 5.0 and only points down by 5.2, so the lowering starts around 5.0, not 4.8, supporting trial 2.",
+      "evidence": "At 4.8 and 5.0 the blade is upright; at 5.2-5.4 the blade is angled down toward the floor.",
+      "evidence_times": [
+        4.8,
+        5.0,
+        5.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

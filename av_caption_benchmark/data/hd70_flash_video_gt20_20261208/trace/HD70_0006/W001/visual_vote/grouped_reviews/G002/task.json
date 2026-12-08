@@ -1,0 +1,111 @@
+{
+  "window_id": "G002",
+  "source_window_start": 7.0,
+  "source_window_end": 17.0,
+  "issues": [
+    {
+      "issue_id": "V0008_01",
+      "event_id": "V0008",
+      "actor_id": "C001-P2",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0008",
+        "actor_id": "C001-P2",
+        "actor": "Woman with dark hair in a ponytail wearing a maroon short dress with a black waistband, black capri leggings and black high-heeled sandals",
+        "kind": "motion",
+        "start": 9.8,
+        "end": 11.6,
+        "proposed_action": "P2 shifts her feet, lifting and repositioning one foot slightly while remaining in the hold."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 9.8,
+        "end": 11.6
+      },
+      "review_scope": {
+        "start": 9.8,
+        "end": 11.6
+      }
+    }
+  ],
+  "timestamp_basis": "processing_video_seconds",
+  "nearby_actions": [
+    {
+      "id": "V0006",
+      "actor_id": "unknown",
+      "actor": "unknown",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 5.5,
+      "end": 8.0,
+      "label": "Couple turns until the man's back faces the camera",
+      "brief": "The pair rotates together on the spot, ending with the man turned away from the camera and joined hands raised.",
+      "detail": "From the facing-the-camera embrace, the couple pivots as a unit through a side-on position; the clasped hands rise, and by the end the man's back is toward the camera with the woman facing inward over his shoulder.",
+      "posture": "moving",
+      "evidence": "continuous change of orientation across frames"
+    },
+    {
+      "id": "V0007",
+      "actor_id": "unknown",
+      "actor": "unknown",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 9.0,
+      "end": 13.5,
+      "label": "Couple holds a stationary turn position",
+      "brief": "The pair stands motionless in the embrace with the man's back to the camera and clasped hands raised.",
+      "detail": "After the turn, the couple remains fixed: man's back to the camera, woman facing the camera over his shoulder, joined hands held up, no visible positional change for several seconds.",
+      "posture": "standing",
+      "evidence": "identical arrangement across frames"
+    },
+    {
+      "id": "V0009",
+      "actor_id": "unknown",
+      "actor": "unknown",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 13.5,
+      "end": 16.2,
+      "label": "Couple turns again until the woman's back faces the camera",
+      "brief": "The pair pivots once more, ending with the woman turned away from the camera and the man facing her.",
+      "detail": "The woman steps and the couple rotates together; their joined hands move across the frame, and by the end the woman's back is toward the camera while the man faces her.",
+      "posture": "moving",
+      "evidence": "orientation changes continuously between frames"
+    },
+    {
+      "id": "V0010",
+      "actor_id": "C001-P1",
+      "actor": "Man with short dark hair wearing a black long-sleeved shirt, black trousers and black shoes",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 16.2,
+      "end": 18.5,
+      "label": "Man holds embrace facing camera with partner's back turned",
+      "brief": "P1 stands still facing the camera with P2's back toward it, right hand on P2's back, left hands clasped and raised.",
+      "detail": "The couple pauses in the embrace: P1 facing the camera, right hand on P2's back, left hands clasped and raised.",
+      "posture": "standing"
+    },
+    {
+      "id": "V0011",
+      "actor_id": "C001-P1",
+      "actor": "Man with short dark hair wearing a black long-sleeved shirt, black trousers and black shoes",
+      "shot_id": "C001",
+      "kind": "gesture",
+      "start": 16.8,
+      "end": 18.0,
+      "label": "Man points downward with his right hand then returns it",
+      "brief": "The man releases his right hand from the woman's back, points down toward the floor, then places it back.",
+      "detail": "With the woman's back to the camera, the man's right hand drops away from her back, the arm extends downward with the hand pointing at the floor for a moment, and then the hand is placed back on her back. Both trials confirm the release, downward point, and return.",
+      "posture": "standing",
+      "evidence": "hand visibly lowered and pointing, then restored"
+    }
+  ],
+  "video_clock": {
+    "video_time_zero_on_processing_clock": 7.0,
+    "video_duration_seconds": 10.0,
+    "evidence_time_bounds": [
+      7.0,
+      17.0
+    ]
+  }
+}

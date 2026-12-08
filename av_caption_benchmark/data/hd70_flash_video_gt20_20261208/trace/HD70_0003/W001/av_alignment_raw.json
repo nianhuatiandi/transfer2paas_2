@@ -1,0 +1,25 @@
+{
+  "audio_links": [
+    {
+      "audio_id": "A0001",
+      "matches": [],
+      "unmatched_reason": "Standalone off-screen speech fragment; no visible person is shown speaking, so it functions as scene-context audio rather than an action-linked sound."
+    },
+    {
+      "audio_id": "A0002",
+      "matches": [
+        {
+          "visual_id": "V0004",
+          "temporal_relation": "overlap",
+          "occurrence_status": "supported",
+          "phase": "execution",
+          "phase_status": "supported",
+          "source_status": "supported",
+          "timing_conflict": false,
+          "evidence": "The sharp impact occurs during the far-side player's downward racket swing and matches the visible hitting phase of that action."
+        }
+      ],
+      "unmatched_reason": ""
+    }
+  ]
+}

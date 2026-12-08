@@ -1,0 +1,58 @@
+{
+  "event_id": "V0018",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "arches torso backward while raising prop overhead",
+  "final_observation": "Yes, he arches his torso and tilts his head backward while raising the prop overhead.",
+  "evidence": "At processing 22.0 and 23.0 his head is tilted back and his upper body is arched rearward as the prop is held above his head.",
+  "evidence_times": [
+    22.0,
+    23.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does he arch his torso backward while raising the prop overhead?",
+    "start": 21.3,
+    "end": 23.5,
+    "alternatives": [
+      "torso arches backward while raising the prop overhead",
+      "head tilts slightly upward and arms extend overhead without backward arch"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0018_02",
+  "source_window_seconds": [
+    14.0,
+    23.990633
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0018_02",
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arches torso backward while raising prop overhead",
+      "final_observation": "Yes, he arches his torso and tilts his head backward while raising the prop overhead.",
+      "evidence": "At processing 22.0 and 23.0 his head is tilted back and his upper body is arched rearward as the prop is held above his head.",
+      "evidence_times": [
+        22.0,
+        23.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

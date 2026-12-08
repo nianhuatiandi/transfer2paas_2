@@ -1,0 +1,246 @@
+```json
+{
+  "events": [
+    {
+      "actor_id": "unknown",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 0.0,
+      "end": 0.6,
+      "label": "Couple holds a stationary closed dance embrace",
+      "brief": "The man and woman stand chest-to-chest in a fixed dance hold against a plain white background.",
+      "detail": "The man faces the camera with his right arm around the woman's back and his left hand clasping her hand; the woman faces him in profile. Neither body shifts position during this interval.",
+      "support": [[1, "V0004"], [2, "V0001"]],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "visible_speech",
+      "start": 0.6,
+      "end": 4.6,
+      "label": "Man speaks while holding his partner",
+      "brief": "The man's mouth opens and closes repeatedly throughout the opening embrace, indicating continuous speech.",
+      "detail": "While standing in the dance hold, the man's mouth visibly opens and changes shape across successive frames. He looks toward the camera and his partner. Both trials confirm sustained mouth movement over this interval.",
+      "support": [[1, "V0001"], [2, "V0004"]],
+      "posture": "standing",
+      "evidence": "mouth visibly open and changing shape across frames",
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "gesture",
+      "start": 1.0,
+      "end": 2.2,
+      "label": "Man lifts right hand off partner's back in an open-palm gesture",
+      "brief": "The man removes his right hand from the woman's back, raises it away from her body, then returns it.",
+      "detail": "Starting from his hand resting on the woman's back, the man pulls the right hand away, holds it raised for several frames, and then places it back on her back. Both trials agree on the release-and-return cycle within this window.",
+      "support": [[1, "V0002"], [2, "V0002"], [2, "V0003"], [2, "V0005"]],
+      "posture": "standing",
+      "evidence": "hand visibly raised away from partner then returned",
+      "disputes": [
+        {
+          "question": "During the raised-hand portion of this gesture, is the palm open and flat, or are the fingers curled with a small up-and-down shaking motion?",
+          "start": 1.1,
+          "end": 2.0,
+          "alternatives": [
+            "Trial 1: palm open and held still at chest level.",
+            "Trial 2: fingers curled with a small up-and-down shake at shoulder height."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "gesture",
+      "start": 3.0,
+      "end": 4.2,
+      "label": "Man extends right arm sideways with open palm",
+      "brief": "The man frees his right hand and stretches the arm outward to the side with an open palm before returning it to the embrace.",
+      "detail": "From the resting position on the woman's back, the man's right arm moves away and extends horizontally outward with the palm open, holds that gesture briefly, then draws the arm back to the partner. Both trials confirm the outward extension and return.",
+      "support": [[1, "V0003"], [2, "V0006"], [2, "V0007"], [2, "V0008"]],
+      "posture": "standing",
+      "evidence": "arm visibly extended to the side then withdrawn",
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 4.6,
+      "end": 5.5,
+      "label": "Man leans head toward partner's head",
+      "brief": "P1 tilts his head sideways so his face comes close to P2's head.",
+      "detail": "While the embrace is held, P1 inclines his head toward P2's temple until their heads nearly touch, and P2's head tilts slightly to meet him.",
+      "support": [[2, "V0009"]],
+      "posture": "standing",
+      "disputes": []
+    },
+    {
+      "actor_id": "unknown",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 5.5,
+      "end": 8.0,
+      "label": "Couple turns until the man's back faces the camera",
+      "brief": "The pair rotates together on the spot, ending with the man turned away from the camera and joined hands raised.",
+      "detail": "From the facing-the-camera embrace, the couple pivots as a unit through a side-on position; the clasped hands rise, and by the end the man's back is toward the camera with the woman facing inward over his shoulder.",
+      "support": [[1, "V0005"], [2, "V0010"], [2, "V0011"]],
+      "posture": "moving",
+      "evidence": "continuous change of orientation across frames",
+      "disputes": [
+        {
+          "question": "Does the turn begin at 5.2 or 5.5 seconds?",
+          "start": 5.2,
+          "end": 5.5,
+          "alternatives": [
+            "Trial 1: turn starts at 5.2 s.",
+            "Trial 2: turn starts at 5.5 s."
+          ]
+        },
+        {
+          "question": "Does the turn end at 8.0 or 9.0 seconds?",
+          "start": 8.0,
+          "end": 9.0,
+          "alternatives": [
+            "Trial 1: turn ends at 9.0 s.",
+            "Trial 2: turn ends at 8.0 s."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "unknown",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 9.0,
+      "end": 13.5,
+      "label": "Couple holds a stationary turn position",
+      "brief": "The pair stands motionless in the embrace with the man's back to the camera and clasped hands raised.",
+      "detail": "After the turn, the couple remains fixed: man's back to the camera, woman facing the camera over his shoulder, joined hands held up, no visible positional change for several seconds.",
+      "support": [[1, "V0006"], [2, "V0012"]],
+      "posture": "standing",
+      "evidence": "identical arrangement across frames",
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P2",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 9.8,
+      "end": 11.6,
+      "label": "Woman adjusts foot position while in stationary hold",
+      "brief": "P2 shifts her feet, lifting and repositioning one foot slightly while remaining in the hold.",
+      "detail": "While the couple otherwise stands still, P2 raises her right foot and sets it down in a slightly changed position near her left foot, a small weight and foot adjustment.",
+      "support": [[2, "V0013"]],
+      "posture": "standing",
+      "disputes": []
+    },
+    {
+      "actor_id": "unknown",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 13.5,
+      "end": 16.2,
+      "label": "Couple turns again until the woman's back faces the camera",
+      "brief": "The pair pivots once more, ending with the woman turned away from the camera and the man facing her.",
+      "detail": "The woman steps and the couple rotates together; their joined hands move across the frame, and by the end the woman's back is toward the camera while the man faces her.",
+      "support": [[1, "V0007"], [2, "V0014"], [2, "V0015"]],
+      "posture": "moving",
+      "evidence": "orientation changes continuously between frames",
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "gesture",
+      "start": 16.8,
+      "end": 18.0,
+      "label": "Man points downward with his right hand then returns it",
+      "brief": "The man releases his right hand from the woman's back, points down toward the floor, then places it back.",
+      "detail": "With the woman's back to the camera, the man's right hand drops away from her back, the arm extends downward with the hand pointing at the floor for a moment, and then the hand is placed back on her back. Both trials confirm the release, downward point, and return.",
+      "support": [[1, "V0008"], [2, "V0017"], [2, "V0018"]],
+      "posture": "standing",
+      "evidence": "hand visibly lowered and pointing, then restored",
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 16.2,
+      "end": 18.5,
+      "label": "Man holds embrace facing camera with partner's back turned",
+      "brief": "P1 stands still facing the camera with P2's back toward it, right hand on P2's back, left hands clasped and raised.",
+      "detail": "The couple pauses in the embrace: P1 facing the camera, right hand on P2's back, left hands clasped and raised.",
+      "support": [[2, "V0016"]],
+      "posture": "standing",
+      "disputes": []
+    },
+    {
+      "actor_id": "unknown",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 18.5,
+      "end": 21.5,
+      "label": "Couple turns again with the woman's back ending toward the camera",
+      "brief": "The pair pivots together through a rotation, ending with the woman's back toward the camera.",
+      "detail": "From the embrace with the woman facing away, the couple begins pivoting; the woman steps around, the pair's orientation shifts through a profile position, and they continue turning. Both trials describe a rotation over this interval.",
+      "support": [[1, "V0009"], [2, "V0019"], [2, "V0020"]],
+      "posture": "moving",
+      "evidence": "progressive orientation change across frames",
+      "disputes": [
+        {
+          "question": "Is the turn completed fully, or is it interrupted by the close-up cut?",
+          "start": 21.0,
+          "end": 21.5,
+          "alternatives": [
+            "Trial 1: the couple begins turning and the close-up cut interrupts the motion before completion.",
+            "Trial 2: P1 rotates through a full turn and ends facing the camera with P2's back turned toward it."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "unknown",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 22.2,
+      "end": 23.2,
+      "label": "Feet shift and step in the close-up shot",
+      "brief": "In the foot-level close-up, the woman's heeled foot moves back and the man's left foot steps forward.",
+      "detail": "The close-up shows the man's black shoes and the woman's high-heeled sandals near each other; the woman's right foot lifts and moves backward, then the man's left foot lifts and steps forward past her feet.",
+      "support": [[1, "V0010"], [2, "V0021"], [2, "V0022"]],
+      "posture": "moving",
+      "evidence": "foot positions change between frames",
+      "disputes": [
+        {
+          "question": "Does the foot close-up begin at 21.6 or 22.2 seconds?",
+          "start": 21.6,
+          "end": 22.2,
+          "alternatives": [
+            "Trial 1: close-up begins at 21.6 s.",
+            "Trial 2: first foot movement observed at 22.2 s."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "unknown",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 23.3,
+      "end": 24.0,
+      "label": "Couple dances forward across the frame",
+      "brief": "In the wide shot, the pair moves together in embrace, stepping forward and traveling from the right side toward the left.",
+      "detail": "After the cut back to the full view, the couple in close hold takes steps that carry them across the white floor; the man's left leg extends forward and the woman follows, the pair shifting leftward within the frame.",
+      "support": [[1, "V0011"], [2, "V0023"], [2, "V0024"]],
+      "posture": "moving",
+      "evidence": "position within frame changes between frames",
+      "disputes": []
+    }
+  ]
+}
+```

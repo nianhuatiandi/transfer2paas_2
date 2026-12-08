@@ -1,0 +1,647 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Man in the foreground wearing a light blue short-sleeved shirt over black long sleeves and black shorts with white stripes, holding a badminton racket"
+    },
+    {
+      "id": "P2",
+      "appearance": "Man in the background wearing a purple t-shirt, dark pants and white shoes, holding a badminton racket"
+    },
+    {
+      "id": "P3",
+      "appearance": "Man entering at the right side wearing a light blue shirt and dark pants, holding a racket"
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P2",
+      "actor": "Man in purple shirt",
+      "kind": "motion",
+      "activity": "hitting shuttlecocks on a badminton court",
+      "label": "Completes an overhead swing and lowers the racket",
+      "brief": "The purple-shirted man finishes a racket swing above his head and brings the racket down beside his body.",
+      "detail": "He is seen mid-swing with the racket blurred above his shoulder; he then rotates his torso down and the racket ends held low at his side as he stands upright.",
+      "start": 0.0,
+      "end": 0.3,
+      "sequence_group": 1,
+      "execution_time": 0.15,
+      "body_parts": [
+        "arm",
+        "torso",
+        "racket"
+      ],
+      "movement_roles": [
+        "swing",
+        "lower"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "racket blurred overhead, body twisted"
+        },
+        {
+          "time": 0.2,
+          "observation": "racket lowered, standing upright"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Man in light blue shirt",
+      "kind": "visible_speech",
+      "activity": "explaining to the camera",
+      "label": "Speaks facing the camera",
+      "brief": "The foreground man talks with his mouth moving, mostly facing the camera.",
+      "detail": "Throughout the clip his mouth moves and his facial expression changes as if speaking, while he holds a racket in front of him.",
+      "start": 0.5,
+      "end": 8.2,
+      "sequence_group": 1,
+      "execution_time": 4.3,
+      "body_parts": [
+        "head",
+        "mouth"
+      ],
+      "movement_roles": [
+        "speaking"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.9,
+          "observation": "mouth open facing camera"
+        },
+        {
+          "time": 4.7,
+          "observation": "mouth open facing camera"
+        },
+        {
+          "time": 8.2,
+          "observation": "mouth open facing camera"
+        }
+      ],
+      "posture": "standing",
+      "evidence": "continuous mouth movement while oriented toward the camera"
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Man in light blue shirt",
+      "kind": "gesture",
+      "activity": "explaining to the camera",
+      "label": "Raises right hand with open palm",
+      "brief": "He lifts his right hand, palm open, beside his chest while holding the racket with his left hand.",
+      "detail": "Starting with the hand near the racket, he raises his right arm with the palm facing outward and holds it up for several seconds before lowering it.",
+      "start": 0.5,
+      "end": 1.9,
+      "sequence_group": 1,
+      "execution_time": 1.2,
+      "body_parts": [
+        "right hand",
+        "arm"
+      ],
+      "movement_roles": [
+        "raise",
+        "hold"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.7,
+          "observation": "right hand raised, palm outward"
+        },
+        {
+          "time": 1.6,
+          "observation": "right hand still raised while facing camera"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P2",
+      "actor": "Man in purple shirt",
+      "kind": "motion",
+      "activity": "repositioning between shots",
+      "label": "Walks into a ready stance",
+      "brief": "He takes a few steps and spreads his feet apart while watching upward.",
+      "detail": "After the first swing he walks a short distance, then sets his feet wide apart, racket held low in his right hand, head tilted up.",
+      "start": 0.3,
+      "end": 0.8,
+      "sequence_group": 1,
+      "execution_time": 0.55,
+      "body_parts": [
+        "legs",
+        "feet"
+      ],
+      "movement_roles": [
+        "walk",
+        "stance"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.5,
+          "observation": "mid-step, racket low"
+        },
+        {
+          "time": 0.7,
+          "observation": "feet spread, looking up"
+        }
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P2",
+      "actor": "Man in purple shirt",
+      "kind": "motion",
+      "activity": "preparing an overhead hit",
+      "label": "Raises left hand with shuttlecock and looks up",
+      "brief": "He lifts his left hand holding a shuttlecock above shoulder level while tracking something overhead.",
+      "detail": "His head tilts back, the left hand rises with the shuttlecock visible, and the racket hand moves up in preparation.",
+      "start": 0.9,
+      "end": 1.3,
+      "sequence_group": 1,
+      "execution_time": 1.1,
+      "body_parts": [
+        "left hand",
+        "head"
+      ],
+      "movement_roles": [
+        "raise",
+        "look"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.9,
+          "observation": "left hand raised, head back"
+        },
+        {
+          "time": 1.1,
+          "observation": "shuttlecock visible in raised left hand"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0006",
+      "actor_id": "P2",
+      "actor": "Man in purple shirt",
+      "kind": "motion",
+      "activity": "hitting a shuttlecock",
+      "label": "Jumps and swings the racket overhead",
+      "brief": "He springs into the air with the racket raised above his head and brings it down in a large arc.",
+      "detail": "The racket goes up behind his head, both feet leave the floor, the arm extends fully at the top, and he lands with the racket following through across his body.",
+      "start": 1.4,
+      "end": 2.5,
+      "sequence_group": 1,
+      "execution_time": 1.95,
+      "body_parts": [
+        "arm",
+        "racket",
+        "legs"
+      ],
+      "movement_roles": [
+        "jump",
+        "swing",
+        "land"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.6,
+          "observation": "racket blurred overhead"
+        },
+        {
+          "time": 1.9,
+          "observation": "airborne, arms raised"
+        },
+        {
+          "time": 2.4,
+          "observation": "landed, racket following through low"
+        }
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0007",
+      "actor_id": "P1",
+      "actor": "Man in light blue shirt",
+      "kind": "gesture",
+      "activity": "explaining to the camera",
+      "label": "Looks down at his own racket",
+      "brief": "He lowers his head to glance at the racket held in front of him, then looks back up.",
+      "detail": "While the background player jumps, the foreground man tilts his head down toward his racket and then raises his gaze again toward the camera.",
+      "start": 1.9,
+      "end": 2.6,
+      "sequence_group": 1,
+      "execution_time": 2.25,
+      "body_parts": [
+        "head"
+      ],
+      "movement_roles": [
+        "look down",
+        "look up"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.9,
+          "observation": "head tilted down toward racket"
+        },
+        {
+          "time": 2.7,
+          "observation": "head raised again"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0008",
+      "actor_id": "P1",
+      "actor": "Man in light blue shirt",
+      "kind": "gesture",
+      "activity": "explaining to the camera",
+      "label": "Raises right hand in an open-palm gesture",
+      "brief": "He lifts his right hand with the palm outward again while talking.",
+      "detail": "The right hand rises from the racket to chest height, fingers spread and palm facing outward, then returns to the racket.",
+      "start": 2.7,
+      "end": 3.1,
+      "sequence_group": 1,
+      "execution_time": 2.9,
+      "body_parts": [
+        "right hand"
+      ],
+      "movement_roles": [
+        "raise",
+        "hold"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.9,
+          "observation": "right hand raised, palm outward"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0009",
+      "actor_id": "P2",
+      "actor": "Man in purple shirt",
+      "kind": "motion",
+      "activity": "preparing a second overhead hit",
+      "label": "Raises left hand with shuttlecock and looks up",
+      "brief": "He again lifts his left hand holding a shuttlecock while tilting his head back.",
+      "detail": "Feet set apart, racket held up in the right hand, the left hand rises with the shuttlecock as he watches overhead.",
+      "start": 3.2,
+      "end": 3.6,
+      "sequence_group": 1,
+      "execution_time": 3.4,
+      "body_parts": [
+        "left hand",
+        "head"
+      ],
+      "movement_roles": [
+        "raise",
+        "look"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 3.2,
+          "observation": "left hand raised with shuttlecock"
+        },
+        {
+          "time": 3.4,
+          "observation": "head tilted back, racket up"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0010",
+      "actor_id": "P1",
+      "actor": "Man in light blue shirt",
+      "kind": "motion",
+      "activity": "handling his racket",
+      "label": "Turns the racket with both hands and holds it low",
+      "brief": "He brings both hands to the racket, rotates it, and ends holding it downward in one hand.",
+      "detail": "The racket moves from an upright two-handed grip to being spun and lowered, finishing pointed down at waist height in his right hand.",
+      "start": 3.2,
+      "end": 3.9,
+      "sequence_group": 1,
+      "execution_time": 3.55,
+      "body_parts": [
+        "hands",
+        "racket"
+      ],
+      "movement_roles": [
+        "rotate",
+        "lower"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 3.4,
+          "observation": "both hands on racket"
+        },
+        {
+          "time": 3.7,
+          "observation": "racket held low in right hand"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0011",
+      "actor_id": "P2",
+      "actor": "Man in purple shirt",
+      "kind": "motion",
+      "activity": "hitting a shuttlecock",
+      "label": "Jumps and swings the racket overhead",
+      "brief": "He leaps with the racket extended above his head and swings it down, turning as he lands.",
+      "detail": "The racket rises overhead, both feet leave the ground with the arm fully extended at the peak, and he comes down rotating his body with the racket following through behind him.",
+      "start": 3.7,
+      "end": 4.8,
+      "sequence_group": 1,
+      "execution_time": 4.25,
+      "body_parts": [
+        "arm",
+        "racket",
+        "legs"
+      ],
+      "movement_roles": [
+        "jump",
+        "swing",
+        "land",
+        "turn"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 3.9,
+          "observation": "airborne, racket overhead"
+        },
+        {
+          "time": 4.2,
+          "observation": "arm extended at peak"
+        },
+        {
+          "time": 4.7,
+          "observation": "landed and turning, leg kicked back"
+        }
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0012",
+      "actor_id": "P1",
+      "actor": "Man in light blue shirt",
+      "kind": "gesture",
+      "activity": "explaining to the camera",
+      "label": "Gestures with an open left hand",
+      "brief": "He holds the racket low in his right hand and raises his open left hand while talking.",
+      "detail": "The left hand lifts with the palm turned inward toward his chest and moves slightly as he speaks, then drops back toward the racket.",
+      "start": 4.2,
+      "end": 4.9,
+      "sequence_group": 1,
+      "execution_time": 4.55,
+      "body_parts": [
+        "left hand"
+      ],
+      "movement_roles": [
+        "raise",
+        "hold"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 4.4,
+          "observation": "left hand open near chest"
+        },
+        {
+          "time": 4.7,
+          "observation": "left hand still raised"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0013",
+      "actor_id": "P2",
+      "actor": "Man in purple shirt",
+      "kind": "motion",
+      "activity": "leaving the hitting position",
+      "label": "Walks away toward the bench",
+      "brief": "He turns and walks several steps across the court toward a wooden bench.",
+      "detail": "After landing, he faces away from the camera and walks steadily deeper into the hall, racket in hand, passing behind the foreground man.",
+      "start": 4.9,
+      "end": 6.6,
+      "sequence_group": 1,
+      "execution_time": 5.75,
+      "body_parts": [
+        "legs"
+      ],
+      "movement_roles": [
+        "walk"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 5.2,
+          "observation": "walking away, back to camera"
+        },
+        {
+          "time": 6.4,
+          "observation": "walking in background at right"
+        }
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0014",
+      "actor_id": "P3",
+      "actor": "Man in light blue shirt at right",
+      "kind": "motion",
+      "activity": "entering the scene",
+      "label": "Walks into frame from the right",
+      "brief": "A second light-blue-shirted man enters at the right edge and walks left across the court.",
+      "detail": "He appears at the right side holding a racket low and steps leftward into view behind the foreground man.",
+      "start": 6.7,
+      "end": 7.6,
+      "sequence_group": 1,
+      "execution_time": 7.15,
+      "body_parts": [
+        "legs",
+        "racket"
+      ],
+      "movement_roles": [
+        "enter",
+        "walk"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 6.7,
+          "observation": "partial figure at right edge"
+        },
+        {
+          "time": 7.4,
+          "observation": "walking left in background"
+        }
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0015",
+      "actor_id": "P2",
+      "actor": "Man in purple shirt",
+      "kind": "motion",
+      "activity": "collecting shuttlecocks",
+      "label": "Bends down to pick up a shuttlecock",
+      "brief": "He stoops and reaches with his racket toward a shuttlecock on the floor.",
+      "detail": "From a standing position he bends at the waist, lowers the racket head to the floor near a shuttlecock, and stays bent as the clip ends.",
+      "start": 7.2,
+      "end": 8.2,
+      "sequence_group": 1,
+      "execution_time": 7.7,
+      "body_parts": [
+        "torso",
+        "arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "bend",
+        "reach"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 7.4,
+          "observation": "bent forward, racket at floor"
+        },
+        {
+          "time": 8.2,
+          "observation": "still bent over the floor"
+        }
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0016",
+      "actor_id": "P3",
+      "actor": "Man in light blue shirt at right",
+      "kind": "motion",
+      "activity": "collecting shuttlecocks",
+      "label": "Bends down to pick up a shuttlecock",
+      "brief": "He stoops and reaches his racket toward a shuttlecock on the floor, then stands up.",
+      "detail": "The man on the right bends at the waist with the racket head near the floor beside a shuttlecock, then straightens back to standing.",
+      "start": 7.6,
+      "end": 7.9,
+      "sequence_group": 1,
+      "execution_time": 7.75,
+      "body_parts": [
+        "torso",
+        "racket"
+      ],
+      "movement_roles": [
+        "bend",
+        "stand"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 7.7,
+          "observation": "bent over with racket at floor"
+        },
+        {
+          "time": 7.9,
+          "observation": "standing upright again"
+        }
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0017",
+      "actor_id": "P1",
+      "actor": "Man in light blue shirt",
+      "kind": "gesture",
+      "activity": "explaining to the camera",
+      "label": "Raises right hand with open palm",
+      "brief": "He lifts his open right hand beside his chest while holding the racket low.",
+      "detail": "The right hand rises with fingers spread and palm facing inward as he continues speaking to the camera.",
+      "start": 7.9,
+      "end": 8.2,
+      "sequence_group": 1,
+      "execution_time": 8.05,
+      "body_parts": [
+        "right hand"
+      ],
+      "movement_roles": [
+        "raise"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 8.2,
+          "observation": "right hand open beside chest"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0002",
+      "right_id": "V0006",
+      "evidence": "the foreground man talks while the background player jumps and swings"
+    },
+    {
+      "left_id": "V0003",
+      "right_id": "V0005",
+      "evidence": "the raised open-palm gesture overlaps the shuttlecock raise"
+    },
+    {
+      "left_id": "V0010",
+      "right_id": "V0011",
+      "evidence": "racket turning happens while the player jumps overhead"
+    },
+    {
+      "left_id": "V0013",
+      "right_id": "V0014",
+      "evidence": "the purple-shirted man walks away as the second blue-shirted man enters"
+    },
+    {
+      "left_id": "V0015",
+      "right_id": "V0017",
+      "evidence": "bending to pick up a shuttlecock overlaps the foreground gesture"
+    }
+  ],
+  "uncertainties": [
+    "Exact moment of shuttlecock release in the tosses is not fully resolvable; only the raised left hand with the shuttlecock is visible.",
+    "Whether the foreground man speaks before 0.5s is uncertain; mouth movement is clearly visible only from about 0.5s onward."
+  ]
+}

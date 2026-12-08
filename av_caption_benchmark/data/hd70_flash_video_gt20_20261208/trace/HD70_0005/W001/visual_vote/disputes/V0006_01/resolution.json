@@ -1,0 +1,54 @@
+{
+  "event_id": "V0006",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P1 lifts racket upward re-entering left foreground",
+  "final_observation": "P1 re-enters the left foreground with her racket lifted upward.",
+  "evidence": "Racket head and raised arm visible at the left edge at 4.9 and 5.0 s.",
+  "evidence_times": [
+    4.9,
+    5.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 4.9,
+    "end": 5.3
+  },
+  "folder": "V0006_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0006_01",
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 lifts racket upward re-entering left foreground",
+      "final_observation": "P1 re-enters the left foreground with her racket lifted upward.",
+      "evidence": "Racket head and raised arm visible at the left edge at 4.9 and 5.0 s.",
+      "evidence_times": [
+        4.9,
+        5.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

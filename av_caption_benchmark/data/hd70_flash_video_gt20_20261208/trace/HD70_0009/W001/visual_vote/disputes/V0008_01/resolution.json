@@ -1,0 +1,60 @@
+{
+  "event_id": "V0008",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Right arm moves outward to her right",
+  "final_observation": "In the first part (6.5–6.7 s) the right arm sweeps from a crossed/chest position outward to her right side (viewer's left).",
+  "evidence": "Frames 6.5–6.6 show the right arm crossing the body; 6.7 shows it extended to the viewer's left.",
+  "evidence_times": [
+    6.5,
+    6.6,
+    6.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What is the direction of the right arm in the first part?",
+    "start": 6.5,
+    "end": 6.7,
+    "alternatives": [
+      "extends the right arm forward",
+      "sweeps the right arm across her torso to the left"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0008_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0008_01",
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm moves outward to her right",
+      "final_observation": "In the first part (6.5–6.7 s) the right arm sweeps from a crossed/chest position outward to her right side (viewer's left).",
+      "evidence": "Frames 6.5–6.6 show the right arm crossing the body; 6.7 shows it extended to the viewer's left.",
+      "evidence_times": [
+        6.5,
+        6.6,
+        6.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

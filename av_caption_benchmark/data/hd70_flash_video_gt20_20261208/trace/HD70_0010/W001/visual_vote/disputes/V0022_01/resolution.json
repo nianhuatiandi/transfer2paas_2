@@ -1,0 +1,58 @@
+{
+  "event_id": "V0022",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Comes down with legs passing overhead and lands on knees in forward fold",
+  "final_observation": "She comes down with her legs passing overhead and lands on her knees in a forward-folded position with head down.",
+  "evidence": "Her legs pass over her head as she places her hands on the floor, ultimately landing on her knees with her head facing down.",
+  "evidence_times": [
+    18.0,
+    18.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she land on her knees in a forward-folded position with head down, or does she come down on hands and knees with legs passing overhead?",
+    "start": 17.4,
+    "end": 18.6,
+    "alternatives": [
+      "Trial 1: rolls forward, hands pressing the floor, head dropping, kneeling with torso folded down",
+      "Trial 2: tucks and rolls forward, legs passing overhead, hands reaching the floor, lands on her knees in a forward-folded position"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0022_01",
+  "source_window_seconds": [
+    14.0,
+    23.84
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0022_01",
+      "event_id": "V0022",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Comes down with legs passing overhead and lands on knees in forward fold",
+      "final_observation": "She comes down with her legs passing overhead and lands on her knees in a forward-folded position with head down.",
+      "evidence": "Her legs pass over her head as she places her hands on the floor, ultimately landing on her knees with her head facing down.",
+      "evidence_times": [
+        18.0,
+        18.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

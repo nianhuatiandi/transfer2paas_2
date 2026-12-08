@@ -1,0 +1,54 @@
+{
+  "event_id": "V0034",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Purple girl exits frame left",
+  "final_observation": "P1 descends from the inverted position and travels leftward until she leaves the frame.",
+  "evidence": "Partially visible at the left edge at 13.6 and gone from the frame by 13.9.",
+  "evidence_times": [
+    13.6,
+    13.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 13.511,
+    "end": 14.110999999999999
+  },
+  "folder": "V0034_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0034_01",
+      "event_id": "V0034",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Purple girl exits frame left",
+      "final_observation": "P1 descends from the inverted position and travels leftward until she leaves the frame.",
+      "evidence": "Partially visible at the left edge at 13.6 and gone from the frame by 13.9.",
+      "evidence_times": [
+        13.6,
+        13.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

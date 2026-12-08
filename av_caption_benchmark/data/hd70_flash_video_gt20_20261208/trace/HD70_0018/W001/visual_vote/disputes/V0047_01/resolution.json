@@ -1,0 +1,56 @@
+{
+  "event_id": "V0047",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Left arm thrusts forward while right stays at chest",
+  "final_observation": "The left arm thrusts forward while the right stays at the chest.",
+  "evidence": "At local 3.5-3.7s (processing 17.5-17.7s) the left arm is extended forward with open hand while the right arm is held at the chest.",
+  "evidence_times": [
+    17.5,
+    17.6,
+    17.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 17.5,
+    "end": 17.8
+  },
+  "folder": "V0047_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0047_01",
+      "event_id": "V0047",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Left arm thrusts forward while right stays at chest",
+      "final_observation": "The left arm thrusts forward while the right stays at the chest.",
+      "evidence": "At local 3.5-3.7s (processing 17.5-17.7s) the left arm is extended forward with open hand while the right arm is held at the chest.",
+      "evidence_times": [
+        17.5,
+        17.6,
+        17.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

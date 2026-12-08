@@ -1,0 +1,354 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot"
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Man with short dark hair, red t-shirt, black shorts, barefoot",
+      "kind": "motion",
+      "activity": "Solo fitness demonstration in a gym",
+      "label": "Rotating body from back-to-camera to a left-facing stance",
+      "brief": "The man pivots from facing away from the camera to a left profile while drawing his arms in.",
+      "detail": "At the start he stands with his back to the camera, feet apart and both arms stretched forward/outward. He then rotates his torso and feet to his left until he is in a left-side profile, with his hands coming together in front of his chest.",
+      "start": 0.0,
+      "end": 0.5,
+      "sequence_group": 1,
+      "execution_time": 0.25,
+      "body_parts": [
+        "torso",
+        "feet",
+        "arms"
+      ],
+      "movement_roles": [
+        "pivot",
+        "reorient"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Back to camera, arms extended forward, feet apart"
+        },
+        {
+          "time": 0.2,
+          "observation": "Mid-rotation, body turning toward left profile"
+        },
+        {
+          "time": 0.5,
+          "observation": "Left profile facing, hands together at chest"
+        }
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Man with short dark hair, red t-shirt, black shorts, barefoot",
+      "kind": "gesture",
+      "activity": "Solo fitness demonstration in a gym",
+      "label": "Raising both hands into a face guard",
+      "brief": "From hands together at the chest he lifts both hands up beside his face into a guard.",
+      "detail": "He begins in a left profile with hands clasped at chest height and knees slightly bent. He then raises both hands upward until they sit near his face/chin, holding this guard while shifting his weight between his feet.",
+      "start": 0.5,
+      "end": 1.5,
+      "sequence_group": 2,
+      "execution_time": 1.0,
+      "body_parts": [
+        "hands",
+        "arms"
+      ],
+      "movement_roles": [
+        "raise",
+        "guard"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.5,
+          "observation": "Hands together at chest in profile"
+        },
+        {
+          "time": 0.9,
+          "observation": "Hands raised near face, guard position"
+        },
+        {
+          "time": 1.5,
+          "observation": "Hands held up beside head"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Man with short dark hair, red t-shirt, black shorts, barefoot",
+      "kind": "motion",
+      "activity": "Solo fitness demonstration in a gym",
+      "label": "First forward leg kick",
+      "brief": "He lifts one leg and extends it forward and upward while keeping his hands raised.",
+      "detail": "From the guard stance he raises his hands overhead, then lifts one knee and snaps that leg out to a near-horizontal forward extension, the opposite foot remaining planted. He then bends the kicking leg to bring it back toward the ground.",
+      "start": 1.7,
+      "end": 2.5,
+      "sequence_group": 3,
+      "execution_time": 2.1,
+      "body_parts": [
+        "leg",
+        "foot",
+        "hands"
+      ],
+      "movement_roles": [
+        "kick",
+        "balance"
+      ],
+      "phases": [
+        "knee lift",
+        "leg extension",
+        "leg retraction"
+      ],
+      "evidence_frames": [
+        {
+          "time": 1.7,
+          "observation": "Hands overhead, weight on one leg"
+        },
+        {
+          "time": 1.9,
+          "observation": "One knee raised in front"
+        },
+        {
+          "time": 2.1,
+          "observation": "Leg extended forward and up"
+        },
+        {
+          "time": 2.5,
+          "observation": "Kicking leg bending back down"
+        }
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P1",
+      "actor": "Man with short dark hair, red t-shirt, black shorts, barefoot",
+      "kind": "motion",
+      "activity": "Solo fitness demonstration in a gym",
+      "label": "Second forward leg kick (opposite leg)",
+      "brief": "After landing, he lifts the other leg and extends it forward and upward.",
+      "detail": "He lands the first kick and re-raises his hands, then lifts the opposite knee and extends that leg forward and up to a near-horizontal line, the previously kicking foot now planted as support. He then draws the leg back down.",
+      "start": 2.9,
+      "end": 3.5,
+      "sequence_group": 4,
+      "execution_time": 3.2,
+      "body_parts": [
+        "leg",
+        "foot",
+        "hands"
+      ],
+      "movement_roles": [
+        "kick",
+        "balance"
+      ],
+      "phases": [
+        "knee lift",
+        "leg extension",
+        "leg retraction"
+      ],
+      "evidence_frames": [
+        {
+          "time": 2.9,
+          "observation": "One knee raised, hands up"
+        },
+        {
+          "time": 3.1,
+          "observation": "Leg extended forward and up"
+        },
+        {
+          "time": 3.5,
+          "observation": "Kicking leg bending back down"
+        }
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P1",
+      "actor": "Man with short dark hair, red t-shirt, black shorts, barefoot",
+      "kind": "motion",
+      "activity": "Solo fitness demonstration in a gym",
+      "label": "Third forward leg kick",
+      "brief": "He again lifts one leg and snaps it out forward and upward.",
+      "detail": "From the guard he raises his hands, lifts one knee, and extends that leg forward and up to a near-horizontal position with the other foot planted, then bends the kicking leg back toward the floor.",
+      "start": 3.9,
+      "end": 4.5,
+      "sequence_group": 5,
+      "execution_time": 4.2,
+      "body_parts": [
+        "leg",
+        "foot",
+        "hands"
+      ],
+      "movement_roles": [
+        "kick",
+        "balance"
+      ],
+      "phases": [
+        "knee lift",
+        "leg extension",
+        "leg retraction"
+      ],
+      "evidence_frames": [
+        {
+          "time": 3.9,
+          "observation": "One knee raised, hands up"
+        },
+        {
+          "time": 4.1,
+          "observation": "Leg extending forward"
+        },
+        {
+          "time": 4.5,
+          "observation": "Kicking leg bending back down"
+        }
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0006",
+      "actor_id": "P1",
+      "actor": "Man with short dark hair, red t-shirt, black shorts, barefoot",
+      "kind": "motion",
+      "activity": "Solo fitness demonstration in a gym",
+      "label": "Fourth forward leg kick (opposite leg)",
+      "brief": "He lifts the other leg and extends it forward and upward once more.",
+      "detail": "After landing, he raises his hands and lifts the opposite knee, extending that leg forward and up to a near-horizontal line with the other foot as support, then draws the leg back down as his body begins to turn.",
+      "start": 4.9,
+      "end": 5.5,
+      "sequence_group": 6,
+      "execution_time": 5.2,
+      "body_parts": [
+        "leg",
+        "foot",
+        "hands"
+      ],
+      "movement_roles": [
+        "kick",
+        "balance"
+      ],
+      "phases": [
+        "knee lift",
+        "leg extension",
+        "leg retraction"
+      ],
+      "evidence_frames": [
+        {
+          "time": 4.9,
+          "observation": "One knee raised, body turning"
+        },
+        {
+          "time": 5.1,
+          "observation": "Leg extending forward"
+        },
+        {
+          "time": 5.5,
+          "observation": "Kicking leg bending back down"
+        }
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0007",
+      "actor_id": "P1",
+      "actor": "Man with short dark hair, red t-shirt, black shorts, barefoot",
+      "kind": "motion",
+      "activity": "Solo fitness demonstration in a gym",
+      "label": "Turning to face the camera",
+      "brief": "He rotates from a left profile to face the camera directly.",
+      "detail": "After the last kick he lands and pivots his body so that his front, previously angled away, now faces the camera, bringing his hands up into a guard in front of his chest.",
+      "start": 5.7,
+      "end": 6.1,
+      "sequence_group": 7,
+      "execution_time": 5.9,
+      "body_parts": [
+        "torso",
+        "feet",
+        "hands"
+      ],
+      "movement_roles": [
+        "pivot",
+        "reorient"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 5.7,
+          "observation": "Body rotating toward camera"
+        },
+        {
+          "time": 5.9,
+          "observation": "Front increasingly visible, hands rising"
+        },
+        {
+          "time": 6.1,
+          "observation": "Facing camera in guard stance"
+        }
+      ],
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0008",
+      "actor_id": "P1",
+      "actor": "Man with short dark hair, red t-shirt, black shorts, barefoot",
+      "kind": "state",
+      "activity": "Solo fitness demonstration in a gym",
+      "label": "Holding a facing-camera guard stance",
+      "brief": "He maintains a front-facing fighting guard with hands near his face while lightly bouncing.",
+      "detail": "Facing the camera, he keeps both hands raised beside his chin, elbows tucked, knees slightly bent and feet apart, shifting his weight with small bounces/step adjustments and holding this posture through the end of the clip.",
+      "start": 6.1,
+      "end": 7.9,
+      "sequence_group": 8,
+      "execution_time": 7.0,
+      "body_parts": [
+        "hands",
+        "arms",
+        "legs"
+      ],
+      "movement_roles": [
+        "guard",
+        "balance"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 6.3,
+          "observation": "Facing camera, hands at chin, slight bounce"
+        },
+        {
+          "time": 7.1,
+          "observation": "Guard held, weight shifting"
+        },
+        {
+          "time": 7.9,
+          "observation": "Still facing camera in guard"
+        }
+      ],
+      "posture": "standing",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [],
+  "uncertainties": [
+    "Exact left/right identification of the kicking leg in each kick is not reliably resolvable from the profile views; kicks are described by the visible change of support foot and forward extension rather than by a named leg.",
+    "The shirt text 'WORK TRAIN FIGHT' is a static garment attribute, not a title card, so no visible_text was recorded."
+  ]
+}

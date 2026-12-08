@@ -1,0 +1,98 @@
+{
+  "audio_reviews": [
+    {
+      "audio_id": "A0001",
+      "association_status": "scene_context",
+      "source_status": "offscreen",
+      "evidence": "Continuous low-volume ambient electronic instrumental music plays throughout the clip, providing background atmosphere without being produced by any visible action.",
+      "actions": []
+    },
+    {
+      "audio_id": "A0002",
+      "association_status": "action_linked",
+      "source_status": "visible",
+      "evidence": "The male instructor speaks while demonstrating capoeira movements; his mouth moves in sync with the audio as he counts and names techniques like 'queixada' and 'ginga'.",
+      "actions": [
+        {
+          "visual_id": "V0001",
+          "start": 0.0,
+          "end": 4.0,
+          "action": "The center man performs a rocking step (ginga) with alternating arm positions.",
+          "role": "concurrent",
+          "timing_conflict": false
+        },
+        {
+          "visual_id": "V0004",
+          "start": 4.0,
+          "end": 5.0,
+          "action": "The center man pivots into a side stance.",
+          "role": "concurrent",
+          "timing_conflict": false
+        },
+        {
+          "visual_id": "V0007",
+          "start": 4.8,
+          "end": 6.0,
+          "action": "The center man executes a high kick (queixada).",
+          "role": "concurrent",
+          "timing_conflict": false
+        },
+        {
+          "visual_id": "V0010",
+          "start": 5.8,
+          "end": 9.5,
+          "action": "The center man resumes the rocking step (ginga).",
+          "role": "concurrent",
+          "timing_conflict": false
+        },
+        {
+          "visual_id": "V0013",
+          "start": 9.3,
+          "end": 10.5,
+          "action": "The center man performs a second pivot into a wide stance.",
+          "role": "concurrent",
+          "timing_conflict": false
+        },
+        {
+          "visual_id": "V0016",
+          "start": 10.2,
+          "end": 11.5,
+          "action": "The center man executes a second high kick (queixada).",
+          "role": "concurrent",
+          "timing_conflict": false
+        },
+        {
+          "visual_id": "V0019",
+          "start": 11.2,
+          "end": 13.0,
+          "action": "The center man performs a third rocking segment before rising.",
+          "role": "concurrent",
+          "timing_conflict": false
+        }
+      ]
+    },
+    {
+      "audio_id": "A0003",
+      "association_status": "unresolved",
+      "source_status": "visible",
+      "evidence": "Rhythmic scuffing sounds are heard during the movement demonstration, but the performers are visibly barefoot on a smooth white floor, creating a direct contradiction with the described footwear friction.",
+      "actions": []
+    },
+    {
+      "audio_id": "A0004",
+      "association_status": "action_linked",
+      "source_status": "visible",
+      "evidence": "The male instructor stands facing the camera and speaks continuously, explaining the next demonstration steps; his lip movements match the audio track perfectly.",
+      "actions": [
+        {
+          "visual_id": "V0028",
+          "start": 14.5145,
+          "end": 20.9145,
+          "action": "The center man stands still and speaks directly to the camera, gesturing slightly with his hands.",
+          "role": "sound_source",
+          "timing_conflict": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Man with short dark hair wearing a red short-sleeved T-shirt and black pants, in a gym with brick walls, dumbbells and hanging boxing gloves."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Man in red T-shirt",
+      "kind": "motion",
+      "activity": "Shadow boxing",
+      "label": "Draws right fist back from an extended punch",
+      "brief": "The man's right arm, fully extended forward at the start, bends back so the right fist returns to his face.",
+      "detail": "At the opening frame the man's right arm is stretched straight forward at shoulder height with a closed fist while his left fist is held at his chin; within the next fraction of a second the right elbow bends and the right fist travels back to rest beside his face, joining the left fist in a guard.",
+      "start": 0,
+      "end": 0.15,
+      "sequence_group": 1,
+      "execution_time": 0.07,
+      "body_parts": [
+        "right arm",
+        "right fist",
+        "left fist"
+      ],
+      "movement_roles": [
+        "retracting striking arm"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Right arm fully extended forward with closed fist; left fist at chin."
+        },
+        {
+          "time": 0.1,
+          "observation": "Right arm bent, fist returned near the face alongside the left fist."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Man in red T-shirt",
+      "kind": "state",
+      "activity": "Shadow boxing",
+      "label": "Holds a two-fist guard at the face",
+      "brief": "The man keeps both fists raised close to his face in a boxing guard posture with only slight shifting.",
+      "detail": "Standing in profile facing right, the man holds both fists clenched and raised near his chin/face with the forearms roughly vertical, maintaining this guard posture across the interval with minor up-and-down movement of the hands and small torso shifts.",
+      "start": 0.15,
+      "end": 3.0,
+      "sequence_group": 1,
+      "execution_time": 1.5,
+      "body_parts": [
+        "both arms",
+        "both fists",
+        "head"
+      ],
+      "movement_roles": [
+        "defensive posture"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.3,
+          "observation": "Both fists held together near the face."
+        },
+        {
+          "time": 1.0,
+          "observation": "Both fists still raised at the chin in guard."
+        },
+        {
+          "time": 2.0,
+          "observation": "Both fists held near the face, forearms vertical."
+        },
+        {
+          "time": 2.9,
+          "observation": "Both fists remain raised at the face after the leg movement."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Man in red T-shirt",
+      "kind": "motion",
+      "activity": "Shadow boxing",
+      "label": "Raises right knee toward the chest",
+      "brief": "While keeping both fists at his face, the man lifts his right leg so the knee rises high toward the torso.",
+      "detail": "With both fists held at the face, the man bends his right hip and knee, lifting the right thigh upward so the knee rises toward the chest, reaching a high knee position near the upper torso before the leg begins to come down.",
+      "start": 2.2,
+      "end": 2.55,
+      "sequence_group": 2,
+      "execution_time": 2.4,
+      "body_parts": [
+        "right leg",
+        "right knee",
+        "both fists"
+      ],
+      "movement_roles": [
+        "lifting leg"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.2,
+          "observation": "Fists at face, right leg still low."
+        },
+        {
+          "time": 2.4,
+          "observation": "Right knee lifted high toward the chest, fists at face."
+        },
+        {
+          "time": 2.5,
+          "observation": "Right knee held high near the torso."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P1",
+      "actor": "Man in red T-shirt",
+      "kind": "motion",
+      "activity": "Shadow boxing",
+      "label": "Lowers right leg back to standing",
+      "brief": "The man brings the raised right knee back down to the floor while keeping his fists at his face.",
+      "detail": "From the high-knee position the man extends the right leg downward, returning the foot to the floor and resuming the upright stance, with both fists remaining raised at the face throughout.",
+      "start": 2.55,
+      "end": 2.8,
+      "sequence_group": 3,
+      "execution_time": 2.65,
+      "body_parts": [
+        "right leg",
+        "both fists"
+      ],
+      "movement_roles": [
+        "returning leg"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.6,
+          "observation": "Right knee lowering back toward the floor."
+        },
+        {
+          "time": 2.7,
+          "observation": "Right leg returned down; fists still at face."
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0002",
+      "right_id": "V0003",
+      "evidence": "Both fists remain held at the face while the right knee is raised."
+    },
+    {
+      "left_id": "V0002",
+      "right_id": "V0004",
+      "evidence": "Both fists remain held at the face while the right leg is lowered."
+    }
+  ],
+  "uncertainties": [
+    "The forward extension phase of the opening punch occurs before the excerpt begins, so only the retraction of the right fist is directly visible.",
+    "Small continuous hand bobbing within the guard state is not resolvable into distinct repeated actions."
+  ]
+}

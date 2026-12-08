@@ -1,0 +1,62 @@
+{
+  "event_id": "V0013",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Holds white shuttlecock in hand before serve swing",
+  "final_observation": "Before swinging to serve, P1 is seen holding a white shuttlecock pinched in her hand at chest height while bringing the racket down and forward; the shuttle then appears just off her hand as the swing begins.",
+  "evidence": "At processing ~13.3-13.5 s (excerpt-local ~6.3-6.5 s) a small white shuttlecock is visible gripped in P1's non-racket hand near her chest while she lowers the racket; by ~13.6-13.9 s the white shuttle is seen airborne just in front of the racket head as she swings, confirming it was held and then released.",
+  "evidence_times": [
+    13.4,
+    13.5,
+    13.6,
+    13.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is P1 holding a white shuttlecock pinched in her raised hand before the swing?",
+    "start": 13.4,
+    "end": 13.6,
+    "alternatives": [
+      "P1 stands with a white shuttlecock pinched in the raised hand and the racket drawn back to the side (trial 1).",
+      "P1 lowers the racket behind her and sweeps forward; holding the shuttle is not mentioned (trial 2)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0013_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Holds white shuttlecock in hand before serve swing",
+      "final_observation": "Before swinging to serve, P1 is seen holding a white shuttlecock pinched in her hand at chest height while bringing the racket down and forward; the shuttle then appears just off her hand as the swing begins.",
+      "evidence": "At processing ~13.3-13.5 s (excerpt-local ~6.3-6.5 s) a small white shuttlecock is visible gripped in P1's non-racket hand near her chest while she lowers the racket; by ~13.6-13.9 s the white shuttle is seen airborne just in front of the racket head as she swings, confirming it was held and then released.",
+      "evidence_times": [
+        13.4,
+        13.5,
+        13.6,
+        13.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

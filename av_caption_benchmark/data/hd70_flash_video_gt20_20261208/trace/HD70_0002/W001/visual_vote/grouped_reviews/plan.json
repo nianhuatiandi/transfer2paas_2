@@ -1,0 +1,823 @@
+{
+  "model": "qwen3.8-flash",
+  "source_sha256": "af182e41342afb783425cedf27495b26d6d906e08af2a3d81285c7bdcda1a819",
+  "duration": 23.982291666666665,
+  "max_seconds": 10,
+  "fps": 10,
+  "overlap_seconds": 3,
+  "windows": [
+    {
+      "id": "G001",
+      "start": 0.0,
+      "end": 10.0,
+      "issues": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0001",
+            "actor_id": "C001-P1",
+            "actor": "Man with dark hair and a mustache, purple short-sleeve shirt, black track pants, holding a badminton racket (close-up shot).",
+            "kind": "state",
+            "start": 0.0,
+            "end": 0.08
+          },
+          "disputed_point": {
+            "question": "Which direction is the man's gaze at the start?",
+            "start": 0.0,
+            "end": 0.08
+          },
+          "review_scope": {
+            "start": 0.0,
+            "end": 0.08
+          }
+        },
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0003",
+            "actor_id": "C001-P1",
+            "actor": "Man with dark hair and a mustache, purple short-sleeve shirt, black track pants, holding a badminton racket (close-up shot).",
+            "kind": "motion",
+            "start": 1.4,
+            "end": 1.8
+          },
+          "disputed_point": {
+            "question": "Does the man leave the ground during the overhead swing?",
+            "start": 1.4,
+            "end": 1.8
+          },
+          "review_scope": {
+            "start": 1.4,
+            "end": 1.8
+          }
+        },
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0004",
+            "actor_id": "C001-P1",
+            "actor": "Man with dark hair and a mustache, purple short-sleeve shirt, black track pants, holding a badminton racket (close-up shot).",
+            "kind": "state",
+            "start": 2.1,
+            "end": 2.6,
+            "proposed_action": "The man returns to the floor and stands with arms lowered, gaze still following upward."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 2.1,
+            "end": 2.6
+          },
+          "review_scope": {
+            "start": 2.1,
+            "end": 2.6
+          }
+        },
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0006",
+            "actor_id": "C001-P1",
+            "actor": "Man with dark hair and a mustache, purple short-sleeve shirt, black track pants, holding a badminton racket (close-up shot).",
+            "kind": "motion",
+            "start": 4.0,
+            "end": 4.2
+          },
+          "disputed_point": {
+            "question": "Does the man leave the ground during the second overhead swing?",
+            "start": 4.0,
+            "end": 4.2
+          },
+          "review_scope": {
+            "start": 4.0,
+            "end": 4.2
+          }
+        },
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "actor_id": "C001-P4",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0009",
+            "actor_id": "C001-P4",
+            "actor": "Man in light-blue shirt and dark pants on the right side of the wide shot, beside a black shuttle basket.",
+            "kind": "motion",
+            "start": 5.0,
+            "end": 5.4
+          },
+          "disputed_point": {
+            "question": "What color is the shirt of the right-side player?",
+            "start": 5.0,
+            "end": 5.4
+          },
+          "review_scope": {
+            "start": 5.0,
+            "end": 5.4
+          }
+        },
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "actor_id": "C001-P2",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0011",
+            "actor_id": "C001-P2",
+            "actor": "Man in purple shirt and dark pants on the far left of the wide court shot, holding a racket.",
+            "kind": "motion",
+            "start": 5.8,
+            "end": 6.3
+          },
+          "disputed_point": {
+            "question": "Is a shuttlecock visible high in the air nearby during the jump?",
+            "start": 5.8,
+            "end": 6.3
+          },
+          "review_scope": {
+            "start": 5.8,
+            "end": 6.3
+          }
+        },
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "actor_id": "C001-P2",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0012",
+            "actor_id": "C001-P2",
+            "actor": "Man in purple shirt and dark pants on the far left of the wide court shot, holding a racket.",
+            "kind": "state",
+            "start": 6.7,
+            "end": 7.0,
+            "proposed_action": "The left-side man stands with the racket lowered after his swing."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 6.7,
+            "end": 7.0
+          },
+          "review_scope": {
+            "start": 6.7,
+            "end": 7.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "G003",
+      "start": 14.0,
+      "end": 23.982292,
+      "issues": [
+        {
+          "issue_id": "V0025_01",
+          "event_id": "V0025",
+          "actor_id": "C003-P2",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0025",
+            "actor_id": "C003-P2",
+            "actor": "Man in the background wearing a purple t-shirt, dark pants and white shoes, holding a badminton racket",
+            "kind": "motion",
+            "start": 16.024041666666665,
+            "end": 16.524041666666665,
+            "proposed_action": "He takes a few steps and spreads his feet apart while watching upward."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 16.024041666666665,
+            "end": 16.524041666666665
+          },
+          "review_scope": {
+            "start": 16.024041666666665,
+            "end": 16.524041666666665
+          }
+        },
+        {
+          "issue_id": "V0027_01",
+          "event_id": "V0027",
+          "actor_id": "C003-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0027",
+            "actor_id": "C003-P1",
+            "actor": "Man in the foreground wearing a light blue short-sleeved shirt over black long sleeves and black shorts with white stripes, holding a badminton racket",
+            "kind": "motion",
+            "start": 16.524041666666665,
+            "end": 16.824041666666666,
+            "proposed_action": "The speaker turns his head from the other player to face the camera."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 16.524041666666665,
+            "end": 16.824041666666666
+          },
+          "review_scope": {
+            "start": 16.524041666666665,
+            "end": 16.824041666666666
+          }
+        },
+        {
+          "issue_id": "V0028_01",
+          "event_id": "V0028",
+          "actor_id": "C003-P2",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0028",
+            "actor_id": "C003-P2",
+            "actor": "Man in the background wearing a purple t-shirt, dark pants and white shoes, holding a badminton racket",
+            "kind": "motion",
+            "start": 16.624041666666667,
+            "end": 17.024041666666665
+          },
+          "disputed_point": {
+            "question": "Is a shuttlecock visible in the raised left hand during the preparation?",
+            "start": 16.624041666666667,
+            "end": 17.024041666666665
+          },
+          "review_scope": {
+            "start": 16.624041666666667,
+            "end": 17.024041666666665
+          }
+        },
+        {
+          "issue_id": "V0030_01",
+          "event_id": "V0030",
+          "actor_id": "C003-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0030",
+            "actor_id": "C003-P1",
+            "actor": "Man in the foreground wearing a light blue short-sleeved shirt over black long sleeves and black shorts with white stripes, holding a badminton racket",
+            "kind": "gesture",
+            "start": 16.724041666666665,
+            "end": 17.424041666666668,
+            "proposed_action": "The speaker repeatedly raises and moves his free open hand while holding the racket."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 16.724041666666665,
+            "end": 17.424041666666668
+          },
+          "review_scope": {
+            "start": 16.724041666666665,
+            "end": 17.424041666666668
+          }
+        },
+        {
+          "issue_id": "V0031_01",
+          "event_id": "V0031",
+          "actor_id": "C003-P2",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0031",
+            "actor_id": "C003-P2",
+            "actor": "Man in the background wearing a purple t-shirt, dark pants and white shoes, holding a badminton racket",
+            "kind": "motion",
+            "start": 17.124041666666667,
+            "end": 18.224041666666665
+          },
+          "disputed_point": {
+            "question": "Does a shuttlecock fly away to the right after the jump swing?",
+            "start": 17.124041666666667,
+            "end": 18.224041666666665
+          },
+          "review_scope": {
+            "start": 17.124041666666667,
+            "end": 18.224041666666665
+          }
+        },
+        {
+          "issue_id": "V0031_02",
+          "event_id": "V0031",
+          "actor_id": "C003-P2",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0031",
+            "actor_id": "C003-P2",
+            "actor": "Man in the background wearing a purple t-shirt, dark pants and white shoes, holding a badminton racket",
+            "kind": "motion",
+            "start": 17.124041666666667,
+            "end": 18.224041666666665
+          },
+          "disputed_point": {
+            "question": "Does one leg kick up upon landing?",
+            "start": 17.124041666666667,
+            "end": 18.224041666666665
+          },
+          "review_scope": {
+            "start": 17.124041666666667,
+            "end": 18.224041666666665
+          }
+        },
+        {
+          "issue_id": "V0032_01",
+          "event_id": "V0032",
+          "actor_id": "C003-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0032",
+            "actor_id": "C003-P1",
+            "actor": "Man in the foreground wearing a light blue short-sleeved shirt over black long sleeves and black shorts with white stripes, holding a badminton racket",
+            "kind": "gesture",
+            "start": 17.624041666666667,
+            "end": 18.324041666666666,
+            "proposed_action": "He lowers his head to glance at the racket held in front of him, then looks back up."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 17.624041666666667,
+            "end": 18.324041666666666
+          },
+          "review_scope": {
+            "start": 17.624041666666667,
+            "end": 18.324041666666666
+          }
+        },
+        {
+          "issue_id": "V0033_01",
+          "event_id": "V0033",
+          "actor_id": "C003-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0033",
+            "actor_id": "C003-P1",
+            "actor": "Man in the foreground wearing a light blue short-sleeved shirt over black long sleeves and black shorts with white stripes, holding a badminton racket",
+            "kind": "gesture",
+            "start": 18.424041666666668,
+            "end": 18.824041666666666,
+            "proposed_action": "He lifts his right hand with the palm outward again while talking."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 18.424041666666668,
+            "end": 18.824041666666666
+          },
+          "review_scope": {
+            "start": 18.424041666666668,
+            "end": 18.824041666666666
+          }
+        },
+        {
+          "issue_id": "V0034_01",
+          "event_id": "V0034",
+          "actor_id": "C003-P2",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0034",
+            "actor_id": "C003-P2",
+            "actor": "Man in the background wearing a purple t-shirt, dark pants and white shoes, holding a badminton racket",
+            "kind": "motion",
+            "start": 18.924041666666668,
+            "end": 19.324041666666666
+          },
+          "disputed_point": {
+            "question": "Is a shuttlecock visible in the raised left hand during the second preparation?",
+            "start": 18.924041666666668,
+            "end": 19.324041666666666
+          },
+          "review_scope": {
+            "start": 18.924041666666668,
+            "end": 19.324041666666666
+          }
+        },
+        {
+          "issue_id": "V0036_01",
+          "event_id": "V0036",
+          "actor_id": "C003-P2",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0036",
+            "actor_id": "C003-P2",
+            "actor": "Man in the background wearing a purple t-shirt, dark pants and white shoes, holding a badminton racket",
+            "kind": "motion",
+            "start": 19.424041666666668,
+            "end": 20.224041666666665
+          },
+          "disputed_point": {
+            "question": "Does a shuttlecock fly off to the right after the second jump swing?",
+            "start": 19.424041666666668,
+            "end": 20.224041666666665
+          },
+          "review_scope": {
+            "start": 19.424041666666668,
+            "end": 20.224041666666665
+          }
+        },
+        {
+          "issue_id": "V0036_02",
+          "event_id": "V0036",
+          "actor_id": "C003-P2",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0036",
+            "actor_id": "C003-P2",
+            "actor": "Man in the background wearing a purple t-shirt, dark pants and white shoes, holding a badminton racket",
+            "kind": "motion",
+            "start": 19.424041666666668,
+            "end": 20.224041666666665
+          },
+          "disputed_point": {
+            "question": "Does one leg extend behind him upon landing?",
+            "start": 19.424041666666668,
+            "end": 20.224041666666665
+          },
+          "review_scope": {
+            "start": 19.424041666666668,
+            "end": 20.224041666666665
+          }
+        },
+        {
+          "issue_id": "V0037_01",
+          "event_id": "V0037",
+          "actor_id": "C003-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0037",
+            "actor_id": "C003-P1",
+            "actor": "Man in the foreground wearing a light blue short-sleeved shirt over black long sleeves and black shorts with white stripes, holding a badminton racket",
+            "kind": "gesture",
+            "start": 19.924041666666668,
+            "end": 20.224041666666665
+          },
+          "disputed_point": {
+            "question": "How many hands are raised in the gesture during this interval?",
+            "start": 19.924041666666668,
+            "end": 20.224041666666665
+          },
+          "review_scope": {
+            "start": 19.924041666666668,
+            "end": 20.224041666666665
+          }
+        },
+        {
+          "issue_id": "V0038_01",
+          "event_id": "V0038",
+          "actor_id": "C003-P2",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0038",
+            "actor_id": "C003-P2",
+            "actor": "Man in the background wearing a purple t-shirt, dark pants and white shoes, holding a badminton racket",
+            "kind": "motion",
+            "start": 20.624041666666667,
+            "end": 22.324041666666666
+          },
+          "disputed_point": {
+            "question": "Does the man walk laterally across the background after turning away?",
+            "start": 20.624041666666667,
+            "end": 22.324041666666666
+          },
+          "review_scope": {
+            "start": 20.624041666666667,
+            "end": 22.324041666666666
+          }
+        },
+        {
+          "issue_id": "V0039_01",
+          "event_id": "V0039",
+          "actor_id": "C003-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0039",
+            "actor_id": "C003-P1",
+            "actor": "Man in the foreground wearing a light blue short-sleeved shirt over black long sleeves and black shorts with white stripes, holding a badminton racket",
+            "kind": "motion",
+            "start": 20.924041666666668,
+            "end": 21.324041666666666,
+            "proposed_action": "The speaker twirls the racket by its shaft in his hand."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 20.924041666666668,
+            "end": 21.324041666666666
+          },
+          "review_scope": {
+            "start": 20.924041666666668,
+            "end": 21.324041666666666
+          }
+        },
+        {
+          "issue_id": "V0040_01",
+          "event_id": "V0040",
+          "actor_id": "C003-P2",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0040",
+            "actor_id": "C003-P2",
+            "actor": "Man in the background wearing a purple t-shirt, dark pants and white shoes, holding a badminton racket",
+            "kind": "motion",
+            "start": 21.424041666666668,
+            "end": 22.324041666666666,
+            "proposed_action": "The man in purple walks from left to right behind the speaker."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 21.424041666666668,
+            "end": 22.324041666666666
+          },
+          "review_scope": {
+            "start": 21.424041666666668,
+            "end": 22.324041666666666
+          }
+        },
+        {
+          "issue_id": "V0043_01",
+          "event_id": "V0043",
+          "actor_id": "C003-P3",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0043",
+            "actor_id": "C003-P3",
+            "actor": "Man entering at the right side wearing a light blue shirt and dark pants, holding a racket",
+            "kind": "motion",
+            "start": 23.324041666666666,
+            "end": 23.624041666666667
+          },
+          "disputed_point": {
+            "question": "Does the third person straighten back to standing after bending, or remain bent?",
+            "start": 23.324041666666666,
+            "end": 23.624041666666667
+          },
+          "review_scope": {
+            "start": 23.324041666666666,
+            "end": 23.624041666666667
+          }
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "issue_id": "V0001_01",
+      "fragment_id": "V0001_01",
+      "window_id": "G001",
+      "review_scope": [
+        0.0,
+        0.08
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0003_01",
+      "fragment_id": "V0003_01",
+      "window_id": "G001",
+      "review_scope": [
+        1.4,
+        1.8
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0004_01",
+      "fragment_id": "V0004_01",
+      "window_id": "G001",
+      "review_scope": [
+        2.1,
+        2.6
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0006_01",
+      "fragment_id": "V0006_01",
+      "window_id": "G001",
+      "review_scope": [
+        4.0,
+        4.2
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0009_01",
+      "fragment_id": "V0009_01",
+      "window_id": "G001",
+      "review_scope": [
+        5.0,
+        5.4
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0011_01",
+      "fragment_id": "V0011_01",
+      "window_id": "G001",
+      "review_scope": [
+        5.8,
+        6.3
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0012_01",
+      "fragment_id": "V0012_01",
+      "window_id": "G001",
+      "review_scope": [
+        6.7,
+        7.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0025_01",
+      "fragment_id": "V0025_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.024041666666665,
+        16.524041666666665
+      ],
+      "missing_left_context_seconds": 0.9759583333333346,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0027_01",
+      "fragment_id": "V0027_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.524041666666665,
+        16.824041666666666
+      ],
+      "missing_left_context_seconds": 0.4759583333333346,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0028_01",
+      "fragment_id": "V0028_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.624041666666667,
+        17.024041666666665
+      ],
+      "missing_left_context_seconds": 0.3759583333333332,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0030_01",
+      "fragment_id": "V0030_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.724041666666665,
+        17.424041666666668
+      ],
+      "missing_left_context_seconds": 0.2759583333333353,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0031_01",
+      "fragment_id": "V0031_01",
+      "window_id": "G003",
+      "review_scope": [
+        17.124041666666667,
+        18.224041666666665
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0031_02",
+      "fragment_id": "V0031_02",
+      "window_id": "G003",
+      "review_scope": [
+        17.124041666666667,
+        18.224041666666665
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0032_01",
+      "fragment_id": "V0032_01",
+      "window_id": "G003",
+      "review_scope": [
+        17.624041666666667,
+        18.324041666666666
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0033_01",
+      "fragment_id": "V0033_01",
+      "window_id": "G003",
+      "review_scope": [
+        18.424041666666668,
+        18.824041666666666
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0034_01",
+      "fragment_id": "V0034_01",
+      "window_id": "G003",
+      "review_scope": [
+        18.924041666666668,
+        19.324041666666666
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0036_01",
+      "fragment_id": "V0036_01",
+      "window_id": "G003",
+      "review_scope": [
+        19.424041666666668,
+        20.224041666666665
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0036_02",
+      "fragment_id": "V0036_02",
+      "window_id": "G003",
+      "review_scope": [
+        19.424041666666668,
+        20.224041666666665
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0037_01",
+      "fragment_id": "V0037_01",
+      "window_id": "G003",
+      "review_scope": [
+        19.924041666666668,
+        20.224041666666665
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0038_01",
+      "fragment_id": "V0038_01",
+      "window_id": "G003",
+      "review_scope": [
+        20.624041666666667,
+        22.324041666666666
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0039_01",
+      "fragment_id": "V0039_01",
+      "window_id": "G003",
+      "review_scope": [
+        20.924041666666668,
+        21.324041666666666
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0040_01",
+      "fragment_id": "V0040_01",
+      "window_id": "G003",
+      "review_scope": [
+        21.424041666666668,
+        22.324041666666666
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0043_01",
+      "fragment_id": "V0043_01",
+      "window_id": "G003",
+      "review_scope": [
+        23.324041666666666,
+        23.624041666666667
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    }
+  ],
+  "issue_count": 23,
+  "request_count": 2,
+  "prior_verdicts_supplied": false,
+  "input": "native_silent_video",
+  "timestamp_basis": "processing_video_seconds",
+  "all_pending_issues_included": true
+}

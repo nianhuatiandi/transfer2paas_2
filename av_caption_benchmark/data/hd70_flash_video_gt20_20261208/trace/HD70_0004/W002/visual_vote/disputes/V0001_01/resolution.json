@@ -1,0 +1,56 @@
+{
+  "event_id": "V0001",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "ready stance watching shuttle",
+  "final_observation": "P1 stands near mid-court with feet apart and racket held up in front of him, tracking the shuttlecock as it travels toward him.",
+  "evidence": "From 0.0s to 0.8s P1 holds a split-foot ready stance with the racket raised in front; a white shuttle is visible in flight approaching from the right at 0.6s-0.8s.",
+  "evidence_times": [
+    0.0,
+    0.4,
+    0.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 0.0,
+    "end": 0.9
+  },
+  "folder": "V0001_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0001_01",
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "ready stance watching shuttle",
+      "final_observation": "P1 stands near mid-court with feet apart and racket held up in front of him, tracking the shuttlecock as it travels toward him.",
+      "evidence": "From 0.0s to 0.8s P1 holds a split-foot ready stance with the racket raised in front; a white shuttle is visible in flight approaching from the right at 0.6s-0.8s.",
+      "evidence_times": [
+        0.0,
+        0.4,
+        0.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

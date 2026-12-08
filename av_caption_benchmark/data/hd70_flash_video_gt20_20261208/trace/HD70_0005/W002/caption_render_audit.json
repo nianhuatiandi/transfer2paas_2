@@ -1,0 +1,27 @@
+{
+  "phase_normalization": [
+    {
+      "audio_id": "A0001",
+      "visual_id": "V0004",
+      "type": "retain_tentative_phase_as_provenance",
+      "old_phase": "execution",
+      "phase_status_unchanged": "uncertain"
+    }
+  ],
+  "english_reference_expansions": [
+    {
+      "type": "table_derived_reference",
+      "original": "[A0001]",
+      "rendered": "[V0003, A0001]"
+    },
+    {
+      "type": "table_derived_reference",
+      "original": "[A0005]",
+      "rendered": "[V0013, A0005]"
+    }
+  ],
+  "chinese_reference_expansions": [],
+  "prose_words_changed": false,
+  "event_times_changed": false,
+  "scope": "Serialization and table-derived citation rendering only; no semantic repair or new model call."
+}

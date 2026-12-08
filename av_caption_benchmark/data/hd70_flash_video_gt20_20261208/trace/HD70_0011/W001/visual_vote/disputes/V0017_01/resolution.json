@@ -1,0 +1,62 @@
+{
+  "event_id": "V0017",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Hand slides along the same bar to a wider grip",
+  "final_observation": "The free hand travels along the same parallel bar to widen the grip; it does not cross the gap to the other bar.",
+  "evidence": "In the close-up frames 21.514–21.814s the moving hand stays on the same bar as the stationary hand, increasing separation along that single rail; the wider shot at 22.114s confirms both hands on one bar.",
+  "evidence_times": [
+    21.514,
+    21.714,
+    21.814,
+    22.114
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the hand slide along the same bar to a wider grip, or does it travel across the gap to grip the other parallel bar?",
+    "start": 21.379291666666663,
+    "end": 21.979291666666665,
+    "alternatives": [
+      "The hand leaves the bar and travels sideways along it, ending with both hands on the same bar in a wider grip (Trial 1)",
+      "The hand lets go and travels horizontally across the gap to the other parallel bar, ending with one hand on each bar (Trial 2)"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0017_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0017_01",
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hand slides along the same bar to a wider grip",
+      "final_observation": "The free hand travels along the same parallel bar to widen the grip; it does not cross the gap to the other bar.",
+      "evidence": "In the close-up frames 21.514–21.814s the moving hand stays on the same bar as the stationary hand, increasing separation along that single rail; the wider shot at 22.114s confirms both hands on one bar.",
+      "evidence_times": [
+        21.514,
+        21.714,
+        21.814,
+        22.114
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,138 @@
+{
+  "window_id": "G002",
+  "source_window_start": 7.0,
+  "source_window_end": 17.0,
+  "issues": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "actor_id": "C001-P1",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0013",
+        "actor_id": "C001-P1",
+        "actor": "Young man with short dark hair, wearing a light gray printed t-shirt, dark gray jeans, and gray sneakers, performing floor movements in a mirrored dance studio.",
+        "kind": "gesture",
+        "start": 12.3,
+        "end": 12.8,
+        "proposed_action": "P1 extends both arms straight up above the head while lying on the back."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 12.3,
+        "end": 12.8
+      },
+      "review_scope": {
+        "start": 12.3,
+        "end": 12.8
+      }
+    },
+    {
+      "issue_id": "V0014_01",
+      "event_id": "V0014",
+      "actor_id": "C001-P1",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0014",
+        "actor_id": "C001-P1",
+        "actor": "Young man with short dark hair, wearing a light gray printed t-shirt, dark gray jeans, and gray sneakers, performing floor movements in a mirrored dance studio.",
+        "kind": "gesture",
+        "start": 13.0,
+        "end": 15.0,
+        "proposed_action": "P1 lowers the arms and gestures with the hands near the face and chest."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 13.0,
+        "end": 15.0
+      },
+      "review_scope": {
+        "start": 13.0,
+        "end": 15.0
+      }
+    }
+  ],
+  "timestamp_basis": "processing_video_seconds",
+  "nearby_actions": [
+    {
+      "id": "V0011",
+      "actor_id": "C001-P1",
+      "actor": "Young man with short dark hair, wearing a light gray printed t-shirt, dark gray jeans, and gray sneakers, performing floor movements in a mirrored dance studio.",
+      "shot_id": "C001",
+      "kind": "visible_speech",
+      "start": 6.0,
+      "end": 13.0,
+      "label": "Speaking with mouth moving while supine",
+      "brief": "P1's mouth opens and moves continuously as if talking while lying on the back.",
+      "detail": "While lying on the back with legs raised, P1's mouth is open and visibly moving in a speaking pattern."
+    },
+    {
+      "id": "V0012",
+      "actor_id": "C001-P1",
+      "actor": "Young man with short dark hair, wearing a light gray printed t-shirt, dark gray jeans, and gray sneakers, performing floor movements in a mirrored dance studio.",
+      "shot_id": "C001",
+      "kind": "gesture",
+      "start": 6.5,
+      "end": 12.0,
+      "label": "Moving open hands around the chest",
+      "brief": "P1 moves both open-palmed hands around the chest and beside the raised legs.",
+      "detail": "While lying on the back, P1 gestures with both hands open-palmed, moving them around the chest and near the raised legs."
+    },
+    {
+      "id": "V0015",
+      "actor_id": "C001-P1",
+      "actor": "Young man with short dark hair, wearing a light gray printed t-shirt, dark gray jeans, and gray sneakers, performing floor movements in a mirrored dance studio.",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 15.2,
+      "end": 16.2,
+      "label": "Rolling the torso onto one side",
+      "brief": "P1 rotates the body onto the side, propping up on the forearm, with one leg raised.",
+      "detail": "P1 turns the torso onto the side, propping up on the forearm, with one knee bending and the foot rising while the other leg extends along the floor."
+    },
+    {
+      "id": "V0016",
+      "actor_id": "C001-P1",
+      "actor": "Young man with short dark hair, wearing a light gray printed t-shirt, dark gray jeans, and gray sneakers, performing floor movements in a mirrored dance studio.",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 16.5,
+      "end": 23.8,
+      "label": "Lying on side with one leg raised",
+      "brief": "P1 rests on the side propped on the forearm with one leg raised in the air.",
+      "detail": "P1 lies on the side supported by the forearm, one leg bent with the foot raised in the air and the other leg extended along the floor, holding this position."
+    },
+    {
+      "id": "V0017",
+      "actor_id": "C001-P1",
+      "actor": "Young man with short dark hair, wearing a light gray printed t-shirt, dark gray jeans, and gray sneakers, performing floor movements in a mirrored dance studio.",
+      "shot_id": "C001",
+      "kind": "visible_speech",
+      "start": 16.5,
+      "end": 23.5,
+      "label": "Speaking with mouth moving while on side",
+      "brief": "P1's mouth opens and moves as if talking while propped on the side.",
+      "detail": "While lying on the side with the leg raised, P1's mouth is open and visibly moving in a speaking pattern."
+    },
+    {
+      "id": "V0018",
+      "actor_id": "C001-P1",
+      "actor": "Young man with short dark hair, wearing a light gray printed t-shirt, dark gray jeans, and gray sneakers, performing floor movements in a mirrored dance studio.",
+      "shot_id": "C001",
+      "kind": "gesture",
+      "start": 16.8,
+      "end": 23.5,
+      "label": "Gesturing with hands while on side",
+      "brief": "P1 moves the hands in open-palm gestures near the chest and face.",
+      "detail": "While propped on the side, P1 gestures with open palms, moving the hands near the chest and toward the floor beside the body."
+    }
+  ],
+  "video_clock": {
+    "video_time_zero_on_processing_clock": 7.0,
+    "video_duration_seconds": 10.0,
+    "evidence_time_bounds": [
+      7.0,
+      17.0
+    ]
+  }
+}

@@ -1,0 +1,876 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 15,
+  "excluded_event_ids": [],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "hands resting on thighs",
+      "final_observation": "Her hands are resting on her thighs while kneeling.",
+      "evidence": "From 0.0 to 1.0, the woman is kneeling upright with her hands placed flat on her upper thighs.",
+      "evidence_times": [
+        0.0,
+        0.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Where are the woman's hands during the initial kneel?",
+        "start": 0.0,
+        "end": 1.0,
+        "alternatives": [
+          "hands resting near her hips",
+          "hands clasped behind her back"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "hands resting on thighs",
+          "final_observation": "Her hands are resting on her thighs while kneeling.",
+          "evidence": "From 0.0 to 1.0, the woman is kneeling upright with her hands placed flat on her upper thighs.",
+          "evidence_times": [
+            0.0,
+            0.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "legs split wide apart",
+      "final_observation": "She is upside down with her legs split wide apart.",
+      "evidence": "Between 1.7 and 2.4, she goes into an inversion where her legs are extended in a wide split position while her hands support her weight.",
+      "evidence_times": [
+        2.0,
+        2.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "How does the inversion look at its peak?",
+        "start": 1.7,
+        "end": 2.4,
+        "alternatives": [
+          "body passes through an inverted split with legs roughly equal",
+          "one leg is stretched straight up while the other trails behind"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "legs split wide apart",
+          "final_observation": "She is upside down with her legs split wide apart.",
+          "evidence": "Between 1.7 and 2.4, she goes into an inversion where her legs are extended in a wide split position while her hands support her weight.",
+          "evidence_times": [
+            2.0,
+            2.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "lands on buttocks with bent legs",
+      "final_observation": "She lands on her buttocks with her legs bent in front of her and one hand on the floor.",
+      "evidence": "From 2.4 to 3.5, she comes down from the inversion, landing on her seat with knees bent and using one hand to support herself on the floor.",
+      "evidence_times": [
+        3.0,
+        3.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "How does she land in the seated position?",
+        "start": 2.4,
+        "end": 3.5,
+        "alternatives": [
+          "rolls onto her back and shoulders, coming around seated with legs folded",
+          "lowers one shoulder and turns over, ending seated with one leg bent and one extended, one hand bracing"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "lands on buttocks with bent legs",
+          "final_observation": "She lands on her buttocks with her legs bent in front of her and one hand on the floor.",
+          "evidence": "From 2.4 to 3.5, she comes down from the inversion, landing on her seat with knees bent and using one hand to support herself on the floor.",
+          "evidence_times": [
+            3.0,
+            3.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "takes a couple of steps",
+      "final_observation": "She takes a couple of steps forward to gain momentum.",
+      "evidence": "Between 4.0 and 5.0, she rises from the lunge and takes about two steps forward before initiating the next movement.",
+      "evidence_times": [
+        4.2,
+        4.5,
+        4.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "How many steps does she take before the next move?",
+        "start": 4.0,
+        "end": 5.0,
+        "alternatives": [
+          "several steps forward, moving from right toward left of frame",
+          "a single forward step, beginning to travel"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "takes a couple of steps",
+          "final_observation": "She takes a couple of steps forward to gain momentum.",
+          "evidence": "Between 4.0 and 5.0, she rises from the lunge and takes about two steps forward before initiating the next movement.",
+          "evidence_times": [
+            4.2,
+            4.5,
+            4.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "one hand",
+      "final_observation": "She places one hand on the floor during the inversion.",
+      "evidence": "From 5.0 to 5.7, she performs a cartwheel-like motion where only one hand touches the floor while the other arm is extended upwards.",
+      "evidence_times": [
+        5.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "How many hands are placed on the floor during the inversion?",
+        "start": 5.0,
+        "end": 5.7,
+        "alternatives": [
+          "reaches one hand then the other to the floor",
+          "plants one hand on the floor"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0007_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "one hand",
+          "final_observation": "She places one hand on the floor during the inversion.",
+          "evidence": "From 5.0 to 5.7, she performs a cartwheel-like motion where only one hand touches the floor while the other arm is extended upwards.",
+          "evidence_times": [
+            5.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "gathers momentum for a jump",
+      "final_observation": "She takes transition steps to gather momentum and prepare for a jump.",
+      "evidence": "Between 6.6 and 7.2, she takes a few steps, swinging her arms slightly, and then bends her knees to prepare for the next jump.",
+      "evidence_times": [
+        6.8,
+        7.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What does she do during the transition steps?",
+        "start": 6.6,
+        "end": 7.2,
+        "alternatives": [
+          "takes a couple of upright walking steps, swinging arms",
+          "places one foot ahead, clasps hands in front of thighs, and arches her spine backward looking up"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "gathers momentum for a jump",
+          "final_observation": "She takes transition steps to gather momentum and prepare for a jump.",
+          "evidence": "Between 6.6 and 7.2, she takes a few steps, swinging her arms slightly, and then bends her knees to prepare for the next jump.",
+          "evidence_times": [
+            6.8,
+            7.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "hands on thighs",
+      "final_observation": "Her hands are placed on her thighs during the crouch.",
+      "evidence": "From 7.2 to 7.7, she crouches down with both hands resting on her thighs to push off for the jump.",
+      "evidence_times": [
+        7.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Where are her hands during the crouch?",
+        "start": 7.2,
+        "end": 7.7,
+        "alternatives": [
+          "hands near her thighs",
+          "hands joined in front of her thighs"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "hands on thighs",
+          "final_observation": "Her hands are placed on her thighs during the crouch.",
+          "evidence": "From 7.2 to 7.7, she crouches down with both hands resting on her thighs to push off for the jump.",
+          "evidence_times": [
+            7.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arched layout jump",
+      "final_observation": "The rotation is an arched layout jump.",
+      "evidence": "Between 7.7 and 8.3, she jumps into the air with her body arched backward, not tucked.",
+      "evidence_times": [
+        8.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the rotation a tucked backflip or an arched layout jump?",
+        "start": 7.7,
+        "end": 8.3,
+        "alternatives": [
+          "tucks knees toward chest during a backward rotation",
+          "spine curves backward, arms trail down, legs bent beneath her as she travels upward and slightly backward"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0011_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "arched layout jump",
+          "final_observation": "The rotation is an arched layout jump.",
+          "evidence": "Between 7.7 and 8.3, she jumps into the air with her body arched backward, not tucked.",
+          "evidence_times": [
+            8.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "bends forward and swings arms",
+      "final_observation": "She bends forward at the waist and swings her arms down and back.",
+      "evidence": "From 8.3 to 8.6, immediately after landing, she stoops forward, swinging her arms downwards as if recovering or preparing for the next movement.",
+      "evidence_times": [
+        8.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What does she do immediately upon landing?",
+        "start": 8.3,
+        "end": 8.6,
+        "alternatives": [
+          "lands upright on both feet",
+          "comes down on feet and immediately folds torso forward, reaching hands downward"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0012_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "bends forward and swings arms",
+          "final_observation": "She bends forward at the waist and swings her arms down and back.",
+          "evidence": "From 8.3 to 8.6, immediately after landing, she stoops forward, swinging her arms downwards as if recovering or preparing for the next movement.",
+          "evidence_times": [
+            8.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "rises from forward fold and raises arms overhead (no second flip)",
+      "final_observation": "She rises from the forward fold and lifts her arms overhead; no second backward flip occurs.",
+      "evidence": "At processing 8.5s she is folded forward with hands down after landing; by 9.0s she stands upright with arms raised overhead, with no airborne rotation in between.",
+      "evidence_times": [
+        8.5,
+        9.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she perform a second backward flip before raising her arms?",
+        "start": 8.6,
+        "end": 9.4,
+        "alternatives": [
+          "performs a second tucked backward rotation, comes around to her feet, then straightens and raises arms",
+          "rises directly from the stooped position to standing and lifts arms overhead without a second airborne rotation"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "rises from forward fold and raises arms overhead (no second flip)",
+          "final_observation": "She rises from the forward fold and lifts her arms overhead; no second backward flip occurs.",
+          "evidence": "At processing 8.5s she is folded forward with hands down after landing; by 9.0s she stands upright with arms raised overhead, with no airborne rotation in between.",
+          "evidence_times": [
+            8.5,
+            9.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "runs to the right",
+      "final_observation": "She runs toward the right side of the frame (toward the double doors).",
+      "evidence": "Frames at 10.5-11.5s show her striding rightward while the background doors shift left as the camera pans.",
+      "evidence_times": [
+        10.5,
+        11.0,
+        11.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "In which direction does she run?",
+        "start": 10.5,
+        "end": 12.0,
+        "alternatives": [
+          "from the left side of the frame toward the right",
+          "crosses a stretch of the wooden floor (direction not specified)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0014_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "runs to the right",
+          "final_observation": "She runs toward the right side of the frame (toward the double doors).",
+          "evidence": "Frames at 10.5-11.5s show her striding rightward while the background doors shift left as the camera pans.",
+          "evidence_times": [
+            10.5,
+            11.0,
+            11.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arches back with arms overhead then shifts forward",
+      "final_observation": "She arches her upper body backward with arms held overhead, then shifts her weight forward into a step.",
+      "evidence": "At 9.5s her arms are overhead with the back arched; at 10.0s the arms swing forward and her weight shifts into a forward step.",
+      "evidence_times": [
+        9.5,
+        10.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 9.6,
+        "end": 10.5
+      },
+      "folder": "V0015_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0015_01",
+          "event_id": "V0015",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "arches back with arms overhead then shifts forward",
+          "final_observation": "She arches her upper body backward with arms held overhead, then shifts her weight forward into a step.",
+          "evidence": "At 9.5s her arms are overhead with the back arched; at 10.0s the arms swing forward and her weight shifts into a forward step.",
+          "evidence_times": [
+            9.5,
+            10.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "one knee raised during turn",
+      "final_observation": "During the turn she balances on one leg with the other knee bent and raised.",
+      "evidence": "At 12.0-12.5s she stands on one foot with the opposite knee lifted high rather than extended.",
+      "evidence_times": [
+        12.0,
+        12.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "What is the leg position during the turn?",
+        "start": 12.0,
+        "end": 12.6,
+        "alternatives": [
+          "one knee bent up, the other leg extends behind",
+          "draws the opposite knee up in front while pivoting"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0016_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "one knee raised during turn",
+          "final_observation": "During the turn she balances on one leg with the other knee bent and raised.",
+          "evidence": "At 12.0-12.5s she stands on one foot with the opposite knee lifted high rather than extended.",
+          "evidence_times": [
+            12.0,
+            12.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0021",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "seated back arch",
+      "final_observation": "Seated upright with legs extended, she tilts her head back and arches her torso backward before folding forward again.",
+      "evidence": "At processing 20.1 she sits upright with hands on her thighs; by 20.4 and 20.7 her head is tilted back and her chest/upper spine arch backward, confirming a backward torso arch after sitting up.",
+      "evidence_times": [
+        20.1,
+        20.4,
+        20.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she arch her torso backward after sitting up?",
+        "start": 20.0,
+        "end": 20.9,
+        "alternatives": [
+          "leans back with her head tilted upward",
+          "sits upright and turns her gaze to one side and then upward without a distinct backward arch"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0021_01",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.84
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0021_01",
+          "event_id": "V0021",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "seated back arch",
+          "final_observation": "Seated upright with legs extended, she tilts her head back and arches her torso backward before folding forward again.",
+          "evidence": "At processing 20.1 she sits upright with hands on her thighs; by 20.4 and 20.7 her head is tilted back and her chest/upper spine arch backward, confirming a backward torso arch after sitting up.",
+          "evidence_times": [
+            20.1,
+            20.4,
+            20.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0023",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "rolls over the head",
+      "final_observation": "From the tucked forward fold she rolls forward, her head reaching the floor as her hips invert over it and her legs swing around behind her.",
+      "evidence": "At processing 22.2 her head goes to the floor as she tucks; at 22.5 her hips rise above her head in an inverted, head-supported position with the legs swinging to the side; by 22.8 the rotation continues past the head, leading to the prone finish at 23.1. The head bears weight during the inversion, so the roll passes over the head rather than across the back.",
+      "evidence_times": [
+        22.2,
+        22.5,
+        22.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the roll pass over the head or across the back?",
+        "start": 21.8,
+        "end": 23.0,
+        "alternatives": [
+          "rolls backward over her head, legs passing overhead",
+          "lets her rounded back make contact with the floor and rolls through it, legs swinging up and over her head"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0023_01",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.84
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0023_01",
+          "event_id": "V0023",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "rolls over the head",
+          "final_observation": "From the tucked forward fold she rolls forward, her head reaching the floor as her hips invert over it and her legs swing around behind her.",
+          "evidence": "At processing 22.2 her head goes to the floor as she tucks; at 22.5 her hips rise above her head in an inverted, head-supported position with the legs swinging to the side; by 22.8 the rotation continues past the head, leading to the prone finish at 23.1. The head bears weight during the inversion, so the roll passes over the head rather than across the back.",
+          "evidence_times": [
+            22.2,
+            22.5,
+            22.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

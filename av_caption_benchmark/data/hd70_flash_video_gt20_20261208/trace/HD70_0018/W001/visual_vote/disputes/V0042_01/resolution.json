@@ -1,0 +1,56 @@
+{
+  "event_id": "V0042",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "The right hand extends forward in an open strike while the left fist chambers, then both arms sweep into a cross",
+  "final_observation": "The right hand extends forward in an open strike while the left fist chambers at the chest, and then both arms sweep into a cross.",
+  "evidence": "At 14.8s the left arm is extended with the right fist at the chest; by 15.0s the right hand reaches forward open while the left fist chambers, and at 15.2s the arms are swept into the cross.",
+  "evidence_times": [
+    14.807,
+    15.007,
+    15.207
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 15.1,
+    "end": 15.9
+  },
+  "folder": "V0042_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0042_01",
+      "event_id": "V0042",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The right hand extends forward in an open strike while the left fist chambers, then both arms sweep into a cross",
+      "final_observation": "The right hand extends forward in an open strike while the left fist chambers at the chest, and then both arms sweep into a cross.",
+      "evidence": "At 14.8s the left arm is extended with the right fist at the chest; by 15.0s the right hand reaches forward open while the left fist chambers, and at 15.2s the arms are swept into the cross.",
+      "evidence_times": [
+        14.807,
+        15.007,
+        15.207
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

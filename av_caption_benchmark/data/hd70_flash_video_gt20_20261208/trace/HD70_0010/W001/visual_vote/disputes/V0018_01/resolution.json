@@ -1,0 +1,58 @@
+{
+  "event_id": "V0018",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "rolls onto stomach ending prone",
+  "final_observation": "She rolls through onto her stomach, ending prone with limbs drawing in.",
+  "evidence": "Between 12.6 and 12.8, she transitions from her side onto her stomach, with her legs bending and drawing in beside her torso.",
+  "evidence_times": [
+    12.6,
+    12.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she end curled on the floor with legs bent, or does she roll through onto her stomach ending prone with limbs drawing in?",
+    "start": 12.2,
+    "end": 13.1,
+    "alternatives": [
+      "Trial 1: rolls, ending curled on the floor with legs bent",
+      "Trial 2: rolls her body forward onto her stomach, ending prone with limbs drawing in"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0018_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0018_01",
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "rolls onto stomach ending prone",
+      "final_observation": "She rolls through onto her stomach, ending prone with limbs drawing in.",
+      "evidence": "Between 12.6 and 12.8, she transitions from her side onto her stomach, with her legs bending and drawing in beside her torso.",
+      "evidence_times": [
+        12.6,
+        12.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,58 @@
+{
+  "event_id": "V0015",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Rolls onto his right side",
+  "final_observation": "P1 rolls from supine onto his right side, ending with his right shoulder and arm on the floor and his face turned downward toward the camera side.",
+  "evidence": "At local 1.8 (15.8s) he is still supine; by local 2.2-2.5 (16.2-16.5s) his torso has rotated so the right shoulder/arm is on the floor and his face points down-left, confirming a roll onto the right side.",
+  "evidence_times": [
+    16.2,
+    16.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Which side does P1 roll onto?",
+    "start": 15.2,
+    "end": 16.2,
+    "alternatives": [
+      "Trial 1: one side (unspecified)",
+      "Trial 2: the right side"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0015_01",
+  "source_window_seconds": [
+    14.0,
+    24.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0015_01",
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Rolls onto his right side",
+      "final_observation": "P1 rolls from supine onto his right side, ending with his right shoulder and arm on the floor and his face turned downward toward the camera side.",
+      "evidence": "At local 1.8 (15.8s) he is still supine; by local 2.2-2.5 (16.2-16.5s) his torso has rotated so the right shoulder/arm is on the floor and his face points down-left, confirming a roll onto the right side.",
+      "evidence_times": [
+        16.2,
+        16.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,54 @@
+{
+  "event_id": "V0008",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P1 pulls the lifted leg back toward the body as the torso starts to rotate",
+  "final_observation": "The raised left leg is drawn back toward the torso while the body begins rotating toward the floor.",
+  "evidence": "At 3.9s the left leg is pulling back and the torso is rotating; at 4.2s rotation continues with the leg closer to the body.",
+  "evidence_times": [
+    3.9,
+    4.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 3.7,
+    "end": 4.2
+  },
+  "folder": "V0008_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0008_01",
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 pulls the lifted leg back toward the body as the torso starts to rotate",
+      "final_observation": "The raised left leg is drawn back toward the torso while the body begins rotating toward the floor.",
+      "evidence": "At 3.9s the left leg is pulling back and the torso is rotating; at 4.2s rotation continues with the leg closer to the body.",
+      "evidence_times": [
+        3.9,
+        4.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

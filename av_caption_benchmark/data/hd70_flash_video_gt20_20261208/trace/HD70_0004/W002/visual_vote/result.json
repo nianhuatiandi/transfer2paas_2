@@ -1,0 +1,388 @@
+{
+  "events": [
+    {
+      "actor_id": "C001-P2",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 0.4,
+      "end": 0.7,
+      "label": "P2 swings racket to send shuttle toward P1",
+      "brief": "P2 swings his racket forward, sending the shuttlecock toward the opposite side of the court.",
+      "detail": "P2 stands at the right edge with racket raised; he swings the racket forward and downward, and a white shuttlecock travels leftward through the air toward P1.",
+      "support": [
+        [
+          1,
+          "V0001"
+        ],
+        [
+          2,
+          "V0001"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 0.0,
+      "end": 0.9,
+      "label": "P1 holds ready stance",
+      "brief": "P1 stands near mid-court with feet apart and racket raised in front of him, watching the shuttlecock in flight.",
+      "detail": "Feet shoulder-width apart, knees slightly bent, racket held up in front of the chest, facing toward the right side where the other player is; this posture is maintained while the shuttlecock is in flight.",
+      "support": [
+        [
+          2,
+          "V0002"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 1.0,
+      "end": 1.3,
+      "label": "P1 strikes the shuttle overhead",
+      "brief": "P1 raises the racket above his head and swings to hit the incoming shuttle, sending it back toward the right.",
+      "detail": "With the shuttle approaching from the right, P1 lifts the racket above and behind his head, swings it forward through the shuttle near head height, and the shuttle is seen traveling rightward away from him.",
+      "support": [
+        [
+          1,
+          "V0002"
+        ],
+        [
+          2,
+          "V0003"
+        ]
+      ],
+      "disputes": [
+        {
+          "question": "Does P1 leave the ground (jump) during this overhead strike?",
+          "start": 1.0,
+          "end": 1.3,
+          "alternatives": [
+            "Trial 1: P1 bends his knees and rises off the floor to strike the shuttle.",
+            "Trial 2: P1 swings overhead and steps forward with the follow-through (no jump described)."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 2.0,
+      "end": 2.4,
+      "label": "P1 holds ready stance near net",
+      "brief": "P1 stands with feet apart and racket raised near his head, watching for the incoming shuttlecock.",
+      "detail": "After the image dissolve, P1 is seen standing near the net with legs spread, one arm extended to the side and the racket held up near his head, watching for the incoming shuttlecock.",
+      "support": [
+        [
+          2,
+          "V0004"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 2.4,
+      "end": 2.7,
+      "label": "P1 hits an incoming shuttle overhead",
+      "brief": "P1 raises the racket above his head and swings to strike the shuttle coming from the right, sending it back.",
+      "detail": "A shuttle appears at the upper right; P1 raises the racket beside his head and swings it forward overhead to contact the shuttle, after which the shuttle moves rightward.",
+      "support": [
+        [
+          1,
+          "V0003"
+        ],
+        [
+          2,
+          "V0005"
+        ]
+      ],
+      "disputes": [
+        {
+          "question": "Does P1 leave the ground (jump) during this overhead strike?",
+          "start": 2.4,
+          "end": 2.7,
+          "alternatives": [
+            "Trial 1: P1 jumps and contacts the shuttle above his head.",
+            "Trial 2: P1 swings overhead and steps forward after the swing (no jump described)."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 4.2,
+      "end": 4.7,
+      "label": "P1 strikes another incoming shuttle overhead",
+      "brief": "P1 raises the racket overhead and swings to hit a shuttle arriving from the right, sending it away.",
+      "detail": "The shuttle descends from the upper right; P1 raises his racket and contacts the shuttle above his head with a full overhead swing, and the shuttle flies down and to the right.",
+      "support": [
+        [
+          1,
+          "V0004"
+        ],
+        [
+          2,
+          "V0006"
+        ]
+      ],
+      "disputes": [
+        {
+          "question": "Does P1 leave the ground (jump) during this overhead strike?",
+          "start": 4.2,
+          "end": 4.7,
+          "alternatives": [
+            "Trial 1: P1 jumps with both feet to contact the shuttle above his head.",
+            "Trial 2: P1 swings overhead and steps into the follow-through (no jump described)."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 7.5,
+      "end": 8.1,
+      "label": "P1 hits an overhead shuttle",
+      "brief": "P1 lifts the racket above his head and swings to strike a shuttle coming from the right.",
+      "detail": "With the shuttle visible at the upper right, P1 lifts the racket beside his head and meets the shuttle above his head; the shuttle travels down and to the right.",
+      "support": [
+        [
+          1,
+          "V0005"
+        ],
+        [
+          2,
+          "V0007"
+        ]
+      ],
+      "disputes": [
+        {
+          "question": "Does P1 leave the ground (jump) during this overhead strike?",
+          "start": 7.5,
+          "end": 8.1,
+          "alternatives": [
+            "Trial 1: P1 springs upward and strikes the shuttle overhead.",
+            "Trial 2: P1 swings overhead and steps forward (no jump described)."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 10.2,
+      "end": 10.6,
+      "label": "P1 strikes an incoming shuttle overhead",
+      "brief": "P1 raises his racket and swings overhead to hit a shuttle arriving from the right, sending it away.",
+      "detail": "A shuttle appears at the upper right; P1 lifts the racket over his head, contacts the shuttle above his head with a swing, and the shuttle moves off to the right as his arm follows through.",
+      "support": [
+        [
+          1,
+          "V0006"
+        ],
+        [
+          2,
+          "V0008"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 12.9,
+      "end": 13.3,
+      "label": "P1 hits a shuttle with an overhead swing",
+      "brief": "P1 meets a shuttle near his raised racket and drives it away to the right.",
+      "detail": "The shuttle arrives near P1's raised racket; he swings the racket above his head to contact it, and the shuttle travels rightward past the net area while he follows through.",
+      "support": [
+        [
+          1,
+          "V0007"
+        ],
+        [
+          2,
+          "V0009"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 15.6,
+      "end": 16.1,
+      "label": "P1 strikes a shuttle overhead",
+      "brief": "P1 raises the racket overhead and swings to hit an incoming shuttle, sending it back to the right.",
+      "detail": "A shuttle descends from above; P1 bends his knees with the racket raised, contacts the shuttle above his head, and the shuttle travels down and to the right.",
+      "support": [
+        [
+          1,
+          "V0008"
+        ],
+        [
+          2,
+          "V0010"
+        ]
+      ],
+      "disputes": [
+        {
+          "question": "Does P1 leave the ground (jump) during this overhead strike?",
+          "start": 15.6,
+          "end": 16.1,
+          "alternatives": [
+            "Trial 1: P1 jumps with the racket raised to contact the shuttle above his head.",
+            "Trial 2: P1 swings overhead and steps into the follow-through (no jump described)."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 17.3,
+      "end": 18.4,
+      "label": "P1 lowers the racket and stands upright",
+      "brief": "P1 drops the racket to his side and straightens his posture, standing nearly upright.",
+      "detail": "After the previous stroke, P1 stands more upright with the racket lowered near his hip; his feet come closer together and he looks toward the right side of the court.",
+      "support": [
+        [
+          1,
+          "V0009"
+        ],
+        [
+          2,
+          "V0011"
+        ]
+      ],
+      "disputes": [
+        {
+          "question": "Does P1 reach down with his left hand to adjust his shorts or waistband during this interval?",
+          "start": 17.3,
+          "end": 18.4,
+          "alternatives": [
+            "Trial 1: P1 reaches down with his left hand to his shorts/waistband and adjusts them while walking slightly.",
+            "Trial 2: P1 stands nearly upright with feet together, looking toward the right (no hand-to-waistband action described)."
+          ]
+        }
+      ]
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 18.6,
+      "end": 19.6,
+      "label": "P1 raises the racket into ready position",
+      "brief": "P1 lifts the racket to head height and extends his left arm outward, settling into a ready stance.",
+      "detail": "From the lowered posture, P1 brings the racket up to head height with the racket head near his forehead and extends his left arm outward, holding a wide-knee-bent ready stance facing the incoming shuttle.",
+      "support": [
+        [
+          1,
+          "V0010"
+        ],
+        [
+          2,
+          "V0012"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 19.8,
+      "end": 20.3,
+      "label": "P1 lunges toward the right side of the court",
+      "brief": "P1 pushes off his ready position and takes a long stride toward the right, racket arm extended forward.",
+      "detail": "With the shuttle visible at the upper right, P1 shifts his weight and takes a long stride to his right, racket held forward, closing the distance toward the net post area.",
+      "support": [
+        [
+          1,
+          "V0011"
+        ],
+        [
+          2,
+          "V0013"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 20.2,
+      "end": 20.5,
+      "label": "P1 strikes the shuttle with an extended racket during the lunge",
+      "brief": "At the end of his lunge, P1 swings the forward-extended racket to hit the shuttle, sending it toward the right edge.",
+      "detail": "As P1's stride reaches its end near the net post, his right arm is fully extended with the racket meeting the shuttle; the shuttle is then seen moving toward P2's side at the right edge.",
+      "support": [
+        [
+          1,
+          "V0012"
+        ],
+        [
+          2,
+          "V0014"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P1",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 20.5,
+      "end": 20.9,
+      "label": "P1 recovers and walks back toward center",
+      "brief": "After the lunge, P1 brings his feet together and steps back toward the middle of the court while watching the shuttle.",
+      "detail": "Following the extended hit, P1's stride reverses; he lowers the racket, brings his legs together, and takes a step back toward the center of the frame while watching the shuttle.",
+      "support": [
+        [
+          1,
+          "V0013"
+        ]
+      ],
+      "disputes": []
+    },
+    {
+      "actor_id": "C001-P2",
+      "shot_id": "C001",
+      "kind": "state",
+      "start": 20.4,
+      "end": 20.9,
+      "label": "P2 stands at the right edge holding his racket",
+      "brief": "P2 remains at the right side of the frame with racket raised, watching the shuttle approach.",
+      "detail": "P2 is visible at the right edge beside the net post, feet planted, holding his racket up in front of his chest as the shuttle approaches; he does not swing within the clip.",
+      "support": [
+        [
+          1,
+          "V0014"
+        ],
+        [
+          2,
+          "V0015"
+        ]
+      ],
+      "disputes": []
+    }
+  ]
+}

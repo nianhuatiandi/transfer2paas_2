@@ -1,0 +1,185 @@
+{
+  "window_id": "G004",
+  "source_window_start": 11.021,
+  "source_window_end": 21.021,
+  "issues": [
+    {
+      "issue_id": "V0001_01",
+      "event_id": "V0001",
+      "actor_id": "C001-P1",
+      "review_type": "detail",
+      "target_event": {
+        "id": "V0001",
+        "actor_id": "C001-P1",
+        "actor": "center man with short brown hair, white 'Capoeira Luanda' t-shirt, white pants with a maroon belt, a small microphone clipped to his collar",
+        "kind": "visible_speech",
+        "start": 0.0,
+        "end": 12.0
+      },
+      "disputed_point": {
+        "question": "Does the center man continue speaking after 12.0 seconds through the end of the clip?",
+        "start": 12.0,
+        "end": 21.0
+      },
+      "review_scope": {
+        "start": 12.0,
+        "end": 21.0
+      }
+    },
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "actor_id": "C001-P1",
+      "review_type": "presence",
+      "target_event": {
+        "id": "V0010",
+        "actor_id": "C001-P1",
+        "actor": "center man with short brown hair, white 'Capoeira Luanda' t-shirt, white pants with a maroon belt, a small microphone clipped to his collar",
+        "kind": "gesture",
+        "start": 15.0,
+        "end": 16.5,
+        "proposed_action": "The instructor extends his right arm and hand toward the two facing men."
+      },
+      "disputed_point": {
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 15.0,
+        "end": 16.5
+      },
+      "review_scope": {
+        "start": 15.0,
+        "end": 16.5
+      }
+    }
+  ],
+  "timestamp_basis": "processing_video_seconds",
+  "nearby_actions": [
+    {
+      "id": "V0007",
+      "actor_id": "C001-P1",
+      "actor": "center man with short brown hair, white 'Capoeira Luanda' t-shirt, white pants with a maroon belt, a small microphone clipped to his collar",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 10.4,
+      "end": 12.6,
+      "label": "turns head to his left",
+      "brief": "The center man rotates his head to look toward his left side before returning toward center.",
+      "detail": "From facing the camera, the man turns his head to his left (toward the two other men) and holds the sideways gaze before returning toward center.",
+      "visible_text": null,
+      "posture": "standing",
+      "evidence": "horizontal head rotation to the left"
+    },
+    {
+      "id": "V0008",
+      "actor_id": "C001-P2",
+      "actor": "left man with short dark hair, white 'Capoeira Luanda' t-shirt, white pants with a dark belt",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 11.4,
+      "end": 13.2,
+      "label": "turns body to face right",
+      "brief": "The left man pivots his torso to face the man on the right.",
+      "detail": "From a forward-facing stance with hands on hips, the man rotates his torso and feet to his left so that he ends up in profile facing the right-hand man across the center.",
+      "visible_text": null,
+      "posture": "standing",
+      "evidence": "body rotation from frontal to right-facing profile"
+    },
+    {
+      "id": "V0009",
+      "actor_id": "C001-P3",
+      "actor": "right man with dark hair tied in a topknot, white t-shirt printed with green 'BATIZADO' text, white pants with a maroon belt",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 11.9,
+      "end": 13.2,
+      "label": "turns body to face left",
+      "brief": "The right man pivots his torso to face the man on the left.",
+      "detail": "From a forward-facing stance with arms at sides, the man rotates his torso and feet to his right so that he ends up in profile facing the left-hand man across the center.",
+      "visible_text": null,
+      "posture": "standing",
+      "evidence": "body rotation from frontal to left-facing profile"
+    },
+    {
+      "id": "V0011",
+      "actor_id": "C001-P2",
+      "actor": "left man with short dark hair, white 'Capoeira Luanda' t-shirt, white pants with a dark belt",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 17.0,
+      "end": 18.1,
+      "label": "steps and swings arms toward partner",
+      "brief": "The left man bends his knees and swings his arms toward the facing partner.",
+      "detail": "From the profile stance, the man drops into a bent-knee posture, extends one hand toward the partner and sweeps his arms in a stepping motion across the floor.",
+      "visible_text": null,
+      "posture": "moving",
+      "evidence": "knee flexion with arm swing and step"
+    },
+    {
+      "id": "V0012",
+      "actor_id": "C001-P3",
+      "actor": "right man with dark hair tied in a topknot, white t-shirt printed with green 'BATIZADO' text, white pants with a maroon belt",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 17.0,
+      "end": 18.1,
+      "label": "steps and swings arms toward partner",
+      "brief": "The right man bends his knees and swings his arms toward the facing partner.",
+      "detail": "From the profile stance, the man drops into a bent-knee posture, extends a hand toward the partner and sweeps his arms in a mirrored stepping motion.",
+      "visible_text": null,
+      "posture": "moving",
+      "evidence": "knee flexion with arm swing and step"
+    },
+    {
+      "id": "V0013",
+      "actor_id": "C001-P2",
+      "actor": "left man with short dark hair, white 'Capoeira Luanda' t-shirt, white pants with a dark belt",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 18.4,
+      "end": 21.0,
+      "label": "steps side to side with arm swings",
+      "brief": "The left man continues stepping sideways while swinging his arms in rhythm.",
+      "detail": "In a wider stance facing the partner, the man shifts weight between legs and repeatedly sweeps his arms forward and back in a continuous stepping motion; cycles too rapid to count individually.",
+      "visible_text": null,
+      "posture": "moving",
+      "evidence": "repeated side steps with arm sweeps; cycles too rapid to count individually"
+    },
+    {
+      "id": "V0014",
+      "actor_id": "C001-P3",
+      "actor": "right man with dark hair tied in a topknot, white t-shirt printed with green 'BATIZADO' text, white pants with a maroon belt",
+      "shot_id": "C001",
+      "kind": "motion",
+      "start": 18.4,
+      "end": 21.0,
+      "label": "steps side to side with arm swings",
+      "brief": "The right man continues stepping sideways while swinging his arms in rhythm.",
+      "detail": "In a wider stance facing the partner, the man shifts weight between legs and repeatedly sweeps his arms forward and back in a mirrored continuous stepping motion; cycles too rapid to count individually.",
+      "visible_text": null,
+      "posture": "moving",
+      "evidence": "repeated side steps with arm sweeps; cycles too rapid to count individually"
+    },
+    {
+      "id": "V0015",
+      "actor_id": "C001-P1",
+      "actor": "center man with short brown hair, white 'Capoeira Luanda' t-shirt, white pants with a maroon belt, a small microphone clipped to his collar",
+      "shot_id": "C001",
+      "kind": "gesture",
+      "start": 20.5,
+      "end": 21.0,
+      "label": "raises both hands outward",
+      "brief": "The center man lifts both hands up and outward with open palms while watching the pair.",
+      "detail": "Standing centered between the moving pair, the man raises both hands to about chest height with palms open, holding the gesture briefly while watching the two men.",
+      "visible_text": null,
+      "posture": "standing",
+      "evidence": "symmetric hand raise with open palms"
+    }
+  ],
+  "video_clock": {
+    "video_time_zero_on_processing_clock": 11.052708333333333,
+    "video_duration_seconds": 9.968291,
+    "evidence_time_bounds": [
+      11.052708333333333,
+      21.020999333333336
+    ]
+  }
+}

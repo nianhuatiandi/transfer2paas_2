@@ -1,0 +1,55 @@
+{
+  "event_id": "V0019",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Hands arched over the top of the head",
+  "final_observation": "With her back to the camera she brings both arms up so the hands meet in an arch over the top of her head, rather than placing them behind the head.",
+  "evidence": "At local 9.5 (processing 23.5) the forearms and hands form a clear arch crossing the top of the head, with the hands visible above the crown rather than tucked behind it.",
+  "evidence_times": [
+    23.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the hand placed behind the head or arched over the top of the head?",
+    "start": 23.2,
+    "end": 23.5,
+    "alternatives": [
+      "Trial 1 reports the hand goes behind the head with elbow out; Trial 2 reports the hand arches over the head."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0019_01",
+  "source_window_seconds": [
+    14.0,
+    24.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0019_01",
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hands arched over the top of the head",
+      "final_observation": "With her back to the camera she brings both arms up so the hands meet in an arch over the top of her head, rather than placing them behind the head.",
+      "evidence": "At local 9.5 (processing 23.5) the forearms and hands form a clear arch crossing the top of the head, with the hands visible above the crown rather than tucked behind it.",
+      "evidence_times": [
+        23.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

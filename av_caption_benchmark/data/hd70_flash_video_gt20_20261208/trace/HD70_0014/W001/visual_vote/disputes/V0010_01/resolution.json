@@ -1,0 +1,56 @@
+{
+  "event_id": "V0010",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Another complete circle while gripping the pommels",
+  "final_observation": "The gymnast swings his legs through a further complete circle around the horse while both hands remain on the pommels.",
+  "evidence": "Legs right at ~16.54, left/behind at ~17.04, right again at ~17.34, hands fixed on pommels throughout.",
+  "evidence_times": [
+    16.54,
+    17.04,
+    17.34
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 16.345666666666666,
+    "end": 17.345666666666666
+  },
+  "folder": "V0010_01",
+  "source_window_seconds": [
+    8.5185,
+    18.5185
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G004",
+      "source_window_seconds": [
+        8.5185,
+        18.5185
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G004/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Another complete circle while gripping the pommels",
+      "final_observation": "The gymnast swings his legs through a further complete circle around the horse while both hands remain on the pommels.",
+      "evidence": "Legs right at ~16.54, left/behind at ~17.04, right again at ~17.34, hands fixed on pommels throughout.",
+      "evidence_times": [
+        16.54,
+        17.04,
+        17.34
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G004/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

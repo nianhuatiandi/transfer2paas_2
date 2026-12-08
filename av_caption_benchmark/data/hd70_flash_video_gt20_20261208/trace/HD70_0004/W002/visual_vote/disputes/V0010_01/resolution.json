@@ -1,0 +1,60 @@
+{
+  "event_id": "V0010",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P1 performs the overhead strike while keeping both feet on the ground (no jump)",
+  "final_observation": "During the overhead strike P1 reaches up with the racket, but both feet remain planted on the court floor; he does not leave the ground.",
+  "evidence": "At processing 15.6s, 15.8s and 16.0s P1's racket arm extends overhead for the strike while both shoes stay in contact with the green court surface; no airborne frame is visible.",
+  "evidence_times": [
+    15.6,
+    15.8,
+    16.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1 leave the ground (jump) during this overhead strike?",
+    "start": 15.6,
+    "end": 16.1,
+    "alternatives": [
+      "Trial 1: P1 jumps with the racket raised to contact the shuttle above his head.",
+      "Trial 2: P1 swings overhead and steps into the follow-through (no jump described)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0010_01",
+  "source_window_seconds": [
+    14.0,
+    21.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        21.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0010_01",
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 performs the overhead strike while keeping both feet on the ground (no jump)",
+      "final_observation": "During the overhead strike P1 reaches up with the racket, but both feet remain planted on the court floor; he does not leave the ground.",
+      "evidence": "At processing 15.6s, 15.8s and 16.0s P1's racket arm extends overhead for the strike while both shoes stay in contact with the green court surface; no airborne frame is visible.",
+      "evidence_times": [
+        15.6,
+        15.8,
+        16.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

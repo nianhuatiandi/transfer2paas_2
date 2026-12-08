@@ -1,0 +1,191 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Young man with short brown hair, wearing a black t-shirt with a white-and-red flag logo and the text 'United States Gymnastics Development Center', white pants, white shoes, and wrist guards (tan on one wrist, blue on the other)."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white pants",
+      "kind": "state",
+      "activity": "Gymnast on parallel bars in a gym",
+      "label": "Sitting on the bars with legs stretched forward",
+      "brief": "The man rests on the parallel bars in a side view with both legs extended straight out in front of him.",
+      "detail": "Seen from the side, the man grips the two bars with his hands at his hips while his legs are stretched forward horizontally, feet pointed, holding this seated support position without moving.",
+      "start": 0.0,
+      "end": 0.37,
+      "sequence_group": 1,
+      "execution_time": 0.18,
+      "body_parts": ["hands", "legs", "torso"],
+      "movement_roles": ["supporting", "held"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 0.0, "observation": "Side view: man seated on bars, legs extended forward horizontally."},
+        {"time": 0.2, "observation": "Same seated position with legs stretched out, no movement."}
+      ],
+      "visible_text": "Howcast.com",
+      "posture": "seated",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white pants",
+      "kind": "state",
+      "activity": "Gymnast on parallel bars in a gym (front view)",
+      "label": "Supporting on the bars with knees tucked",
+      "brief": "In the front view the man holds himself up on the bars with his knees drawn up toward his chest.",
+      "detail": "From the front, the man's arms are straight and his hands grip the bars at his sides while his legs are bent and tucked up so his shoe soles face the camera, holding this compact support position.",
+      "start": 0.42,
+      "end": 1.8,
+      "sequence_group": 2,
+      "execution_time": 1.1,
+      "body_parts": ["arms", "hands", "legs"],
+      "movement_roles": ["supporting", "held"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 0.6, "observation": "Front view: arms straight on bars, knees tucked, soles facing camera."},
+        {"time": 1.4, "observation": "Same tucked support position held."}
+      ],
+      "visible_text": "Howcast.com",
+      "posture": "seated",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white pants",
+      "kind": "motion",
+      "activity": "Swinging up into a handstand on the parallel bars",
+      "label": "Swinging from tucked position into a handstand",
+      "brief": "The man drops his legs and swings his whole body upward until he is inverted in a handstand.",
+      "detail": "Starting from the tucked support, the man extends his legs downward, leans his torso forward over the bars, and swings his body up so his legs rise past vertical; the legs briefly spread apart then come back together as he reaches the inverted handstand position.",
+      "start": 2.0,
+      "end": 3.6,
+      "sequence_group": 3,
+      "execution_time": 2.8,
+      "body_parts": ["legs", "torso", "arms"],
+      "movement_roles": ["swinging", "inverting"],
+      "phases": [
+        {"phase": "legs extend down", "time": 2.2},
+        {"phase": "torso leans forward", "time": 2.6},
+        {"phase": "body inverts, legs rise", "time": 3.0},
+        {"phase": "legs spread then close", "time": 3.4}
+      ],
+      "evidence_frames": [
+        {"time": 2.2, "observation": "Legs dropping down from tuck, body still upright."},
+        {"time": 2.8, "observation": "Torso pitched forward, legs swinging up behind."},
+        {"time": 3.4, "observation": "Inverted, legs spread wide apart."}
+      ],
+      "visible_text": "Howcast.com",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white pants",
+      "kind": "state",
+      "activity": "Holding a handstand on the parallel bars",
+      "label": "Holding an inverted handstand",
+      "brief": "The man balances upside down on the bars with his body and legs straight up.",
+      "detail": "The man remains inverted, supporting his weight on his straight arms on the bars while his legs are joined and stretched vertically toward the ceiling, holding this handstand steadily for several seconds.",
+      "start": 3.6,
+      "end": 7.6,
+      "sequence_group": 4,
+      "execution_time": 5.6,
+      "body_parts": ["arms", "legs", "torso"],
+      "movement_roles": ["balancing", "held"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 4.0, "observation": "Inverted handstand, legs vertical and together."},
+        {"time": 6.0, "observation": "Same handstand held, body straight."},
+        {"time": 7.4, "observation": "Handstand still maintained."}
+      ],
+      "visible_text": "Howcast.com",
+      "posture": "lying",
+      "evidence": ""
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white pants",
+      "kind": "motion",
+      "activity": "Lowering from the handstand on the parallel bars",
+      "label": "Coming down from handstand to a tucked support",
+      "brief": "The man swings his legs down from vertical and returns to an upright tucked position on the bars.",
+      "detail": "From the handstand, the man lets his legs fall forward and down, rotating his body back to upright so that he ends again supporting on straight arms with his knees tucked toward his chest.",
+      "start": 7.8,
+      "end": 8.2,
+      "sequence_group": 5,
+      "execution_time": 8.0,
+      "body_parts": ["legs", "torso"],
+      "movement_roles": ["swinging", "descending"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 7.8, "observation": "Body beginning to rotate down from handstand."},
+        {"time": 8.2, "observation": "Upright again with knees tucked on the bars."}
+      ],
+      "visible_text": "Howcast.com",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0006",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white pants",
+      "kind": "motion",
+      "activity": "Swinging up into a second handstand on the parallel bars",
+      "label": "Swinging back up into a handstand",
+      "brief": "The man again swings his legs upward to invert into a handstand on the bars.",
+      "detail": "From the tucked support, the man swings his legs up and over, pitching his torso forward until he is once more inverted with his body vertical above the bars.",
+      "start": 8.4,
+      "end": 8.8,
+      "sequence_group": 6,
+      "execution_time": 8.6,
+      "body_parts": ["legs", "torso", "arms"],
+      "movement_roles": ["swinging", "inverting"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 8.4, "observation": "Legs swinging up from tuck, body tilting forward."},
+        {"time": 8.8, "observation": "Inverted handstand position reached."}
+      ],
+      "visible_text": "Howcast.com",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0007",
+      "actor_id": "P1",
+      "actor": "Young man in black t-shirt and white pants",
+      "kind": "motion",
+      "activity": "Descending from the second handstand and swinging forward",
+      "label": "Lowering from handstand and swinging legs forward",
+      "brief": "The man drops from the handstand, swinging his legs down and forward while leaning his torso over the bars.",
+      "detail": "From the second handstand the man rotates his body down, his legs sweeping forward and downward as his torso leans over the bars, ending in a forward-leaning support with his legs extended in front of him.",
+      "start": 9.0,
+      "end": 9.8,
+      "sequence_group": 7,
+      "execution_time": 9.4,
+      "body_parts": ["legs", "torso"],
+      "movement_roles": ["swinging", "descending"],
+      "phases": [],
+      "evidence_frames": [
+        {"time": 9.0, "observation": "Body rotating down from handstand."},
+        {"time": 9.4, "observation": "Torso leaning forward, legs swinging down."},
+        {"time": 9.8, "observation": "Forward-leaning support with legs extended."}
+      ],
+      "visible_text": "Howcast.com",
+      "posture": "moving",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [],
+  "uncertainties": [
+    "The two seated/tucked support states (V0001 side view and V0002 front view) appear on either side of a camera cut; they are recorded as separate states because the viewpoint changes.",
+    "The exact moment the legs close after the first spread during V0003 is inferred from the sequence of frames; the spread-and-close is treated as part of one continuous swing."
+  ]
+}

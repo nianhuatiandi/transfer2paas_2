@@ -1,0 +1,2783 @@
+{
+  "events": [
+    {
+      "id": "W001_V0001",
+      "start": 0.0,
+      "end": 0.3,
+      "window_id": "W001",
+      "source_event_id": "V0001",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 0.0,
+        "end": 0.3,
+        "label": "Right arm already extended at start, then retracts",
+        "brief": "The event begins with the right arm already fully extended (visible with motion blur at 0.0 s) and then retracts to the guard by 0.1 s; the forward extension itself is not shown within the interval.",
+        "detail": "The event begins with the right arm already fully extended (visible with motion blur at 0.0 s) and then retracts to the guard by 0.1 s; the forward extension itself is not shown within the interval.",
+        "support": [
+          [
+            1,
+            "V0001"
+          ],
+          [
+            2,
+            "V0001"
+          ]
+        ],
+        "id": "V0001",
+        "actor": "Man with short dark hair wearing a red short-sleeved T-shirt and black pants, in a gym with brick walls, dumbbells and hanging boxing gloves."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0002",
+      "start": 0.3,
+      "end": 2.5,
+      "window_id": "W001",
+      "source_event_id": "V0002",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "state",
+        "start": 0.3,
+        "end": 2.5,
+        "label": "Static guard hold, no jabbing",
+        "brief": "From 0.3 s to 2.5 s the man holds a static guard with both fists at his face; no repeated jabbing motions with one fist occur.",
+        "detail": "From 0.3 s to 2.5 s the man holds a static guard with both fists at his face; no repeated jabbing motions with one fist occur.",
+        "support": [
+          [
+            1,
+            "V0002"
+          ],
+          [
+            2,
+            "V0002"
+          ]
+        ],
+        "id": "V0002",
+        "actor": "Man with short dark hair wearing a red short-sleeved T-shirt and black pants, in a gym with brick walls, dumbbells and hanging boxing gloves."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0003",
+      "start": 2.2,
+      "end": 2.55,
+      "window_id": "W001",
+      "source_event_id": "V0003",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 2.2,
+        "end": 2.55,
+        "label": "Raises right knee toward the chest",
+        "brief": "While keeping both fists at his face, the man lifts his right leg so the knee rises high toward the torso.",
+        "detail": "With both fists held at the face, the man bends his right hip and knee, lifting the right thigh upward so the knee rises toward the chest, reaching a high-knee position before the leg begins to come down.",
+        "support": [
+          [
+            1,
+            "V0003"
+          ],
+          [
+            2,
+            "V0003"
+          ]
+        ],
+        "id": "V0003",
+        "actor": "Man with short dark hair wearing a red short-sleeved T-shirt and black pants, in a gym with brick walls, dumbbells and hanging boxing gloves."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0004",
+      "start": 2.55,
+      "end": 2.8,
+      "window_id": "W001",
+      "source_event_id": "V0004",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 2.55,
+        "end": 2.8,
+        "label": "Lowers right leg back to standing",
+        "brief": "The man brings the raised right knee back down to the floor while keeping his fists at his face.",
+        "detail": "From the high-knee position the man extends the right leg downward, returning the foot to the floor and resuming the upright stance, with both fists remaining raised at the face throughout.",
+        "support": [
+          [
+            1,
+            "V0004"
+          ],
+          [
+            2,
+            "V0003"
+          ]
+        ],
+        "id": "V0004",
+        "actor": "Man with short dark hair wearing a red short-sleeved T-shirt and black pants, in a gym with brick walls, dumbbells and hanging boxing gloves."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0005",
+      "start": 3.003,
+      "end": 3.403,
+      "window_id": "W001",
+      "source_event_id": "V0005",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "state",
+        "start": 3.003,
+        "end": 3.403,
+        "label": "Holds guard stance facing the right side of the frame",
+        "brief": "The man stands with both fists raised near his face, body angled toward the right side of the frame.",
+        "detail": "Feet apart on the red mat, knees slightly bent, both hands clenched and held up beside the head, torso turned so the face points toward the right side of the frame; no large limb movement occurs.",
+        "support": [
+          [
+            1,
+            "V0005"
+          ],
+          [
+            2,
+            "V0004"
+          ]
+        ],
+        "id": "V0005",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0006",
+      "start": 3.403,
+      "end": 4.203,
+      "window_id": "W001",
+      "source_event_id": "V0006",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 3.403,
+        "end": 4.203,
+        "label": "Turn completes by ~3.9 s, then bounce",
+        "brief": "The turn to face the camera completes by about 3.8–3.9 s, leaving a brief bounce/guard phase before the punch begins around 4.2 s.",
+        "detail": "The turn to face the camera completes by about 3.8–3.9 s, leaving a brief bounce/guard phase before the punch begins around 4.2 s.",
+        "support": [
+          [
+            1,
+            "V0006"
+          ],
+          [
+            2,
+            "V0005"
+          ]
+        ],
+        "id": "V0006",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0007",
+      "start": 3.903,
+      "end": 4.403,
+      "window_id": "W001",
+      "source_event_id": "V0007",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 3.903,
+        "end": 4.403,
+        "label": "Camera-facing bounce with fists at chin",
+        "brief": "Between 3.903 s and 4.403 s the man faces the camera and rhythmically bounces on his feet with both fists held at his chin.",
+        "detail": "Between 3.903 s and 4.403 s the man faces the camera and rhythmically bounces on his feet with both fists held at his chin.",
+        "support": [
+          [
+            2,
+            "V0006"
+          ]
+        ],
+        "id": "V0007",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0008",
+      "start": 4.203,
+      "end": 5.103,
+      "window_id": "W001",
+      "source_event_id": "V0008",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "gesture",
+        "start": 4.203,
+        "end": 5.103,
+        "label": "Single punch toward camera",
+        "brief": "The punch is directed toward the camera and is a single extension (fist out from about 4.4 s to 4.8 s, retracting by 5.0 s), not multiple rapid punches.",
+        "detail": "The punch is directed toward the camera and is a single extension (fist out from about 4.4 s to 4.8 s, retracting by 5.0 s), not multiple rapid punches.",
+        "support": [
+          [
+            1,
+            "V0007"
+          ],
+          [
+            2,
+            "V0007"
+          ]
+        ],
+        "id": "V0008",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0009",
+      "start": 5.103,
+      "end": 5.703,
+      "window_id": "W001",
+      "source_event_id": "V0009",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 5.103,
+        "end": 5.703,
+        "label": "Knee lowering by interval end",
+        "brief": "The raised knee peaks around 5.2–5.4 s and the leg has already begun lowering by the end of the interval (about 5.6–5.7 s).",
+        "detail": "The raised knee peaks around 5.2–5.4 s and the leg has already begun lowering by the end of the interval (about 5.6–5.7 s).",
+        "support": [
+          [
+            1,
+            "V0008"
+          ],
+          [
+            2,
+            "V0008"
+          ]
+        ],
+        "id": "V0009",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0010",
+      "start": 5.703,
+      "end": 6.703,
+      "window_id": "W001",
+      "source_event_id": "V0010",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 5.703,
+        "end": 6.703,
+        "label": "Lowers the raised knee and resumes guard bounce",
+        "brief": "The man puts his foot back down and continues bouncing in the squared guard.",
+        "detail": "The raised leg returns to the floor and he resumes a small bouncing stance facing the camera with both fists at chin level, no arm extended.",
+        "support": [
+          [
+            1,
+            "V0008"
+          ],
+          [
+            2,
+            "V0009"
+          ]
+        ],
+        "id": "V0010",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0011",
+      "start": 5.803,
+      "end": 6.703,
+      "window_id": "W001",
+      "source_event_id": "V0011",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "state",
+        "start": 5.803,
+        "end": 6.703,
+        "label": "Maintains camera-facing guard with small bobs",
+        "brief": "The man holds his fists up facing the camera, shifting his weight and bouncing slightly without throwing strikes.",
+        "detail": "Feet planted, knees bent, both hands clenched at face height directed toward the camera; the body rises and falls in small repeated bounces. The rapid bounce cycles are continuous and not separately resolvable.",
+        "support": [
+          [
+            1,
+            "V0009"
+          ],
+          [
+            2,
+            "V0009"
+          ]
+        ],
+        "id": "V0011",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0012",
+      "start": 6.703,
+      "end": 7.103,
+      "window_id": "W001",
+      "source_event_id": "V0012",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 6.703,
+        "end": 7.103,
+        "label": "Turn begins at 7.103 s",
+        "brief": "The man remains facing the camera through 7.0 s; the turn to the side stance begins at about 7.1–7.2 s, not at 6.703 s.",
+        "detail": "The man remains facing the camera through 7.0 s; the turn to the side stance begins at about 7.1–7.2 s, not at 6.703 s.",
+        "support": [
+          [
+            1,
+            "V0010"
+          ],
+          [
+            2,
+            "V0010"
+          ]
+        ],
+        "id": "V0012",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0013",
+      "start": 7.103,
+      "end": 7.903,
+      "window_id": "W001",
+      "source_event_id": "V0013",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "gesture",
+        "start": 7.103,
+        "end": 7.903,
+        "label": "Extends an arm toward the right side of the frame in a punch",
+        "brief": "From the side-facing guard, the man straightens one arm outward toward the right side of the frame and then retracts it.",
+        "detail": "With the body now facing right, he pushes one clenched fist out to a fully extended horizontal position aimed to the right of the frame, then bends the elbow to bring the hand back to the guard.",
+        "support": [
+          [
+            1,
+            "V0011"
+          ],
+          [
+            2,
+            "V0011"
+          ]
+        ],
+        "id": "V0013",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0014",
+      "start": 7.903,
+      "end": 8.403,
+      "window_id": "W001",
+      "source_event_id": "V0014",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 7.903,
+        "end": 8.403,
+        "label": "Steps forward in side stance",
+        "brief": "The man moves his feet to advance a step while keeping his guard facing right.",
+        "detail": "From the right-facing guard, he shifts weight and brings the rear foot forward to take a step toward the right side of the frame, hands remaining raised beside the head throughout the foot movement.",
+        "support": [
+          [
+            1,
+            "V0012"
+          ],
+          [
+            2,
+            "V0012"
+          ]
+        ],
+        "id": "V0014",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0015",
+      "start": 8.403,
+      "end": 8.803,
+      "window_id": "W001",
+      "source_event_id": "V0015",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "gesture",
+        "start": 8.403,
+        "end": 8.803,
+        "label": "Extends an arm toward the right side of the frame in a punch",
+        "brief": "From the profile stance facing right, the man thrusts his right arm forward toward screen-right in a fully extended punch and then retracts it to the guard.",
+        "detail": "From the profile stance facing right, the man thrusts his right arm forward toward screen-right in a fully extended punch and then retracts it to the guard.",
+        "support": [
+          [
+            2,
+            "V0013"
+          ]
+        ],
+        "id": "V0015",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0016",
+      "start": 8.803,
+      "end": 9.403,
+      "window_id": "W001",
+      "source_event_id": "V0016",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 8.803,
+        "end": 9.403,
+        "label": "Bobs and shifts weight in the profile guard without extending an arm",
+        "brief": "The man remains in the right-facing profile guard with both fists raised at face height, bobbing and shifting weight between feet without any arm extension toward screen-right.",
+        "detail": "The man remains in the right-facing profile guard with both fists raised at face height, bobbing and shifting weight between feet without any arm extension toward screen-right.",
+        "support": [
+          [
+            2,
+            "V0014"
+          ]
+        ],
+        "id": "V0016",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0017",
+      "start": 9.403,
+      "end": 9.703,
+      "window_id": "W001",
+      "source_event_id": "V0017",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "gesture",
+        "start": 9.403,
+        "end": 9.703,
+        "label": "Extends an arm toward the right side of the frame in a punch",
+        "brief": "The man straightens one arm outward toward the right side of the frame and then retracts it.",
+        "detail": "From the right-facing guard after the step, he pushes one clenched fist to a fully extended horizontal position aimed to the right of the frame, then bends the elbow to return the hand to the guard.",
+        "support": [
+          [
+            1,
+            "V0013"
+          ],
+          [
+            2,
+            "V0015"
+          ]
+        ],
+        "id": "V0017",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0018",
+      "start": 9.703,
+      "end": 10.203,
+      "window_id": "W001",
+      "source_event_id": "V0018",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "gesture",
+        "start": 9.703,
+        "end": 10.203,
+        "label": "Extends an arm toward the right side of the frame in a punch",
+        "brief": "From the profile stance facing right, the man thrusts an arm toward screen-right in a punch and retracts it.",
+        "detail": "From the profile stance facing right, the man thrusts an arm toward screen-right in a punch and retracts it.",
+        "support": [
+          [
+            2,
+            "V0016"
+          ]
+        ],
+        "id": "V0018",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0020",
+      "start": 10.403,
+      "end": 11.403,
+      "window_id": "W001",
+      "source_event_id": "V0020",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 10.403,
+        "end": 11.403,
+        "label": "Pivots back to face the camera",
+        "brief": "The man rotates his torso and feet so his front returns to face the camera.",
+        "detail": "From the right-facing guard, he turns his head and shoulders and repositions his feet until his chest and face are directed toward the camera again, hands staying raised.",
+        "support": [
+          [
+            1,
+            "V0014"
+          ],
+          [
+            2,
+            "V0018"
+          ]
+        ],
+        "id": "V0020",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0021",
+      "start": 12.103,
+      "end": 13.103,
+      "window_id": "W001",
+      "source_event_id": "V0021",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "gesture",
+        "start": 12.103,
+        "end": 13.103,
+        "label": "Straightens one arm forward toward the camera in a jab",
+        "brief": "From the camera-facing guard, the man straightens his right arm forward toward the camera in a jab and then retracts it.",
+        "detail": "From the camera-facing guard, the man straightens his right arm forward toward the camera in a jab and then retracts it.",
+        "support": [
+          [
+            1,
+            "V0015"
+          ]
+        ],
+        "id": "V0021",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0022",
+      "start": 13.103,
+      "end": 16.903,
+      "window_id": "W001",
+      "source_event_id": "V0022",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "state",
+        "start": 13.103,
+        "end": 16.903,
+        "label": "Maintains camera-facing guard with continuous bouncing",
+        "brief": "The man holds his fists up facing the camera, bouncing and shifting weight without throwing further resolvable strikes.",
+        "detail": "Feet on the mat, knees bent, both hands clenched at face height directed toward the camera; the body rises and falls in small repeated bounces and slight weight shifts. The rapid bounce cycles are continuous and not separately resolvable.",
+        "support": [
+          [
+            1,
+            "V0016"
+          ],
+          [
+            2,
+            "V0019"
+          ]
+        ],
+        "id": "V0022",
+        "actor": "Barefoot man with short dark hair, wearing a red T-shirt with white lettering and black shorts, in a gym with brick walls, red floor mats, and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0023",
+      "start": 17.358,
+      "end": 17.758,
+      "window_id": "W001",
+      "source_event_id": "V0023",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "motion",
+        "start": 17.358,
+        "end": 17.758,
+        "label": "Raises right knee off the floor",
+        "brief": "The right leg is lifted until the knee is bent and the foot is raised off the ground.",
+        "detail": "Initially both bare feet are near the red floor; the right leg then bends at the knee and swings upward so the foot rises while the left foot stays planted, ending with the right knee raised and the right foot in the air.",
+        "support": [
+          [
+            1,
+            "V0017"
+          ],
+          [
+            2,
+            "V0020"
+          ]
+        ],
+        "id": "V0023",
+        "actor": "Barefoot person wearing black athletic shorts; a red shirt with white block lettering reading 'FIGHT' becomes visible when the camera frames the torso."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0024",
+      "start": 17.858,
+      "end": 18.258,
+      "window_id": "W001",
+      "source_event_id": "V0024",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "motion",
+        "start": 17.858,
+        "end": 18.258,
+        "label": "Lowers right leg back to the floor",
+        "brief": "The raised right leg is brought back down until the foot returns to the ground.",
+        "detail": "From the raised right-knee position, the right leg extends and descends, the foot swinging down toward the floor, until both feet are again placed on the red mat in a standing stance.",
+        "support": [
+          [
+            1,
+            "V0018"
+          ],
+          [
+            2,
+            "V0021"
+          ]
+        ],
+        "id": "V0024",
+        "actor": "Barefoot person wearing black athletic shorts; a red shirt with white block lettering reading 'FIGHT' becomes visible when the camera frames the torso."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0025",
+      "start": 19.058,
+      "end": 20.358,
+      "window_id": "W001",
+      "source_event_id": "V0025",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "motion",
+        "start": 19.058,
+        "end": 20.358,
+        "label": "Continuous bounce with repeated heel lifts",
+        "brief": "The movement is a continuous bounce in which the heels repeatedly rise and drop as weight shifts, not a single sustained right-heel raise with the left foot held flat.",
+        "detail": "The movement is a continuous bounce in which the heels repeatedly rise and drop as weight shifts, not a single sustained right-heel raise with the left foot held flat.",
+        "support": [
+          [
+            1,
+            "V0019"
+          ],
+          [
+            2,
+            "V0022"
+          ]
+        ],
+        "id": "V0025",
+        "actor": "Barefoot person wearing black athletic shorts; a red shirt with white block lettering reading 'FIGHT' becomes visible when the camera frames the torso."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0026",
+      "start": 20.478,
+      "end": 21.478,
+      "window_id": "W001",
+      "source_event_id": "V0026",
+      "local_observation": {
+        "actor_id": "C004-P1",
+        "shot_id": "C004",
+        "kind": "state",
+        "start": 20.478,
+        "end": 21.478,
+        "label": "Holds fists raised in front of face",
+        "brief": "The man stands with knees slightly bent and both closed fists held up near his chin.",
+        "detail": "He faces the camera with feet apart and knees softly bent, both hands clenched and raised so the fists sit just in front of his chin; this upright guarded posture is maintained with only small shifts of weight.",
+        "support": [
+          [
+            1,
+            "V0020"
+          ],
+          [
+            2,
+            "V0023"
+          ]
+        ],
+        "id": "V0026",
+        "actor": "Barefoot man wearing a red t-shirt printed with 'WORK TRAIN FIGHT' and black athletic shorts, in a gym with red floor mats, exposed brick walls and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0027",
+      "start": 21.478,
+      "end": 21.978,
+      "window_id": "W001",
+      "source_event_id": "V0027",
+      "local_observation": {
+        "actor_id": "C004-P1",
+        "shot_id": "C004",
+        "kind": "motion",
+        "start": 21.478,
+        "end": 21.978,
+        "label": "Knee raise with lower leg hanging",
+        "brief": "The leg action is a knee raise: the thigh lifts while the lower leg hangs down with the foot tucked near the standing knee, rather than a kick with the lower leg extended forward at hip height.",
+        "detail": "The leg action is a knee raise: the thigh lifts while the lower leg hangs down with the foot tucked near the standing knee, rather than a kick with the lower leg extended forward at hip height. The crossed forearms are held high in front of the face/chin, not down at the chest.",
+        "support": [
+          [
+            1,
+            "V0021"
+          ],
+          [
+            2,
+            "V0024"
+          ]
+        ],
+        "id": "V0027",
+        "actor": "Barefoot man wearing a red t-shirt printed with 'WORK TRAIN FIGHT' and black athletic shorts, in a gym with red floor mats, exposed brick walls and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0028",
+      "start": 21.978,
+      "end": 22.378,
+      "window_id": "W001",
+      "source_event_id": "V0028",
+      "local_observation": {
+        "actor_id": "C004-P1",
+        "shot_id": "C004",
+        "kind": "motion",
+        "start": 21.978,
+        "end": 22.378,
+        "label": "Lowers the raised knee and reopens the arms",
+        "brief": "He brings the lifted foot back down to the floor and uncrosses his arms back toward the chin.",
+        "detail": "The raised knee descends as the foot returns to the mat, and the crossed forearms separate and rise again so the fists come back up near the face, ending in the same upright guarded stance he held before the lift.",
+        "support": [
+          [
+            1,
+            "V0022"
+          ],
+          [
+            2,
+            "V0024"
+          ]
+        ],
+        "id": "V0028",
+        "actor": "Barefoot man wearing a red t-shirt printed with 'WORK TRAIN FIGHT' and black athletic shorts, in a gym with red floor mats, exposed brick walls and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0029",
+      "start": 22.378,
+      "end": 22.878,
+      "window_id": "W001",
+      "source_event_id": "V0029",
+      "local_observation": {
+        "actor_id": "C004-P1",
+        "shot_id": "C004",
+        "kind": "motion",
+        "start": 22.378,
+        "end": 22.878,
+        "label": "Turns to face sideways",
+        "brief": "He rotates his torso and feet so his body now faces the side instead of the camera.",
+        "detail": "From the forward-facing guard he twists his upper body and shifts his feet, ending with his chest and fists oriented to one side of the frame in a sideways standing posture, hands still held up near his face.",
+        "support": [
+          [
+            1,
+            "V0023"
+          ],
+          [
+            2,
+            "V0025"
+          ]
+        ],
+        "id": "V0029",
+        "actor": "Barefoot man wearing a red t-shirt printed with 'WORK TRAIN FIGHT' and black athletic shorts, in a gym with red floor mats, exposed brick walls and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_V0030",
+      "start": 22.878,
+      "end": 23.878,
+      "window_id": "W001",
+      "source_event_id": "V0030",
+      "local_observation": {
+        "actor_id": "C004-P1",
+        "shot_id": "C004",
+        "kind": "motion",
+        "start": 22.878,
+        "end": 23.878,
+        "label": "Steps forward in side stance",
+        "brief": "He walks forward with alternating bare feet while keeping his hands raised in the sideways posture.",
+        "detail": "Maintaining the side-facing guard with fists near his face, he advances by moving one foot then the other across the red mat, his legs passing through a wider stride as he progresses toward the right side of the frame.",
+        "support": [
+          [
+            1,
+            "V0024"
+          ],
+          [
+            2,
+            "V0026"
+          ]
+        ],
+        "id": "V0030",
+        "actor": "Barefoot man wearing a red t-shirt printed with 'WORK TRAIN FIGHT' and black athletic shorts, in a gym with red floor mats, exposed brick walls and dumbbell/kettlebell racks."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0001",
+      "start": 23.940583,
+      "end": 24.090583,
+      "window_id": "W002",
+      "source_event_id": "V0001",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 0.0,
+        "end": 0.15,
+        "label": "Right-arm straight punch",
+        "brief": "He thrusts his right fist straight forward while the left fist stays drawn back near his chin.",
+        "detail": "Standing in profile with both fists raised, he extends the right arm to full forward extension at head height while the left fist remains pulled back beside his chin, then begins to retract the arm toward the guard.",
+        "support": [
+          [
+            1,
+            "V0001"
+          ],
+          [
+            2,
+            "V0001"
+          ]
+        ],
+        "id": "V0001",
+        "actor": "Man with short dark hair, wearing a red t-shirt printed with the white words 'WORK TRAIN FIGHT' on the front, black shorts, and no shoes."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0002",
+      "start": 24.140583,
+      "end": 24.590583,
+      "window_id": "W002",
+      "source_event_id": "V0002",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 0.2,
+        "end": 0.65,
+        "label": "Right-leg knee-raise kick",
+        "brief": "He raises his right knee (the near-side leg, consistent with the right-side profile from which the preceding right-arm punch was thrown) and chambers it high before lowering.",
+        "detail": "He raises his right knee (the near-side leg, consistent with the right-side profile from which the preceding right-arm punch was thrown) and chambers it high before lowering.",
+        "support": [
+          [
+            1,
+            "V0002"
+          ],
+          [
+            2,
+            "V0002"
+          ]
+        ],
+        "id": "V0002",
+        "actor": "Man with short dark hair, wearing a red t-shirt printed with the white words 'WORK TRAIN FIGHT' on the front, black shorts, and no shoes."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0003",
+      "start": 24.840583,
+      "end": 25.340583,
+      "window_id": "W002",
+      "source_event_id": "V0003",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "state",
+        "start": 0.9,
+        "end": 1.4,
+        "label": "Two-fist guard stance",
+        "brief": "He stands still in profile with both fists raised protecting the face, without striking.",
+        "detail": "After the kick returns to the floor, he holds a side stance with elbows bent and both fists up in front of his face, remaining still.",
+        "support": [
+          [
+            1,
+            "V0003"
+          ],
+          [
+            2,
+            "V0003"
+          ]
+        ],
+        "id": "V0003",
+        "actor": "Man with short dark hair, wearing a red t-shirt printed with the white words 'WORK TRAIN FIGHT' on the front, black shorts, and no shoes."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0004",
+      "start": 25.640583,
+      "end": 25.890583,
+      "window_id": "W002",
+      "source_event_id": "V0004",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 1.7,
+        "end": 1.95,
+        "label": "Single punch",
+        "brief": "He throws one punch in this interval; only a single arm extension is visible, not a two-punch combination.",
+        "detail": "He throws one punch in this interval; only a single arm extension is visible, not a two-punch combination.",
+        "support": [
+          [
+            1,
+            "V0004"
+          ],
+          [
+            2,
+            "V0004"
+          ]
+        ],
+        "id": "V0004",
+        "actor": "Man with short dark hair, wearing a red t-shirt printed with the white words 'WORK TRAIN FIGHT' on the front, black shorts, and no shoes."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0005",
+      "start": 26.640583,
+      "end": 27.040583,
+      "window_id": "W002",
+      "source_event_id": "V0005",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 2.7,
+        "end": 3.1,
+        "label": "Right-leg knee-raise kick",
+        "brief": "He again lifts the right (near-side) knee high and chambers it before lowering.",
+        "detail": "He again lifts the right (near-side) knee high and chambers it before lowering.",
+        "support": [
+          [
+            1,
+            "V0005"
+          ],
+          [
+            2,
+            "V0005"
+          ]
+        ],
+        "id": "V0005",
+        "actor": "Man with short dark hair, wearing a red t-shirt printed with the white words 'WORK TRAIN FIGHT' on the front, black shorts, and no shoes."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0006",
+      "start": 27.240583,
+      "end": 27.740583,
+      "window_id": "W002",
+      "source_event_id": "V0006",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "state",
+        "start": 3.3,
+        "end": 3.8,
+        "label": "Two-fist guard stance",
+        "brief": "He holds both fists raised in front of his face in a static guard without striking.",
+        "detail": "He holds both fists raised in front of his face in a static guard without striking.",
+        "support": [
+          [
+            1,
+            "V0006"
+          ]
+        ],
+        "id": "V0006",
+        "actor": "Man with short dark hair, wearing a red t-shirt printed with the white words 'WORK TRAIN FIGHT' on the front, black shorts, and no shoes."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0007",
+      "start": 27.840583,
+      "end": 27.990583,
+      "window_id": "W002",
+      "source_event_id": "V0007",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 3.9,
+        "end": 4.05,
+        "label": "Cross-body punch with torso rotation",
+        "brief": "The punch travels across the body with clear torso rotation rather than a straight forward thrust.",
+        "detail": "The punch travels across the body with clear torso rotation rather than a straight forward thrust.",
+        "support": [
+          [
+            1,
+            "V0007"
+          ],
+          [
+            2,
+            "V0006"
+          ]
+        ],
+        "id": "V0007",
+        "actor": "Man with short dark hair, wearing a red t-shirt printed with the white words 'WORK TRAIN FIGHT' on the front, black shorts, and no shoes."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0008",
+      "start": 28.340583,
+      "end": 28.740583,
+      "window_id": "W002",
+      "source_event_id": "V0008",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 4.4,
+        "end": 4.8,
+        "label": "Turn to face camera",
+        "brief": "He rotates his body from a side stance to a front-facing stance with fists raised.",
+        "detail": "Continuing the rotation, he swings around until his chest and the front of his shirt face the camera, ending in a square stance with both fists held up in front of his face.",
+        "support": [
+          [
+            1,
+            "V0008"
+          ],
+          [
+            2,
+            "V0007"
+          ]
+        ],
+        "id": "V0008",
+        "actor": "Man with short dark hair, wearing a red t-shirt printed with the white words 'WORK TRAIN FIGHT' on the front, black shorts, and no shoes."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0009",
+      "start": 28.440583,
+      "end": 28.740583,
+      "window_id": "W002",
+      "source_event_id": "V0009",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "visible_speech",
+        "start": 4.5,
+        "end": 4.8,
+        "label": "Mouth moves as if talking",
+        "brief": "Facing the camera, his mouth changes shape (open at 4.7) as if speaking, and a lavalier mic is visible on his shirt.",
+        "detail": "Facing the camera, his mouth changes shape (open at 4.7) as if speaking, and a lavalier mic is visible on his shirt.",
+        "support": [
+          [
+            2,
+            "V0008"
+          ]
+        ],
+        "posture": "standing",
+        "evidence": "Open mouth shape and visible lapel microphone support speech; audio not provided.",
+        "id": "V0009",
+        "actor": "Man with short dark hair, wearing a red t-shirt printed with the white words 'WORK TRAIN FIGHT' on the front, black shorts, and no shoes."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0010",
+      "start": 28.940583,
+      "end": 29.340583,
+      "window_id": "W002",
+      "source_event_id": "V0010",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "gesture",
+        "start": 5.0,
+        "end": 5.4,
+        "label": "Brings open palms together",
+        "brief": "He opens both hands and presses the palms facing each other in front of his chest.",
+        "detail": "He lowers his fists, opens both hands with the palms turned toward one another, and brings them together in front of his chest until the palms nearly touch.",
+        "support": [
+          [
+            1,
+            "V0009"
+          ],
+          [
+            2,
+            "V0009"
+          ]
+        ],
+        "id": "V0010",
+        "actor": "Man with short dark hair, wearing a red t-shirt printed with the white words 'WORK TRAIN FIGHT' on the front, black shorts, and no shoes."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0011",
+      "start": 29.440583,
+      "end": 29.840583,
+      "window_id": "W002",
+      "source_event_id": "V0011",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "gesture",
+        "start": 5.5,
+        "end": 5.9,
+        "label": "Curls open hands into fists",
+        "brief": "He closes both open palms into fists in front of his chest.",
+        "detail": "He closes both open palms into fists in front of his chest.",
+        "support": [
+          [
+            1,
+            "V0010"
+          ]
+        ],
+        "id": "V0011",
+        "actor": "Man with short dark hair, wearing a red t-shirt printed with the white words 'WORK TRAIN FIGHT' on the front, black shorts, and no shoes."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0012",
+      "start": 29.940583,
+      "end": 30.240583,
+      "window_id": "W002",
+      "source_event_id": "V0012",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 6.0,
+        "end": 6.3,
+        "label": "Two-arm forward punch",
+        "brief": "He thrusts both fists straight out in front of his body at the same time.",
+        "detail": "From the front-facing guard he pushes both arms forward to near full extension with fists leading, the shoulders rolling slightly forward.",
+        "support": [
+          [
+            1,
+            "V0011"
+          ],
+          [
+            2,
+            "V0010"
+          ]
+        ],
+        "id": "V0012",
+        "actor": "Man with short dark hair, wearing a red t-shirt printed with the white words 'WORK TRAIN FIGHT' on the front, black shorts, and no shoes."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0013",
+      "start": 30.440583,
+      "end": 31.040583,
+      "window_id": "W002",
+      "source_event_id": "V0013",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 6.5,
+        "end": 7.1,
+        "label": "Right-leg knee-raise kick",
+        "brief": "He lifts the right (near-side) knee and chambers it before lowering.",
+        "detail": "He lifts the right (near-side) knee and chambers it before lowering.",
+        "support": [
+          [
+            1,
+            "V0012"
+          ],
+          [
+            2,
+            "V0011"
+          ]
+        ],
+        "id": "V0013",
+        "actor": "Man with short dark hair, wearing a red t-shirt printed with the white words 'WORK TRAIN FIGHT' on the front, black shorts, and no shoes."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0016",
+      "start": 32.323583,
+      "end": 33.223583,
+      "window_id": "W002",
+      "source_event_id": "V0016",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 8.383,
+        "end": 9.283,
+        "label": "front kick",
+        "brief": "The foot extends forward at hip height in a front kick.",
+        "detail": "The foot extends forward at hip height in a front kick. The right leg is used for the kick.",
+        "support": [
+          [
+            1,
+            "V0014"
+          ],
+          [
+            2,
+            "V0013"
+          ]
+        ],
+        "id": "V0016",
+        "actor": "Barefoot man with short dark hair, wearing a red t-shirt with white lettering and black shorts, in a gym with red mats, a brick wall, dumbbell racks and medicine balls."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0017",
+      "start": 33.423583,
+      "end": 34.223583,
+      "window_id": "W002",
+      "source_event_id": "V0017",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 9.483,
+        "end": 10.283,
+        "label": "right leg",
+        "brief": "The right leg is used for the kick.",
+        "detail": "The right leg is used for the kick. The foot extends forward at hip height.",
+        "support": [
+          [
+            1,
+            "V0015"
+          ],
+          [
+            2,
+            "V0014"
+          ]
+        ],
+        "id": "V0017",
+        "actor": "Barefoot man with short dark hair, wearing a red t-shirt with white lettering and black shorts, in a gym with red mats, a brick wall, dumbbell racks and medicine balls."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0018",
+      "start": 34.523583,
+      "end": 36.123583,
+      "window_id": "W002",
+      "source_event_id": "V0018",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 10.583,
+        "end": 12.183,
+        "label": "Bouncing footwork in guard stance",
+        "brief": "The man holds a fighting stance with hands up and repeatedly shifts and bounces his feet without kicking.",
+        "detail": "Facing right in profile, he keeps both fists raised near his face and continuously hops and slides his feet around the mat, adjusting his distance and weight, with the individual small steps too rapid to count separately.",
+        "support": [
+          [
+            1,
+            "V0016"
+          ],
+          [
+            2,
+            "V0015"
+          ]
+        ],
+        "id": "V0018",
+        "actor": "Barefoot man with short dark hair, wearing a red t-shirt with white lettering and black shorts, in a gym with red mats, a brick wall, dumbbell racks and medicine balls."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0019",
+      "start": 36.223583,
+      "end": 37.123583,
+      "window_id": "W002",
+      "source_event_id": "V0019",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 12.283,
+        "end": 13.183,
+        "label": "upward",
+        "brief": "The foot is extended upward in a high knee raise.",
+        "detail": "The foot is extended upward in a high knee raise. The left leg is used for the kick.",
+        "support": [
+          [
+            1,
+            "V0017"
+          ],
+          [
+            2,
+            "V0016"
+          ]
+        ],
+        "id": "V0019",
+        "actor": "Barefoot man with short dark hair, wearing a red t-shirt with white lettering and black shorts, in a gym with red mats, a brick wall, dumbbell racks and medicine balls."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0020",
+      "start": 37.323583,
+      "end": 38.123583,
+      "window_id": "W002",
+      "source_event_id": "V0020",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 13.383,
+        "end": 14.183,
+        "label": "left leg",
+        "brief": "The left leg is used for the kick.",
+        "detail": "The left leg is used for the kick. The foot extends forward at hip height.",
+        "support": [
+          [
+            1,
+            "V0018"
+          ],
+          [
+            2,
+            "V0017"
+          ]
+        ],
+        "id": "V0020",
+        "actor": "Barefoot man with short dark hair, wearing a red t-shirt with white lettering and black shorts, in a gym with red mats, a brick wall, dumbbell racks and medicine balls."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0021",
+      "start": 38.323583,
+      "end": 39.223583,
+      "window_id": "W002",
+      "source_event_id": "V0021",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 14.383,
+        "end": 15.283,
+        "label": "forward",
+        "brief": "The foot extends forward at hip height.",
+        "detail": "The foot extends forward at hip height. The right leg is used for the kick.",
+        "support": [
+          [
+            1,
+            "V0019"
+          ],
+          [
+            2,
+            "V0018"
+          ]
+        ],
+        "id": "V0021",
+        "actor": "Barefoot man with short dark hair, wearing a red t-shirt with white lettering and black shorts, in a gym with red mats, a brick wall, dumbbell racks and medicine balls."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0022",
+      "start": 39.323583,
+      "end": 39.823583,
+      "window_id": "W002",
+      "source_event_id": "V0022",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 15.383,
+        "end": 15.883,
+        "label": "Pivots from right-facing profile to face the camera in guard",
+        "brief": "He pivots his body from a right-facing profile to face the camera with hands in guard.",
+        "detail": "He pivots his body from a right-facing profile to face the camera with hands in guard.",
+        "support": [
+          [
+            1,
+            "V0020"
+          ]
+        ],
+        "id": "V0022",
+        "actor": "Barefoot man with short dark hair, wearing a red t-shirt with white lettering and black shorts, in a gym with red mats, a brick wall, dumbbell racks and medicine balls."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0023",
+      "start": 39.823583,
+      "end": 42.823583,
+      "window_id": "W002",
+      "source_event_id": "V0023",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 15.883,
+        "end": 18.883,
+        "label": "Angled side-on during the footwork",
+        "brief": "The man is angled side-on during the footwork.",
+        "detail": "The man is angled side-on during the footwork.",
+        "support": [
+          [
+            1,
+            "V0021"
+          ],
+          [
+            2,
+            "V0019"
+          ]
+        ],
+        "id": "V0023",
+        "actor": "Barefoot man with short dark hair, wearing a red t-shirt with white lettering and black shorts, in a gym with red mats, a brick wall, dumbbell racks and medicine balls."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0024",
+      "start": 42.823583,
+      "end": 43.623583,
+      "window_id": "W002",
+      "source_event_id": "V0024",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "gesture",
+        "start": 18.883,
+        "end": 19.683,
+        "label": "Drops rear hand toward thigh then raises it back to guard",
+        "brief": "The man drops his rear hand down toward his thigh and then raises it back to the guard.",
+        "detail": "The man drops his rear hand down toward his thigh and then raises it back to the guard.",
+        "support": [
+          [
+            1,
+            "V0022"
+          ]
+        ],
+        "id": "V0024",
+        "actor": "Barefoot man with short dark hair, wearing a red t-shirt with white lettering and black shorts, in a gym with red mats, a brick wall, dumbbell racks and medicine balls."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0025",
+      "start": 43.623583,
+      "end": 44.923583,
+      "window_id": "W002",
+      "source_event_id": "V0025",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 19.683,
+        "end": 20.983,
+        "label": "Returns both hands to face and continues small bouncing steps in stance",
+        "brief": "The man returns both hands to his face and continues small bouncing steps in stance.",
+        "detail": "The man returns both hands to his face and continues small bouncing steps in stance.",
+        "support": [
+          [
+            1,
+            "V0023"
+          ]
+        ],
+        "id": "V0025",
+        "actor": "Barefoot man with short dark hair, wearing a red t-shirt with white lettering and black shorts, in a gym with red mats, a brick wall, dumbbell racks and medicine balls."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0026",
+      "start": 45.169583,
+      "end": 49.769583,
+      "window_id": "W002",
+      "source_event_id": "V0026",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "gesture",
+        "start": 21.229,
+        "end": 25.829,
+        "label": "Repeated hand-clapping motion",
+        "brief": "The man rhythmically brings his open palms together and apart in front of his upper body throughout the clip.",
+        "detail": "He starts standing in right profile with his hands apart, then repeatedly closes both palms together in front of his chest and face and opens them again; this open-close hand motion continues across the whole excerpt, with individual clap cycles too fast to be counted reliably at the available sampling.",
+        "support": [
+          [
+            1,
+            "V0024"
+          ],
+          [
+            2,
+            "V0024"
+          ]
+        ],
+        "id": "V0026",
+        "actor": "Man with short dark hair, wearing a red short-sleeved t-shirt with white and black lettering on the front and black shorts, barefoot, in a room with a brick wall and a white wall corner."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0027",
+      "start": 45.469583,
+      "end": 45.969583,
+      "window_id": "W002",
+      "source_event_id": "V0027",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "motion",
+        "start": 21.529,
+        "end": 22.029,
+        "label": "Hands separate during the kick",
+        "brief": "The hands separate during the kick.",
+        "detail": "The hands separate during the kick.",
+        "support": [
+          [
+            1,
+            "V0025"
+          ],
+          [
+            2,
+            "V0020"
+          ]
+        ],
+        "id": "V0027",
+        "actor": "Man with short dark hair, wearing a red short-sleeved t-shirt with white and black lettering on the front and black shorts, barefoot, in a room with a brick wall and a white wall corner."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0028",
+      "start": 46.869583,
+      "end": 47.469583,
+      "window_id": "W002",
+      "source_event_id": "V0028",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "motion",
+        "start": 22.929,
+        "end": 23.529,
+        "label": "Front kick",
+        "brief": "He raises one leg forward and upward, extending the foot, then lowers it back down.",
+        "detail": "With his hands brought together at face level, he lifts one leg so the thigh rises and the lower leg kicks forward with the foot extended, then lowers the leg.",
+        "support": [
+          [
+            1,
+            "V0026"
+          ],
+          [
+            2,
+            "V0021"
+          ]
+        ],
+        "id": "V0028",
+        "actor": "Man with short dark hair, wearing a red short-sleeved t-shirt with white and black lettering on the front and black shorts, barefoot, in a room with a brick wall and a white wall corner."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0029",
+      "start": 47.969583,
+      "end": 48.369583,
+      "window_id": "W002",
+      "source_event_id": "V0029",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "motion",
+        "start": 24.029,
+        "end": 24.429,
+        "label": "Hands swing outward during the kick",
+        "brief": "During the kick the hands do not stay together; they swing outward and apart, with one arm raised high and the other bent near the chest, before coming back together at the end of the motion.",
+        "detail": "During the kick the hands do not stay together; they swing outward and apart, with one arm raised high and the other bent near the chest, before coming back together at the end of the motion.",
+        "support": [
+          [
+            1,
+            "V0027"
+          ],
+          [
+            2,
+            "V0022"
+          ]
+        ],
+        "id": "V0029",
+        "actor": "Man with short dark hair, wearing a red short-sleeved t-shirt with white and black lettering on the front and black shorts, barefoot, in a room with a brick wall and a white wall corner."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W002_V0030",
+      "start": 48.969583,
+      "end": 49.469583,
+      "window_id": "W002",
+      "source_event_id": "V0030",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "motion",
+        "start": 25.029,
+        "end": 25.529,
+        "label": "Front kick toward ball stand",
+        "brief": "He raises one leg forward and upward, extending the foot toward a ball on a stand, then lowers it.",
+        "detail": "He lifts one leg forward and upward with the foot extended toward the ball on a stand to his right, then lowers the leg and brings his hands together in front of his chest.",
+        "support": [
+          [
+            1,
+            "V0028"
+          ],
+          [
+            2,
+            "V0023"
+          ]
+        ],
+        "id": "V0030",
+        "actor": "Man with short dark hair, wearing a red short-sleeved t-shirt with white and black lettering on the front and black shorts, barefoot, in a room with a brick wall and a white wall corner."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0001",
+      "start": 50.091708,
+      "end": 50.591708,
+      "window_id": "W003",
+      "source_event_id": "V0001",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 0.0,
+        "end": 0.5,
+        "label": "Rotating from back-to-camera to a left-facing guard stance",
+        "brief": "The man pivots from facing away with arms extended forward to a left-side profile with hands coming together in front of his chest.",
+        "detail": "At the start he stands with his back to the camera, feet apart, both arms stretched forward/outward at shoulder height. He then rotates his torso and feet to his left until he is in a left-side profile, with his hands coming together in front of his chest.",
+        "support": [
+          [
+            1,
+            "V0001"
+          ],
+          [
+            2,
+            "V0001"
+          ],
+          [
+            2,
+            "V0002"
+          ]
+        ],
+        "id": "V0001",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0002",
+      "start": 50.591708,
+      "end": 51.591708,
+      "window_id": "W003",
+      "source_event_id": "V0002",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "state",
+        "start": 0.5,
+        "end": 1.5,
+        "label": "Holding a side-on guard stance with fists raised",
+        "brief": "He stands in left profile with both fists held up near his face and knees slightly bent, shifting his weight.",
+        "detail": "From hands together at the chest he lifts both hands upward until they sit near his face/chin. He holds this guard while shifting his weight between his feet, bare feet on the mat, knees softly bent.",
+        "support": [
+          [
+            1,
+            "V0002"
+          ],
+          [
+            2,
+            "V0003"
+          ]
+        ],
+        "id": "V0002",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0003",
+      "start": 51.791708,
+      "end": 52.591708,
+      "window_id": "W003",
+      "source_event_id": "V0003",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 1.7,
+        "end": 2.5,
+        "label": "First kick (leg side uncertain)",
+        "brief": "He performs a kick with the knee raised and leg extended forward in left profile; the side-on view does not allow confident identification of which leg (left vs right) is used.",
+        "detail": "He performs a kick with the knee raised and leg extended forward in left profile; the side-on view does not allow confident identification of which leg (left vs right) is used.",
+        "support": [
+          [
+            1,
+            "V0003"
+          ],
+          [
+            2,
+            "V0004"
+          ]
+        ],
+        "id": "V0003",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0004",
+      "start": 52.991708,
+      "end": 53.591708,
+      "window_id": "W003",
+      "source_event_id": "V0004",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 2.9,
+        "end": 3.5,
+        "label": "Second kick (leg side uncertain)",
+        "brief": "He performs a second kick with the knee raised and leg extended in left profile; the profile view does not allow confident identification of which leg is used.",
+        "detail": "He performs a second kick with the knee raised and leg extended in left profile; the profile view does not allow confident identification of which leg is used.",
+        "support": [
+          [
+            1,
+            "V0004"
+          ],
+          [
+            2,
+            "V0005"
+          ]
+        ],
+        "id": "V0004",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0005",
+      "start": 53.991708,
+      "end": 54.591708,
+      "window_id": "W003",
+      "source_event_id": "V0005",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 3.9,
+        "end": 4.5,
+        "label": "Third kick (leg side uncertain)",
+        "brief": "He performs a third kick with the knee raised and leg extended in left profile; the side-on view does not allow confident identification of which leg is used.",
+        "detail": "He performs a third kick with the knee raised and leg extended in left profile; the side-on view does not allow confident identification of which leg is used.",
+        "support": [
+          [
+            1,
+            "V0005"
+          ],
+          [
+            2,
+            "V0006"
+          ]
+        ],
+        "id": "V0005",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0006",
+      "start": 54.991708,
+      "end": 55.591708,
+      "window_id": "W003",
+      "source_event_id": "V0006",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 4.9,
+        "end": 5.5,
+        "label": "Fourth kick (leg side uncertain)",
+        "brief": "He performs a fourth kick with the knee raised and leg extended in left profile; the profile view does not allow confident identification of which leg is used.",
+        "detail": "He performs a fourth kick with the knee raised and leg extended in left profile; the profile view does not allow confident identification of which leg is used.",
+        "support": [
+          [
+            1,
+            "V0006"
+          ],
+          [
+            2,
+            "V0007"
+          ]
+        ],
+        "id": "V0006",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0007",
+      "start": 55.791708,
+      "end": 56.191708,
+      "window_id": "W003",
+      "source_event_id": "V0007",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "motion",
+        "start": 5.7,
+        "end": 6.1,
+        "label": "Turning to face the camera",
+        "brief": "He rotates from a left profile to face the camera directly, bringing his hands up into a guard in front of his chest.",
+        "detail": "After the last kick he lands and pivots his body so that his front, previously angled away, now faces the camera, bringing his hands up into a guard in front of his chest.",
+        "support": [
+          [
+            1,
+            "V0007"
+          ],
+          [
+            2,
+            "V0008"
+          ]
+        ],
+        "id": "V0007",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0008",
+      "start": 56.191708,
+      "end": 57.991708,
+      "window_id": "W003",
+      "source_event_id": "V0008",
+      "local_observation": {
+        "actor_id": "C001-P1",
+        "shot_id": "C001",
+        "kind": "state",
+        "start": 6.1,
+        "end": 7.9,
+        "label": "Holding a facing-camera guard stance",
+        "brief": "He maintains a front-facing fighting guard with hands near his face while lightly bouncing and shifting weight.",
+        "detail": "Facing the camera, he keeps both hands raised beside his chin, elbows tucked, knees slightly bent and feet apart, shifting his weight with small bounces/step adjustments and holding this posture through the end of the clip.",
+        "support": [
+          [
+            1,
+            "V0008"
+          ],
+          [
+            2,
+            "V0009"
+          ]
+        ],
+        "id": "V0008",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot"
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0009",
+      "start": 58.349958,
+      "end": 58.449958,
+      "window_id": "W003",
+      "source_event_id": "V0009",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "state",
+        "start": 8.25825,
+        "end": 8.35825,
+        "label": "Standing with fists raised in guard",
+        "brief": "He stands facing forward holding both fists up near his chin and chest in a still defensive posture.",
+        "detail": "Torso upright, both arms bent with closed fists held close to the chin and chest. He holds this position with minimal movement.",
+        "support": [
+          [
+            1,
+            "V0009"
+          ],
+          [
+            2,
+            "V0010"
+          ]
+        ],
+        "id": "V0009",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0010",
+      "start": 58.349958,
+      "end": 62.649958,
+      "window_id": "W003",
+      "source_event_id": "V0010",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "visible_speech",
+        "start": 8.25825,
+        "end": 12.55825,
+        "label": "visible_speech",
+        "brief": "His mouth repeatedly changes shape (pursed, open, mid-speech) across the close-up clip, consistent with talking.",
+        "detail": "His mouth repeatedly changes shape (pursed, open, mid-speech) across the close-up clip, consistent with talking.",
+        "support": [
+          [
+            2,
+            "V0024"
+          ]
+        ],
+        "id": "V0010",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0011",
+      "start": 58.449958,
+      "end": 58.649958,
+      "window_id": "W003",
+      "source_event_id": "V0011",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 8.35825,
+        "end": 8.55825,
+        "label": "Right arm driven straight out, left fist at chin",
+        "brief": "He drives his right arm straight out in front while the left fist stays raised at his chin.",
+        "detail": "He drives his right arm straight out in front while the left fist stays raised at his chin.",
+        "support": [
+          [
+            2,
+            "V0011"
+          ]
+        ],
+        "id": "V0011",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0012",
+      "start": 58.749958,
+      "end": 58.949958,
+      "window_id": "W003",
+      "source_event_id": "V0012",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 8.65825,
+        "end": 8.85825,
+        "label": "Crossing both hands in a chopping motion in front of the chest",
+        "brief": "He sweeps his open hands across each other in front of his chest/face, forming a vertical barrier.",
+        "detail": "Both hands come together crossed in front of his torso and lower face, hands open, forming a vertical barrier. Trial 1 describes them sweeping diagonally across one another in front of the chest.",
+        "support": [
+          [
+            1,
+            "V0010"
+          ],
+          [
+            2,
+            "V0012"
+          ]
+        ],
+        "id": "V0012",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0013",
+      "start": 58.949958,
+      "end": 59.149958,
+      "window_id": "W003",
+      "source_event_id": "V0013",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 8.85825,
+        "end": 9.05825,
+        "label": "motion",
+        "brief": "He shoots his right arm straight forward from the crossed-hand position while the left hand returns to guard his chin.",
+        "detail": "He shoots his right arm straight forward from the crossed-hand position while the left hand returns to guard his chin.",
+        "support": [
+          [
+            2,
+            "V0013"
+          ]
+        ],
+        "id": "V0013",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0014",
+      "start": 59.149958,
+      "end": 59.449958,
+      "window_id": "W003",
+      "source_event_id": "V0014",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 9.05825,
+        "end": 9.35825,
+        "label": "motion",
+        "brief": "He pulls the right arm back and re-forms the two-fist guard in front of his face and chest.",
+        "detail": "He pulls the right arm back and re-forms the two-fist guard in front of his face and chest.",
+        "support": [
+          [
+            2,
+            "V0014"
+          ]
+        ],
+        "id": "V0014",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0015",
+      "start": 59.449958,
+      "end": 59.649958,
+      "window_id": "W003",
+      "source_event_id": "V0015",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 9.35825,
+        "end": 9.55825,
+        "label": "Raising both open hands overhead/to either side of the head",
+        "brief": "He lifts both arms above his head with open hands and spread elbows, palms facing inward beside the head.",
+        "detail": "From the guard he raises both forearms and open hands up over his head, elbows flared outward, framing the top of his head. Trial 1 describes lifting both open palms up beside his head.",
+        "support": [
+          [
+            1,
+            "V0011"
+          ],
+          [
+            2,
+            "V0015"
+          ]
+        ],
+        "id": "V0015",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0016",
+      "start": 59.649958,
+      "end": 60.049958,
+      "window_id": "W003",
+      "source_event_id": "V0016",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 9.55825,
+        "end": 9.95825,
+        "label": "motion",
+        "brief": "He raises his right leg for the knee lift.",
+        "detail": "He raises his right leg for the knee lift. During the knee lift his right hand is held up by the temple with thumb and forefinger pinched while the left arm hangs down.",
+        "support": [
+          [
+            1,
+            "V0012"
+          ],
+          [
+            2,
+            "V0016"
+          ]
+        ],
+        "id": "V0016",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0017",
+      "start": 59.649958,
+      "end": 60.049958,
+      "window_id": "W003",
+      "source_event_id": "V0017",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "gesture",
+        "start": 9.55825,
+        "end": 9.95825,
+        "label": "gesture",
+        "brief": "He holds his right hand up by his temple with thumb and forefinger pinched while the left arm hangs down.",
+        "detail": "He holds his right hand up by his temple with thumb and forefinger pinched while the left arm hangs down.",
+        "support": [
+          [
+            2,
+            "V0017"
+          ]
+        ],
+        "id": "V0017",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0018",
+      "start": 60.049958,
+      "end": 60.249958,
+      "window_id": "W003",
+      "source_event_id": "V0018",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 9.95825,
+        "end": 10.15825,
+        "label": "motion",
+        "brief": "He lowers the leg and brings both closed fists back up in front of his chin and chest.",
+        "detail": "He lowers the leg and brings both closed fists back up in front of his chin and chest.",
+        "support": [
+          [
+            2,
+            "V0018"
+          ]
+        ],
+        "id": "V0018",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0019",
+      "start": 60.149958,
+      "end": 60.849958,
+      "window_id": "W003",
+      "source_event_id": "V0019",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "state",
+        "start": 10.05825,
+        "end": 10.75825,
+        "label": "state",
+        "brief": "He keeps both open palms held in front of his face with fingers spread.",
+        "detail": "He keeps both open palms held in front of his face with fingers spread.",
+        "support": [
+          [
+            1,
+            "V0013"
+          ]
+        ],
+        "id": "V0019",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0020",
+      "start": 60.249958,
+      "end": 61.649958,
+      "window_id": "W003",
+      "source_event_id": "V0020",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 10.15825,
+        "end": 11.55825,
+        "label": "motion",
+        "brief": "He rapidly alternates open-hand blocks/parries at his face with straight right punches in a fast cycle.",
+        "detail": "He rapidly alternates open-hand blocks/parries at his face with straight right punches in a fast cycle.",
+        "support": [
+          [
+            2,
+            "V0019"
+          ]
+        ],
+        "id": "V0020",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0021",
+      "start": 60.949958,
+      "end": 61.449958,
+      "window_id": "W003",
+      "source_event_id": "V0021",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 10.85825,
+        "end": 11.35825,
+        "label": "motion",
+        "brief": "He sweeps his open hands across each other in front of his chest once more.",
+        "detail": "He sweeps his open hands across each other in front of his chest once more.",
+        "support": [
+          [
+            1,
+            "V0014"
+          ]
+        ],
+        "id": "V0021",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0022",
+      "start": 61.649958,
+      "end": 61.949958,
+      "window_id": "W003",
+      "source_event_id": "V0022",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 11.55825,
+        "end": 11.85825,
+        "label": "Raising both open hands overhead again",
+        "brief": "He lifts both open palms up on either side of his head with elbows wide.",
+        "detail": "Both arms rise above his head with open palms and flared elbows, repeating the overhead frame. Trial 1 describes lifting both open palms up on either side of his head.",
+        "support": [
+          [
+            1,
+            "V0015"
+          ],
+          [
+            2,
+            "V0020"
+          ]
+        ],
+        "id": "V0022",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0023",
+      "start": 61.949958,
+      "end": 62.349958,
+      "window_id": "W003",
+      "source_event_id": "V0023",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 11.85825,
+        "end": 12.25825,
+        "label": "motion",
+        "brief": "He raises his left leg for the second knee lift.",
+        "detail": "He raises his left leg for the second knee lift. During the second knee lift his left hand is held open-palmed beside his head while the right arm is extended across.",
+        "support": [
+          [
+            1,
+            "V0016"
+          ],
+          [
+            2,
+            "V0021"
+          ]
+        ],
+        "id": "V0023",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0024",
+      "start": 61.949958,
+      "end": 62.449958,
+      "window_id": "W003",
+      "source_event_id": "V0024",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "gesture",
+        "start": 11.85825,
+        "end": 12.35825,
+        "label": "gesture",
+        "brief": "He holds his left hand up open-palmed beside his head while the right leg kicks.",
+        "detail": "He holds his left hand up open-palmed beside his head while the right leg kicks.",
+        "support": [
+          [
+            2,
+            "V0022"
+          ]
+        ],
+        "id": "V0024",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0025",
+      "start": 62.449958,
+      "end": 62.649958,
+      "window_id": "W003",
+      "source_event_id": "V0025",
+      "local_observation": {
+        "actor_id": "C002-P1",
+        "shot_id": "C002",
+        "kind": "motion",
+        "start": 12.35825,
+        "end": 12.55825,
+        "label": "motion",
+        "brief": "At the end his hands are open, swept across each other in front of the chest.",
+        "detail": "At the end his hands are open, swept across each other in front of the chest.",
+        "support": [
+          [
+            1,
+            "V0017"
+          ],
+          [
+            2,
+            "V0023"
+          ]
+        ],
+        "id": "V0025",
+        "actor": "Man with short dark hair wearing a red t-shirt printed with 'WORK TRAIN FIGHT' in black and white, and dark shorts, standing in a gym with brick walls, medicine balls, boxing gloves and suspension straps behind him."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0026",
+      "start": 62.854458,
+      "end": 63.254458,
+      "window_id": "W003",
+      "source_event_id": "V0026",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "state",
+        "start": 12.76275,
+        "end": 13.16275,
+        "label": "Standing with hands raised near face, facing the camera",
+        "brief": "He stands facing forward with both hands held up beside his face in a guard posture, shifting weight slightly.",
+        "detail": "P1 stands roughly centered on the red mat, feet apart, knees slightly bent, both hands raised to cheek height in front of his face. He shifts his weight and bobs slightly but keeps the hands-up guard, ending still facing the camera.",
+        "support": [
+          [
+            1,
+            "V0018"
+          ],
+          [
+            2,
+            "V0025"
+          ]
+        ],
+        "id": "V0026",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot, on red gym mats."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0027",
+      "start": 63.254458,
+      "end": 63.854458,
+      "window_id": "W003",
+      "source_event_id": "V0027",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "motion",
+        "start": 13.16275,
+        "end": 13.76275,
+        "label": "Turning while sweeping both arms across the body",
+        "brief": "He rotates his torso to one side and swings both hands across in front of him, then turns back to face the camera.",
+        "detail": "From the hands-up guard, P1 turns his body to his right, bringing both hands together and sweeping them across the front of his chest as if executing a strike or parry. He then rotates back to face the camera, hands returning to the guard position.",
+        "support": [
+          [
+            1,
+            "V0019"
+          ],
+          [
+            2,
+            "V0026"
+          ]
+        ],
+        "id": "V0027",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot, on red gym mats."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0028",
+      "start": 64.054458,
+      "end": 64.754458,
+      "window_id": "W003",
+      "source_event_id": "V0028",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "motion",
+        "start": 13.96275,
+        "end": 14.66275,
+        "label": "motion",
+        "brief": "He takes forward steps while holding the side stance, shifting his position on the mat.",
+        "detail": "He takes forward steps while holding the side stance, shifting his position on the mat.",
+        "support": [
+          [
+            1,
+            "V0020"
+          ],
+          [
+            2,
+            "V0027"
+          ]
+        ],
+        "id": "V0028",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot, on red gym mats."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0029",
+      "start": 64.754458,
+      "end": 65.754458,
+      "window_id": "W003",
+      "source_event_id": "V0029",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "motion",
+        "start": 14.66275,
+        "end": 15.66275,
+        "label": "Extending an arm forward in a punch",
+        "brief": "From the side stance he thrusts one arm straight out in front of him, then withdraws it.",
+        "detail": "While in the sideways guard, P1 drives his leading arm forward until the hand is fully extended at shoulder height, the other hand staying near his face. He holds the extended-arm position across several frames before withdrawing.",
+        "support": [
+          [
+            1,
+            "V0021"
+          ],
+          [
+            2,
+            "V0028"
+          ]
+        ],
+        "id": "V0029",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot, on red gym mats."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0030",
+      "start": 65.854458,
+      "end": 66.754458,
+      "window_id": "W003",
+      "source_event_id": "V0030",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "motion",
+        "start": 15.76275,
+        "end": 16.66275,
+        "label": "Kicks with the right leg",
+        "brief": "The man lifts and extends his right leg forward to perform the first kick.",
+        "detail": "The man lifts and extends his right leg forward to perform the first kick.",
+        "support": [
+          [
+            1,
+            "V0022"
+          ],
+          [
+            2,
+            "V0029"
+          ]
+        ],
+        "id": "V0030",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot, on red gym mats."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0031",
+      "start": 66.754458,
+      "end": 67.754458,
+      "window_id": "W003",
+      "source_event_id": "V0031",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "motion",
+        "start": 16.66275,
+        "end": 17.66275,
+        "label": "Kicks with the right leg",
+        "brief": "The man lifts and extends his right leg forward again to perform the second kick.",
+        "detail": "The man lifts and extends his right leg forward again to perform the second kick.",
+        "support": [
+          [
+            1,
+            "V0023"
+          ],
+          [
+            2,
+            "V0030"
+          ]
+        ],
+        "id": "V0031",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot, on red gym mats."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0032",
+      "start": 67.754458,
+      "end": 68.024458,
+      "window_id": "W003",
+      "source_event_id": "V0032",
+      "local_observation": {
+        "actor_id": "C003-P1",
+        "shot_id": "C003",
+        "kind": "state",
+        "start": 17.66275,
+        "end": 17.93275,
+        "label": "Settles into guard stance",
+        "brief": "He lands from the kick and returns both hands to a raised guard position near his face.",
+        "detail": "He lands from the kick and returns both hands to a raised guard position near his face.",
+        "support": [
+          [
+            1,
+            "V0024"
+          ]
+        ],
+        "id": "V0032",
+        "actor": "Man with short dark hair, wearing a red t-shirt with white lettering and black shorts, barefoot, on red gym mats."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0033",
+      "start": 68.026292,
+      "end": 68.626292,
+      "window_id": "W003",
+      "source_event_id": "V0033",
+      "local_observation": {
+        "actor_id": "C004-P1",
+        "shot_id": "C004",
+        "kind": "motion",
+        "start": 17.934583333333332,
+        "end": 18.534583333333334,
+        "label": "Right arm punch",
+        "brief": "The man's right arm extends forward in a punch and then retracts back toward his face.",
+        "detail": "The man's right arm extends forward in a punch and then retracts back toward his face.",
+        "support": [
+          [
+            1,
+            "V0025"
+          ]
+        ],
+        "id": "V0033",
+        "actor": "Man with short dark hair wearing a red t-shirt with white lettering and a small lavalier microphone clipped to the collar, standing in profile against a brick wall with a red-and-black training dummy to his left."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0034",
+      "start": 68.026292,
+      "end": 69.026292,
+      "window_id": "W003",
+      "source_event_id": "V0034",
+      "local_observation": {
+        "actor_id": "C004-P1",
+        "shot_id": "C004",
+        "kind": "motion",
+        "start": 17.934583333333332,
+        "end": 18.934583333333332,
+        "label": "Alternating punches",
+        "brief": "The man alternately shoots one fist forward and pulls it back toward his face in a fast repeating cycle.",
+        "detail": "The man alternately shoots one fist forward and pulls it back toward his face in a fast repeating cycle.",
+        "support": [
+          [
+            2,
+            "V0031"
+          ]
+        ],
+        "id": "V0034",
+        "actor": "Man with short dark hair wearing a red t-shirt with white lettering and a small lavalier microphone clipped to the collar, standing in profile against a brick wall with a red-and-black training dummy to his left."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0035",
+      "start": 68.926292,
+      "end": 69.626292,
+      "window_id": "W003",
+      "source_event_id": "V0035",
+      "local_observation": {
+        "actor_id": "C004-P1",
+        "shot_id": "C004",
+        "kind": "motion",
+        "start": 18.83458333333333,
+        "end": 19.534583333333334,
+        "label": "Arms bent at sides",
+        "brief": "When his back faces the camera, his arms are bent with fists held near his chest/face.",
+        "detail": "When his back faces the camera, his arms are bent with fists held near his chest/face.",
+        "support": [
+          [
+            1,
+            "V0026"
+          ],
+          [
+            2,
+            "V0032"
+          ]
+        ],
+        "id": "V0035",
+        "actor": "Man with short dark hair wearing a red t-shirt with white lettering and a small lavalier microphone clipped to the collar, standing in profile against a brick wall with a red-and-black training dummy to his left."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0036",
+      "start": 69.626292,
+      "end": 70.226292,
+      "window_id": "W003",
+      "source_event_id": "V0036",
+      "local_observation": {
+        "actor_id": "C004-P1",
+        "shot_id": "C004",
+        "kind": "state",
+        "start": 19.534583333333334,
+        "end": 20.13458333333333,
+        "label": "Holds both fists raised at the face",
+        "brief": "The man keeps his clenched fists held up beside his chin and mouth in a static guard.",
+        "detail": "In side profile the man maintains a static guard with both fists clenched and raised to the level of his chin and mouth, with no extension or retraction of the arms during this interval.",
+        "support": [
+          [
+            1,
+            "V0027"
+          ],
+          [
+            2,
+            "V0033"
+          ]
+        ],
+        "id": "V0036",
+        "actor": "Man with short dark hair wearing a red t-shirt with white lettering and a small lavalier microphone clipped to the collar, standing in profile against a brick wall with a red-and-black training dummy to his left."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0037",
+      "start": 70.226292,
+      "end": 71.026292,
+      "window_id": "W003",
+      "source_event_id": "V0037",
+      "local_observation": {
+        "actor_id": "C004-P1",
+        "shot_id": "C004",
+        "kind": "gesture",
+        "start": 20.13458333333333,
+        "end": 20.934583333333332,
+        "label": "Unclenches fists",
+        "brief": "The man unclenches his fists and moves his open hands to meet in front of his mouth.",
+        "detail": "The man unclenches his fists and moves his open hands to meet in front of his mouth.",
+        "support": [
+          [
+            1,
+            "V0028"
+          ]
+        ],
+        "id": "V0037",
+        "actor": "Man with short dark hair wearing a red t-shirt with white lettering and a small lavalier microphone clipped to the collar, standing in profile against a brick wall with a red-and-black training dummy to his left."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0038",
+      "start": 70.626292,
+      "end": 71.926292,
+      "window_id": "W003",
+      "source_event_id": "V0038",
+      "local_observation": {
+        "actor_id": "C004-P1",
+        "shot_id": "C004",
+        "kind": "motion",
+        "start": 20.534583333333334,
+        "end": 21.83458333333333,
+        "label": "Hands rub together",
+        "brief": "The man moves his two fists together so the hands meet and rub in front of his face, ending with fingers spread.",
+        "detail": "The man moves his two fists together so the hands meet and rub in front of his face, ending with fingers spread.",
+        "support": [
+          [
+            2,
+            "V0034"
+          ]
+        ],
+        "id": "V0038",
+        "actor": "Man with short dark hair wearing a red t-shirt with white lettering and a small lavalier microphone clipped to the collar, standing in profile against a brick wall with a red-and-black training dummy to his left."
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W003_V0039",
+      "start": 71.026292,
+      "end": 71.826292,
+      "window_id": "W003",
+      "source_event_id": "V0039",
+      "local_observation": {
+        "actor_id": "C004-P1",
+        "shot_id": "C004",
+        "kind": "state",
+        "start": 20.934583333333332,
+        "end": 21.734583333333333,
+        "label": "Hands pressed together",
+        "brief": "The man keeps his open hands pressed together beside his mouth, fingers interlaced or touching, posture unchanged.",
+        "detail": "The man keeps his open hands pressed together beside his mouth, fingers interlaced or touching, posture unchanged.",
+        "support": [
+          [
+            1,
+            "V0029"
+          ]
+        ],
+        "id": "V0039",
+        "actor": "Man with short dark hair wearing a red t-shirt with white lettering and a small lavalier microphone clipped to the collar, standing in profile against a brick wall with a red-and-black training dummy to his left."
+      },
+      "nested_timestamps_are_window_local": true
+    }
+  ],
+  "cross_window_event_merging": false
+}

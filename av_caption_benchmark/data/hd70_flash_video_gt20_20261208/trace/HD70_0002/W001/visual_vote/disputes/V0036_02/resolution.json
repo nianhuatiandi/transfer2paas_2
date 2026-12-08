@@ -1,0 +1,56 @@
+{
+  "event_id": "V0036",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "One leg extends behind on landing",
+  "final_observation": "One leg extends behind him as he lands from the jump.",
+  "evidence": "At local 6.2 (processing 20.214) his right leg is extended backward/upward behind his body as he lands and turns.",
+  "evidence_times": [
+    20.214
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does one leg extend behind him upon landing?",
+    "start": 19.424041666666668,
+    "end": 20.224041666666665,
+    "alternatives": [
+      "One leg is extended behind him as he lands",
+      "No leg extension described"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0036_02",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0036_02",
+      "event_id": "V0036",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "One leg extends behind on landing",
+      "final_observation": "One leg extends behind him as he lands from the jump.",
+      "evidence": "At local 6.2 (processing 20.214) his right leg is extended backward/upward behind his body as he lands and turns.",
+      "evidence_times": [
+        20.214
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

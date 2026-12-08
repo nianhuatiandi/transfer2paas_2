@@ -1,0 +1,60 @@
+{
+  "event_id": "V0017",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "practice swing without shuttle contact",
+  "final_observation": "P1's sideways swing shows no shuttle near the racket; the shuttle is with P2 on the far side, indicating a loose practice swing without contact.",
+  "evidence": "At 14.207-14.807 s P1 swings the racket sideways but no shuttlecock is visible at or near the racket, and P2 on the far side is walking back after having collected the shuttle.",
+  "evidence_times": [
+    14.207,
+    14.507,
+    14.807
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Was P1's sideways swing accompanied by a clear shuttle contact, or was it a loose practice swing without contact?",
+    "start": 14.0,
+    "end": 14.8,
+    "alternatives": [
+      "P1 swings the racket back and forth at her side as she moves (loosely swinging)",
+      "P1 brings the racket across the body in a swing and follows through, without an opponent-side shuttle clearly in contact"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0017_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0017_01",
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "practice swing without shuttle contact",
+      "final_observation": "P1's sideways swing shows no shuttle near the racket; the shuttle is with P2 on the far side, indicating a loose practice swing without contact.",
+      "evidence": "At 14.207-14.807 s P1 swings the racket sideways but no shuttlecock is visible at or near the racket, and P2 on the far side is walking back after having collected the shuttle.",
+      "evidence_times": [
+        14.207,
+        14.507,
+        14.807
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

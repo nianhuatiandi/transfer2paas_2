@@ -1,0 +1,56 @@
+{
+  "event_id": "V0009",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "back handspring",
+  "final_observation": "The girl arches backward, plants her hands on the grass, swings her legs over into a split inverted position, and lands back on her feet bent forward.",
+  "evidence": "At 4.2 s arching back, 4.5 s inverted split, 5.5 s landing bent forward.",
+  "evidence_times": [
+    4.2,
+    4.5,
+    5.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 3.2365666666666666,
+    "end": 5.836566666666666
+  },
+  "folder": "V0009_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0009_01",
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "back handspring",
+      "final_observation": "The girl arches backward, plants her hands on the grass, swings her legs over into a split inverted position, and lands back on her feet bent forward.",
+      "evidence": "At 4.2 s arching back, 4.5 s inverted split, 5.5 s landing bent forward.",
+      "evidence_times": [
+        4.2,
+        4.5,
+        5.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,206 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "girl with hair tied back in a ponytail, wearing a purple short-sleeve shirt and black leggings, barefoot"
+    },
+    {
+      "id": "P2",
+      "appearance": "girl with loose hair falling past the shoulders, wearing a purple short-sleeve shirt and black leggings, barefoot"
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "girl with ponytail in purple shirt and black leggings",
+      "kind": "motion",
+      "activity": "tumbling on a grassy lawn",
+      "label": "cartwheel",
+      "brief": "The girl flips sideways over her hands and lands back on her feet.",
+      "detail": "Beginning in a crouch with both hands reaching down toward the grass, she swings her legs up and over while balancing inverted on her hands in a wide leg split, then brings her feet down and rises to an upright stance.",
+      "start": 0,
+      "end": 0.95,
+      "sequence_group": 1,
+      "execution_time": 0.45,
+      "body_parts": [
+        "arms",
+        "legs",
+        "torso"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "crouched, hands reaching toward the ground"
+        },
+        {
+          "time": 0.4,
+          "observation": "inverted on hands with legs up and split"
+        },
+        {
+          "time": 0.9,
+          "observation": "standing upright after the flip"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "girl with ponytail in purple shirt and black leggings",
+      "kind": "motion",
+      "activity": "tumbling on a grassy lawn",
+      "label": "cartwheel",
+      "brief": "The girl performs a second sideways flip over her hands.",
+      "detail": "From a fresh crouch with hands toward the ground she arches backward, passes through an inverted handstand with legs split wide, and lands upright on her feet.",
+      "start": 0.95,
+      "end": 1.7,
+      "sequence_group": 2,
+      "execution_time": 1.3,
+      "body_parts": [
+        "arms",
+        "legs",
+        "torso"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.0,
+          "observation": "crouched again with hands toward the grass"
+        },
+        {
+          "time": 1.4,
+          "observation": "inverted on hands, legs split overhead"
+        },
+        {
+          "time": 1.7,
+          "observation": "feet back on ground, torso rising"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P1",
+      "actor": "girl with ponytail in purple shirt and black leggings",
+      "kind": "gesture",
+      "activity": "finishing her routine on the lawn",
+      "label": "raising arms overhead",
+      "brief": "She lifts both arms up over her head.",
+      "detail": "After landing, she straightens her torso and sweeps both arms from her sides upward until they extend above her head.",
+      "start": 1.7,
+      "end": 1.95,
+      "sequence_group": 3,
+      "execution_time": 1.8,
+      "body_parts": [
+        "arms",
+        "torso"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.8,
+          "observation": "arms rising past the shoulders"
+        },
+        {
+          "time": 1.9,
+          "observation": "both arms extended overhead"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P1",
+      "actor": "girl with ponytail in purple shirt and black leggings",
+      "kind": "state",
+      "activity": "holding a finishing pose on the lawn",
+      "label": "standing with arms raised",
+      "brief": "She stands holding both arms overhead.",
+      "detail": "With feet apart on the grass she remains upright, both arms extended straight above her head, maintaining this posture.",
+      "start": 1.95,
+      "end": 3.0,
+      "sequence_group": 4,
+      "execution_time": 2.5,
+      "body_parts": [
+        "arms",
+        "torso",
+        "legs"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 2.5,
+          "observation": "standing, both arms held overhead"
+        },
+        {
+          "time": 2.9,
+          "observation": "same upright pose with arms raised"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P2",
+      "actor": "girl with loose hair in purple shirt and black leggings",
+      "kind": "state",
+      "activity": "holding a pose on the lawn in a closer side view",
+      "label": "standing with arms raised",
+      "brief": "A girl stands holding both arms overhead.",
+      "detail": "In a closer side view with a utility pole behind, the figure stands with feet apart and both arms extended above her head, holding the posture.",
+      "start": 3.0,
+      "end": 3.2365666666666666,
+      "sequence_group": 5,
+      "execution_time": 3.1,
+      "body_parts": [
+        "arms",
+        "torso",
+        "legs"
+      ],
+      "movement_roles": [
+        "agent"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 3.0,
+          "observation": "side view, arms raised overhead, hair loose"
+        },
+        {
+          "time": 3.2,
+          "observation": "same standing pose with arms overhead"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [],
+  "uncertainties": [
+    "The final shot begins after an internal cut; whether the figure shown there is the same girl as in the earlier shot (ponytail vs. loose hair) cannot be confirmed from the visuals, so a separate ID is used.",
+    "Additional internal cut times near the end of the excerpt are not visually distinguishable in the supplied frames."
+  ]
+}

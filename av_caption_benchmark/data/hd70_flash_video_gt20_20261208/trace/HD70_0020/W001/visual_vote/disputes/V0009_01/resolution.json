@@ -1,0 +1,60 @@
+{
+  "event_id": "V0009",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Knee lowering by interval end",
+  "final_observation": "The raised knee peaks around 5.2–5.4 s and the leg has already begun lowering by the end of the interval (about 5.6–5.7 s).",
+  "evidence": "High knee at 5.2 s and 5.4 s; at 5.6 s the foot is descending toward the mat.",
+  "evidence_times": [
+    5.2,
+    5.4,
+    5.6
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the raised knee still up at the end of the interval, or has the leg already begun lowering?",
+    "start": 5.203,
+    "end": 5.803,
+    "alternatives": [
+      "Trial 1: the knee is raised and then the leg is lowered within the same event (5.203–5.803).",
+      "Trial 2: the leg is still raised at the end of the interval; the lowering is reported in the next event (5.103–5.703)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0009_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0009_01",
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Knee lowering by interval end",
+      "final_observation": "The raised knee peaks around 5.2–5.4 s and the leg has already begun lowering by the end of the interval (about 5.6–5.7 s).",
+      "evidence": "High knee at 5.2 s and 5.4 s; at 5.6 s the foot is descending toward the mat.",
+      "evidence_times": [
+        5.2,
+        5.4,
+        5.6
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

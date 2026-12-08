@@ -1,0 +1,626 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "foreground player with reddish ponytail, gray t-shirt, black shorts with pink/white trim, light sneakers"
+    },
+    {
+      "id": "P2",
+      "appearance": "far-side player in white t-shirt, dark pants with side stripe, white shoes"
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "foreground player with reddish ponytail, gray t-shirt, black shorts",
+      "kind": "motion",
+      "activity": "start of a badminton rally",
+      "label": "swings racket upward to strike",
+      "brief": "P1 raises and swings the racket overhead to hit the shuttle.",
+      "detail": "P1 stands at the left foreground with the racket already lifted; the arm and racket then sweep down and forward through the strike zone, ending with the racket extended after the swing.",
+      "start": 0,
+      "end": 0.6,
+      "sequence_group": 1,
+      "execution_time": 0.3,
+      "body_parts": [
+        "right arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "P1 holds racket raised at left foreground"
+        },
+        {
+          "time": 0.5,
+          "observation": "racket swinging through, arm extended"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P2",
+      "actor": "far-side player in white t-shirt and dark pants",
+      "kind": "motion",
+      "activity": "repositioning between shots",
+      "label": "walks forward toward net",
+      "brief": "P2 takes several steps forward on the far side of the court.",
+      "detail": "P2 begins near the back line facing the camera and walks stepwise toward the net, racket held low at the side, ending closer to the center of the far half.",
+      "start": 0.6,
+      "end": 3.0,
+      "sequence_group": 1,
+      "execution_time": 1.8,
+      "body_parts": [
+        "legs",
+        "racket"
+      ],
+      "movement_roles": [
+        "mover"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 1.0,
+          "observation": "P2 mid-court facing camera"
+        },
+        {
+          "time": 2.5,
+          "observation": "P2 nearer the net, racket lowered"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0003",
+      "actor_id": "P2",
+      "actor": "far-side player in white t-shirt and dark pants",
+      "kind": "gesture",
+      "activity": "brief pause",
+      "label": "raises hand to face",
+      "brief": "P2 lifts a hand toward the face while standing.",
+      "detail": "Standing near the net, P2 raises the free hand up to the face area, holds it briefly, then lowers it again.",
+      "start": 3.3,
+      "end": 3.9,
+      "sequence_group": 1,
+      "execution_time": 3.6,
+      "body_parts": [
+        "left arm",
+        "hand"
+      ],
+      "movement_roles": [
+        "gesture"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 3.5,
+          "observation": "P2 hand raised to face"
+        },
+        {
+          "time": 3.9,
+          "observation": "hand lowering"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0004",
+      "actor_id": "P2",
+      "actor": "far-side player in white t-shirt and dark pants",
+      "kind": "motion",
+      "activity": "returning the shuttle",
+      "label": "swings racket to strike",
+      "brief": "P2 lunges and swings the racket to hit the shuttle.",
+      "detail": "P2 spreads the legs into a wider stance and brings the racket up and across the body in a striking swing, ending with the arm extended toward the net.",
+      "start": 4.8,
+      "end": 5.4,
+      "sequence_group": 1,
+      "execution_time": 5.1,
+      "body_parts": [
+        "arm",
+        "racket",
+        "legs"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 4.8,
+          "observation": "P2 preparing, racket back"
+        },
+        {
+          "time": 5.0,
+          "observation": "P2 mid-swing, legs spread"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0005",
+      "actor_id": "P1",
+      "actor": "foreground player with reddish ponytail, gray t-shirt, black shorts",
+      "kind": "motion",
+      "activity": "preparing for next shot",
+      "label": "raises racket overhead",
+      "brief": "P1 lifts the racket above the head in a ready position.",
+      "detail": "After the dark transition frame, P1 is seen at the right foreground with back to camera, raising the racket overhead and holding it in a ready striking posture.",
+      "start": 6.0,
+      "end": 7.0,
+      "sequence_group": 2,
+      "execution_time": 6.5,
+      "body_parts": [
+        "arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "preparer"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 6.0,
+          "observation": "P1 back to camera, racket up"
+        },
+        {
+          "time": 7.0,
+          "observation": "P1 holding racket raised"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0006",
+      "actor_id": "P2",
+      "actor": "far-side player in white t-shirt and dark pants",
+      "kind": "motion",
+      "activity": "returning the shuttle",
+      "label": "swings racket to strike",
+      "brief": "P2 swings the racket to send the shuttle over.",
+      "detail": "P2, standing at the far side, brings the racket forward in a short swing and follows through, then resets stance.",
+      "start": 6.8,
+      "end": 7.4,
+      "sequence_group": 2,
+      "execution_time": 7.1,
+      "body_parts": [
+        "arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 7.0,
+          "observation": "P2 swinging racket"
+        },
+        {
+          "time": 7.4,
+          "observation": "P2 follow-through"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0007",
+      "actor_id": "P1",
+      "actor": "foreground player with reddish ponytail, gray t-shirt, black shorts",
+      "kind": "motion",
+      "activity": "overhead shot",
+      "label": "swings racket overhead",
+      "brief": "P1 performs an overhead swing with the racket.",
+      "detail": "P1 arches back, raises the racket high, then whips the arm down in a full overhead swing, hair swinging with the motion, ending in a forward follow-through.",
+      "start": 7.7,
+      "end": 8.6,
+      "sequence_group": 2,
+      "execution_time": 8.1,
+      "body_parts": [
+        "arm",
+        "racket",
+        "torso"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 8.0,
+          "observation": "P1 racket raised overhead"
+        },
+        {
+          "time": 8.5,
+          "observation": "P1 downswing follow-through"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0008",
+      "actor_id": "P2",
+      "actor": "far-side player in white t-shirt and dark pants",
+      "kind": "motion",
+      "activity": "returning the shuttle",
+      "label": "swings racket to strike",
+      "brief": "P2 steps and swings to hit the shuttle.",
+      "detail": "P2 shifts weight and brings the racket across in a strike, then recovers to an upright ready position.",
+      "start": 9.3,
+      "end": 9.8,
+      "sequence_group": 2,
+      "execution_time": 9.5,
+      "body_parts": [
+        "arm",
+        "racket",
+        "legs"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 9.5,
+          "observation": "P2 mid-swing"
+        },
+        {
+          "time": 9.8,
+          "observation": "P2 recovering"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0009",
+      "actor_id": "P1",
+      "actor": "foreground player with reddish ponytail, gray t-shirt, black shorts",
+      "kind": "motion",
+      "activity": "reaching shot",
+      "label": "lunges and swings racket",
+      "brief": "P1 lunges sideways and swings the racket low to reach the shuttle.",
+      "detail": "P1 drops into a wide lunge with one leg extended and sweeps the racket out to the side in a low swing, then rises back to standing.",
+      "start": 10.3,
+      "end": 11.1,
+      "sequence_group": 2,
+      "execution_time": 10.7,
+      "body_parts": [
+        "legs",
+        "arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 10.5,
+          "observation": "P1 lunging, racket extended"
+        },
+        {
+          "time": 11.0,
+          "observation": "P1 rising from lunge"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0010",
+      "actor_id": "P2",
+      "actor": "far-side player in white t-shirt and dark pants",
+      "kind": "motion",
+      "activity": "retrieving shuttle",
+      "label": "walks to the net",
+      "brief": "P2 walks forward across the far court toward the net.",
+      "detail": "P2 moves stepwise from mid-court toward the net area, racket held down at the side, ending near the center line.",
+      "start": 12.0,
+      "end": 13.2,
+      "sequence_group": 3,
+      "execution_time": 12.6,
+      "body_parts": [
+        "legs",
+        "racket"
+      ],
+      "movement_roles": [
+        "mover"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 12.5,
+          "observation": "P2 walking toward net"
+        },
+        {
+          "time": 13.0,
+          "observation": "P2 near net"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0011",
+      "actor_id": "P2",
+      "actor": "far-side player in white t-shirt and dark pants",
+      "kind": "motion",
+      "activity": "picking up shuttle",
+      "label": "bends down to retrieve shuttle",
+      "brief": "P2 bends at the waist to pick up the shuttle from the floor.",
+      "detail": "P2 leans forward and reaches the racket hand down toward the floor near the net, then straightens up holding the shuttle.",
+      "start": 13.3,
+      "end": 13.9,
+      "sequence_group": 3,
+      "execution_time": 13.6,
+      "body_parts": [
+        "torso",
+        "arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "retriever"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 13.5,
+          "observation": "P2 bent over reaching down"
+        },
+        {
+          "time": 13.9,
+          "observation": "P2 straightening"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0012",
+      "actor_id": "P1",
+      "actor": "foreground player with reddish ponytail, gray t-shirt, black shorts",
+      "kind": "motion",
+      "activity": "practice swing",
+      "label": "swings racket sideways",
+      "brief": "P1 performs a loose sideways swing of the racket while walking.",
+      "detail": "P1, in the foreground, brings the racket across the body in a swing and follows through, without an opponent-side shuttle clearly in contact.",
+      "start": 14.0,
+      "end": 14.8,
+      "sequence_group": 3,
+      "execution_time": 14.4,
+      "body_parts": [
+        "arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 14.2,
+          "observation": "P1 racket swinging across"
+        },
+        {
+          "time": 14.6,
+          "observation": "P1 follow-through"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0013",
+      "actor_id": "P1",
+      "actor": "foreground player with reddish ponytail, gray t-shirt, black shorts",
+      "kind": "motion",
+      "activity": "repositioning",
+      "label": "walks left across court",
+      "brief": "P1 walks laterally to the left side of the foreground.",
+      "detail": "P1 takes several steps leftward across the near court, racket held at the side, until partly out of frame at the left edge.",
+      "start": 14.8,
+      "end": 16.2,
+      "sequence_group": 3,
+      "execution_time": 15.5,
+      "body_parts": [
+        "legs",
+        "racket"
+      ],
+      "movement_roles": [
+        "mover"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 15.0,
+          "observation": "P1 stepping left"
+        },
+        {
+          "time": 16.0,
+          "observation": "P1 at left edge"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0014",
+      "actor_id": "P2",
+      "actor": "far-side player in white t-shirt and dark pants",
+      "kind": "motion",
+      "activity": "repositioning",
+      "label": "walks forward on far court",
+      "brief": "P2 walks a few steps forward and turns to face the net.",
+      "detail": "P2 moves from the net area back toward mid-court, turning the body to face the camera, racket held up.",
+      "start": 16.5,
+      "end": 18.2,
+      "sequence_group": 4,
+      "execution_time": 17.3,
+      "body_parts": [
+        "legs",
+        "racket"
+      ],
+      "movement_roles": [
+        "mover"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 17.0,
+          "observation": "P2 walking, facing camera"
+        },
+        {
+          "time": 18.0,
+          "observation": "P2 stepping forward"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0015",
+      "actor_id": "P1",
+      "actor": "foreground player with reddish ponytail, gray t-shirt, black shorts",
+      "kind": "motion",
+      "activity": "ready stance",
+      "label": "takes ready stance with racket up",
+      "brief": "P1 re-enters frame and sets a ready stance with the racket raised.",
+      "detail": "P1 steps back into the left foreground, bends the knees slightly and holds the racket up in a ready position facing the net.",
+      "start": 18.5,
+      "end": 19.6,
+      "sequence_group": 4,
+      "execution_time": 19.0,
+      "body_parts": [
+        "legs",
+        "arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "preparer"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 19.0,
+          "observation": "P1 ready stance, racket up"
+        },
+        {
+          "time": 19.5,
+          "observation": "P1 holding ready"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0016",
+      "actor_id": "P2",
+      "actor": "far-side player in white t-shirt and dark pants",
+      "kind": "motion",
+      "activity": "serving/returning",
+      "label": "swings racket to send shuttle",
+      "brief": "P2 swings the racket to put the shuttle in play.",
+      "detail": "P2 brings the racket forward in a swing underhand/level and follows through, sending the shuttle toward the near side.",
+      "start": 19.8,
+      "end": 20.4,
+      "sequence_group": 4,
+      "execution_time": 20.1,
+      "body_parts": [
+        "arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 20.0,
+          "observation": "P2 swinging"
+        },
+        {
+          "time": 20.3,
+          "observation": "P2 follow-through"
+        }
+      ],
+      "visible_text": "",
+      "posture": "standing",
+      "evidence": ""
+    },
+    {
+      "id": "V0017",
+      "actor_id": "P1",
+      "actor": "foreground player with reddish ponytail, gray t-shirt, black shorts",
+      "kind": "motion",
+      "activity": "returning the shuttle",
+      "label": "swings racket to strike",
+      "brief": "P1 raises and swings the racket to hit the incoming shuttle.",
+      "detail": "P1 lifts the racket and brings it through a swing at the left foreground as the shuttle approaches, ending with the racket extended.",
+      "start": 20.5,
+      "end": 20.9,
+      "sequence_group": 4,
+      "execution_time": 20.7,
+      "body_parts": [
+        "arm",
+        "racket"
+      ],
+      "movement_roles": [
+        "striker"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 20.6,
+          "observation": "P1 racket raised to meet shuttle"
+        },
+        {
+          "time": 20.9,
+          "observation": "P1 swing in progress"
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0004",
+      "right_id": "V0005",
+      "evidence": "P2's strike swing overlaps with P1 raising the racket in preparation at the foreground"
+    }
+  ],
+  "uncertainties": [
+    "A dark transition frame near 5.5 s obscures whether the rally continued seamlessly; P1's foreground position changes from left to right side across this point, so identity continuity of position is uncertain though clothing matches.",
+    "Exact shuttle contact is not always clearly visible; swings are annotated as strikes where the racket passes through the shuttle's expected path."
+  ]
+}

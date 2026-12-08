@@ -1,0 +1,62 @@
+{
+  "event_id": "V0005",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "crouched at left to pick up shuttlecock",
+  "final_observation": "Within the 6.1–7.3 s scope the girl was already positioned at the far left and crouched down to retrieve the shuttlecock; no walking-left movement is visible inside this window.",
+  "evidence": "At 6.2s the girl is already at the left edge in a bent posture; at 6.5s and 6.7s she is crouching and reaching for the shuttlecock on the ground; at 7.0s she picks it up while still crouched at the same left position.",
+  "evidence_times": [
+    6.2,
+    6.5,
+    6.7,
+    7.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Did the girl walk left before crouching to pick up the shuttlecock?",
+    "start": 6.1,
+    "end": 7.3,
+    "alternatives": [
+      "walks left and bends to pick up",
+      "crouches to pick up shuttlecock"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0005_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0005_01",
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "crouched at left to pick up shuttlecock",
+      "final_observation": "Within the 6.1–7.3 s scope the girl was already positioned at the far left and crouched down to retrieve the shuttlecock; no walking-left movement is visible inside this window.",
+      "evidence": "At 6.2s the girl is already at the left edge in a bent posture; at 6.5s and 6.7s she is crouching and reaching for the shuttlecock on the ground; at 7.0s she picks it up while still crouched at the same left position.",
+      "evidence_times": [
+        6.2,
+        6.5,
+        6.7,
+        7.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

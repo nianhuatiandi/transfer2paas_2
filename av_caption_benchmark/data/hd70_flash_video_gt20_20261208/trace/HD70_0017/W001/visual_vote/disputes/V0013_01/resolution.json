@@ -1,0 +1,59 @@
+{
+  "event_id": "V0013",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P1 begins recovery from the lunge around 10.6",
+  "final_observation": "P1 is still in the deep lunge with the sword extended at 10.5 and only pulls the front leg back into the bent-knee stance by 10.8, so the recovery begins around 10.6 (trial 2), not 10.3.",
+  "evidence": "Processing 10.2 and 10.5 both show P1 in the full lunge with blade extended toward P2; processing 10.8 shows P1 back in the upright stance with the blade raised, so the pull-back starts between 10.5 and 10.8.",
+  "evidence_times": [
+    10.207,
+    10.507,
+    10.807
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1's recovery begin at 10.3 as trial 1 reports or at 10.6 as trial 2 reports?",
+    "start": 10.3,
+    "end": 10.6,
+    "alternatives": [
+      "Trial 1: recover 10.3–10.9. Trial 2: recover 10.6–11.2."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0013_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 begins recovery from the lunge around 10.6",
+      "final_observation": "P1 is still in the deep lunge with the sword extended at 10.5 and only pulls the front leg back into the bent-knee stance by 10.8, so the recovery begins around 10.6 (trial 2), not 10.3.",
+      "evidence": "Processing 10.2 and 10.5 both show P1 in the full lunge with blade extended toward P2; processing 10.8 shows P1 back in the upright stance with the blade raised, so the pull-back starts between 10.5 and 10.8.",
+      "evidence_times": [
+        10.207,
+        10.507,
+        10.807
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

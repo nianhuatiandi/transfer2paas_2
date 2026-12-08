@@ -1,0 +1,56 @@
+{
+  "event_id": "V0007",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "distinct side-extension pose",
+  "final_observation": "The side-extension step represents a distinct intermediate pose before the arms are raised overhead.",
+  "evidence": "Arms are extended to the sides around 5.8 seconds before moving up.",
+  "evidence_times": [
+    5.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does Trial 1's separate side-extension step (V0003, 5.5–6.0) represent a distinct intermediate pose, or is it absorbed into Trial 2's single raising motion (V0011, 5.45–6.4)?",
+    "start": 5.5,
+    "end": 6.4,
+    "alternatives": [
+      "Trial 1: arms extend to the sides first, then raise overhead as two separate events",
+      "Trial 2: one continuous motion closing the lunge and lifting hands beside the head"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0007_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0007_01",
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "distinct side-extension pose",
+      "final_observation": "The side-extension step represents a distinct intermediate pose before the arms are raised overhead.",
+      "evidence": "Arms are extended to the sides around 5.8 seconds before moving up.",
+      "evidence_times": [
+        5.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

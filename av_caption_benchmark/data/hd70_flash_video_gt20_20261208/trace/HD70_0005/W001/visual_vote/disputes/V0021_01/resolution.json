@@ -1,0 +1,58 @@
+{
+  "event_id": "V0021",
+  "status": "resolved",
+  "keep_event": false,
+  "final_label": "",
+  "final_observation": "",
+  "evidence": "At local 2.5 (processing 16.5), P2 is already facing the net and remains in roughly the same position through local 4.0 (processing 18.0). No forward walk or turn occurs; P2 was already oriented toward the net before this interval.",
+  "evidence_times": [
+    16.514,
+    17.014,
+    17.514,
+    18.014
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 16.5,
+    "end": 18.2
+  },
+  "folder": "V0021_01",
+  "source_window_seconds": [
+    14.0,
+    20.987633
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.987633
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0021_01",
+      "event_id": "V0021",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "At local 2.5 (processing 16.5), P2 is already facing the net and remains in roughly the same position through local 4.0 (processing 18.0). No forward walk or turn occurs; P2 was already oriented toward the net before this interval.",
+      "evidence_times": [
+        16.514,
+        17.014,
+        17.514,
+        18.014
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

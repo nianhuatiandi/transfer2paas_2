@@ -1,0 +1,54 @@
+{
+  "event_id": "V0004",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "ready stance watching incoming shuttle",
+  "final_observation": "P1 stands with feet apart and racket raised near his head, watching for the incoming shuttlecock.",
+  "evidence": "Frames 2.0s-2.2s show P1 in a split stance with racket cocked near head height; a white shuttle is visible in the air at the right side at 2.2s.",
+  "evidence_times": [
+    2.0,
+    2.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 2.0,
+    "end": 2.4
+  },
+  "folder": "V0004_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0004_01",
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "ready stance watching incoming shuttle",
+      "final_observation": "P1 stands with feet apart and racket raised near his head, watching for the incoming shuttlecock.",
+      "evidence": "Frames 2.0s-2.2s show P1 in a split stance with racket cocked near head height; a white shuttle is visible in the air at the right side at 2.2s.",
+      "evidence_times": [
+        2.0,
+        2.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

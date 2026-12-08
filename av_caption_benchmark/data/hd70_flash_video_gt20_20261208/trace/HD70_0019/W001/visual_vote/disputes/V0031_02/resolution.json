@@ -1,0 +1,60 @@
+{
+  "event_id": "V0031",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "first gesture timing",
+  "final_observation": "The center man's first hand gesture begins at about 14.8s and ends at about 15.6s.",
+  "evidence": "The right hand rises at 14.8s, is held gesturing through 15.2s, and returns toward his side by 15.6s.",
+  "evidence_times": [
+    14.8,
+    15.2,
+    15.6
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "When does the first hand gesture begin and end?",
+    "start": 14.8145,
+    "end": 15.7145,
+    "alternatives": [
+      "Begins at 14.9145 and ends at 15.4145 seconds.",
+      "Begins at 14.8145 and ends at 15.7145 seconds."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0031_02",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0031_02",
+      "event_id": "V0031",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "first gesture timing",
+      "final_observation": "The center man's first hand gesture begins at about 14.8s and ends at about 15.6s.",
+      "evidence": "The right hand rises at 14.8s, is held gesturing through 15.2s, and returns toward his side by 15.6s.",
+      "evidence_times": [
+        14.8,
+        15.2,
+        15.6
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

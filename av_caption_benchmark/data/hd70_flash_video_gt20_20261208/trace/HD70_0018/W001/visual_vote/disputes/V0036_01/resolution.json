@@ -1,0 +1,54 @@
+{
+  "event_id": "V0036",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "The left arm thrusts forward while the right fist retracts",
+  "final_observation": "The left arm thrusts forward while the right fist retracts to the chest.",
+  "evidence": "At 13.4s the left arm is extended forward and the right fist is at the chest; at 13.6s the arms fold into the cross, bracketing the thrust.",
+  "evidence_times": [
+    13.407,
+    13.607
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 13.6,
+    "end": 13.9
+  },
+  "folder": "V0036_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0036_01",
+      "event_id": "V0036",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The left arm thrusts forward while the right fist retracts",
+      "final_observation": "The left arm thrusts forward while the right fist retracts to the chest.",
+      "evidence": "At 13.4s the left arm is extended forward and the right fist is at the chest; at 13.6s the arms fold into the cross, bracketing the thrust.",
+      "evidence_times": [
+        13.407,
+        13.607
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

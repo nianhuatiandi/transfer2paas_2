@@ -1,0 +1,267 @@
+{
+  "estimated_total_cny": 0.1357763,
+  "estimated_total_usd": 0,
+  "token_plan_payg_equivalent_cny": 0.2559432,
+  "token_plan_response_count": 6,
+  "token_plan_actual_credits": null,
+  "token_plan_note": "Token Plan consumes subscription Credits. PAYG-equivalent CNY is a reference only, not extra cash spend; actual Credits require provider account usage.",
+  "new_api_spend_cny": 0.1357763,
+  "new_api_spend_usd": 0,
+  "totals_by_currency": {
+    "USD": 0,
+    "CNY": 0.1357763
+  },
+  "new_spend_by_currency": {
+    "USD": 0,
+    "CNY": 0.1357763
+  },
+  "new_api_response_count": 9,
+  "reused_response_count": 0,
+  "billed_response_count": 9,
+  "usage_missing_attempts": [],
+  "attempts": [
+    {
+      "stage": "C001/visual_votes/trial_01/try_01/inventory/attempt1/metadata.json",
+      "model": "qwen3.8-flash",
+      "usage": {
+        "prompt_tokens": 73414,
+        "total_tokens": 81067,
+        "completion_tokens": 7653,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 72310,
+          "text_tokens": 1104
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2187,
+          "text_tokens": 5465
+        }
+      },
+      "currency": "CNY",
+      "estimated_cost": 0.0793943,
+      "billing_mode": "token_plan",
+      "amount_is_payg_equivalent_only": true,
+      "estimated_cny": 0.0793943,
+      "status": "complete",
+      "response_id": "chatcmpl-3ed9c4f8-abbb-9b9b-aea6-56945e1a156c",
+      "reused": false
+    },
+    {
+      "stage": "C001/visual_votes/trial_02/try_01/inventory/attempt1/metadata.json",
+      "model": "qwen3.8-flash",
+      "usage": {
+        "prompt_tokens": 73414,
+        "total_tokens": 80424,
+        "completion_tokens": 7010,
+        "prompt_tokens_details": {
+          "cached_tokens": 73216,
+          "video_tokens": 72310,
+          "text_tokens": 1104
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3538,
+          "text_tokens": 3471
+        }
+      },
+      "currency": "CNY",
+      "estimated_cost": 0.026407,
+      "billing_mode": "token_plan",
+      "amount_is_payg_equivalent_only": true,
+      "estimated_cny": 0.026407,
+      "status": "complete",
+      "response_id": "chatcmpl-cc0bc0de-4de6-9d38-ab07-c3b9a1978b26",
+      "reused": false
+    },
+    {
+      "stage": "audio_legacy/whole_source/listen/attempt1/metadata.json",
+      "model": "qwen3.8-omni-flash",
+      "usage": {
+        "prompt_tokens": 2005,
+        "total_tokens": 2126,
+        "completion_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "text_tokens": 1835
+        },
+        "completion_tokens_details": {
+          "text_tokens": 121
+        }
+      },
+      "currency": "CNY",
+      "estimated_cost": 0.0019307,
+      "billing_mode": "pay_as_you_go",
+      "amount_is_payg_equivalent_only": false,
+      "estimated_cny": 0.0019307,
+      "status": "complete",
+      "response_id": "chatcmpl-ea559a1f-f36e-91a5-b0e4-3ff04dc8cf80",
+      "reused": false
+    },
+    {
+      "stage": "fusion/attempts/01/metadata.json",
+      "model": "qwen3.8-omni-flash",
+      "usage": {
+        "prompt_tokens": 80940,
+        "total_tokens": 83787,
+        "completion_tokens": 2847,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 9488
+        },
+        "completion_tokens_details": {
+          "text_tokens": 2847
+        }
+      },
+      "currency": "CNY",
+      "estimated_cost": 0.0724389,
+      "billing_mode": "pay_as_you_go",
+      "amount_is_payg_equivalent_only": false,
+      "estimated_cny": 0.0724389,
+      "status": "complete",
+      "response_id": "chatcmpl-1220c367-ae84-99f3-afb6-0f8d392f3c6d",
+      "reused": false
+    },
+    {
+      "stage": "visual_vote/grouped_reviews/G001/metadata.json",
+      "model": "qwen3.8-flash",
+      "usage": {
+        "prompt_tokens": 33373,
+        "total_tokens": 37755,
+        "completion_tokens": 4382,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 3273
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3008,
+          "text_tokens": 1373
+        }
+      },
+      "currency": "CNY",
+      "estimated_cost": 0.0385298,
+      "billing_mode": "token_plan",
+      "amount_is_payg_equivalent_only": true,
+      "estimated_cny": 0.0385298,
+      "status": "complete",
+      "response_id": "chatcmpl-cdf49b9c-3fa6-9a68-9519-f60ef1cd2c60",
+      "reused": false
+    },
+    {
+      "stage": "visual_vote/grouped_reviews/G002/metadata.json",
+      "model": "qwen3.8-flash",
+      "usage": {
+        "prompt_tokens": 32637,
+        "total_tokens": 37025,
+        "completion_tokens": 4388,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2537
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3625,
+          "text_tokens": 762
+        }
+      },
+      "currency": "CNY",
+      "estimated_cost": 0.0379572,
+      "billing_mode": "token_plan",
+      "amount_is_payg_equivalent_only": true,
+      "estimated_cny": 0.0379572,
+      "status": "complete",
+      "response_id": "chatcmpl-407e20c7-f31c-9966-8153-bb0aaea2edca",
+      "reused": false
+    },
+    {
+      "stage": "visual_vote/grouped_reviews/G003/metadata.json",
+      "model": "qwen3.8-flash",
+      "usage": {
+        "prompt_tokens": 32445,
+        "total_tokens": 35475,
+        "completion_tokens": 3030,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "video_tokens": 30100,
+          "text_tokens": 2345
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2057,
+          "text_tokens": 972
+        }
+      },
+      "currency": "CNY",
+      "estimated_cost": 0.034137,
+      "billing_mode": "token_plan",
+      "amount_is_payg_equivalent_only": true,
+      "estimated_cny": 0.034137,
+      "status": "complete",
+      "response_id": "chatcmpl-e4fed48d-60b7-9be6-9e5e-ab3a6b45e865",
+      "reused": false
+    },
+    {
+      "stage": "av_event_review/metadata.json",
+      "model": "qwen3.8-omni-flash",
+      "usage": {
+        "prompt_tokens": 76539,
+        "total_tokens": 76604,
+        "completion_tokens": 65,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 170,
+          "video_tokens": 71282,
+          "text_tokens": 5087
+        },
+        "completion_tokens_details": {
+          "text_tokens": 65
+        }
+      },
+      "currency": "CNY",
+      "estimated_cost": 0.0614067,
+      "billing_mode": "pay_as_you_go",
+      "amount_is_payg_equivalent_only": false,
+      "estimated_cny": 0.0614067,
+      "status": "complete",
+      "response_id": "chatcmpl-ae862000-20a4-922f-b033-8e10e1cc4d34",
+      "reused": false
+    },
+    {
+      "stage": "visual_vote/metadata.json",
+      "model": "qwen3.8-flash",
+      "usage": {
+        "prompt_tokens": 5762,
+        "total_tokens": 18691,
+        "completion_tokens": 12929,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 5762
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8192,
+          "text_tokens": 12929
+        }
+      },
+      "currency": "CNY",
+      "estimated_cost": 0.0395179,
+      "billing_mode": "token_plan",
+      "amount_is_payg_equivalent_only": true,
+      "estimated_cny": 0.0395179,
+      "status": "complete",
+      "response_id": "chatcmpl-c854b456-10ac-92e3-874e-c5d848e5b8a9",
+      "reused": false
+    }
+  ],
+  "price_sources": {
+    "gpt-6.1-sol": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+    "qwen3.8-omni-flash": "https://platform.qianwenai.com/docs/models/qwen3-8-omni-flash",
+    "qwen-flash": "https://platform.qianwenai.com/docs/models/qwen-flash",
+    "qwen3.8-flash": "https://platform.qianwenai.com/docs/models/qwen3-8-flash"
+  },
+  "estimate_not_invoice": true,
+  "prices_verified_date": "2026-12-07",
+  "currency_note": "USD and CNY are separate subtotals, never added without an exchange rate.",
+  "openai_rate_basis": "Standard, 30-minute/default cache writes; no 12-hour caching requested. Cache writes are removed from ordinary input. Reasoning is included in completion tokens. Above 272000 input tokens: 2x input/cache, 1.5x output.",
+  "reuse_note": "Imported responses count toward represented-stage cost but not this run spend."
+}

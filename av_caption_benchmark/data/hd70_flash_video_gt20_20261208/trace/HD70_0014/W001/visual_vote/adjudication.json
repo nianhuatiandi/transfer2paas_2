@@ -1,0 +1,534 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 9,
+  "excluded_event_ids": [],
+  "resolutions": [
+    {
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Seated background man holding a small light-colored object",
+      "final_observation": "The shirtless young man in blue pants seated on the blue block keeps his hands clasped on his lap while holding a small light-colored object.",
+      "evidence": "In the first shot, the background seated gymnast's hands rest together on his lap and a small white/light item is visible in them throughout the interval.",
+      "evidence_times": [
+        0.0,
+        0.7,
+        1.5,
+        2.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the seated man holding a small light-colored object in his hands?",
+        "start": 0.0,
+        "end": 2.27,
+        "alternatives": [
+          "Trial 1: holding a small light-colored object in both hands",
+          "Trial 2: hands together in his lap (no object mentioned)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0002_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0002_01",
+          "event_id": "V0002",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Seated background man holding a small light-colored object",
+          "final_observation": "The shirtless young man in blue pants seated on the blue block keeps his hands clasped on his lap while holding a small light-colored object.",
+          "evidence": "In the first shot, the background seated gymnast's hands rest together on his lap and a small white/light item is visible in them throughout the interval.",
+          "evidence_times": [
+            0.0,
+            0.7,
+            1.5,
+            2.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hands gripping the upright pommel handles",
+      "final_observation": "The gymnast's hands grip the two upright pommel handles on top of the horse rather than pressing on the smooth top surface.",
+      "evidence": "In the side-view shot, both hands are placed on the white vertical handles protruding from the horse as he swings his legs around them.",
+      "evidence_times": [
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Are the man's hands gripping upright pommel handles or pressing on the smooth top surface of the horse?",
+        "start": 2.27,
+        "end": 6.97,
+        "alternatives": [
+          "Trial 1: hands grip the upright handles",
+          "Trial 2: hands press on the smooth top of the horse (no upright handles in view)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Hands gripping the upright pommel handles",
+          "final_observation": "The gymnast's hands grip the two upright pommel handles on top of the horse rather than pressing on the smooth top surface.",
+          "evidence": "In the side-view shot, both hands are placed on the white vertical handles protruding from the horse as he swings his legs around them.",
+          "evidence_times": [
+            2.5,
+            3.5,
+            4.5,
+            5.5,
+            6.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Continuous circular leg swing around the pommel horse (segment of uncountable circling)",
+      "final_observation": "Within this window the gymnast's together-strapped legs sweep around the pommel horse as part of an ongoing, continuous circling operation; the legs pass through the right, behind, and left positions in a smooth cycle without a clearly demarcated single complete revolution, so the action is a segment of the uncountable circling rather than one identifiable discrete circle.",
+      "evidence": "At processing times ~12.507-13.207 the legs are seen extended to the right, then swinging behind the horse, then extended to the left, then behind again in one fluid motion; the camera angle also shifts to a side view mid-window, and no clean start/end boundary of a single revolution is visible, indicating continuous uncountable circling.",
+      "evidence_times": [
+        12.507,
+        12.807,
+        13.007,
+        13.207
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is this a single identifiable complete revolution of the legs, or part of a continuous uncountable circling operation?",
+        "start": 12.345666666666666,
+        "end": 13.345666666666666,
+        "alternatives": [
+          "Trial 2: one full circle, legs returning to the starting side",
+          "Trial 1: individual cycles too rapid to count; recorded as one continuous circling operation"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0005_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Continuous circular leg swing around the pommel horse (segment of uncountable circling)",
+          "final_observation": "Within this window the gymnast's together-strapped legs sweep around the pommel horse as part of an ongoing, continuous circling operation; the legs pass through the right, behind, and left positions in a smooth cycle without a clearly demarcated single complete revolution, so the action is a segment of the uncountable circling rather than one identifiable discrete circle.",
+          "evidence": "At processing times ~12.507-13.207 the legs are seen extended to the right, then swinging behind the horse, then extended to the left, then behind again in one fluid motion; the camera angle also shifts to a side view mid-window, and no clean start/end boundary of a single revolution is visible, indicating continuous uncountable circling.",
+          "evidence_times": [
+            12.507,
+            12.807,
+            13.007,
+            13.207
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Grip maintained on both pommel handles throughout",
+      "final_observation": "The gymnast keeps both hands fixed on the two pommel handles for the whole interval, with no release or re-grip visible.",
+      "evidence": "In every side-view frame the hands remain planted on the pommels while the legs circle; torso and arms stay extended over the horse.",
+      "evidence_times": [
+        12.54,
+        14.54,
+        16.54,
+        18.04
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 12.345666666666666,
+        "end": 18.445666666666668
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        8.5185,
+        18.5185
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G004",
+          "source_window_seconds": [
+            8.5185,
+            18.5185
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G004/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Grip maintained on both pommel handles throughout",
+          "final_observation": "The gymnast keeps both hands fixed on the two pommel handles for the whole interval, with no release or re-grip visible.",
+          "evidence": "In every side-view frame the hands remain planted on the pommels while the legs circle; torso and arms stay extended over the horse.",
+          "evidence_times": [
+            12.54,
+            14.54,
+            16.54,
+            18.04
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G004/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "One continuous circle, right side back to right side",
+      "final_observation": "The together-strapped legs extend to the right, sweep around behind the horse to the left, and return to the right, completing a single circle.",
+      "evidence": "Legs right at ~13.54, left/behind at ~14.04, right again at ~14.34, one full cycle within the window.",
+      "evidence_times": [
+        13.54,
+        14.04,
+        14.34
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 13.345666666666666,
+        "end": 14.345666666666666
+      },
+      "folder": "V0007_01",
+      "source_window_seconds": [
+        8.5185,
+        18.5185
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G004",
+          "source_window_seconds": [
+            8.5185,
+            18.5185
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G004/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "One continuous circle, right side back to right side",
+          "final_observation": "The together-strapped legs extend to the right, sweep around behind the horse to the left, and return to the right, completing a single circle.",
+          "evidence": "Legs right at ~13.54, left/behind at ~14.04, right again at ~14.34, one full cycle within the window.",
+          "evidence_times": [
+            13.54,
+            14.04,
+            14.34
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G004/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Another complete circular leg swing",
+      "final_observation": "The legs continue the routine with a further full circle around the horse, right to left and back to right.",
+      "evidence": "Legs right at ~14.54, left/behind at ~15.04, right again at ~15.34, one complete cycle.",
+      "evidence_times": [
+        14.54,
+        15.04,
+        15.34
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.345666666666666,
+        "end": 15.345666666666666
+      },
+      "folder": "V0008_01",
+      "source_window_seconds": [
+        8.5185,
+        18.5185
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G004",
+          "source_window_seconds": [
+            8.5185,
+            18.5185
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G004/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Another complete circular leg swing",
+          "final_observation": "The legs continue the routine with a further full circle around the horse, right to left and back to right.",
+          "evidence": "Legs right at ~14.54, left/behind at ~15.04, right again at ~15.34, one complete cycle.",
+          "evidence_times": [
+            14.54,
+            15.04,
+            15.34
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G004/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Continuous circular leg swing around the pommel horse",
+      "final_observation": "A continuous circular sweep of the legs around the apparatus is performed, returning from the right side through the back to the right side.",
+      "evidence": "Legs right at ~15.54, left/behind at ~16.04, right again at ~16.34, one full circle.",
+      "evidence_times": [
+        15.54,
+        16.04,
+        16.34
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 15.345666666666666,
+        "end": 16.345666666666666
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        8.5185,
+        18.5185
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G004",
+          "source_window_seconds": [
+            8.5185,
+            18.5185
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G004/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Continuous circular leg swing around the pommel horse",
+          "final_observation": "A continuous circular sweep of the legs around the apparatus is performed, returning from the right side through the back to the right side.",
+          "evidence": "Legs right at ~15.54, left/behind at ~16.04, right again at ~16.34, one full circle.",
+          "evidence_times": [
+            15.54,
+            16.04,
+            16.34
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G004/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Another complete circle while gripping the pommels",
+      "final_observation": "The gymnast swings his legs through a further complete circle around the horse while both hands remain on the pommels.",
+      "evidence": "Legs right at ~16.54, left/behind at ~17.04, right again at ~17.34, hands fixed on pommels throughout.",
+      "evidence_times": [
+        16.54,
+        17.04,
+        17.34
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.345666666666666,
+        "end": 17.345666666666666
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        8.5185,
+        18.5185
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G004",
+          "source_window_seconds": [
+            8.5185,
+            18.5185
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G004/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Another complete circle while gripping the pommels",
+          "final_observation": "The gymnast swings his legs through a further complete circle around the horse while both hands remain on the pommels.",
+          "evidence": "Legs right at ~16.54, left/behind at ~17.04, right again at ~17.34, hands fixed on pommels throughout.",
+          "evidence_times": [
+            16.54,
+            17.04,
+            17.34
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G004/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The gymnast begins a circular swing of the legs around the horse, which is truncated as the excerpt ends.",
+      "final_observation": "The gymnast begins a circular swing of the legs around the horse, which is truncated as the excerpt ends.",
+      "evidence": "During the interval from 17.34s to 18.51s, the gymnast's legs sweep around the pommel horse. At the end of the video (18.51s), the legs are on the left side, indicating that the final circular swing is truncated before it can return to the starting position.",
+      "evidence_times": [
+        17.34,
+        18.51
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 17.345666666666666,
+        "end": 18.515666666666668
+      },
+      "folder": "V0011_01",
+      "source_window_seconds": [
+        14.0,
+        18.5185
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            18.5185
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The gymnast begins a circular swing of the legs around the horse, which is truncated as the excerpt ends.",
+          "final_observation": "The gymnast begins a circular swing of the legs around the horse, which is truncated as the excerpt ends.",
+          "evidence": "During the interval from 17.34s to 18.51s, the gymnast's legs sweep around the pommel horse. At the end of the video (18.51s), the legs are on the left side, indicating that the final circular swing is truncated before it can return to the starting position.",
+          "evidence_times": [
+            17.34,
+            18.51
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

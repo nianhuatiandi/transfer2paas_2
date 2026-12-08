@@ -1,0 +1,58 @@
+{
+  "event_id": "V0011",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P1 steps forward and recenters in the foreground",
+  "final_observation": "P1 moves forward from the right side and settles into a centered, wide stance in the foreground.",
+  "evidence": "At 9.207 s P1 is advancing forward, at 9.507-9.807 s she squares up with the racket raised, and by 10.207 s she is centered in the foreground in a wide ready stance.",
+  "evidence_times": [
+    9.207,
+    9.507,
+    9.807,
+    10.207
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 9.2,
+    "end": 10.2
+  },
+  "folder": "V0011_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0011_01",
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 steps forward and recenters in the foreground",
+      "final_observation": "P1 moves forward from the right side and settles into a centered, wide stance in the foreground.",
+      "evidence": "At 9.207 s P1 is advancing forward, at 9.507-9.807 s she squares up with the racket raised, and by 10.207 s she is centered in the foreground in a wide ready stance.",
+      "evidence_times": [
+        9.207,
+        9.507,
+        9.807,
+        10.207
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

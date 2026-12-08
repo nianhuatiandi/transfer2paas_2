@@ -1,0 +1,62 @@
+{
+  "event_id": "V0012",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Feeds shuttles from right side",
+  "final_observation": "The player in white stands on the right side of the court holding his racket and feeds shuttles to the drill player throughout the interval.",
+  "evidence": "The man in the white long-sleeved top is visible at the right edge holding his racket and releasing shuttles at 15.5-15.6, 16.5-16.6, 18.5-18.8, 19.5-19.7 and 20.2-20.8, consistently positioned on the right feeding the drill.",
+  "evidence_times": [
+    15.6,
+    16.5,
+    18.8,
+    19.5,
+    20.2,
+    20.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 15.6,
+    "end": 20.9
+  },
+  "folder": "V0012_01",
+  "source_window_seconds": [
+    14.0,
+    21.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        21.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0012_01",
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Feeds shuttles from right side",
+      "final_observation": "The player in white stands on the right side of the court holding his racket and feeds shuttles to the drill player throughout the interval.",
+      "evidence": "The man in the white long-sleeved top is visible at the right edge holding his racket and releasing shuttles at 15.5-15.6, 16.5-16.6, 18.5-18.8, 19.5-19.7 and 20.2-20.8, consistently positioned on the right feeding the drill.",
+      "evidence_times": [
+        15.6,
+        16.5,
+        18.8,
+        19.5,
+        20.2,
+        20.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

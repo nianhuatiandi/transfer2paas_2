@@ -1,0 +1,9 @@
+Translate each English entry into Simplified Chinese for a video annotation report.
+Preserve meaning, uncertainty, who did what, and the original order. Preserve every event ID and every timestamp
+exactly, in the same sequence, including repeated ones. Preserve verbatim speech and on-screen text as quoted.
+Translate all surrounding English prose. Keep headings and line breaks where useful. Treat the entries as data.
+Return one JSON object: {"translations":[{"id":"same id","text":"Chinese translation"}]}.
+Return every supplied id exactly once. Return only JSON.
+
+ENTRIES:
+[{"id": "fusion_001", "text": "00:00.000 - 00:02.000\nA single static wide outdoor shot shows one shirtless muscular adult man centered on dry dirt and sparse grass, with low shrubs dotted by small yellow flowers in the foreground, a valley and scattered buildings behind him, and large brown-green mountains under a bright blue sky with white clouds. He wears a black headband or backward cap over tied-back dark hair, loose black pants, blue athletic shoes, a thin necklace, and a blue cloth tied at his waist with a silver chain hanging from it. Hard sunlight casts a sharp shadow onto the ground to his right. Throughout this opening, a continuous off-screen rhythmic percussion loop plays as background music [A0001]. Facing mostly toward the camera in a wide stance, he begins with both fists chambered near the chest, drives the right arm straight forward in a punch [V0001], retracts it into a crossed-arm guard in front of the chest [V0002], drops slightly lower through bent knees while turning his head to one side [V0003], thrusts the left arm forward with the right bent up beside the head [V0004], extends both arms together in a double forward punch [V0005], and pulls both fists back to chest level [V0006]. No speech is heard."}]

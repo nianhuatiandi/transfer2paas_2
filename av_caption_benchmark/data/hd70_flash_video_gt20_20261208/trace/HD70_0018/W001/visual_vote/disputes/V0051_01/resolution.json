@@ -1,0 +1,56 @@
+{
+  "event_id": "V0051",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Extended arms drop toward the sides",
+  "final_observation": "The extended arms drop toward the sides.",
+  "evidence": "At local 7.2-7.3s (processing 21.2-21.3s) the right arm transitions from the extended down-and-out position toward the body, and the arms begin to move inward, consistent with dropping toward the sides.",
+  "evidence_times": [
+    21.2,
+    21.3,
+    21.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 21.2,
+    "end": 21.5
+  },
+  "folder": "V0051_01",
+  "source_window_seconds": [
+    14.0,
+    23.982292
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.982292
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0051_01",
+      "event_id": "V0051",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Extended arms drop toward the sides",
+      "final_observation": "The extended arms drop toward the sides.",
+      "evidence": "At local 7.2-7.3s (processing 21.2-21.3s) the right arm transitions from the extended down-and-out position toward the body, and the arms begin to move inward, consistent with dropping toward the sides.",
+      "evidence_times": [
+        21.2,
+        21.3,
+        21.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

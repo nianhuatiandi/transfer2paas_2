@@ -1,0 +1,59 @@
+{
+  "event_id": "V0014",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "The slow turn begins at 14.5",
+  "final_observation": "The slow turn begins at 14.5, not 13.0; she remains facing forward and nearly still from 13.0 until 14.2, then transitions to a side view at 14.5.",
+  "evidence": "At 13.0-14.2 she faces forward with hands in arch; at 14.5 she is in a side profile view, indicating the turn starts at 14.5.",
+  "evidence_times": [
+    13.0,
+    14.2,
+    14.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the slow turn begin at 13.0 or 14.5?",
+    "start": 13.0,
+    "end": 14.5,
+    "alternatives": [
+      "Trial 2 places the start of the slow turn at 13.0; Trial 1 places it at 14.5, with the preceding period described as nearly still."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0014_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0014_01",
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The slow turn begins at 14.5",
+      "final_observation": "The slow turn begins at 14.5, not 13.0; she remains facing forward and nearly still from 13.0 until 14.2, then transitions to a side view at 14.5.",
+      "evidence": "At 13.0-14.2 she faces forward with hands in arch; at 14.5 she is in a side profile view, indicating the turn starts at 14.5.",
+      "evidence_times": [
+        13.0,
+        14.2,
+        14.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,60 @@
+{
+  "event_id": "V0006",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "overhead strike with jump",
+  "final_observation": "P1 leaves the ground with a small jump during the overhead strike; both feet are off the floor at contact and he lands afterward.",
+  "evidence": "At 4.5s feet are grounded; at 4.6s the body is elevated with shoes above the floor line during the overhead swing; at 4.7s he lands on the court.",
+  "evidence_times": [
+    4.5,
+    4.6,
+    4.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1 leave the ground (jump) during this overhead strike?",
+    "start": 4.2,
+    "end": 4.7,
+    "alternatives": [
+      "Trial 1: P1 jumps with both feet to contact the shuttle above his head.",
+      "Trial 2: P1 swings overhead and steps into the follow-through (no jump described)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0006_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0006_01",
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "overhead strike with jump",
+      "final_observation": "P1 leaves the ground with a small jump during the overhead strike; both feet are off the floor at contact and he lands afterward.",
+      "evidence": "At 4.5s feet are grounded; at 4.6s the body is elevated with shoes above the floor line during the overhead swing; at 4.7s he lands on the court.",
+      "evidence_times": [
+        4.5,
+        4.6,
+        4.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

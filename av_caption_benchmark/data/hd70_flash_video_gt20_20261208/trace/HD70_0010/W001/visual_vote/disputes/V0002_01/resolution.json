@@ -1,0 +1,60 @@
+{
+  "event_id": "V0002",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Extended leg trails during the turn",
+  "final_observation": "As she turns from a side profile to face forward, the extended leg simply trails behind with the toe pointed rather than settling into a held wide stance.",
+  "evidence": "At 0.6 the right leg is out to the side toe-pointed; by 0.8-0.9 her body has rotated to face front while the right leg trails behind, toe pointed, confirming the trailing motion.",
+  "evidence_times": [
+    0.6,
+    0.8,
+    0.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she end the arm sweep in a wide stance with the opposite toe pointed, or does the extended leg simply trail during the turn?",
+    "start": 0.6,
+    "end": 0.9,
+    "alternatives": [
+      "Trial 1: ends in a wide stance with the opposite toe pointed",
+      "Trial 2: the extended leg trails as she rotates"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0002_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0002_01",
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Extended leg trails during the turn",
+      "final_observation": "As she turns from a side profile to face forward, the extended leg simply trails behind with the toe pointed rather than settling into a held wide stance.",
+      "evidence": "At 0.6 the right leg is out to the side toe-pointed; by 0.8-0.9 her body has rotated to face front while the right leg trails behind, toe pointed, confirming the trailing motion.",
+      "evidence_times": [
+        0.6,
+        0.8,
+        0.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

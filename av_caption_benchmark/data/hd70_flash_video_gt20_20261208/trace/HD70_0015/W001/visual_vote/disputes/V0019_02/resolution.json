@@ -1,0 +1,60 @@
+{
+  "event_id": "V0019",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Upper body rotates to his right",
+  "final_observation": "The coach rotates his upper body to his own right (toward the gymnast at the left of the frame) as he extends the right arm.",
+  "evidence": "The torso turns from facing the camera to facing the viewer's left while the right arm points across.",
+  "evidence_times": [
+    19.514,
+    19.814,
+    20.214
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "In which direction does P1 rotate his upper body?",
+    "start": 19.149866666666668,
+    "end": 20.749866666666666,
+    "alternatives": [
+      "Pivots to face toward the right side of the frame",
+      "Turns his upper body toward his left side"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0019_02",
+  "source_window_seconds": [
+    14.0,
+    20.887533
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.887533
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0019_02",
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Upper body rotates to his right",
+      "final_observation": "The coach rotates his upper body to his own right (toward the gymnast at the left of the frame) as he extends the right arm.",
+      "evidence": "The torso turns from facing the camera to facing the viewer's left while the right arm points across.",
+      "evidence_times": [
+        19.514,
+        19.814,
+        20.214
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

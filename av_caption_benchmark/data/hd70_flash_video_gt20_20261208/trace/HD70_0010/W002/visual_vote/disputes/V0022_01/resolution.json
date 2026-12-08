@@ -1,0 +1,59 @@
+{
+  "event_id": "V0022",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Folds forward over thighs into child's pose",
+  "final_observation": "From hands and knees she folds forward over her thighs into child's pose, then straightens up to kneeling at the end of the interval.",
+  "evidence": "At processing 22.0-22.2 she is folded forward over her thighs, and at 22.3-22.4 she rises back to an upright kneeling position.",
+  "evidence_times": [
+    22.0,
+    22.2,
+    22.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she fold forward over her thighs from hands and knees, or does she straighten back up after arriving on hands and knees?",
+    "start": 22.0,
+    "end": 22.4,
+    "alternatives": [
+      "Trial 1 says she lowers her head and folds her torso forward over her thighs before straightening back up; Trial 2 ends the event at the quadruped position without describing a forward fold."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0022_01",
+  "source_window_seconds": [
+    14.0,
+    23.84
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0022_01",
+      "event_id": "V0022",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Folds forward over thighs into child's pose",
+      "final_observation": "From hands and knees she folds forward over her thighs into child's pose, then straightens up to kneeling at the end of the interval.",
+      "evidence": "At processing 22.0-22.2 she is folded forward over her thighs, and at 22.3-22.4 she rises back to an upright kneeling position.",
+      "evidence_times": [
+        22.0,
+        22.2,
+        22.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

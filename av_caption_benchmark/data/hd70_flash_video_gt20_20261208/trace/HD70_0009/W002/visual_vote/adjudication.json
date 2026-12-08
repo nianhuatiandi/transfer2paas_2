@@ -1,0 +1,1080 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 19,
+  "excluded_event_ids": [],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "front-facing stance with hands near hips",
+      "final_observation": "She holds a front-facing stance with feet close and both elbows bent so her hands rest near her hips.",
+      "evidence": "Visible at the start of the video.",
+      "evidence_times": [
+        0.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 0.0,
+        "end": 0.35
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "front-facing stance with hands near hips",
+          "final_observation": "She holds a front-facing stance with feet close and both elbows bent so her hands rest near her hips.",
+          "evidence": "Visible at the start of the video.",
+          "evidence_times": [
+            0.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "five separate step-touch cycles",
+      "final_observation": "The movement consists of five distinct step-touch cycles rather than one continuous operation.",
+      "evidence": "Clear separation between each step-touch movement from 0.4 to 5.4.",
+      "evidence_times": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does Trial 1's grouping of all step-touch cycles as one continuous operation conflict with Trial 2's identification of five separate cycles?",
+        "start": 0.0,
+        "end": 5.5,
+        "alternatives": [
+          "Trial 1: one ongoing repeated footwork operation, not individually counted beats",
+          "Trial 2: five discrete lunge-and-return cycles (V0002–V0010)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0002_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0002_01",
+          "event_id": "V0002",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "five separate step-touch cycles",
+          "final_observation": "The movement consists of five distinct step-touch cycles rather than one continuous operation.",
+          "evidence": "Clear separation between each step-touch movement from 0.4 to 5.4.",
+          "evidence_times": [
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "wide stance with right arm across body",
+      "final_observation": "She spreads into a wide stance and sends her right arm extended across her body toward the camera.",
+      "evidence": "Visible around 1.8 seconds.",
+      "evidence_times": [
+        1.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 1.35,
+        "end": 2.6
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "wide stance with right arm across body",
+          "final_observation": "She spreads into a wide stance and sends her right arm extended across her body toward the camera.",
+          "evidence": "Visible around 1.8 seconds.",
+          "evidence_times": [
+            1.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "wide stance with right arm straight",
+      "final_observation": "She opens into a wide stance and thrusts her right arm straight toward the camera.",
+      "evidence": "Visible around 2.9 seconds.",
+      "evidence_times": [
+        2.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 2.65,
+        "end": 3.6
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "wide stance with right arm straight",
+          "final_observation": "She opens into a wide stance and thrusts her right arm straight toward the camera.",
+          "evidence": "Visible around 2.9 seconds.",
+          "evidence_times": [
+            2.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "wide stance with right arm across body",
+      "final_observation": "She spreads into a wide stance and sends her right arm extended across her body toward the camera.",
+      "evidence": "Visible around 4.0 seconds.",
+      "evidence_times": [
+        4.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 3.65,
+        "end": 4.8
+      },
+      "folder": "V0005_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "wide stance with right arm across body",
+          "final_observation": "She spreads into a wide stance and sends her right arm extended across her body toward the camera.",
+          "evidence": "Visible around 4.0 seconds.",
+          "evidence_times": [
+            4.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "wide stance with right arm straight",
+      "final_observation": "She opens into a wide stance and thrusts her right arm straight toward the camera.",
+      "evidence": "Visible around 5.1 seconds.",
+      "evidence_times": [
+        5.1
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 4.85,
+        "end": 5.4
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "wide stance with right arm straight",
+          "final_observation": "She opens into a wide stance and thrusts her right arm straight toward the camera.",
+          "evidence": "Visible around 5.1 seconds.",
+          "evidence_times": [
+            5.1
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "distinct side-extension pose",
+      "final_observation": "The side-extension step represents a distinct intermediate pose before the arms are raised overhead.",
+      "evidence": "Arms are extended to the sides around 5.8 seconds before moving up.",
+      "evidence_times": [
+        5.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does Trial 1's separate side-extension step (V0003, 5.5–6.0) represent a distinct intermediate pose, or is it absorbed into Trial 2's single raising motion (V0011, 5.45–6.4)?",
+        "start": 5.5,
+        "end": 6.4,
+        "alternatives": [
+          "Trial 1: arms extend to the sides first, then raise overhead as two separate events",
+          "Trial 2: one continuous motion closing the lunge and lifting hands beside the head"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0007_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "distinct side-extension pose",
+          "final_observation": "The side-extension step represents a distinct intermediate pose before the arms are raised overhead.",
+          "evidence": "Arms are extended to the sides around 5.8 seconds before moving up.",
+          "evidence_times": [
+            5.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "turn continues through 8.45",
+      "final_observation": "The turning motion and arm waving continue through 8.45 seconds.",
+      "evidence": "She remains in motion, turning and waving, until the end of the interval.",
+      "evidence_times": [
+        8.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the turn complete by 7.5 (Trial 1 V0005 end) or continue through 8.45 (Trial 2 V0012 end)?",
+        "start": 7.5,
+        "end": 8.45,
+        "alternatives": [
+          "Trial 1: turn ends at 7.5",
+          "Trial 2: turning motion continues to 8.45"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0008_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "turn continues through 8.45",
+          "final_observation": "The turning motion and arm waving continue through 8.45 seconds.",
+          "evidence": "She remains in motion, turning and waving, until the end of the interval.",
+          "evidence_times": [
+            8.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Discrete side-profile reach with arms raised",
+      "final_observation": "In this interval she holds a side profile facing the sea and performs a discrete reach, extending both arms upward and forward overhead; this specific orientation change is not captured by a generic continuous-waving description.",
+      "evidence": "Frames at local 1.6-2.0s show her in clear side profile with arms raised overhead/forward toward the water, a discrete orientation rather than mere waving.",
+      "evidence_times": [
+        8.6,
+        8.9,
+        9.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does Trial 1's continuous waving operation (V0006, 7.5–12.5) adequately describe the discrete side-profile reach in Trial 2 V0013, or does Trial 1 omit this specific orientation change?",
+        "start": 8.5,
+        "end": 9.35,
+        "alternatives": [
+          "Trial 1: one ongoing repeated waving operation covering all turns",
+          "Trial 2: distinct side-profile turn with arms reaching forward (V0013)"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Discrete side-profile reach with arms raised",
+          "final_observation": "In this interval she holds a side profile facing the sea and performs a discrete reach, extending both arms upward and forward overhead; this specific orientation change is not captured by a generic continuous-waving description.",
+          "evidence": "Frames at local 1.6-2.0s show her in clear side profile with arms raised overhead/forward toward the water, a discrete orientation rather than mere waving.",
+          "evidence_times": [
+            8.6,
+            8.9,
+            9.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Turns to camera, arms overhead, foot lifted",
+      "final_observation": "She rotates back to face the camera, raises both arms above her head with bent elbows, and lifts one foot off the sand.",
+      "evidence": "Local 2.5-3.0s frames show her facing the viewer with both arms overhead and one heel raised off the sand.",
+      "evidence_times": [
+        9.5,
+        9.8,
+        10.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 9.4,
+        "end": 10.15
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Turns to camera, arms overhead, foot lifted",
+          "final_observation": "She rotates back to face the camera, raises both arms above her head with bent elbows, and lifts one foot off the sand.",
+          "evidence": "Local 2.5-3.0s frames show her facing the viewer with both arms overhead and one heel raised off the sand.",
+          "evidence_times": [
+            9.5,
+            9.8,
+            10.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Profile stance with wide forward-to-overhead arm arc",
+      "final_observation": "She shifts into a side profile and sweeps both arms through a wide arc from a forward extension up to an overhead position.",
+      "evidence": "Local 3.2-4.7s frames show her in profile with arms moving from forward-horizontal to overhead.",
+      "evidence_times": [
+        10.2,
+        10.7,
+        11.0,
+        11.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 10.2,
+        "end": 12.15
+      },
+      "folder": "V0011_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Profile stance with wide forward-to-overhead arm arc",
+          "final_observation": "She shifts into a side profile and sweeps both arms through a wide arc from a forward extension up to an overhead position.",
+          "evidence": "Local 3.2-4.7s frames show her in profile with arms moving from forward-horizontal to overhead.",
+          "evidence_times": [
+            10.2,
+            10.7,
+            11.0,
+            11.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Brings arms down and folds them in front of torso",
+      "final_observation": "She brings both arms down and folds them across the front of her torso, then turns back toward a side profile with arms extended forward.",
+      "evidence": "Local 5.5s frame shows arms folded across the chest; 5.7s shows the subsequent profile arms-forward position.",
+      "evidence_times": [
+        12.5,
+        12.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 12.2,
+        "end": 12.85
+      },
+      "folder": "V0012_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Brings arms down and folds them in front of torso",
+          "final_observation": "She brings both arms down and folds them across the front of her torso, then turns back toward a side profile with arms extended forward.",
+          "evidence": "Local 5.5s frame shows arms folded across the chest; 5.7s shows the subsequent profile arms-forward position.",
+          "evidence_times": [
+            12.5,
+            12.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Back arch performed in side profile",
+      "final_observation": "The backward arch with arms overhead is performed in side profile (facing the sea), not facing the camera.",
+      "evidence": "Local 6.5-6.8s frames show her leaning backward with arms overhead while her body is in clear side profile.",
+      "evidence_times": [
+        13.5,
+        13.7,
+        13.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the arch performed facing the camera (Trial 1) or in side profile (Trial 2)?",
+        "start": 12.7,
+        "end": 14.15,
+        "alternatives": [
+          "Trial 1: no body orientation specified; implies front-facing",
+          "Trial 2: explicitly in profile with legs crossed"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Back arch performed in side profile",
+          "final_observation": "The backward arch with arms overhead is performed in side profile (facing the sea), not facing the camera.",
+          "evidence": "Local 6.5-6.8s frames show her leaning backward with arms overhead while her body is in clear side profile.",
+          "evidence_times": [
+            13.5,
+            13.7,
+            13.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Returns upright and folds arms in front",
+      "final_observation": "She returns upright from the arch and folds her arms in front of her torso.",
+      "evidence": "Local 7.2s shows her upright with arms forward; 7.5s shows arms bent and folded across the chest.",
+      "evidence_times": [
+        14.2,
+        14.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 14.2,
+        "end": 14.55
+      },
+      "folder": "V0014_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Returns upright and folds arms in front",
+          "final_observation": "She returns upright from the arch and folds her arms in front of her torso.",
+          "evidence": "Local 7.2s shows her upright with arms forward; 7.5s shows arms bent and folded across the chest.",
+          "evidence_times": [
+            14.2,
+            14.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms spread to the sides during leg lift",
+      "final_observation": "During the leg lift her arms are spread out to the sides at shoulder height, not simply moving upward.",
+      "evidence": "Local 7.7-7.8s frames show one knee raised with both arms extended outward to the sides.",
+      "evidence_times": [
+        14.7,
+        14.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Are the arms spread to the sides (Trial 2 V0019) or simply moving up (Trial 1 V0008) during the leg lift?",
+        "start": 14.6,
+        "end": 15.15,
+        "alternatives": [
+          "Trial 1: arms are up",
+          "Trial 2: arms open out to the sides at shoulder height"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0015_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0015_01",
+          "event_id": "V0015",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Arms spread to the sides during leg lift",
+          "final_observation": "During the leg lift her arms are spread out to the sides at shoulder height, not simply moving upward.",
+          "evidence": "Local 7.7-7.8s frames show one knee raised with both arms extended outward to the sides.",
+          "evidence_times": [
+            14.7,
+            14.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Overhead arm-waving with pivots",
+      "final_observation": "She keeps both arms raised overhead and waves them while pivoting between front, side and back views, repeating the motion through the end of the clip.",
+      "evidence": "Arms overhead in front view at 15.1, side view at 15.3, back view at 15.5-16.3, front view again at 17.3-18.3, side view at 18.5-20.7, with continuous overhead waving and pivoting.",
+      "evidence_times": [
+        15.1,
+        15.5,
+        16.1,
+        17.3,
+        18.5,
+        19.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 15.0,
+        "end": 20.9
+      },
+      "folder": "V0016_01",
+      "source_window_seconds": [
+        14.0,
+        20.97658
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.97658
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Overhead arm-waving with pivots",
+          "final_observation": "She keeps both arms raised overhead and waves them while pivoting between front, side and back views, repeating the motion through the end of the clip.",
+          "evidence": "Arms overhead in front view at 15.1, side view at 15.3, back view at 15.5-16.3, front view again at 17.3-18.3, side view at 18.5-20.7, with continuous overhead waving and pivoting.",
+          "evidence_times": [
+            15.1,
+            15.5,
+            16.1,
+            17.3,
+            18.5,
+            19.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pivot away, arms forward, foot lift",
+      "final_observation": "She rotates away from the camera to a back/side view, extends both arms forward and lifts one foot off the sand.",
+      "evidence": "Back view at 15.5, then at 15.7 she is turned away with both arms extended forward and one heel raised off the sand; back view continues at 16.1-16.3.",
+      "evidence_times": [
+        15.5,
+        15.7,
+        16.3
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 15.2,
+        "end": 16.45
+      },
+      "folder": "V0017_01",
+      "source_window_seconds": [
+        14.0,
+        20.97658
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.97658
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pivot away, arms forward, foot lift",
+          "final_observation": "She rotates away from the camera to a back/side view, extends both arms forward and lifts one foot off the sand.",
+          "evidence": "Back view at 15.5, then at 15.7 she is turned away with both arms extended forward and one heel raised off the sand; back view continues at 16.1-16.3.",
+          "evidence_times": [
+            15.5,
+            15.7,
+            16.3
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Rotate to front, arms overhead",
+      "final_observation": "She rotates back to face the viewer, lifting both arms overhead.",
+      "evidence": "Side view with arms forward at 16.7-16.9, arms rising overhead at 17.1, full front-facing pose with both arms overhead at 17.3-17.5.",
+      "evidence_times": [
+        16.7,
+        17.1,
+        17.3,
+        17.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 16.5,
+        "end": 17.55
+      },
+      "folder": "V0018_01",
+      "source_window_seconds": [
+        14.0,
+        20.97658
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.97658
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Rotate to front, arms overhead",
+          "final_observation": "She rotates back to face the viewer, lifting both arms overhead.",
+          "evidence": "Side view with arms forward at 16.7-16.9, arms rising overhead at 17.1, full front-facing pose with both arms overhead at 17.3-17.5.",
+          "evidence_times": [
+            16.7,
+            17.1,
+            17.3,
+            17.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms overhead, swaying",
+      "final_observation": "She holds both arms lifted above her head with slight swaying, front-facing at the start of the interval and turning to a side profile later.",
+      "evidence": "Front-facing overhead-arm sway at 17.7-18.3, brief forward-arm extension at 18.9-19.1, overhead front view at 19.3, then overhead side profile swaying at 19.5-20.7.",
+      "evidence_times": [
+        17.7,
+        18.1,
+        19.3,
+        19.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 17.6,
+        "end": 20.97
+      },
+      "folder": "V0019_01",
+      "source_window_seconds": [
+        14.0,
+        20.97658
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            20.97658
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0019_01",
+          "event_id": "V0019",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Arms overhead, swaying",
+          "final_observation": "She holds both arms lifted above her head with slight swaying, front-facing at the start of the interval and turning to a side profile later.",
+          "evidence": "Front-facing overhead-arm sway at 17.7-18.3, brief forward-arm extension at 18.9-19.1, overhead front view at 19.3, then overhead side profile swaying at 19.5-20.7.",
+          "evidence_times": [
+            17.7,
+            18.1,
+            19.3,
+            19.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

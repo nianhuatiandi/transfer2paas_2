@@ -1,0 +1,56 @@
+{
+  "event_id": "V0022",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "P1 lifts the racket high at the left edge of the frame.",
+  "final_observation": "P1 lifts the racket high at the left edge of the frame.",
+  "evidence": "At local 3.5-4.5 (processing 17.5-18.5), a racket head is clearly visible raised high at the upper-left edge of the frame, held by P1's arm entering from the left.",
+  "evidence_times": [
+    17.514,
+    18.014,
+    18.514
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 17.0,
+    "end": 18.5
+  },
+  "folder": "V0022_01",
+  "source_window_seconds": [
+    14.0,
+    20.987633
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        20.987633
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0022_01",
+      "event_id": "V0022",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 lifts the racket high at the left edge of the frame.",
+      "final_observation": "P1 lifts the racket high at the left edge of the frame.",
+      "evidence": "At local 3.5-4.5 (processing 17.5-18.5), a racket head is clearly visible raised high at the upper-left edge of the frame, held by P1's arm entering from the left.",
+      "evidence_times": [
+        17.514,
+        18.014,
+        18.514
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

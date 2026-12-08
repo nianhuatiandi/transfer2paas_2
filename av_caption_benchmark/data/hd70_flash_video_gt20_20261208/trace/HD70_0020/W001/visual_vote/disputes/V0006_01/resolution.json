@@ -1,0 +1,62 @@
+{
+  "event_id": "V0006",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Turn completes by ~3.9 s, then bounce",
+  "final_observation": "The turn to face the camera completes by about 3.8–3.9 s, leaving a brief bounce/guard phase before the punch begins around 4.2 s.",
+  "evidence": "3.4 s facing right, 3.6 s mid-turn, 3.8 s and 4.0 s facing the camera in guard before the fist extends at 4.2 s.",
+  "evidence_times": [
+    3.4,
+    3.6,
+    3.8,
+    4.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the turn to face the camera conclude by 3.903 s, allowing a separate bounce phase before the punch, or does it continue through 4.203 s directly into the punch?",
+    "start": 3.403,
+    "end": 4.203,
+    "alternatives": [
+      "Trial 1: the pivot spans 3.703–4.203 and is immediately followed by the punch (no separate bounce event).",
+      "Trial 2: the pivot ends at 3.903, followed by a distinct bounce-in-place phase (3.903–4.403) before the punch."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0006_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0006_01",
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Turn completes by ~3.9 s, then bounce",
+      "final_observation": "The turn to face the camera completes by about 3.8–3.9 s, leaving a brief bounce/guard phase before the punch begins around 4.2 s.",
+      "evidence": "3.4 s facing right, 3.6 s mid-turn, 3.8 s and 4.0 s facing the camera in guard before the fist extends at 4.2 s.",
+      "evidence_times": [
+        3.4,
+        3.6,
+        3.8,
+        4.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

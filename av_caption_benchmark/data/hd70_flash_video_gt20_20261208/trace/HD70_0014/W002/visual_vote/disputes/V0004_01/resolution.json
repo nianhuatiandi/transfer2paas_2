@@ -1,0 +1,92 @@
+{
+  "event_id": "V0004",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Two-hand grip on pommel horse handles maintained",
+  "final_observation": "The gymnast keeps both hands firmly gripping the two upright handles of the tan pommel horse throughout the reviewed interval, with his torso continuously supported by the two-handed grip while his legs circle. The gymnast keeps both hands fixed on the two upright handles of the tan pommel horse for the entire excerpt while his legs circle, split, and swing around him; no hand releases the grip at any point.",
+  "evidence": "Across the reviewed portion the hands never leave the handles: at local ~6.5s (legs vertical overhead) both palms press the handles; at ~7.1s and ~7.4s (legs sweeping to the side/horizontal) both hands remain on the handles; at ~8.0s (legs vertical) and ~8.9s (legs horizontal) the two-hand grip persists; at ~9.2s (legs overhead) both hands still hold the handles. No release or single-hand support is visible. Across the full window the gymnast's torso stays tilted forward with both palms gripping the handles; in every sampled frame (legs vertical overhead, legs in split, legs extended sideways, legs passing low) both hands remain on the handles with no moment of release.",
+  "evidence_times": [
+    10.5,
+    13.0,
+    15.5,
+    18.0,
+    20.0,
+    20.5,
+    21.0,
+    21.5,
+    22.0,
+    22.5,
+    23.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 10.477133333333333,
+    "end": 23.477133333333335
+  },
+  "folder": "V0004_01",
+  "source_window_seconds": [
+    10.477133,
+    23.490133
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.490133
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    },
+    {
+      "window_id": "G004",
+      "source_window_seconds": [
+        10.477133,
+        20.477133
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G004/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0004_01__part02",
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Two-hand grip on pommel horse handles maintained",
+      "final_observation": "The gymnast keeps both hands firmly gripping the two upright handles of the tan pommel horse throughout the reviewed interval, with his torso continuously supported by the two-handed grip while his legs circle.",
+      "evidence": "Across the reviewed portion the hands never leave the handles: at local ~6.5s (legs vertical overhead) both palms press the handles; at ~7.1s and ~7.4s (legs sweeping to the side/horizontal) both hands remain on the handles; at ~8.0s (legs vertical) and ~8.9s (legs horizontal) the two-hand grip persists; at ~9.2s (legs overhead) both hands still hold the handles. No release or single-hand support is visible.",
+      "evidence_times": [
+        20.5,
+        21.0,
+        21.5,
+        22.0,
+        22.5,
+        23.0
+      ]
+    },
+    {
+      "issue_id": "V0004_01__part01",
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Maintains two-hand grip on the pommel horse handles throughout",
+      "final_observation": "The gymnast keeps both hands fixed on the two upright handles of the tan pommel horse for the entire excerpt while his legs circle, split, and swing around him; no hand releases the grip at any point.",
+      "evidence": "Across the full window the gymnast's torso stays tilted forward with both palms gripping the handles; in every sampled frame (legs vertical overhead, legs in split, legs extended sideways, legs passing low) both hands remain on the handles with no moment of release.",
+      "evidence_times": [
+        10.5,
+        13.0,
+        15.5,
+        18.0,
+        20.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

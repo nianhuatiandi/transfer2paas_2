@@ -1,0 +1,57 @@
+{
+  "event_id": "V0023",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "recover from lunge",
+  "final_observation": "P1's recovery begins at about 23.4, not 23.2: within the reviewed window P1 is still holding the extended lunge at the start (~23.2-23.3) and only begins pulling the front leg back and rising into the stance near the end (~23.4-23.5).",
+  "evidence": "At local ~9.2 (proc 23.2) P1 remains in the deep lunge with the sword extended; by local ~9.45-9.7 (proc 23.46-23.7) the rear leg is bending and the torso is rising, marking the start of the recovery.",
+  "evidence_times": [
+    23.2,
+    23.46
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1's recovery begin at 23.2 as trial 1 reports or at 23.4 as trial 2 reports?",
+    "start": 23.2,
+    "end": 23.4,
+    "alternatives": [
+      "Trial 1: recover 23.2–23.8. Trial 2: recover 23.4–23.9."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0023_01",
+  "source_window_seconds": [
+    14.0,
+    23.990633
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0023_01",
+      "event_id": "V0023",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "recover from lunge",
+      "final_observation": "P1's recovery begins at about 23.4, not 23.2: within the reviewed window P1 is still holding the extended lunge at the start (~23.2-23.3) and only begins pulling the front leg back and rising into the stance near the end (~23.4-23.5).",
+      "evidence": "At local ~9.2 (proc 23.2) P1 remains in the deep lunge with the sword extended; by local ~9.45-9.7 (proc 23.46-23.7) the rear leg is bending and the torso is rising, marking the start of the recovery.",
+      "evidence_times": [
+        23.2,
+        23.46
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

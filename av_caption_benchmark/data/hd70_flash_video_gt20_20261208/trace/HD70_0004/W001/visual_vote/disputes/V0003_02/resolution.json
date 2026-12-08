@@ -1,0 +1,60 @@
+{
+  "event_id": "V0003",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Dark maroon shirt with red trim",
+  "final_observation": "P2 wears a dark maroon/brown short-sleeved shirt with red accent trim across the chest and shoulders.",
+  "evidence": "Frames 1.25s-2.7s show a dark reddish-brown (maroon) shirt with a visible red stripe/trim near the neckline and shoulder area.",
+  "evidence_times": [
+    1.5,
+    2.0,
+    2.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What is the colour of P2's shirt?",
+    "start": 1.25,
+    "end": 2.7,
+    "alternatives": [
+      "dark maroon short-sleeved shirt with red trim",
+      "black short-sleeve shirt with red accents"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0003_02",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0003_02",
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Dark maroon shirt with red trim",
+      "final_observation": "P2 wears a dark maroon/brown short-sleeved shirt with red accent trim across the chest and shoulders.",
+      "evidence": "Frames 1.25s-2.7s show a dark reddish-brown (maroon) shirt with a visible red stripe/trim near the neckline and shoulder area.",
+      "evidence_times": [
+        1.5,
+        2.0,
+        2.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

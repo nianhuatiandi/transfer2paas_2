@@ -1,0 +1,61 @@
+{
+  "event_id": "V0003",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "raise then lower sword",
+  "final_observation": "P2 begins the clip with the sword held high and nearly vertical (0.0-0.2) and then lowers it until the tip points toward the floor (0.5-0.6), supporting trial 2.",
+  "evidence": "At 0.0 and 0.2 the black fencer's blade is upright and high; by 0.5-0.6 the blade is angled down toward the green floor.",
+  "evidence_times": [
+    0.0,
+    0.2,
+    0.5,
+    0.6
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Did P2 begin the clip with the sword raised vertically before lowering it, as trial 2 states, or was the sword already in a low or intermediate position as implied by trial 1?",
+    "start": 0.0,
+    "end": 0.6,
+    "alternatives": [
+      "Trial 2: sword starts nearly vertical tip-up then swings down. Trial 1: only mentions 'at one point dropping the sword tip toward the floor' within 0.0–2.8 without specifying the starting position."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0003_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0003_01",
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "raise then lower sword",
+      "final_observation": "P2 begins the clip with the sword held high and nearly vertical (0.0-0.2) and then lowers it until the tip points toward the floor (0.5-0.6), supporting trial 2.",
+      "evidence": "At 0.0 and 0.2 the black fencer's blade is upright and high; by 0.5-0.6 the blade is angled down toward the green floor.",
+      "evidence_times": [
+        0.0,
+        0.2,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

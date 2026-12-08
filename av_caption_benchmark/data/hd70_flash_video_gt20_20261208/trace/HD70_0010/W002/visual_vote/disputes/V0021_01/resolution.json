@@ -1,0 +1,61 @@
+{
+  "event_id": "V0021",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Holds legs vertical briefly then rolls down",
+  "final_observation": "She holds the inverted position with legs vertical for a moment, then rolls down onto hands and knees.",
+  "evidence": "Legs are vertical from processing 20.0-20.3, begin tilting down at 20.5, and she lands on hands and knees by 20.8-21.0.",
+  "evidence_times": [
+    20.0,
+    20.3,
+    20.5,
+    20.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she hold the inverted legs-vertical position briefly before rolling down?",
+    "start": 20.0,
+    "end": 21.0,
+    "alternatives": [
+      "Trial 2 explicitly describes holding the inverted position with legs vertical and upper back/shoulders supporting weight, arms spread on the floor; Trial 1 describes raising legs overhead then immediately lowering them as she rolls forward without mentioning a hold."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0021_01",
+  "source_window_seconds": [
+    14.0,
+    23.84
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.84
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0021_01",
+      "event_id": "V0021",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Holds legs vertical briefly then rolls down",
+      "final_observation": "She holds the inverted position with legs vertical for a moment, then rolls down onto hands and knees.",
+      "evidence": "Legs are vertical from processing 20.0-20.3, begin tilting down at 20.5, and she lands on hands and knees by 20.8-21.0.",
+      "evidence_times": [
+        20.0,
+        20.3,
+        20.5,
+        20.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,60 @@
+{
+  "event_id": "V0009",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Right-side player wears a light-blue shirt",
+  "final_observation": "The player on the right side of the wide shot, standing beside the black shuttle basket, wears a light-blue (cyan) short-sleeve shirt.",
+  "evidence": "Frames at 5.0, 5.2, and 5.4 clearly show the right-side player in a light-blue/cyan shirt while holding a racket.",
+  "evidence_times": [
+    5.0,
+    5.2,
+    5.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "What color is the shirt of the right-side player?",
+    "start": 5.0,
+    "end": 5.4,
+    "alternatives": [
+      "light-blue shirt",
+      "teal shirt"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0009_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0009_01",
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right-side player wears a light-blue shirt",
+      "final_observation": "The player on the right side of the wide shot, standing beside the black shuttle basket, wears a light-blue (cyan) short-sleeve shirt.",
+      "evidence": "Frames at 5.0, 5.2, and 5.4 clearly show the right-side player in a light-blue/cyan shirt while holding a racket.",
+      "evidence_times": [
+        5.0,
+        5.2,
+        5.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,69 @@
+{
+  "events": [
+    {
+      "id": "W001_A0001",
+      "start": 0.0,
+      "end": 23.96,
+      "window_id": "W001",
+      "source_event_id": "A0001",
+      "local_observation": {
+        "id": "A0001",
+        "kind": "speech",
+        "actor": "male instructor",
+        "label": "instructional speech",
+        "text": "So, we're gonna start from here and we're gonna go slow. So we're just gonna turn, drop our shoulder to our back. From here, in order to get back up, you actually have to kick your legs out, and this is actually how you lift up off the ground. So you kick your legs out, as you kick your legs out, you turn, and in order to pick up, you're gonna use your right hand or if you're left—if you're right-handed, you actually use your left hand. Um, you u-",
+        "english": "So, we're gonna start from here and we're gonna go slow. So we're just gonna turn, drop our shoulder to our back. From here, in order to get back up, you actually have to kick your legs out, and this is actually how you lift up off the ground. So you kick your legs out, as you kick your legs out, you turn, and in order to pick up, you're gonna use your right hand or if you're left—if you're right-handed, you actually use your left hand. Um, you u-",
+        "layer": "foreground",
+        "start": 0,
+        "end": 23.96,
+        "source_status": "supported",
+        "candidate_id": null,
+        "evidence": "A male voice gives step-by-step instructions on a physical movement technique, speaking clearly over the background music until being cut off mid-word at the end of the recording.",
+        "whole_source_interval": [
+          0,
+          23.96
+        ],
+        "source_event_id": "A0002",
+        "source_clip_id": "FULL_SOURCE_AUDIO",
+        "source_local_range": [
+          0,
+          23.96
+        ]
+      },
+      "nested_timestamps_are_window_local": true
+    },
+    {
+      "id": "W001_A0002",
+      "start": 0.0,
+      "end": 24.0,
+      "window_id": "W001",
+      "source_event_id": "A0002",
+      "local_observation": {
+        "id": "A0002",
+        "kind": "music",
+        "actor": "unidentified source",
+        "label": "background music",
+        "text": "background music",
+        "english": "background music",
+        "layer": "background",
+        "start": 0,
+        "end": 24.0,
+        "source_status": "supported",
+        "candidate_id": null,
+        "evidence": "An upbeat electronic track with a steady drum machine rhythm plays continuously underneath the speaker's voice for the entire duration.",
+        "whole_source_interval": [
+          0,
+          24.0
+        ],
+        "source_event_id": "A0001",
+        "source_clip_id": "FULL_SOURCE_AUDIO",
+        "source_local_range": [
+          0,
+          24.0
+        ]
+      },
+      "nested_timestamps_are_window_local": true
+    }
+  ],
+  "cross_window_event_merging": false
+}

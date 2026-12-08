@@ -1,0 +1,62 @@
+{
+  "event_id": "V0008",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Single punch toward camera",
+  "final_observation": "The punch is directed toward the camera and is a single extension (fist out from about 4.4 s to 4.8 s, retracting by 5.0 s), not multiple rapid punches.",
+  "evidence": "Frames 4.4 s, 4.6 s and 4.8 s show one arm thrust straight at the camera, then both fists back at the chin at 5.0 s.",
+  "evidence_times": [
+    4.4,
+    4.6,
+    4.8,
+    5.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the punch directed toward the camera or toward screen-left, and is it a single punch or multiple rapid punches?",
+    "start": 4.403,
+    "end": 5.103,
+    "alternatives": [
+      "Trial 1: a single arm extension aimed forward toward the camera (4.203–5.103).",
+      "Trial 2: the right arm extends toward screen-left, and the same extension reappears in the next sampled frame, so the exact number of punches is unresolved (4.403–5.103)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0008_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0008_01",
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Single punch toward camera",
+      "final_observation": "The punch is directed toward the camera and is a single extension (fist out from about 4.4 s to 4.8 s, retracting by 5.0 s), not multiple rapid punches.",
+      "evidence": "Frames 4.4 s, 4.6 s and 4.8 s show one arm thrust straight at the camera, then both fists back at the chin at 5.0 s.",
+      "evidence_times": [
+        4.4,
+        4.6,
+        4.8,
+        5.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

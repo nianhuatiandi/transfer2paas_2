@@ -1,0 +1,57 @@
+{
+  "event_id": "V0031",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "The right leg steps down into a forward stance simultaneously with the arm extension",
+  "final_observation": "The chambered right leg steps down into a forward lunge stance at the same time the right arm extends forward.",
+  "evidence": "At 10.8s the right knee is chambered with the arms crossed; by 11.0s the right foot is planted forward in a lunge while the right arm is extended.",
+  "evidence_times": [
+    10.807,
+    11.007
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the right leg step down into a forward stance simultaneously with the arm extension?",
+    "start": 10.8,
+    "end": 11.6,
+    "alternatives": [
+      "Trial 1 reports the raised right leg descends to a forward stance as the arms extend (V0015). Trial 2 does not mention a leg step-down in this interval."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0031_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0031_01",
+      "event_id": "V0031",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The right leg steps down into a forward stance simultaneously with the arm extension",
+      "final_observation": "The chambered right leg steps down into a forward lunge stance at the same time the right arm extends forward.",
+      "evidence": "At 10.8s the right knee is chambered with the arms crossed; by 11.0s the right foot is planted forward in a lunge while the right arm is extended.",
+      "evidence_times": [
+        10.807,
+        11.007
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

@@ -1,0 +1,30 @@
+{
+  "stage": "listen",
+  "signature": "b1a383c327fc7736043aedfca49dc1bc6e7d0b8f6b5dd69e518a15a2a8d37e3d",
+  "inference": {
+    "base_url": "https://maas.qianwenaiapi.com/compatible-mode/v1",
+    "model": "qwen3.8-omni-flash",
+    "max_tokens": 16384,
+    "extra_body": {
+      "enable_thinking": false,
+      "temperature": 0.15
+    },
+    "api_style": "qwen_chat",
+    "image_detail": "auto",
+    "transport": "requests"
+  },
+  "prompt_sha256": "9f557bdca3da0cbe20c34b8b02abbd184e9afddae96407aa925d87bbe647e901",
+  "attachments": [
+    {
+      "kind": "audio",
+      "sha256": "edabc199d64fb298859ca02fc3f831d6c16104c749f4ef2f3a0a2b636649b34c"
+    }
+  ],
+  "image_count": 0,
+  "audio_count": 1,
+  "estimated_media_base64_bytes": 1024104,
+  "provenance": {
+    "attempt": 1
+  },
+  "api_call_made": false
+}

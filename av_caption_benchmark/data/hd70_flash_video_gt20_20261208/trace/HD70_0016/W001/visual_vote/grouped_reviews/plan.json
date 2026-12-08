@@ -1,0 +1,857 @@
+{
+  "model": "qwen3.8-flash",
+  "source_sha256": "bbf89399a28fc87cebc4fa3b89e0e8a41be96e18b857f003aaf9b94895da4097",
+  "duration": 23.99063333333333,
+  "max_seconds": 10,
+  "fps": 10,
+  "overlap_seconds": 3,
+  "windows": [
+    {
+      "id": "G001",
+      "start": 0.0,
+      "end": 10.0,
+      "issues": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0001",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "state",
+            "start": 0.0,
+            "end": 0.3,
+            "proposed_action": "The man stands wide and holds the bamboo roller level at his waist with open palms."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 0.0,
+            "end": 0.3
+          },
+          "review_scope": {
+            "start": 0.0,
+            "end": 0.3
+          }
+        },
+        {
+          "issue_id": "V0002_01",
+          "event_id": "V0002",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0002",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 0.3,
+            "end": 1.0
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 0.3,
+            "end": 1.0
+          },
+          "review_scope": {
+            "start": 0.3,
+            "end": 1.0
+          }
+        },
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0003",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 1.2,
+            "end": 2.0
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 1.2,
+            "end": 2.0
+          },
+          "review_scope": {
+            "start": 1.2,
+            "end": 2.0
+          }
+        },
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0004",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "state",
+            "start": 2.3,
+            "end": 3.1,
+            "proposed_action": "He pauses holding the roller horizontally at his waist."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 2.3,
+            "end": 3.1
+          },
+          "review_scope": {
+            "start": 2.3,
+            "end": 3.1
+          }
+        },
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0005",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 3.1,
+            "end": 4.0
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 3.1,
+            "end": 4.0
+          },
+          "review_scope": {
+            "start": 3.1,
+            "end": 4.0
+          }
+        },
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0006",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 4.1,
+            "end": 5.5
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 4.1,
+            "end": 5.5
+          },
+          "review_scope": {
+            "start": 4.1,
+            "end": 5.5
+          }
+        },
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0007",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "state",
+            "start": 5.5,
+            "end": 7.0
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 5.5,
+            "end": 7.0
+          },
+          "review_scope": {
+            "start": 5.5,
+            "end": 7.0
+          }
+        },
+        {
+          "issue_id": "V0007_02",
+          "event_id": "V0007",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0007",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "state",
+            "start": 5.5,
+            "end": 7.0
+          },
+          "disputed_point": {
+            "question": "Does he rotate his hands around the prop while holding the side stance?",
+            "start": 5.5,
+            "end": 7.0
+          },
+          "review_scope": {
+            "start": 5.5,
+            "end": 7.0
+          }
+        },
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0008",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 7.0,
+            "end": 8.0
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 7.0,
+            "end": 8.0
+          },
+          "review_scope": {
+            "start": 7.0,
+            "end": 8.0
+          }
+        },
+        {
+          "issue_id": "V0008_02",
+          "event_id": "V0008",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0008",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 7.0,
+            "end": 8.0
+          },
+          "disputed_point": {
+            "question": "Does he raise the prop to overhead level or return it to forehead level?",
+            "start": 7.0,
+            "end": 8.0
+          },
+          "review_scope": {
+            "start": 7.0,
+            "end": 8.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "G002",
+      "start": 7.0,
+      "end": 17.0,
+      "issues": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0009",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 8.2,
+            "end": 9.8
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 8.2,
+            "end": 9.8
+          },
+          "review_scope": {
+            "start": 8.2,
+            "end": 9.8
+          }
+        },
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0010",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "state",
+            "start": 9.8,
+            "end": 11.8
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 9.8,
+            "end": 11.8
+          },
+          "review_scope": {
+            "start": 9.8,
+            "end": 11.8
+          }
+        },
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0011",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 12.0,
+            "end": 13.0
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 12.0,
+            "end": 13.0
+          },
+          "review_scope": {
+            "start": 12.0,
+            "end": 13.0
+          }
+        },
+        {
+          "issue_id": "V0011_02",
+          "event_id": "V0011",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0011",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 12.0,
+            "end": 13.0
+          },
+          "disputed_point": {
+            "question": "Does he raise the prop to overhead level or return it to forehead level?",
+            "start": 12.0,
+            "end": 13.0
+          },
+          "review_scope": {
+            "start": 12.0,
+            "end": 13.0
+          }
+        },
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0012",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 13.0,
+            "end": 14.5
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 13.0,
+            "end": 14.5
+          },
+          "review_scope": {
+            "start": 13.0,
+            "end": 14.5
+          }
+        },
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0013",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "state",
+            "start": 14.5,
+            "end": 16.0
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 14.5,
+            "end": 16.0
+          },
+          "review_scope": {
+            "start": 14.5,
+            "end": 16.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "G003",
+      "start": 14.0,
+      "end": 23.990633,
+      "issues": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0014",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 16.5,
+            "end": 17.0
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 16.5,
+            "end": 17.0
+          },
+          "review_scope": {
+            "start": 16.5,
+            "end": 17.0
+          }
+        },
+        {
+          "issue_id": "V0014_02",
+          "event_id": "V0014",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0014",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 16.5,
+            "end": 17.0
+          },
+          "disputed_point": {
+            "question": "Does he raise the prop to overhead level or return it to forehead level?",
+            "start": 16.5,
+            "end": 17.0
+          },
+          "review_scope": {
+            "start": 16.5,
+            "end": 17.0
+          }
+        },
+        {
+          "issue_id": "V0015_01",
+          "event_id": "V0015",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0015",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 17.8,
+            "end": 19.5
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 17.8,
+            "end": 19.5
+          },
+          "review_scope": {
+            "start": 17.8,
+            "end": 19.5
+          }
+        },
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0016",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "state",
+            "start": 19.5,
+            "end": 20.0
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 19.5,
+            "end": 20.0
+          },
+          "review_scope": {
+            "start": 19.5,
+            "end": 20.0
+          }
+        },
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0017",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 20.5,
+            "end": 21.0
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 20.5,
+            "end": 21.0
+          },
+          "review_scope": {
+            "start": 20.5,
+            "end": 21.0
+          }
+        },
+        {
+          "issue_id": "V0017_02",
+          "event_id": "V0017",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0017",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 20.5,
+            "end": 21.0
+          },
+          "disputed_point": {
+            "question": "Does he lower the prop to waist level or hold it at chest level?",
+            "start": 20.5,
+            "end": 21.0
+          },
+          "review_scope": {
+            "start": 20.5,
+            "end": 21.0
+          }
+        },
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0018",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 21.3,
+            "end": 23.5
+          },
+          "disputed_point": {
+            "question": "Is the prop a bamboo roller or a short wooden staff?",
+            "start": 21.3,
+            "end": 23.5
+          },
+          "review_scope": {
+            "start": 21.3,
+            "end": 23.5
+          }
+        },
+        {
+          "issue_id": "V0018_02",
+          "event_id": "V0018",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0018",
+            "actor_id": "C001-P1",
+            "actor": "Bald man with a goatee, wearing a black traditional Chinese top with red trim and black loose pants, standing in a wide stance holding a horizontal bamboo roller.",
+            "kind": "motion",
+            "start": 21.3,
+            "end": 23.5
+          },
+          "disputed_point": {
+            "question": "Does he arch his torso backward while raising the prop overhead?",
+            "start": 21.3,
+            "end": 23.5
+          },
+          "review_scope": {
+            "start": 21.3,
+            "end": 23.5
+          }
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "issue_id": "V0001_01",
+      "fragment_id": "V0001_01",
+      "window_id": "G001",
+      "review_scope": [
+        0.0,
+        0.3
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0002_01",
+      "fragment_id": "V0002_01",
+      "window_id": "G001",
+      "review_scope": [
+        0.3,
+        1.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0003_01",
+      "fragment_id": "V0003_01",
+      "window_id": "G001",
+      "review_scope": [
+        1.2,
+        2.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0004_01",
+      "fragment_id": "V0004_01",
+      "window_id": "G001",
+      "review_scope": [
+        2.3,
+        3.1
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0005_01",
+      "fragment_id": "V0005_01",
+      "window_id": "G001",
+      "review_scope": [
+        3.1,
+        4.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0006_01",
+      "fragment_id": "V0006_01",
+      "window_id": "G001",
+      "review_scope": [
+        4.1,
+        5.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0007_01",
+      "fragment_id": "V0007_01",
+      "window_id": "G001",
+      "review_scope": [
+        5.5,
+        7.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0007_02",
+      "fragment_id": "V0007_02",
+      "window_id": "G001",
+      "review_scope": [
+        5.5,
+        7.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0008_01",
+      "fragment_id": "V0008_01",
+      "window_id": "G001",
+      "review_scope": [
+        7.0,
+        8.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 1.0
+    },
+    {
+      "issue_id": "V0008_02",
+      "fragment_id": "V0008_02",
+      "window_id": "G001",
+      "review_scope": [
+        7.0,
+        8.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 1.0
+    },
+    {
+      "issue_id": "V0009_01",
+      "fragment_id": "V0009_01",
+      "window_id": "G002",
+      "review_scope": [
+        8.2,
+        9.8
+      ],
+      "missing_left_context_seconds": 1.8000000000000007,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0010_01",
+      "fragment_id": "V0010_01",
+      "window_id": "G002",
+      "review_scope": [
+        9.8,
+        11.8
+      ],
+      "missing_left_context_seconds": 0.1999999999999993,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0011_01",
+      "fragment_id": "V0011_01",
+      "window_id": "G002",
+      "review_scope": [
+        12.0,
+        13.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0011_02",
+      "fragment_id": "V0011_02",
+      "window_id": "G002",
+      "review_scope": [
+        12.0,
+        13.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0012_01",
+      "fragment_id": "V0012_01",
+      "window_id": "G002",
+      "review_scope": [
+        13.0,
+        14.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.5
+    },
+    {
+      "issue_id": "V0013_01",
+      "fragment_id": "V0013_01",
+      "window_id": "G002",
+      "review_scope": [
+        14.5,
+        16.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 2.0
+    },
+    {
+      "issue_id": "V0014_01",
+      "fragment_id": "V0014_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.5,
+        17.0
+      ],
+      "missing_left_context_seconds": 0.5,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0014_02",
+      "fragment_id": "V0014_02",
+      "window_id": "G003",
+      "review_scope": [
+        16.5,
+        17.0
+      ],
+      "missing_left_context_seconds": 0.5,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0015_01",
+      "fragment_id": "V0015_01",
+      "window_id": "G003",
+      "review_scope": [
+        17.8,
+        19.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0016_01",
+      "fragment_id": "V0016_01",
+      "window_id": "G003",
+      "review_scope": [
+        19.5,
+        20.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0017_01",
+      "fragment_id": "V0017_01",
+      "window_id": "G003",
+      "review_scope": [
+        20.5,
+        21.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    },
+    {
+      "issue_id": "V0017_02",
+      "fragment_id": "V0017_02",
+      "window_id": "G003",
+      "review_scope": [
+        20.5,
+        21.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    },
+    {
+      "issue_id": "V0018_01",
+      "fragment_id": "V0018_01",
+      "window_id": "G003",
+      "review_scope": [
+        21.3,
+        23.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    },
+    {
+      "issue_id": "V0018_02",
+      "fragment_id": "V0018_02",
+      "window_id": "G003",
+      "review_scope": [
+        21.3,
+        23.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    }
+  ],
+  "issue_count": 24,
+  "request_count": 3,
+  "prior_verdicts_supplied": false,
+  "input": "native_silent_video",
+  "timestamp_basis": "processing_video_seconds",
+  "all_pending_issues_included": true
+}

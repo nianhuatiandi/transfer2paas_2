@@ -1,0 +1,58 @@
+{
+  "event_id": "V0020",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Ends in a horizontal L-support on straight arms",
+  "final_observation": "After the coach releases her, the gymnast holds a horizontal L-support position with arms fully extended and legs stretched out parallel to the bar, not a seated position.",
+  "evidence": "At local ~7.0-7.2s (processing ~14.0-14.2s) the gymnast's body is horizontal above the bar with straight arms and legs extended forward in an L-support; the seated position does not appear until later.",
+  "evidence_times": [
+    14.0,
+    14.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the gymnast end in a seated-on-bar position or a horizontal L-support on straight arms?",
+    "start": 13.241566666666667,
+    "end": 14.441566666666667,
+    "alternatives": [
+      "Trial 1 describes her ending resting on the bar with legs out in front.",
+      "Trial 2 describes an L-shaped support on straight arms with legs extended horizontally ahead."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0020_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0020_01",
+      "event_id": "V0020",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Ends in a horizontal L-support on straight arms",
+      "final_observation": "After the coach releases her, the gymnast holds a horizontal L-support position with arms fully extended and legs stretched out parallel to the bar, not a seated position.",
+      "evidence": "At local ~7.0-7.2s (processing ~14.0-14.2s) the gymnast's body is horizontal above the bar with straight arms and legs extended forward in an L-support; the seated position does not appear until later.",
+      "evidence_times": [
+        14.0,
+        14.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

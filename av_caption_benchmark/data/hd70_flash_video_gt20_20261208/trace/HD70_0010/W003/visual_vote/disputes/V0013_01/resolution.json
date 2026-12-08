@@ -1,0 +1,58 @@
+{
+  "event_id": "V0013",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "rises from forward fold and raises arms overhead (no second flip)",
+  "final_observation": "She rises from the forward fold and lifts her arms overhead; no second backward flip occurs.",
+  "evidence": "At processing 8.5s she is folded forward with hands down after landing; by 9.0s she stands upright with arms raised overhead, with no airborne rotation in between.",
+  "evidence_times": [
+    8.5,
+    9.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she perform a second backward flip before raising her arms?",
+    "start": 8.6,
+    "end": 9.4,
+    "alternatives": [
+      "performs a second tucked backward rotation, comes around to her feet, then straightens and raises arms",
+      "rises directly from the stooped position to standing and lifts arms overhead without a second airborne rotation"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0013_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "rises from forward fold and raises arms overhead (no second flip)",
+      "final_observation": "She rises from the forward fold and lifts her arms overhead; no second backward flip occurs.",
+      "evidence": "At processing 8.5s she is folded forward with hands down after landing; by 9.0s she stands upright with arms raised overhead, with no airborne rotation in between.",
+      "evidence_times": [
+        8.5,
+        9.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

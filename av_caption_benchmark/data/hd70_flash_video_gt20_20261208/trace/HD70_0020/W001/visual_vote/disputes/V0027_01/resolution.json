@@ -1,0 +1,58 @@
+{
+  "event_id": "V0027",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Knee raise with lower leg hanging",
+  "final_observation": "The leg action is a knee raise: the thigh lifts while the lower leg hangs down with the foot tucked near the standing knee, rather than a kick with the lower leg extended forward at hip height.",
+  "evidence": "At 21.8 and 22.0 the lifted leg shows a bent knee with the foot hanging below the thigh, not extended outward.",
+  "evidence_times": [
+    21.8,
+    22.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the leg action a knee raise (thigh up, lower leg hanging) or a kick (lower leg extending forward at hip height)?",
+    "start": 21.478,
+    "end": 22.378,
+    "alternatives": [
+      "Trial 1: the knee rises high in front of the body with the lower leg hanging (21.478–21.978).",
+      "Trial 2: the right knee rises and the foot extends out in front at roughly hip height, described as a kick (21.478–22.378)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0027_01",
+  "source_window_seconds": [
+    14.0,
+    23.940583
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.940583
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0027_01",
+      "event_id": "V0027",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Knee raise with lower leg hanging",
+      "final_observation": "The leg action is a knee raise: the thigh lifts while the lower leg hangs down with the foot tucked near the standing knee, rather than a kick with the lower leg extended forward at hip height.",
+      "evidence": "At 21.8 and 22.0 the lifted leg shows a bent knee with the foot hanging below the thigh, not extended outward.",
+      "evidence_times": [
+        21.8,
+        22.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

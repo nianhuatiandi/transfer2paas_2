@@ -1,0 +1,452 @@
+{
+  "model": "qwen3.8-flash",
+  "source_sha256": "b3d45174547137cc919d2c71de62023c87b2a28d8811984e418b915ce101ce37",
+  "duration": 20.887533333333334,
+  "max_seconds": 10,
+  "fps": 10,
+  "overlap_seconds": 3,
+  "windows": [
+    {
+      "id": "G001",
+      "start": 0.0,
+      "end": 10.0,
+      "issues": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0001",
+            "actor_id": "C001-P1",
+            "actor": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot",
+            "kind": "state",
+            "start": 0.0,
+            "end": 0.3,
+            "proposed_action": "The boy hangs straight down from the parallel bars with arms fully extended and feet near the mat."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 0.0,
+            "end": 0.3
+          },
+          "review_scope": {
+            "start": 0.0,
+            "end": 0.3
+          }
+        },
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0003",
+            "actor_id": "C001-P1",
+            "actor": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot",
+            "kind": "motion",
+            "start": 0.3,
+            "end": 1.3,
+            "proposed_action": "The boy swings his straight legs up from the vertical hang until they point overhead."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 0.3,
+            "end": 1.3
+          },
+          "review_scope": {
+            "start": 0.3,
+            "end": 1.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "G002",
+      "start": 7.0,
+      "end": 17.0,
+      "issues": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0008",
+            "actor_id": "C001-P1",
+            "actor": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot",
+            "kind": "motion",
+            "start": 13.4,
+            "end": 15.0
+          },
+          "disputed_point": {
+            "question": "Does the boy achieve a V-shaped leg position or a fully vertical leg position on top of the bars?",
+            "start": 13.5,
+            "end": 15.0
+          },
+          "review_scope": {
+            "start": 13.5,
+            "end": 15.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "G003",
+      "start": 14.0,
+      "end": 20.887533,
+      "issues": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0010",
+            "actor_id": "C001-P1",
+            "actor": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot",
+            "kind": "motion",
+            "start": 15.0,
+            "end": 16.5
+          },
+          "disputed_point": {
+            "question": "Does the boy end in a fully upright torso position or with legs extended forward horizontally?",
+            "start": 15.0,
+            "end": 16.0
+          },
+          "review_scope": {
+            "start": 15.0,
+            "end": 16.0
+          }
+        },
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "actor_id": "C002-P2",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0012",
+            "actor_id": "C002-P2",
+            "actor": "Young woman in a white and red sleeveless gymnastics top and red shorts, partly visible at the left edge.",
+            "kind": "motion",
+            "start": 16.549866666666667,
+            "end": 16.849866666666667
+          },
+          "disputed_point": {
+            "question": "Is the lowered arm the right arm extended forward or a generally raised arm?",
+            "start": 16.549866666666667,
+            "end": 16.849866666666667
+          },
+          "review_scope": {
+            "start": 16.549866666666667,
+            "end": 16.849866666666667
+          }
+        },
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0013",
+            "actor_id": "C002-P1",
+            "actor": "Man in a black short-sleeved polo shirt with white shoulder stripes and red track pants, standing by the parallel bars.",
+            "kind": "state",
+            "start": 16.549866666666667,
+            "end": 19.049866666666667,
+            "proposed_action": "P1 holds a leaning posture with his right palm on the blue mat behind him."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 16.549866666666667,
+            "end": 19.049866666666667
+          },
+          "review_scope": {
+            "start": 16.549866666666667,
+            "end": 19.049866666666667
+          }
+        },
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0014",
+            "actor_id": "C002-P1",
+            "actor": "Man in a black short-sleeved polo shirt with white shoulder stripes and red track pants, standing by the parallel bars.",
+            "kind": "motion",
+            "start": 16.549866666666667,
+            "end": 17.349866666666667,
+            "proposed_action": "P1 lifts his gaze from looking downward to facing forward while his right hand stays on the blue mat."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 16.549866666666667,
+            "end": 17.349866666666667
+          },
+          "review_scope": {
+            "start": 16.549866666666667,
+            "end": 17.349866666666667
+          }
+        },
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "actor_id": "C002-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0016",
+            "actor_id": "C002-P1",
+            "actor": "Man in a black short-sleeved polo shirt with white shoulder stripes and red track pants, standing by the parallel bars.",
+            "kind": "visible_speech",
+            "start": 16.949866666666665,
+            "end": 20.749866666666666
+          },
+          "disputed_point": {
+            "question": "Does visible mouth movement begin at 16.55 s or not until 16.95 s?",
+            "start": 16.549866666666667,
+            "end": 16.949866666666665
+          },
+          "review_scope": {
+            "start": 16.549866666666667,
+            "end": 16.949866666666665
+          }
+        },
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "actor_id": "C002-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0018",
+            "actor_id": "C002-P1",
+            "actor": "Man in a black short-sleeved polo shirt with white shoulder stripes and red track pants, standing by the parallel bars.",
+            "kind": "gesture",
+            "start": 18.549866666666667,
+            "end": 19.149866666666668
+          },
+          "disputed_point": {
+            "question": "Is the right hand held open-palmed or in a thumb-up configuration when lifted off the mat?",
+            "start": 18.549866666666667,
+            "end": 19.149866666666668
+          },
+          "review_scope": {
+            "start": 18.549866666666667,
+            "end": 19.149866666666668
+          }
+        },
+        {
+          "issue_id": "V0019_01",
+          "event_id": "V0019",
+          "actor_id": "C002-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0019",
+            "actor_id": "C002-P1",
+            "actor": "Man in a black short-sleeved polo shirt with white shoulder stripes and red track pants, standing by the parallel bars.",
+            "kind": "motion",
+            "start": 19.149866666666668,
+            "end": 20.749866666666666
+          },
+          "disputed_point": {
+            "question": "Which arm is extended horizontally forward during the body rotation?",
+            "start": 19.149866666666668,
+            "end": 20.749866666666666
+          },
+          "review_scope": {
+            "start": 19.149866666666668,
+            "end": 20.749866666666666
+          }
+        },
+        {
+          "issue_id": "V0019_02",
+          "event_id": "V0019",
+          "actor_id": "C002-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0019",
+            "actor_id": "C002-P1",
+            "actor": "Man in a black short-sleeved polo shirt with white shoulder stripes and red track pants, standing by the parallel bars.",
+            "kind": "motion",
+            "start": 19.149866666666668,
+            "end": 20.749866666666666
+          },
+          "disputed_point": {
+            "question": "In which direction does P1 rotate his upper body?",
+            "start": 19.149866666666668,
+            "end": 20.749866666666666
+          },
+          "review_scope": {
+            "start": 19.149866666666668,
+            "end": 20.749866666666666
+          }
+        },
+        {
+          "issue_id": "V0020_01",
+          "event_id": "V0020",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0020",
+            "actor_id": "C002-P1",
+            "actor": "Man in a black short-sleeved polo shirt with white shoulder stripes and red track pants, standing by the parallel bars.",
+            "kind": "gesture",
+            "start": 20.049866666666667,
+            "end": 20.749866666666666,
+            "proposed_action": "While the right arm stays extended horizontally, P1 moves his left hand from his side to point downward."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 20.049866666666667,
+            "end": 20.749866666666666
+          },
+          "review_scope": {
+            "start": 20.049866666666667,
+            "end": 20.749866666666666
+          }
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "issue_id": "V0001_01",
+      "fragment_id": "V0001_01",
+      "window_id": "G001",
+      "review_scope": [
+        0.0,
+        0.3
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0003_01",
+      "fragment_id": "V0003_01",
+      "window_id": "G001",
+      "review_scope": [
+        0.3,
+        1.3
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0008_01",
+      "fragment_id": "V0008_01",
+      "window_id": "G002",
+      "review_scope": [
+        13.5,
+        15.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 1.0
+    },
+    {
+      "issue_id": "V0010_01",
+      "fragment_id": "V0010_01",
+      "window_id": "G003",
+      "review_scope": [
+        15.0,
+        16.0
+      ],
+      "missing_left_context_seconds": 2.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0012_01",
+      "fragment_id": "V0012_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.549866666666667,
+        16.849866666666667
+      ],
+      "missing_left_context_seconds": 0.4501333333333335,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0013_01",
+      "fragment_id": "V0013_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.549866666666667,
+        19.049866666666667
+      ],
+      "missing_left_context_seconds": 0.4501333333333335,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    },
+    {
+      "issue_id": "V0014_01",
+      "fragment_id": "V0014_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.549866666666667,
+        17.349866666666667
+      ],
+      "missing_left_context_seconds": 0.4501333333333335,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0016_01",
+      "fragment_id": "V0016_01",
+      "window_id": "G003",
+      "review_scope": [
+        16.549866666666667,
+        16.949866666666665
+      ],
+      "missing_left_context_seconds": 0.4501333333333335,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0018_01",
+      "fragment_id": "V0018_01",
+      "window_id": "G003",
+      "review_scope": [
+        18.549866666666667,
+        19.149866666666668
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    },
+    {
+      "issue_id": "V0019_01",
+      "fragment_id": "V0019_01",
+      "window_id": "G003",
+      "review_scope": [
+        19.149866666666668,
+        20.749866666666666
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    },
+    {
+      "issue_id": "V0019_02",
+      "fragment_id": "V0019_02",
+      "window_id": "G003",
+      "review_scope": [
+        19.149866666666668,
+        20.749866666666666
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    },
+    {
+      "issue_id": "V0020_01",
+      "fragment_id": "V0020_01",
+      "window_id": "G003",
+      "review_scope": [
+        20.049866666666667,
+        20.749866666666666
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    }
+  ],
+  "issue_count": 12,
+  "request_count": 3,
+  "prior_verdicts_supplied": false,
+  "input": "native_silent_video",
+  "timestamp_basis": "processing_video_seconds",
+  "all_pending_issues_included": true
+}

@@ -1,0 +1,57 @@
+{
+  "event_id": "V0025",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "motion",
+  "final_observation": "At the end his hands are open, swept across each other in front of the chest.",
+  "evidence": "The final frames of the close-up show open hands crossing in front of the chest rather than closed fists.",
+  "evidence_times": [
+    12.4,
+    12.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Are the hands open or in fists at the end?",
+    "start": 12.35825,
+    "end": 12.55825,
+    "alternatives": [
+      "Trial 1 describes open palms held in front of the face with fingers spread; Trial 2 describes a raised open/fist guard position."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0025_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0025_01",
+      "event_id": "V0025",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "motion",
+      "final_observation": "At the end his hands are open, swept across each other in front of the chest.",
+      "evidence": "The final frames of the close-up show open hands crossing in front of the chest rather than closed fists.",
+      "evidence_times": [
+        12.4,
+        12.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

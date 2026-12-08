@@ -1,0 +1,60 @@
+{
+  "event_id": "V0005",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "overhead strike with jump",
+  "final_observation": "P1 leaves the ground with a small jump during the overhead strike; at contact his feet are above the floor and he lands on the next frame.",
+  "evidence": "At 2.5s feet are grounded; at 2.6s the body is airborne with shoes above the floor line during the overhead swing; at 2.7s he is back on the ground.",
+  "evidence_times": [
+    2.5,
+    2.6,
+    2.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P1 leave the ground (jump) during this overhead strike?",
+    "start": 2.4,
+    "end": 2.7,
+    "alternatives": [
+      "Trial 1: P1 jumps and contacts the shuttle above his head.",
+      "Trial 2: P1 swings overhead and steps forward after the swing (no jump described)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0005_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0005_01",
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "overhead strike with jump",
+      "final_observation": "P1 leaves the ground with a small jump during the overhead strike; at contact his feet are above the floor and he lands on the next frame.",
+      "evidence": "At 2.5s feet are grounded; at 2.6s the body is airborne with shoes above the floor line during the overhead swing; at 2.7s he is back on the ground.",
+      "evidence_times": [
+        2.5,
+        2.6,
+        2.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

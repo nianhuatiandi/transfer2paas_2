@@ -1,0 +1,52 @@
+{
+  "event_id": "V0033",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Right arm punch",
+  "final_observation": "The man's right arm extends forward in a punch and then retracts back toward his face.",
+  "evidence": "At local time 4.5s (processing time 18.514s), his right arm is fully extended forward before pulling back.",
+  "evidence_times": [
+    18.514
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 17.934583333333332,
+    "end": 18.534583333333334
+  },
+  "folder": "V0033_01",
+  "source_window_seconds": [
+    14.0,
+    21.896875
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        21.896875
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0033_01",
+      "event_id": "V0033",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right arm punch",
+      "final_observation": "The man's right arm extends forward in a punch and then retracts back toward his face.",
+      "evidence": "At local time 4.5s (processing time 18.514s), his right arm is fully extended forward before pulling back.",
+      "evidence_times": [
+        18.514
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

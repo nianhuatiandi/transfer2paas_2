@@ -1,0 +1,61 @@
+{
+  "event_id": "V0007",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Rotation begins as arms lower",
+  "final_observation": "She initiates a new spin while bringing her arms down from the raised position.",
+  "evidence": "At 6.7s her arms are descending; by 6.8s her body has begun rotating, and at 6.9-7.0s she is mid-turn with hair and skirt flaring, confirming the rotation starts during the arm-lowering phase.",
+  "evidence_times": [
+    6.7,
+    6.8,
+    6.9,
+    7.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does she begin another rotation while lowering her arms?",
+    "start": 6.6,
+    "end": 6.8,
+    "alternatives": [
+      "Trial 1 reports she begins another rotation as she sweeps arms down; Trial 2 reports arms ending partly raised with no mention of a rotation starting."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0007_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0007_01",
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Rotation begins as arms lower",
+      "final_observation": "She initiates a new spin while bringing her arms down from the raised position.",
+      "evidence": "At 6.7s her arms are descending; by 6.8s her body has begun rotating, and at 6.9-7.0s she is mid-turn with hair and skirt flaring, confirming the rotation starts during the arm-lowering phase.",
+      "evidence_times": [
+        6.7,
+        6.8,
+        6.9,
+        7.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

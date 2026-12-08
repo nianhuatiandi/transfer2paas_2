@@ -1,0 +1,60 @@
+{
+  "event_id": "V0016",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Left leg raised, right leg on floor",
+  "final_observation": "While on his right side, his left leg is raised and bent with the sneaker in the air, and his right leg is extended along the floor.",
+  "evidence": "From local 2.5 to 9.9 (16.5-23.9s) the upper (left) leg stays vertical with the shoe sole up, while the lower (right) leg lies extended on the floor to the right.",
+  "evidence_times": [
+    16.5,
+    19.5,
+    22.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Which leg is raised and which is along the floor?",
+    "start": 16.5,
+    "end": 23.8,
+    "alternatives": [
+      "Trial 1: one leg bent with foot raised, the other extended along the floor (sides unspecified)",
+      "Trial 2: left leg raised vertically with the knee slightly bent, right leg extended along the floor"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0016_01",
+  "source_window_seconds": [
+    14.0,
+    24.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0016_01",
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Left leg raised, right leg on floor",
+      "final_observation": "While on his right side, his left leg is raised and bent with the sneaker in the air, and his right leg is extended along the floor.",
+      "evidence": "From local 2.5 to 9.9 (16.5-23.9s) the upper (left) leg stays vertical with the shoe sole up, while the lower (right) leg lies extended on the floor to the right.",
+      "evidence_times": [
+        16.5,
+        19.5,
+        22.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

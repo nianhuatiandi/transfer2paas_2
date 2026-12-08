@@ -1,0 +1,32 @@
+{
+  "source": "D:\\Desktop\\caption_bench\\transfer2paas_2\\av_caption_benchmark\\data\\motion_life_hd70_20261203\\videos\\HD70_0020.mp4",
+  "source_sha256": "73913b76bb090338318b35e1b0cb072f52cd7d67e437ba9750456ac876e45fec",
+  "duration": 71.98858333333334,
+  "windows": [
+    {
+      "id": "W001",
+      "start": 0.0,
+      "end": 23.940583333333333,
+      "video": "D:\\Desktop\\caption_bench\\transfer2paas_2\\output\\test\\hd70_flash_video_review_20_20261208\\HD70_0020\\inputs\\W001.mp4",
+      "sha256": "55963348c867a2ffa84e9ca016198a5b5c3def6c81d5c67a4e9e05a8aa7e4a58"
+    },
+    {
+      "id": "W002",
+      "start": 23.940583333333333,
+      "end": 50.09170833333334,
+      "video": "D:\\Desktop\\caption_bench\\transfer2paas_2\\output\\test\\hd70_flash_video_review_20_20261208\\HD70_0020\\inputs\\W002.mp4",
+      "sha256": "642d4454f242aa7870106b94482754bcc3d4511c42a1bdfe1aa76d0819d80ff4"
+    },
+    {
+      "id": "W003",
+      "start": 50.09170833333334,
+      "end": 71.98858333333334,
+      "video": "D:\\Desktop\\caption_bench\\transfer2paas_2\\output\\test\\hd70_flash_video_review_20_20261208\\HD70_0020\\inputs\\W003.mp4",
+      "sha256": "ecd5e453b32ae23715a8526814d67f4410ce1694d8755fae6ccb80a4b605d4dd"
+    }
+  ],
+  "coverage": "continuous nonoverlapping complete source interval",
+  "cross_window_inference": false,
+  "seam_review_required": true,
+  "policy": "up-to-28s-balanced-shot-preferred-windows-v1"
+}

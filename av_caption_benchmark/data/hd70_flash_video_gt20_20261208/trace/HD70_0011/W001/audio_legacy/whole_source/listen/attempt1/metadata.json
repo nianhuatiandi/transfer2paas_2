@@ -1,0 +1,24 @@
+{
+  "signature": "fa2223db6390779b11b2fc8a57998869269c14be1a3acc7a89f8efa7f5c966e2",
+  "status": "failed",
+  "api_call_made": true,
+  "http_status": 200,
+  "response_id": "chatcmpl-75060d34-21f5-9f06-963e-ade7dca3873f",
+  "returned_model": "qwen3.8-omni-flash",
+  "usage": {
+    "prompt_tokens": 1483,
+    "total_tokens": 3198,
+    "completion_tokens": 1715,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 170,
+      "text_tokens": 1313
+    },
+    "completion_tokens_details": {
+      "text_tokens": 1715
+    }
+  },
+  "finish_reason": "stop",
+  "error": "events[4].layer must be foreground, background or unknown",
+  "elapsed_seconds": 54.875
+}

@@ -1,0 +1,1402 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 24,
+  "excluded_event_ids": [],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The man stands wide and holds the bamboo roller level at his waist with open palms.",
+      "final_observation": "The man stands wide and holds the bamboo roller level at his waist with open palms.",
+      "evidence": "At the beginning of the clip, the man is in a wide stance, holding a light-colored cylindrical prop horizontally at waist level with his palms open and facing upwards.",
+      "evidence_times": [
+        0.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 0.0,
+        "end": 0.3
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The man stands wide and holds the bamboo roller level at his waist with open palms.",
+          "final_observation": "The man stands wide and holds the bamboo roller level at his waist with open palms.",
+          "evidence": "At the beginning of the clip, the man is in a wide stance, holding a light-colored cylindrical prop horizontally at waist level with his palms open and facing upwards.",
+          "evidence_times": [
+            0.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "bamboo roller",
+      "final_observation": "He raises the bamboo roller from waist level towards his face.",
+      "evidence": "The prop is a smooth, light tan/yellow cylindrical object, consistent with a bamboo roller rather than a wooden staff.",
+      "evidence_times": [
+        0.5,
+        0.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 0.3,
+        "end": 1.0,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0002_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0002_01",
+          "event_id": "V0002",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "bamboo roller",
+          "final_observation": "He raises the bamboo roller from waist level towards his face.",
+          "evidence": "The prop is a smooth, light tan/yellow cylindrical object, consistent with a bamboo roller rather than a wooden staff.",
+          "evidence_times": [
+            0.5,
+            0.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "bamboo roller",
+      "final_observation": "He lowers the bamboo roller from forehead level back to waist level.",
+      "evidence": "The prop remains the same light-colored cylindrical object, identifiable as a bamboo roller.",
+      "evidence_times": [
+        1.5,
+        1.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 1.2,
+        "end": 2.0,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "bamboo roller",
+          "final_observation": "He lowers the bamboo roller from forehead level back to waist level.",
+          "evidence": "The prop remains the same light-colored cylindrical object, identifiable as a bamboo roller.",
+          "evidence_times": [
+            1.5,
+            1.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "He pauses holding the roller horizontally at his waist.",
+      "final_observation": "He pauses holding the roller horizontally at his waist.",
+      "evidence": "Between 2.3 and 3.1 seconds, the man holds the prop stationary at waist level before initiating the next upward movement.",
+      "evidence_times": [
+        2.5,
+        2.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 2.3,
+        "end": 3.1
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "He pauses holding the roller horizontally at his waist.",
+          "final_observation": "He pauses holding the roller horizontally at his waist.",
+          "evidence": "Between 2.3 and 3.1 seconds, the man holds the prop stationary at waist level before initiating the next upward movement.",
+          "evidence_times": [
+            2.5,
+            2.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "bamboo roller",
+      "final_observation": "He raises the bamboo roller to forehead level.",
+      "evidence": "The prop is clearly a light-colored bamboo roller, not a wooden staff.",
+      "evidence_times": [
+        3.5,
+        3.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 3.1,
+        "end": 4.0,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0005_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "bamboo roller",
+          "final_observation": "He raises the bamboo roller to forehead level.",
+          "evidence": "The prop is clearly a light-colored bamboo roller, not a wooden staff.",
+          "evidence_times": [
+            3.5,
+            3.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "bamboo roller",
+      "final_observation": "He rotates the bamboo roller vertically while turning his body.",
+      "evidence": "The prop maintains its appearance as a light-colored bamboo roller throughout the movement.",
+      "evidence_times": [
+        4.5,
+        5.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 4.1,
+        "end": 5.5,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "bamboo roller",
+          "final_observation": "He rotates the bamboo roller vertically while turning his body.",
+          "evidence": "The prop maintains its appearance as a light-colored bamboo roller throughout the movement.",
+          "evidence_times": [
+            4.5,
+            5.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "bamboo roller",
+      "final_observation": "He holds the bamboo roller vertically in a side stance.",
+      "evidence": "The prop is the same cylindrical bamboo roller.",
+      "evidence_times": [
+        6.0,
+        6.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 5.5,
+        "end": 7.0,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0007_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "bamboo roller",
+          "final_observation": "He holds the bamboo roller vertically in a side stance.",
+          "evidence": "The prop is the same cylindrical bamboo roller.",
+          "evidence_times": [
+            6.0,
+            6.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "rotates hands around the prop",
+      "final_observation": "He rotates his hands around the prop while holding the side stance.",
+      "evidence": "During the side stance, his hands move in a circular motion around the vertically held prop.",
+      "evidence_times": [
+        6.0,
+        6.5,
+        6.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does he rotate his hands around the prop while holding the side stance?",
+        "start": 5.5,
+        "end": 7.0,
+        "alternatives": [
+          "hands rotate around the prop",
+          "hands hold the prop stationary between them"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0007_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_02",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "rotates hands around the prop",
+          "final_observation": "He rotates his hands around the prop while holding the side stance.",
+          "evidence": "During the side stance, his hands move in a circular motion around the vertically held prop.",
+          "evidence_times": [
+            6.0,
+            6.5,
+            6.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "bamboo roller",
+      "final_observation": "He raises the bamboo roller overhead.",
+      "evidence": "The prop is consistently a light-colored bamboo roller.",
+      "evidence_times": [
+        7.5,
+        7.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 7.0,
+        "end": 8.0,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0008_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "bamboo roller",
+          "final_observation": "He raises the bamboo roller overhead.",
+          "evidence": "The prop is consistently a light-colored bamboo roller.",
+          "evidence_times": [
+            7.5,
+            7.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "raises the prop to overhead level",
+      "final_observation": "He raises the prop to overhead level.",
+      "evidence": "The prop is lifted above the man's head, reaching overhead level by the end of the interval.",
+      "evidence_times": [
+        7.5,
+        8.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does he raise the prop to overhead level or return it to forehead level?",
+        "start": 7.0,
+        "end": 8.0,
+        "alternatives": [
+          "raises the prop overhead with head tilted up",
+          "returns the prop to a horizontal position at forehead level"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0008_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_02",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "raises the prop to overhead level",
+          "final_observation": "He raises the prop to overhead level.",
+          "evidence": "The prop is lifted above the man's head, reaching overhead level by the end of the interval.",
+          "evidence_times": [
+            7.5,
+            8.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Turns back to front with prop horizontal (bamboo roller)",
+      "final_observation": "He pivots to face the camera and raises the segmented bamboo roller to a horizontal position overhead, then brings it vertical in front of his chest.",
+      "evidence": "The held object shows stacked cylindrical segments with darker bands (bamboo nodes), not a single smooth staff; at processing 8.2s it is horizontal overhead, at 9.2s vertical in front.",
+      "evidence_times": [
+        8.2,
+        9.2,
+        9.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 8.2,
+        "end": 9.8,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Turns back to front with prop horizontal (bamboo roller)",
+          "final_observation": "He pivots to face the camera and raises the segmented bamboo roller to a horizontal position overhead, then brings it vertical in front of his chest.",
+          "evidence": "The held object shows stacked cylindrical segments with darker bands (bamboo nodes), not a single smooth staff; at processing 8.2s it is horizontal overhead, at 9.2s vertical in front.",
+          "evidence_times": [
+            8.2,
+            9.2,
+            9.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Holds bamboo roller vertical while turning right",
+      "final_observation": "He holds the segmented bamboo roller vertically between his hands as his torso rotates to the right side.",
+      "evidence": "From processing 10.0s to 11.8s the prop is a tan cylinder with multiple node bands (bamboo roller), held vertically, not a plain wooden staff.",
+      "evidence_times": [
+        10.0,
+        11.0,
+        11.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 9.8,
+        "end": 11.8,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Holds bamboo roller vertical while turning right",
+          "final_observation": "He holds the segmented bamboo roller vertically between his hands as his torso rotates to the right side.",
+          "evidence": "From processing 10.0s to 11.8s the prop is a tan cylinder with multiple node bands (bamboo roller), held vertically, not a plain wooden staff.",
+          "evidence_times": [
+            10.0,
+            11.0,
+            11.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Turns back to front raising bamboo roller",
+      "final_observation": "He pivots back to face the camera and lifts the segmented bamboo roller upward.",
+      "evidence": "At processing 12.0s the prop is vertical at chest level; the visible node bands confirm a bamboo roller rather than a smooth staff.",
+      "evidence_times": [
+        12.0,
+        12.5,
+        13.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 12.0,
+        "end": 13.0,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0011_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Turns back to front raising bamboo roller",
+          "final_observation": "He pivots back to face the camera and lifts the segmented bamboo roller upward.",
+          "evidence": "At processing 12.0s the prop is vertical at chest level; the visible node bands confirm a bamboo roller rather than a smooth staff.",
+          "evidence_times": [
+            12.0,
+            12.5,
+            13.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Raises prop to overhead level",
+      "final_observation": "He raises the bamboo roller above his head to overhead level, holding it horizontal with both hands spread beside it.",
+      "evidence": "At processing 12.8s and 13.0s the prop is clearly above the crown of his head (overhead), not merely at forehead level.",
+      "evidence_times": [
+        12.8,
+        13.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does he raise the prop to overhead level or return it to forehead level?",
+        "start": 12.0,
+        "end": 13.0,
+        "alternatives": [
+          "raises the prop to a horizontal position above the head",
+          "returns the prop to a horizontal position at forehead level"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0011_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_02",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Raises prop to overhead level",
+          "final_observation": "He raises the bamboo roller above his head to overhead level, holding it horizontal with both hands spread beside it.",
+          "evidence": "At processing 12.8s and 13.0s the prop is clearly above the crown of his head (overhead), not merely at forehead level.",
+          "evidence_times": [
+            12.8,
+            13.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Brings bamboo roller down to chest/forehead",
+      "final_observation": "He lowers the segmented bamboo roller from overhead to in front of his face and chest while turning to the left.",
+      "evidence": "From processing 13.0s to 14.5s the object retains its stacked bamboo-node segments, identifying it as a bamboo roller, not a single staff.",
+      "evidence_times": [
+        13.0,
+        13.5,
+        14.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 13.0,
+        "end": 14.5,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0012_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0012_01",
+          "event_id": "V0012",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Brings bamboo roller down to chest/forehead",
+          "final_observation": "He lowers the segmented bamboo roller from overhead to in front of his face and chest while turning to the left.",
+          "evidence": "From processing 13.0s to 14.5s the object retains its stacked bamboo-node segments, identifying it as a bamboo roller, not a single staff.",
+          "evidence_times": [
+            13.0,
+            13.5,
+            14.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Holds bamboo roller vertical turning left",
+      "final_observation": "He holds the segmented bamboo roller vertically between his hands as his torso rotates to the left side.",
+      "evidence": "At processing 14.5s to 16.0s the prop shows the characteristic node bands of a bamboo roller held vertically.",
+      "evidence_times": [
+        14.5,
+        15.5,
+        16.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 14.5,
+        "end": 16.0,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Holds bamboo roller vertical turning left",
+          "final_observation": "He holds the segmented bamboo roller vertically between his hands as his torso rotates to the left side.",
+          "evidence": "At processing 14.5s to 16.0s the prop shows the characteristic node bands of a bamboo roller held vertically.",
+          "evidence_times": [
+            14.5,
+            15.5,
+            16.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "horizontal bamboo roller",
+      "final_observation": "The prop is a horizontal bamboo roller (a short cylindrical bamboo piece with visible nodes), not a plain wooden staff.",
+      "evidence": "At processing 16.6 and 16.9 the man holds a tan cylindrical object with bamboo-like ring segments horizontally with both hands at the ends.",
+      "evidence_times": [
+        16.6,
+        16.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 16.5,
+        "end": 17.0,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0014_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "horizontal bamboo roller",
+          "final_observation": "The prop is a horizontal bamboo roller (a short cylindrical bamboo piece with visible nodes), not a plain wooden staff.",
+          "evidence": "At processing 16.6 and 16.9 the man holds a tan cylindrical object with bamboo-like ring segments horizontally with both hands at the ends.",
+          "evidence_times": [
+            16.6,
+            16.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "returns prop to forehead level",
+      "final_observation": "He brings the prop up to forehead level, holding it horizontally in front of his face, rather than raising it fully overhead.",
+      "evidence": "At processing 16.6 and 16.9 the horizontal prop is positioned at his forehead/face, not above his head.",
+      "evidence_times": [
+        16.6,
+        16.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does he raise the prop to overhead level or return it to forehead level?",
+        "start": 16.5,
+        "end": 17.0,
+        "alternatives": [
+          "raises the prop to a horizontal position above the head with head tilted up",
+          "returns the prop to a horizontal position at forehead level"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0014_02",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0014_02",
+          "event_id": "V0014",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "returns prop to forehead level",
+          "final_observation": "He brings the prop up to forehead level, holding it horizontally in front of his face, rather than raising it fully overhead.",
+          "evidence": "At processing 16.6 and 16.9 the horizontal prop is positioned at his forehead/face, not above his head.",
+          "evidence_times": [
+            16.6,
+            16.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "bamboo roller",
+      "final_observation": "The prop remains the same horizontal/vertical bamboo roller with segmented bamboo nodes, not a plain wooden staff.",
+      "evidence": "At processing 18.0 and 19.0 the object shows the characteristic bamboo segments and light tan color of the roller.",
+      "evidence_times": [
+        18.0,
+        19.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 17.8,
+        "end": 19.5,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0015_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0015_01",
+          "event_id": "V0015",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "bamboo roller",
+          "final_observation": "The prop remains the same horizontal/vertical bamboo roller with segmented bamboo nodes, not a plain wooden staff.",
+          "evidence": "At processing 18.0 and 19.0 the object shows the characteristic bamboo segments and light tan color of the roller.",
+          "evidence_times": [
+            18.0,
+            19.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "bamboo roller",
+      "final_observation": "The prop is the bamboo roller, identifiable by its segmented cylindrical body.",
+      "evidence": "At processing 19.6 and 19.9 the held object displays the bamboo roller's ringed cylindrical form.",
+      "evidence_times": [
+        19.6,
+        19.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 19.5,
+        "end": 20.0,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0016_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "bamboo roller",
+          "final_observation": "The prop is the bamboo roller, identifiable by its segmented cylindrical body.",
+          "evidence": "At processing 19.6 and 19.9 the held object displays the bamboo roller's ringed cylindrical form.",
+          "evidence_times": [
+            19.6,
+            19.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "bamboo roller",
+      "final_observation": "The prop is the bamboo roller with visible bamboo nodes, not a plain wooden staff.",
+      "evidence": "At processing 20.6 and 20.9 the horizontal object shows the segmented bamboo roller appearance.",
+      "evidence_times": [
+        20.6,
+        20.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 20.5,
+        "end": 21.0,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0017_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "bamboo roller",
+          "final_observation": "The prop is the bamboo roller with visible bamboo nodes, not a plain wooden staff.",
+          "evidence": "At processing 20.6 and 20.9 the horizontal object shows the segmented bamboo roller appearance.",
+          "evidence_times": [
+            20.6,
+            20.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "lowers prop to waist level",
+      "final_observation": "He lowers the prop to waist level, holding it horizontally at his hips.",
+      "evidence": "At processing 20.6 the horizontal prop is held down at waist/hip level before being raised again.",
+      "evidence_times": [
+        20.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does he lower the prop to waist level or hold it at chest level?",
+        "start": 20.5,
+        "end": 21.0,
+        "alternatives": [
+          "lowers the prop to a horizontal position at the waist with open palms",
+          "returns the prop to a horizontal position at chest level"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0017_02",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0017_02",
+          "event_id": "V0017",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "lowers prop to waist level",
+          "final_observation": "He lowers the prop to waist level, holding it horizontally at his hips.",
+          "evidence": "At processing 20.6 the horizontal prop is held down at waist/hip level before being raised again.",
+          "evidence_times": [
+            20.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "bamboo roller",
+      "final_observation": "The prop is the bamboo roller, with its segmented cylindrical body, not a plain wooden staff.",
+      "evidence": "At processing 22.0 and 23.0 the overhead horizontal object shows the bamboo roller's ringed segments.",
+      "evidence_times": [
+        22.0,
+        23.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the prop a bamboo roller or a short wooden staff?",
+        "start": 21.3,
+        "end": 23.5,
+        "alternatives": [
+          "bamboo roller",
+          "short wooden staff"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0018_01",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "bamboo roller",
+          "final_observation": "The prop is the bamboo roller, with its segmented cylindrical body, not a plain wooden staff.",
+          "evidence": "At processing 22.0 and 23.0 the overhead horizontal object shows the bamboo roller's ringed segments.",
+          "evidence_times": [
+            22.0,
+            23.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "arches torso backward while raising prop overhead",
+      "final_observation": "Yes, he arches his torso and tilts his head backward while raising the prop overhead.",
+      "evidence": "At processing 22.0 and 23.0 his head is tilted back and his upper body is arched rearward as the prop is held above his head.",
+      "evidence_times": [
+        22.0,
+        23.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does he arch his torso backward while raising the prop overhead?",
+        "start": 21.3,
+        "end": 23.5,
+        "alternatives": [
+          "torso arches backward while raising the prop overhead",
+          "head tilts slightly upward and arms extend overhead without backward arch"
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0018_02",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            23.990633
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0018_02",
+          "event_id": "V0018",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "arches torso backward while raising prop overhead",
+          "final_observation": "Yes, he arches his torso and tilts his head backward while raising the prop overhead.",
+          "evidence": "At processing 22.0 and 23.0 his head is tilted back and his upper body is arched rearward as the prop is held above his head.",
+          "evidence_times": [
+            22.0,
+            23.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

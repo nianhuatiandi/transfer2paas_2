@@ -1,0 +1,60 @@
+{
+  "event_id": "V0005",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "pivot into side stance ends",
+  "final_observation": "The left man's pivot into the side stance is complete by about 4.8 seconds, when his body is fully side-on with both arms extended horizontally; the kick then begins.",
+  "evidence": "At 4.7 P2 is mid-turn, at 4.8 he is side-on with arms extended horizontally, and at 5.0 the leg rises into the kick.",
+  "evidence_times": [
+    4.7,
+    4.8,
+    5.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "When does the pivot into the side stance end?",
+    "start": 4.8,
+    "end": 5.0,
+    "alternatives": [
+      "Ends at 5.0 seconds.",
+      "Ends at 4.8 seconds."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0005_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0005_01",
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "pivot into side stance ends",
+      "final_observation": "The left man's pivot into the side stance is complete by about 4.8 seconds, when his body is fully side-on with both arms extended horizontally; the kick then begins.",
+      "evidence": "At 4.7 P2 is mid-turn, at 4.8 he is side-on with arms extended horizontally, and at 5.0 the leg rises into the kick.",
+      "evidence_times": [
+        4.7,
+        4.8,
+        5.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

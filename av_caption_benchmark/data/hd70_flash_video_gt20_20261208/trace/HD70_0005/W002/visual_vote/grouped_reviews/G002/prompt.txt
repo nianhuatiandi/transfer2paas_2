@@ -1,0 +1,54 @@
+Review the listed visual issues using only the attached silent video excerpt.
+The request uses native video input with API fps=10. This review window is at most
+10 seconds. The excerpt player starts at local time zero. The task's video_clock
+specifies video_time_zero_on_processing_clock: add this offset to an excerpt-local
+time to obtain its processing-video time. All task intervals, final evidence_times,
+and times mentioned in your evidence must use the PROCESSING-VIDEO clock.
+For example, if the supplied offset is 7.0, local 2.0 seconds means processing
+9.0 seconds. Use the actual supplied offset, not this example. Do not add any
+parent recording offset. Preserve all issue IDs and stored event intervals.
+
+Answer every supplied issue_id exactly once and independently. Several questions
+share this video excerpt to avoid repeating the same input. Do not invent new issues or
+merge separate occurrences. Actor descriptions and nearby_actions are fallible
+context, not evidence. No previous reviewer verdict is supplied. Inspect the video.
+The draft interval may be imprecise: identify the SAME occurrence, without
+substituting another repetition. Do not change target IDs or stored intervals.
+
+For review_type="presence", confirm whether the proposed action occurs. Use
+keep_event=true and status="resolved" only with visible support. If ruled out use
+keep_event=false and status="resolved". If inconclusive use keep_event=false and
+status="unresolved". For review_type="detail", keep_event=true because the two
+observations share an action; resolve only the questioned detail. If uncertain,
+preserve the shared action, state the uncertainty, and use status="unresolved".
+
+An issue longer than the maximum window can be split into review fragments.
+When fragment_of is present, judge ONLY the supplied review_scope portion of the
+same occurrence. Do not claim that unseen portions occurred. Preserve uncertainty
+when a boundary prevents deciding. Final wording must be restricted to this portion.
+
+A swing alone does not prove racket contact. Track the small object's visible
+positions before and after the action when available. Distinguish a strike, a
+release/drop, a miss, and insufficient evidence. Do not invent contact or a
+trajectory hidden between frames. Do not infer sound, speech, intent or unseen actions.
+Return concise final wording that can replace the disputed observation directly.
+
+Return only an English JSON object:
+{"window_id":"supplied window_id","resolutions":[
+ {"issue_id":"supplied issue_id","event_id":"supplied event_id",
+  "status":"resolved or unresolved","keep_event":true,
+  "final_label":"short replacement label",
+  "final_observation":"replacement wording for this action and reviewed detail",
+  "evidence":"visible cues on the supplied clock",
+  "evidence_times":[0.0]}]}
+When keep_event=false, final_label and final_observation must be empty strings.
+evidence_times must contain at most six approximate times of visible evidence,
+converted to the processing-video clock and inside video_clock.evidence_time_bounds
+(start inclusive, end exclusive). There are no separately supplied image labels;
+do not invent frame numbers or claim exact frame-label alignment. Leave the list
+empty if no relevant visual evidence exists. Every resolution must include evidence,
+including when keep_event=false or status="unresolved".
+Never return Markdown. All final wording and evidence must be English.
+
+SOURCE OBSERVATIONS:
+{"window_id": "G002", "source_window_start": 7.0, "source_window_end": 17.0, "issues": [{"issue_id": "V0013_01", "event_id": "V0013", "actor_id": "C001-P1", "review_type": "detail", "target_event": {"id": "V0013", "actor_id": "C001-P1", "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers", "kind": "motion", "start": 13.4, "end": 14.2}, "disputed_point": {"question": "Is P1 holding a white shuttlecock pinched in her raised hand before the swing?", "start": 13.4, "end": 13.6}, "review_scope": {"start": 13.4, "end": 13.6}}], "timestamp_basis": "processing_video_seconds", "nearby_actions": [{"id": "V0010", "actor_id": "C001-P2", "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes", "shot_id": "C001", "kind": "motion", "start": 7.6, "end": 8.7, "label": "Stepping in and hitting shuttle", "brief": "P2 moves toward the shuttle and swings her racket to return it.", "detail": "P2 steps forward on the far court and extends the racket to meet the incoming shuttle, sending it back over the net."}, {"id": "V0011", "actor_id": "C001-P1", "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers", "shot_id": "C001", "kind": "state", "start": 8.7, "end": 12.4, "label": "Holds racket raised in ready position", "brief": "P1 stands in place with the racket held up in front of her.", "detail": "P1 remains roughly in position on the near court, one arm bent holding the racket head up at shoulder height, facing the net."}, {"id": "V0012", "actor_id": "C001-P2", "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes", "shot_id": "C001", "kind": "motion", "start": 8.7, "end": 12.4, "label": "Shifts and adjusts on far court", "brief": "P2 takes short steps and repositions on the far side.", "detail": "P2 moves her feet, taking short steps and adjusting her stance and racket while staying on the far court facing the net."}, {"id": "V0014", "actor_id": "C001-P2", "actor": "person with dark hair, wearing a white short-sleeved shirt, dark track pants with a white side stripe, and white shoes", "shot_id": "C001", "kind": "motion", "start": 15.0, "end": 15.7, "label": "Overhead strike to return shuttle", "brief": "P2 raises the racket above her head and swings down to hit the shuttle.", "detail": "P2 lifts the racket overhead, swings the arm through, and follows through with the racket high after contacting the shuttle."}, {"id": "V0015", "actor_id": "C001-P1", "actor": "woman with reddish-brown hair tied in a ponytail, wearing a gray t-shirt with a logo on the back, black shorts with pink trim, and light-colored sneakers", "shot_id": "C001", "kind": "motion", "start": 16.2, "end": 16.3, "label": "Lunges sideways to return shuttle", "brief": "P1 drops into a lunge and swings the racket out to her side to hit the shuttle.", "detail": "P1 bends into a wide lunge, extending the racket to meet the incoming shuttle at her side."}], "video_clock": {"video_time_zero_on_processing_clock": 7.007, "video_duration_seconds": 9.993, "evidence_time_bounds": [7.007, 17.0]}}

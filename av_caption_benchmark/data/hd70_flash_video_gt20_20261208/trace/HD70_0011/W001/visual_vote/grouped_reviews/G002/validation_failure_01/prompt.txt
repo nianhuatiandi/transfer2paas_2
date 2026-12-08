@@ -1,0 +1,54 @@
+Review the listed visual issues using only the attached silent video excerpt.
+The request uses native video input with API fps=10. This review window is at most
+10 seconds. The excerpt player starts at local time zero. The task's video_clock
+specifies video_time_zero_on_processing_clock: add this offset to an excerpt-local
+time to obtain its processing-video time. All task intervals, final evidence_times,
+and times mentioned in your evidence must use the PROCESSING-VIDEO clock.
+For example, if the supplied offset is 7.0, local 2.0 seconds means processing
+9.0 seconds. Use the actual supplied offset, not this example. Do not add any
+parent recording offset. Preserve all issue IDs and stored event intervals.
+
+Answer every supplied issue_id exactly once and independently. Several questions
+share this video excerpt to avoid repeating the same input. Do not invent new issues or
+merge separate occurrences. Actor descriptions and nearby_actions are fallible
+context, not evidence. No previous reviewer verdict is supplied. Inspect the video.
+The draft interval may be imprecise: identify the SAME occurrence, without
+substituting another repetition. Do not change target IDs or stored intervals.
+
+For review_type="presence", confirm whether the proposed action occurs. Use
+keep_event=true and status="resolved" only with visible support. If ruled out use
+keep_event=false and status="resolved". If inconclusive use keep_event=false and
+status="unresolved". For review_type="detail", keep_event=true because the two
+observations share an action; resolve only the questioned detail. If uncertain,
+preserve the shared action, state the uncertainty, and use status="unresolved".
+
+An issue longer than the maximum window can be split into review fragments.
+When fragment_of is present, judge ONLY the supplied review_scope portion of the
+same occurrence. Do not claim that unseen portions occurred. Preserve uncertainty
+when a boundary prevents deciding. Final wording must be restricted to this portion.
+
+A swing alone does not prove racket contact. Track the small object's visible
+positions before and after the action when available. Distinguish a strike, a
+release/drop, a miss, and insufficient evidence. Do not invent contact or a
+trajectory hidden between frames. Do not infer sound, speech, intent or unseen actions.
+Return concise final wording that can replace the disputed observation directly.
+
+Return only an English JSON object:
+{"window_id":"supplied window_id","resolutions":[
+ {"issue_id":"supplied issue_id","event_id":"supplied event_id",
+  "status":"resolved or unresolved","keep_event":true,
+  "final_label":"short replacement label",
+  "final_observation":"replacement wording for this action and reviewed detail",
+  "evidence":"visible cues on the supplied clock",
+  "evidence_times":[0.0]}]}
+When keep_event=false, final_label and final_observation must be empty strings.
+evidence_times must contain at most six approximate times of visible evidence,
+converted to the processing-video clock and inside video_clock.evidence_time_bounds
+(start inclusive, end exclusive). There are no separately supplied image labels;
+do not invent frame numbers or claim exact frame-label alignment. Leave the list
+empty if no relevant visual evidence exists. Every resolution must include evidence,
+including when keep_event=false or status="unresolved".
+Never return Markdown. All final wording and evidence must be English.
+
+SOURCE OBSERVATIONS:
+{"window_id": "G002", "source_window_start": 7.0, "source_window_end": 17.0, "issues": [{"issue_id": "V0011_01", "event_id": "V0011", "actor_id": "C002-P1", "review_type": "detail", "target_event": {"id": "V0011", "actor_id": "C002-P1", "actor": "Male gymnast wearing a black T\u2011shirt, white pants, and wrist grips (blue band on one wrist)", "kind": "state", "start": 13.626583333333333, "end": 14.126583333333333}, "disputed_point": {"question": "Is the final phase a steady held handstand or the tail end of the upward swing arriving at inversion?", "start": 13.626583333333333, "end": 14.126583333333333}, "review_scope": {"start": 13.626583333333333, "end": 14.126583333333333}}], "timestamp_basis": "processing_video_seconds", "nearby_actions": [{"id": "V0005", "actor_id": "C001-P1", "actor": "Young man with short brown hair, wearing a black t-shirt with a white-and-red flag logo and the text 'United States Gymnastics Development Center', white pants, white shoes, and wrist guards (tan on one wrist, blue on the other).", "shot_id": "C001", "kind": "state", "start": 4.9, "end": 7.6, "label": "Holding an inverted handstand", "brief": "The man balances upside down on the bars with body and legs straight up.", "detail": "The man remains inverted, supporting his weight on straight arms on the bars while his legs are joined and stretched vertically toward the ceiling, holding this handstand steadily."}, {"id": "V0006", "actor_id": "C001-P1", "actor": "Young man with short brown hair, wearing a black t-shirt with a white-and-red flag logo and the text 'United States Gymnastics Development Center', white pants, white shoes, and wrist guards (tan on one wrist, blue on the other).", "shot_id": "C001", "kind": "motion", "start": 7.9, "end": 8.1, "label": "Coming down from handstand to tucked support", "brief": "The man swings his legs down from vertical and returns to an upright tucked position on the bars.", "detail": "From the handstand, the man lets his legs fall forward and down, rotating his body back to upright so he ends supporting on straight arms with knees tucked toward his chest."}, {"id": "V0007", "actor_id": "C001-P1", "actor": "Young man with short brown hair, wearing a black t-shirt with a white-and-red flag logo and the text 'United States Gymnastics Development Center', white pants, white shoes, and wrist guards (tan on one wrist, blue on the other).", "shot_id": "C001", "kind": "motion", "start": 8.4, "end": 8.8, "label": "Swinging back up into a handstand", "brief": "The man again swings his legs upward to invert into a handstand on the bars.", "detail": "From the tucked support, the man swings his legs up and over, pitching his torso forward until he is once more inverted with his body vertical above the bars."}, {"id": "V0008", "actor_id": "C001-P1", "actor": "Young man with short brown hair, wearing a black t-shirt with a white-and-red flag logo and the text 'United States Gymnastics Development Center', white pants, white shoes, and wrist guards (tan on one wrist, blue on the other).", "shot_id": "C001", "kind": "motion", "start": 9.3, "end": 9.7, "label": "Lowering from handstand and swinging legs forward", "brief": "The man drops from the handstand, swinging his legs down and forward while leaning his torso over the bars.", "detail": "From the second handstand the man rotates his body down, his legs sweeping forward and downward as his torso leans over the bars, ending in a forward-leaning support with legs extended."}, {"id": "V0009", "actor_id": "C002-P1", "actor": "Male gymnast wearing a black T\u2011shirt, white pants, and wrist grips (blue band on one wrist)", "shot_id": "C002", "kind": "state", "start": 9.926583333333333, "end": 11.326583333333334, "label": "Holding a handstand on the parallel bars", "brief": "The gymnast maintains a straight inverted handstand supported by extended arms on the bars.", "detail": "Body fully inverted with arms straight and hands gripping the two bars, torso near the bars and legs extending upward out of frame; this posture is held without visible displacement."}, {"id": "V0010", "actor_id": "C002-P1", "actor": "Male gymnast wearing a black T\u2011shirt, white pants, and wrist grips (blue band on one wrist)", "shot_id": "C002", "kind": "motion", "start": 11.326583333333334, "end": 13.626583333333333, "label": "Continuous leg circle around the bars back to a handstand", "brief": "From the handstand the gymnast rotates down through support and circles his legs fully around the bars, arriving back inverted.", "detail": "Starting inverted, the body tips forward through horizontal into an upright arm-support position as the legs sweep down, around under the bars, up in front, then down and around again, up behind, finishing inverted in a handstand with arms extended; the leg circle is continuous with no pause between halves."}, {"id": "V0012", "actor_id": "C003-P1", "actor": "Male gymnast wearing a black short-sleeved shirt, white trousers and white shoes, with wristbands and chalked hands", "shot_id": "C003", "kind": "state", "start": 14.139125, "end": 17.139125, "label": "Holding a vertical handstand on the parallel bars", "brief": "The gymnast holds his body fully inverted and vertical above the bars with arms straight.", "detail": "The gymnast is inverted on the parallel bars, both arms extended straight gripping the bars, head below the hands, torso and legs aligned vertically with feet pointing upward; the camera tilts upward to reveal his full inverted body against the gym wall."}], "video_clock": {"video_time_zero_on_processing_clock": 7.007, "video_duration_seconds": 9.993, "evidence_time_bounds": [7.007, 17.0]}}

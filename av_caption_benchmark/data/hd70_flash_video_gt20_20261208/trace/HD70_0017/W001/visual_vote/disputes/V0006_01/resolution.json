@@ -1,0 +1,57 @@
+{
+  "event_id": "V0006",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "blade extension past 4.2",
+  "final_observation": "P2's weapon arm remains extended through 4.2 and is still out at 4.4, so the extension continues past 4.3, supporting trial 1.",
+  "evidence": "At 4.2 P2's arm is fully extended with blades crossed; at 4.4 the arm is still straight and extended forward.",
+  "evidence_times": [
+    4.2,
+    4.4
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P2's blade extension continue until 4.3 as trial 1 reports, or end at 4.2 as trial 2 reports?",
+    "start": 4.2,
+    "end": 4.3,
+    "alternatives": [
+      "Trial 1: P2 extends arm 3.3–4.3. Trial 2: P2 extends blade 3.2–4.2."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0006_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0006_01",
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "blade extension past 4.2",
+      "final_observation": "P2's weapon arm remains extended through 4.2 and is still out at 4.4, so the extension continues past 4.3, supporting trial 1.",
+      "evidence": "At 4.2 P2's arm is fully extended with blades crossed; at 4.4 the arm is still straight and extended forward.",
+      "evidence_times": [
+        4.2,
+        4.4
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

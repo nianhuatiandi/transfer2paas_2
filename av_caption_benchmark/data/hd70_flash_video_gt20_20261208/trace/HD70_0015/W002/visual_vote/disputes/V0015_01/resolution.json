@@ -1,0 +1,58 @@
+{
+  "event_id": "V0015",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Points toward the far end of the bar",
+  "final_observation": "The coach extends his right arm horizontally to the right, pointing toward the far end of the bar rather than toward the gymnast who is on the left side of the frame.",
+  "evidence": "At local ~3.5-3.8s the coach's right arm is fully extended horizontally to the right (toward the far bar end), while the gymnast is on the left jumping to the bar.",
+  "evidence_times": [
+    10.5,
+    10.7
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the coach pointing toward the far end of the bar or toward the gymnast?",
+    "start": 10.441566666666667,
+    "end": 10.841566666666667,
+    "alternatives": [
+      "Trial 1 describes pointing toward the right/far end of the bar.",
+      "Trial 2 describes pointing toward the gymnast as she swings."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0015_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0015_01",
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Points toward the far end of the bar",
+      "final_observation": "The coach extends his right arm horizontally to the right, pointing toward the far end of the bar rather than toward the gymnast who is on the left side of the frame.",
+      "evidence": "At local ~3.5-3.8s the coach's right arm is fully extended horizontally to the right (toward the far bar end), while the gymnast is on the left jumping to the bar.",
+      "evidence_times": [
+        10.5,
+        10.7
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

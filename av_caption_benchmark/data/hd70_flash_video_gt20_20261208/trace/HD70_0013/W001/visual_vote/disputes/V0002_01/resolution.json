@@ -1,0 +1,58 @@
+{
+  "event_id": "V0002",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Legs extended forward",
+  "final_observation": "At the end of the press (~2.2 s) the legs are extended forward/in front of the bar in a near-horizontal line, not dangling behind it.",
+  "evidence": "Frames 2.0-2.2 s show the legs stretched out ahead of the bar while the torso presses up.",
+  "evidence_times": [
+    2.0,
+    2.2
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "At the end of the press (around 2.2 s), are the legs extended horizontally in front of the bar or dangling behind it?",
+    "start": 2.0,
+    "end": 2.2,
+    "alternatives": [
+      "Trial 1: legs extended out in front",
+      "Trial 2: feet dangling behind the bar"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0002_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0002_01",
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Legs extended forward",
+      "final_observation": "At the end of the press (~2.2 s) the legs are extended forward/in front of the bar in a near-horizontal line, not dangling behind it.",
+      "evidence": "Frames 2.0-2.2 s show the legs stretched out ahead of the bar while the torso presses up.",
+      "evidence_times": [
+        2.0,
+        2.2
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

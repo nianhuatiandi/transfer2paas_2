@@ -1,0 +1,57 @@
+{
+  "event_id": "V0005",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Right-leg knee-raise kick",
+  "final_observation": "He again lifts the right (near-side) knee high and chambers it before lowering.",
+  "evidence": "Same right-side profile as before; the raised knee at 2.9 is the near/right leg while the far leg remains planted.",
+  "evidence_times": [
+    2.9
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Which leg is raised in the kick?",
+    "start": 2.7,
+    "end": 3.1,
+    "alternatives": [
+      "Trial 1: one leg (unspecified)",
+      "Trial 2: right leg"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0005_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0005_01",
+      "event_id": "V0005",
+      "actor_id": "C001-P1",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Right-leg knee-raise kick",
+      "final_observation": "He again lifts the right (near-side) knee high and chambers it before lowering.",
+      "evidence": "Same right-side profile as before; the raised knee at 2.9 is the near/right leg while the far leg remains planted.",
+      "evidence_times": [
+        2.9
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

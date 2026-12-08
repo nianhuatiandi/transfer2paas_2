@@ -1,0 +1,110 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "appearance": "Shirtless young man with short dark hair, wearing red shorts with a white side stripe and light-colored shoes, performing on a pommel horse."
+    }
+  ],
+  "events": [
+    {
+      "id": "V0001",
+      "actor_id": "P1",
+      "actor": "Shirtless young man in red shorts",
+      "kind": "motion",
+      "activity": "Pommel horse routine in a gymnasium",
+      "label": "Continuous circular swinging of the legs around the horse",
+      "brief": "The gymnast keeps his legs sweeping in a circle around the pommel horse while his hands stay on the handles.",
+      "detail": "With both hands fixed on the pommel handles and the torso leaning and rotating over the horse, the legs are swung outward to one side, then carried around behind the horse and back out again, repeating this circular sweep throughout the clip; the individual cycles are too rapid to count reliably, so the motion is recorded as one continuous circling operation.",
+      "start": 0.0,
+      "end": 6.1,
+      "sequence_group": 1,
+      "execution_time": 3.0,
+      "body_parts": [
+        "legs",
+        "hips",
+        "torso"
+      ],
+      "movement_roles": [
+        "swinging",
+        "circling"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Legs extended out to the right side of the horse, torso leaning left."
+        },
+        {
+          "time": 0.3,
+          "observation": "Legs swung around behind the horse, body leaning forward."
+        },
+        {
+          "time": 1.0,
+          "observation": "Legs again extended out to the right, same sweep pattern."
+        },
+        {
+          "time": 3.0,
+          "observation": "Legs extended out to the right mid-swing."
+        },
+        {
+          "time": 6.0,
+          "observation": "Legs behind the horse, completing another sweep."
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    },
+    {
+      "id": "V0002",
+      "actor_id": "P1",
+      "actor": "Shirtless young man in red shorts",
+      "kind": "state",
+      "activity": "Pommel horse routine in a gymnasium",
+      "label": "Both hands gripping the pommel handles",
+      "brief": "The gymnast maintains his grip on the two handles of the pommel horse for the whole clip.",
+      "detail": "From the first frame to the last, both arms are extended downward with the hands holding the upright pommel handles, providing the fixed support point around which the body and legs move.",
+      "start": 0.0,
+      "end": 6.1,
+      "sequence_group": 1,
+      "execution_time": 3.0,
+      "body_parts": [
+        "arms",
+        "hands"
+      ],
+      "movement_roles": [
+        "gripping",
+        "supporting"
+      ],
+      "phases": [],
+      "evidence_frames": [
+        {
+          "time": 0.0,
+          "observation": "Arms straight down, hands on the handles."
+        },
+        {
+          "time": 3.0,
+          "observation": "Hands still on the handles while legs sweep."
+        },
+        {
+          "time": 6.0,
+          "observation": "Hands remain gripping the handles."
+        }
+      ],
+      "visible_text": "",
+      "posture": "moving",
+      "evidence": ""
+    }
+  ],
+  "concurrent_pairs": [
+    {
+      "left_id": "V0001",
+      "right_id": "V0002",
+      "evidence": "The leg circling occurs while the hands continuously hold the handles."
+    }
+  ],
+  "uncertainties": [
+    "Distant figures visible in the background mirror wall are reflections/other room users and are not tracked as separate actors.",
+    "The exact number of leg-swing cycles cannot be resolved from the frame rate."
+  ]
+}

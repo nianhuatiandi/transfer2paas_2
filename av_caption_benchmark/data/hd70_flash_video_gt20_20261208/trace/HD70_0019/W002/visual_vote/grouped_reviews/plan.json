@@ -1,0 +1,356 @@
+{
+  "model": "qwen3.8-flash",
+  "source_sha256": "3f3a95cedd38c808b465c0c6695520889be2e81b4ff8c951680a456270b5445a",
+  "duration": 21.020999999999997,
+  "max_seconds": 10,
+  "fps": 10,
+  "overlap_seconds": 3,
+  "windows": [
+    {
+      "id": "G001",
+      "start": 0.0,
+      "end": 10.0,
+      "issues": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0004",
+            "actor_id": "C001-P1",
+            "actor": "center man with short brown hair, white 'Capoeira Luanda' t-shirt, white pants with a maroon belt, a small microphone clipped to his collar",
+            "kind": "gesture",
+            "start": 0.9,
+            "end": 2.0
+          },
+          "disputed_point": {
+            "question": "What is the starting hand position before the gesture begins?",
+            "start": 0.9,
+            "end": 2.0
+          },
+          "review_scope": {
+            "start": 0.9,
+            "end": 2.0
+          }
+        },
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0006",
+            "actor_id": "C001-P1",
+            "actor": "center man with short brown hair, white 'Capoeira Luanda' t-shirt, white pants with a maroon belt, a small microphone clipped to his collar",
+            "kind": "gesture",
+            "start": 7.6,
+            "end": 8.5
+          },
+          "disputed_point": {
+            "question": "In which direction does the right hand extend?",
+            "start": 7.6,
+            "end": 8.5
+          },
+          "review_scope": {
+            "start": 7.6,
+            "end": 8.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "G002",
+      "start": 7.0,
+      "end": 17.0,
+      "issues": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0007",
+            "actor_id": "C001-P1",
+            "actor": "center man with short brown hair, white 'Capoeira Luanda' t-shirt, white pants with a maroon belt, a small microphone clipped to his collar",
+            "kind": "motion",
+            "start": 10.4,
+            "end": 12.6,
+            "proposed_action": "The center man rotates his head to look toward his left side before returning toward center."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 10.4,
+            "end": 12.6
+          },
+          "review_scope": {
+            "start": 10.4,
+            "end": 12.6
+          }
+        },
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "actor_id": "C001-P2",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0008",
+            "actor_id": "C001-P2",
+            "actor": "left man with short dark hair, white 'Capoeira Luanda' t-shirt, white pants with a dark belt",
+            "kind": "motion",
+            "start": 11.4,
+            "end": 13.2
+          },
+          "disputed_point": {
+            "question": "Does the left man take a step into position while turning?",
+            "start": 11.4,
+            "end": 13.2
+          },
+          "review_scope": {
+            "start": 11.4,
+            "end": 13.2
+          }
+        },
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "actor_id": "C001-P3",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0009",
+            "actor_id": "C001-P3",
+            "actor": "right man with dark hair tied in a topknot, white t-shirt printed with green 'BATIZADO' text, white pants with a maroon belt",
+            "kind": "motion",
+            "start": 11.9,
+            "end": 13.2
+          },
+          "disputed_point": {
+            "question": "Does the right man take small steps into position while turning?",
+            "start": 11.9,
+            "end": 13.2
+          },
+          "review_scope": {
+            "start": 11.9,
+            "end": 13.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "G003",
+      "start": 14.0,
+      "end": 21.021,
+      "issues": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "actor_id": "C001-P2",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0013",
+            "actor_id": "C001-P2",
+            "actor": "left man with short dark hair, white 'Capoeira Luanda' t-shirt, white pants with a dark belt",
+            "kind": "motion",
+            "start": 18.4,
+            "end": 21.0,
+            "proposed_action": "The left man continues stepping sideways while swinging his arms in rhythm."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 18.4,
+            "end": 21.0
+          },
+          "review_scope": {
+            "start": 18.4,
+            "end": 21.0
+          }
+        },
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "actor_id": "C001-P3",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0014",
+            "actor_id": "C001-P3",
+            "actor": "right man with dark hair tied in a topknot, white t-shirt printed with green 'BATIZADO' text, white pants with a maroon belt",
+            "kind": "motion",
+            "start": 18.4,
+            "end": 21.0,
+            "proposed_action": "The right man continues stepping sideways while swinging his arms in rhythm."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 18.4,
+            "end": 21.0
+          },
+          "review_scope": {
+            "start": 18.4,
+            "end": 21.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "G004",
+      "start": 11.021,
+      "end": 21.021,
+      "issues": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "actor_id": "C001-P1",
+          "review_type": "detail",
+          "target_event": {
+            "id": "V0001",
+            "actor_id": "C001-P1",
+            "actor": "center man with short brown hair, white 'Capoeira Luanda' t-shirt, white pants with a maroon belt, a small microphone clipped to his collar",
+            "kind": "visible_speech",
+            "start": 0.0,
+            "end": 12.0
+          },
+          "disputed_point": {
+            "question": "Does the center man continue speaking after 12.0 seconds through the end of the clip?",
+            "start": 12.0,
+            "end": 21.0
+          },
+          "review_scope": {
+            "start": 12.0,
+            "end": 21.0
+          }
+        },
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "actor_id": "C001-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0010",
+            "actor_id": "C001-P1",
+            "actor": "center man with short brown hair, white 'Capoeira Luanda' t-shirt, white pants with a maroon belt, a small microphone clipped to his collar",
+            "kind": "gesture",
+            "start": 15.0,
+            "end": 16.5,
+            "proposed_action": "The instructor extends his right arm and hand toward the two facing men."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 15.0,
+            "end": 16.5
+          },
+          "review_scope": {
+            "start": 15.0,
+            "end": 16.5
+          }
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "issue_id": "V0001_01",
+      "fragment_id": "V0001_01",
+      "window_id": "G004",
+      "review_scope": [
+        12.0,
+        21.0
+      ],
+      "missing_left_context_seconds": 2.021000000000001,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0004_01",
+      "fragment_id": "V0004_01",
+      "window_id": "G001",
+      "review_scope": [
+        0.9,
+        2.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0006_01",
+      "fragment_id": "V0006_01",
+      "window_id": "G001",
+      "review_scope": [
+        7.6,
+        8.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 1.5
+    },
+    {
+      "issue_id": "V0007_01",
+      "fragment_id": "V0007_01",
+      "window_id": "G002",
+      "review_scope": [
+        10.4,
+        12.6
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0008_01",
+      "fragment_id": "V0008_01",
+      "window_id": "G002",
+      "review_scope": [
+        11.4,
+        13.2
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0009_01",
+      "fragment_id": "V0009_01",
+      "window_id": "G002",
+      "review_scope": [
+        11.9,
+        13.2
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0010_01",
+      "fragment_id": "V0010_01",
+      "window_id": "G004",
+      "review_scope": [
+        15.0,
+        16.5
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0013_01",
+      "fragment_id": "V0013_01",
+      "window_id": "G003",
+      "review_scope": [
+        18.4,
+        21.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    },
+    {
+      "issue_id": "V0014_01",
+      "fragment_id": "V0014_01",
+      "window_id": "G003",
+      "review_scope": [
+        18.4,
+        21.0
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 0.0
+    }
+  ],
+  "issue_count": 9,
+  "request_count": 4,
+  "prior_verdicts_supplied": false,
+  "input": "native_silent_video",
+  "timestamp_basis": "processing_video_seconds",
+  "all_pending_issues_included": true
+}

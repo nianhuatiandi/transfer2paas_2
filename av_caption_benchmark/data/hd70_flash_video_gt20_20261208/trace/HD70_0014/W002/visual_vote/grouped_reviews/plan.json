@@ -1,0 +1,104 @@
+{
+  "model": "qwen3.8-flash",
+  "source_sha256": "6d5e722f0c4c316910f76b8df3bac97763e9837eafa4ac9ee6cbb8b0954a3fb3",
+  "duration": 23.490133333333333,
+  "max_seconds": 10,
+  "fps": 10,
+  "overlap_seconds": 3,
+  "windows": [
+    {
+      "id": "G003",
+      "start": 14.0,
+      "end": 23.490133,
+      "issues": [
+        {
+          "issue_id": "V0004_01__part02",
+          "event_id": "V0004",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0004",
+            "actor_id": "C002-P1",
+            "actor": "Shirtless young man with short dark hair, wearing long blue trousers, gripping the two handles of a tan pommel horse with both hands while his legs swing around him.",
+            "kind": "state",
+            "start": 10.477133333333333,
+            "end": 23.477133333333335,
+            "proposed_action": "The gymnast maintains his two-hand grip on the handles of the pommel horse throughout the excerpt."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 20.477133333333335,
+            "end": 23.477133333333335
+          },
+          "review_scope": {
+            "start": 20.477133333333335,
+            "end": 23.477133333333335
+          },
+          "fragment_of": "V0004_01"
+        }
+      ]
+    },
+    {
+      "id": "G004",
+      "start": 10.477133,
+      "end": 20.477133,
+      "issues": [
+        {
+          "issue_id": "V0004_01__part01",
+          "event_id": "V0004",
+          "actor_id": "C002-P1",
+          "review_type": "presence",
+          "target_event": {
+            "id": "V0004",
+            "actor_id": "C002-P1",
+            "actor": "Shirtless young man with short dark hair, wearing long blue trousers, gripping the two handles of a tan pommel horse with both hands while his legs swing around him.",
+            "kind": "state",
+            "start": 10.477133333333333,
+            "end": 23.477133333333335,
+            "proposed_action": "The gymnast maintains his two-hand grip on the handles of the pommel horse throughout the excerpt."
+          },
+          "disputed_point": {
+            "question": "Does the proposed visual action occur in this interval?",
+            "start": 10.477133333333333,
+            "end": 20.477133333333335
+          },
+          "review_scope": {
+            "start": 10.477133333333333,
+            "end": 20.477133333333335
+          },
+          "fragment_of": "V0004_01"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "issue_id": "V0004_01",
+      "fragment_id": "V0004_01__part01",
+      "window_id": "G004",
+      "review_scope": [
+        10.477133333333333,
+        20.477133333333335
+      ],
+      "missing_left_context_seconds": 2.9999996666666675,
+      "missing_right_context_seconds": 3.000000333333336
+    },
+    {
+      "issue_id": "V0004_01",
+      "fragment_id": "V0004_01__part02",
+      "window_id": "G003",
+      "review_scope": [
+        20.477133333333335,
+        23.477133333333335
+      ],
+      "missing_left_context_seconds": 0.0,
+      "missing_right_context_seconds": 3.3333333249174757e-07
+    }
+  ],
+  "issue_count": 1,
+  "request_count": 2,
+  "prior_verdicts_supplied": false,
+  "input": "native_silent_video",
+  "timestamp_basis": "processing_video_seconds",
+  "all_pending_issues_included": true
+}

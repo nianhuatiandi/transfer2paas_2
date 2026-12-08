@@ -1,0 +1,54 @@
+{
+  "event_id": "V0015",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "maintains bridge with arm up",
+  "final_observation": "She maintains the bridge position with one arm reaching upward.",
+  "evidence": "From 9.6 to 9.8, she holds her hips up on hands and feet while keeping one arm fully extended toward the ceiling.",
+  "evidence_times": [
+    9.6,
+    9.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 9.4,
+    "end": 10.0
+  },
+  "folder": "V0015_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0015_01",
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "maintains bridge with arm up",
+      "final_observation": "She maintains the bridge position with one arm reaching upward.",
+      "evidence": "From 9.6 to 9.8, she holds her hips up on hands and feet while keeping one arm fully extended toward the ceiling.",
+      "evidence_times": [
+        9.6,
+        9.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

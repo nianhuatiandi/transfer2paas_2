@@ -1,0 +1,54 @@
+{
+  "event_id": "V0027",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "The right leg returns to the ground as the forearms fold into an X",
+  "final_observation": "The kicking right leg steps back down to a wide stance as the forearms fold into an X across the chest.",
+  "evidence": "At 10.1s the right leg is extended in a kick; by 10.4s both feet are planted in a wide stance with the forearms crossed in front of the chest.",
+  "evidence_times": [
+    10.107,
+    10.407
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 10.2,
+    "end": 10.5
+  },
+  "folder": "V0027_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0027_01",
+      "event_id": "V0027",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The right leg returns to the ground as the forearms fold into an X",
+      "final_observation": "The kicking right leg steps back down to a wide stance as the forearms fold into an X across the chest.",
+      "evidence": "At 10.1s the right leg is extended in a kick; by 10.4s both feet are planted in a wide stance with the forearms crossed in front of the chest.",
+      "evidence_times": [
+        10.107,
+        10.407
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

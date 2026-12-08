@@ -1,0 +1,58 @@
+{
+  "event_id": "V0003",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Legs extended one after the other",
+  "final_observation": "The right leg extends backward first while the left leg remains bent, then both legs reach full extension sequentially.",
+  "evidence": "At 1.2s the right leg is extended while the left is still bent; by 1.5s both legs are fully extended in the plank.",
+  "evidence_times": [
+    1.2,
+    1.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Are both legs extended simultaneously or one after the other?",
+    "start": 1.0,
+    "end": 1.5,
+    "alternatives": [
+      "Trial 1: drives both legs backward simultaneously",
+      "Trial 2: kicks one leg back then the other (left then right)"
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0003_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0003_01",
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Legs extended one after the other",
+      "final_observation": "The right leg extends backward first while the left leg remains bent, then both legs reach full extension sequentially.",
+      "evidence": "At 1.2s the right leg is extended while the left is still bent; by 1.5s both legs are fully extended in the plank.",
+      "evidence_times": [
+        1.2,
+        1.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

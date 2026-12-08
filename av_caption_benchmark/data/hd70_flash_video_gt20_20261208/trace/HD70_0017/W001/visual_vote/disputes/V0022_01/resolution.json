@@ -1,0 +1,57 @@
+{
+  "event_id": "V0022",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "blade extension",
+  "final_observation": "P2's blade extension does not continue to 23.6: within the reviewed window (23.0-23.6) P2's sword remains lowered with the tip pointing toward the floor, so the extension ends before 23.0 rather than persisting through 23.6.",
+  "evidence": "At local ~8.93 (proc 22.94) and ~9.45 (proc 23.46) P2's weapon arm hangs low with the blade angled to the ground; the horizontal extension only reappears at the very end of the clip (~23.99), outside the disputed window.",
+  "evidence_times": [
+    22.94,
+    23.46
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P2's blade extension end at 23.0 as trial 1 reports or continue to 23.6 as trial 2 reports?",
+    "start": 23.0,
+    "end": 23.6,
+    "alternatives": [
+      "Trial 1: extend 22.2–23.0. Trial 2: extend 22.4–23.6."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0022_01",
+  "source_window_seconds": [
+    14.0,
+    23.990633
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0022_01",
+      "event_id": "V0022",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "blade extension",
+      "final_observation": "P2's blade extension does not continue to 23.6: within the reviewed window (23.0-23.6) P2's sword remains lowered with the tip pointing toward the floor, so the extension ends before 23.0 rather than persisting through 23.6.",
+      "evidence": "At local ~8.93 (proc 22.94) and ~9.45 (proc 23.46) P2's weapon arm hangs low with the blade angled to the ground; the horizontal extension only reappears at the very end of the clip (~23.99), outside the disputed window.",
+      "evidence_times": [
+        22.94,
+        23.46
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

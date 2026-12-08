@@ -1,0 +1,56 @@
+{
+  "event_id": "V0012",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "stands with arms overhead",
+  "final_observation": "She straightens to standing and then lifts both arms straight up over her head.",
+  "evidence": "At 6.0 s standing, 6.2-6.5 s arms raised overhead.",
+  "evidence_times": [
+    6.0,
+    6.2,
+    6.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 6.036566666666666,
+    "end": 6.636566666666667
+  },
+  "folder": "V0012_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0012_01",
+      "event_id": "V0012",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "stands with arms overhead",
+      "final_observation": "She straightens to standing and then lifts both arms straight up over her head.",
+      "evidence": "At 6.0 s standing, 6.2-6.5 s arms raised overhead.",
+      "evidence_times": [
+        6.0,
+        6.2,
+        6.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

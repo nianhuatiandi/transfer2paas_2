@@ -1,0 +1,54 @@
+Review the listed visual issues using only the attached silent video excerpt.
+The request uses native video input with API fps=10. This review window is at most
+10 seconds. The excerpt player starts at local time zero. The task's video_clock
+specifies video_time_zero_on_processing_clock: add this offset to an excerpt-local
+time to obtain its processing-video time. All task intervals, final evidence_times,
+and times mentioned in your evidence must use the PROCESSING-VIDEO clock.
+For example, if the supplied offset is 7.0, local 2.0 seconds means processing
+9.0 seconds. Use the actual supplied offset, not this example. Do not add any
+parent recording offset. Preserve all issue IDs and stored event intervals.
+
+Answer every supplied issue_id exactly once and independently. Several questions
+share this video excerpt to avoid repeating the same input. Do not invent new issues or
+merge separate occurrences. Actor descriptions and nearby_actions are fallible
+context, not evidence. No previous reviewer verdict is supplied. Inspect the video.
+The draft interval may be imprecise: identify the SAME occurrence, without
+substituting another repetition. Do not change target IDs or stored intervals.
+
+For review_type="presence", confirm whether the proposed action occurs. Use
+keep_event=true and status="resolved" only with visible support. If ruled out use
+keep_event=false and status="resolved". If inconclusive use keep_event=false and
+status="unresolved". For review_type="detail", keep_event=true because the two
+observations share an action; resolve only the questioned detail. If uncertain,
+preserve the shared action, state the uncertainty, and use status="unresolved".
+
+An issue longer than the maximum window can be split into review fragments.
+When fragment_of is present, judge ONLY the supplied review_scope portion of the
+same occurrence. Do not claim that unseen portions occurred. Preserve uncertainty
+when a boundary prevents deciding. Final wording must be restricted to this portion.
+
+A swing alone does not prove racket contact. Track the small object's visible
+positions before and after the action when available. Distinguish a strike, a
+release/drop, a miss, and insufficient evidence. Do not invent contact or a
+trajectory hidden between frames. Do not infer sound, speech, intent or unseen actions.
+Return concise final wording that can replace the disputed observation directly.
+
+Return only an English JSON object:
+{"window_id":"supplied window_id","resolutions":[
+ {"issue_id":"supplied issue_id","event_id":"supplied event_id",
+  "status":"resolved or unresolved","keep_event":true,
+  "final_label":"short replacement label",
+  "final_observation":"replacement wording for this action and reviewed detail",
+  "evidence":"visible cues on the supplied clock",
+  "evidence_times":[0.0]}]}
+When keep_event=false, final_label and final_observation must be empty strings.
+evidence_times must contain at most six approximate times of visible evidence,
+converted to the processing-video clock and inside video_clock.evidence_time_bounds
+(start inclusive, end exclusive). There are no separately supplied image labels;
+do not invent frame numbers or claim exact frame-label alignment. Leave the list
+empty if no relevant visual evidence exists. Every resolution must include evidence,
+including when keep_event=false or status="unresolved".
+Never return Markdown. All final wording and evidence must be English.
+
+SOURCE OBSERVATIONS:
+{"window_id": "G001", "source_window_start": 0.0, "source_window_end": 10.0, "issues": [{"issue_id": "V0001_01", "event_id": "V0001", "actor_id": "C001-P1", "review_type": "presence", "target_event": {"id": "V0001", "actor_id": "C001-P1", "actor": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot", "kind": "state", "start": 0.0, "end": 0.3, "proposed_action": "The boy hangs straight down from the parallel bars with arms fully extended and feet near the mat."}, "disputed_point": {"question": "Does the proposed visual action occur in this interval?", "start": 0.0, "end": 0.3}, "review_scope": {"start": 0.0, "end": 0.3}}, {"issue_id": "V0003_01", "event_id": "V0003", "actor_id": "C001-P1", "review_type": "presence", "target_event": {"id": "V0003", "actor_id": "C001-P1", "actor": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot", "kind": "motion", "start": 0.3, "end": 1.3, "proposed_action": "The boy swings his straight legs up from the vertical hang until they point overhead."}, "disputed_point": {"question": "Does the proposed visual action occur in this interval?", "start": 0.3, "end": 1.3}, "review_scope": {"start": 0.3, "end": 1.3}}], "timestamp_basis": "processing_video_seconds", "nearby_actions": [{"id": "V0002", "actor_id": "C001-P2", "actor": "Adult man with short brown hair, wearing a black short-sleeve shirt with white shoulder stripes, red sweatpants and sneakers", "shot_id": "C001", "kind": "motion", "start": 0.2, "end": 1.0, "label": "Steps in and grasps the gymnast's torso", "brief": "The coach steps toward the hanging boy and places his hands around the boy's torso to support him.", "detail": "As the boy begins to lift his legs, the coach shifts closer and wraps his arms around the boy's waist and back, establishing a spotting hold."}, {"id": "V0004", "actor_id": "C001-P2", "actor": "Adult man with short brown hair, wearing a black short-sleeve shirt with white shoulder stripes, red sweatpants and sneakers", "shot_id": "C001", "kind": "motion", "start": 1.0, "end": 13.4, "label": "Supports the gymnast's torso throughout the swings", "brief": "The coach keeps his hands on the boy's torso, moving with each swing and rotation to guide him.", "detail": "Throughout the horizontal hold and the repeated rotations, the coach maintains contact with the boy's torso, adjusting his grip and body position to follow the boy's movement around the bar."}, {"id": "V0005", "actor_id": "C001-P1", "actor": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot", "shot_id": "C001", "kind": "motion", "start": 1.3, "end": 4.8, "label": "Lowers legs to a horizontal hold and maintains it", "brief": "The boy lowers his raised legs to a straight horizontal position in front of him and holds it.", "detail": "From the legs-vertical position the boy lowers his extended legs until his body forms a horizontal line with legs stretched forward, holding this position for several seconds while the coach supports his torso."}, {"id": "V0006", "actor_id": "C001-P1", "actor": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot", "shot_id": "C001", "kind": "motion", "start": 4.8, "end": 6.2, "label": "Swings legs from horizontal up to vertical", "brief": "The boy lifts his extended legs from the horizontal hold back up to a vertical position.", "detail": "From the horizontal hold the boy raises his straight legs upward again until they point overhead, preparing to rotate around the bar while the coach keeps his hands on the torso."}, {"id": "V0007", "actor_id": "C001-P1", "actor": "Young boy with short brown hair, wearing a red-and-white sleeveless gymnastics top and red shorts, barefoot", "shot_id": "C001", "kind": "motion", "start": 6.2, "end": 13.4, "label": "Performs continuous repeated rotations around the bar", "brief": "The boy swings his body in a continuous series of rotations around the bar, cycling legs up and over repeatedly.", "detail": "The boy repeatedly rotates his body around the bar: legs rise vertical, the body inverts and swings over and around the bar, then returns to legs-up, cycling through several similar swings. The cycles are rapid and cannot be resolved into a definite count; the coach keeps his hands on the torso throughout to guide each pass."}], "video_clock": {"video_time_zero_on_processing_clock": 0.0, "video_duration_seconds": 10.0, "evidence_time_bounds": [0.0, 10.0]}}

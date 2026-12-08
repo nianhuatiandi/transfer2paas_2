@@ -1,0 +1,56 @@
+{
+  "event_id": "V0013",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "Both arms extended straight up above the head while supine",
+  "final_observation": "P1, lying on the back with legs raised, extends both arms straight up above the head with hands together.",
+  "evidence": "At local ~5.0-5.8s (processing 12.0-12.8s) the supine man's arms are fully raised vertically above his head, palms meeting overhead, matching the proposed action.",
+  "evidence_times": [
+    12.0,
+    12.5,
+    12.8
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 12.3,
+    "end": 12.8
+  },
+  "folder": "V0013_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0013_01",
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Both arms extended straight up above the head while supine",
+      "final_observation": "P1, lying on the back with legs raised, extends both arms straight up above the head with hands together.",
+      "evidence": "At local ~5.0-5.8s (processing 12.0-12.8s) the supine man's arms are fully raised vertically above his head, palms meeting overhead, matching the proposed action.",
+      "evidence_times": [
+        12.0,
+        12.5,
+        12.8
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

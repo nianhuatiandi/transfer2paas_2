@@ -1,0 +1,1076 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 18,
+  "excluded_event_ids": [],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Spin with arms extended outward",
+      "final_observation": "During the spin, her arms are extended outward to the sides while her hair and skirt flare.",
+      "evidence": "Frames at 0.0-0.5s show her mid-rotation with both arms stretched out laterally, skirt and hair flaring from the centrifugal motion.",
+      "evidence_times": [
+        0.0,
+        0.2,
+        0.4,
+        0.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Are her arms extended outward during the spin or not specifically noted?",
+        "start": 0.0,
+        "end": 1.2,
+        "alternatives": [
+          "Trial 2 reports arms stretched out to the sides during the rotation; Trial 1 does not mention arm position during the spin."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Spin with arms extended outward",
+          "final_observation": "During the spin, her arms are extended outward to the sides while her hair and skirt flare.",
+          "evidence": "Frames at 0.0-0.5s show her mid-rotation with both arms stretched out laterally, skirt and hair flaring from the centrifugal motion.",
+          "evidence_times": [
+            0.0,
+            0.2,
+            0.4,
+            0.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms settle into crossed position",
+      "final_observation": "She ends the spin by bringing both arms together across her chest rather than leaving one arm raised.",
+      "evidence": "At 1.0s her forearms cross in front of her torso; by 1.2s both hands are near her face in a settled crossed pose, with no single arm held aloft.",
+      "evidence_times": [
+        1.0,
+        1.1,
+        1.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she end with one arm still raised or with arms settling down?",
+        "start": 1.0,
+        "end": 1.2,
+        "alternatives": [
+          "Trial 2 reports ending with one arm still raised; Trial 1 reports the skirt settling around her legs with no mention of a raised arm."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0001_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_02",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Arms settle into crossed position",
+          "final_observation": "She ends the spin by bringing both arms together across her chest rather than leaving one arm raised.",
+          "evidence": "At 1.0s her forearms cross in front of her torso; by 1.2s both hands are near her face in a settled crossed pose, with no single arm held aloft.",
+          "evidence_times": [
+            1.0,
+            1.1,
+            1.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Palms-together hold",
+      "final_observation": "She joins her palms together and holds the prayer-like position briefly before extending her arms.",
+      "evidence": "From 2.0s through 2.7s her palms remain pressed together in front of her chest; the position is maintained until approximately 2.8s when she begins to open her arms outward.",
+      "evidence_times": [
+        2.4,
+        2.5,
+        2.6,
+        2.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she hold the palms-together position briefly after joining them?",
+        "start": 2.4,
+        "end": 2.8,
+        "alternatives": [
+          "Trial 1 reports she holds the palms-together position briefly (until 2.8); Trial 2's event ends at 2.6 with no mention of a hold."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Palms-together hold",
+          "final_observation": "She joins her palms together and holds the prayer-like position briefly before extending her arms.",
+          "evidence": "From 2.0s through 2.7s her palms remain pressed together in front of her chest; the position is maintained until approximately 2.8s when she begins to open her arms outward.",
+          "evidence_times": [
+            2.4,
+            2.5,
+            2.6,
+            2.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms extended outward with slight backward angle",
+      "final_observation": "She extends both arms outward to the sides with a slight backward sweep as her body begins to turn.",
+      "evidence": "At 2.8-3.2s her arms open laterally; the wall shadow and her torso rotation indicate the arms trail slightly behind her frontal plane rather than being purely perpendicular to her body.",
+      "evidence_times": [
+        2.8,
+        3.0,
+        3.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Are the arms extended slightly backward or purely horizontally outward?",
+        "start": 2.8,
+        "end": 3.2,
+        "alternatives": [
+          "Trial 1 reports arms extending outward and slightly back; Trial 2 reports arms extending horizontally outward."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Arms extended outward with slight backward angle",
+          "final_observation": "She extends both arms outward to the sides with a slight backward sweep as her body begins to turn.",
+          "evidence": "At 2.8-3.2s her arms open laterally; the wall shadow and her torso rotation indicate the arms trail slightly behind her frontal plane rather than being purely perpendicular to her body.",
+          "evidence_times": [
+            2.8,
+            3.0,
+            3.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0005",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Spin with hands raised toward head",
+      "final_observation": "During the spin she raises her hands up toward her head, framing her face as she rotates.",
+      "evidence": "At 3.6-4.5s her hands are lifted near or above her head while she turns; the skirt billows and hair swings, confirming active rotation with raised hands.",
+      "evidence_times": [
+        3.6,
+        4.0,
+        4.2,
+        4.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she raise one hand toward her head during the spin?",
+        "start": 3.4,
+        "end": 4.6,
+        "alternatives": [
+          "Trial 2 reports she lifts one arm and places the hand near her head mid-spin; Trial 1 reports arms raised near her head only at the end of the spin."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0005_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0005_01",
+          "event_id": "V0005",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Spin with hands raised toward head",
+          "final_observation": "During the spin she raises her hands up toward her head, framing her face as she rotates.",
+          "evidence": "At 3.6-4.5s her hands are lifted near or above her head while she turns; the skirt billows and hair swings, confirming active rotation with raised hands.",
+          "evidence_times": [
+            3.6,
+            4.0,
+            4.2,
+            4.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Standing still in held pose",
+      "final_observation": "She stands essentially still holding the pose with both hands raised near her head, without noticeable swaying or turning.",
+      "evidence": "From 4.6s to 6.2s her body orientation, arm position, and foot placement remain constant; only minor breathing movement is visible, with no rotation or lateral sway.",
+      "evidence_times": [
+        4.6,
+        5.0,
+        5.5,
+        6.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is she swaying or slowly turning during the hold, or standing still?",
+        "start": 4.6,
+        "end": 6.2,
+        "alternatives": [
+          "Trial 1 reports she is shifting her weight and slowly turning; Trial 2 reports she holds a symmetrical pose facing the audience with no mention of turning."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0006_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_01",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Standing still in held pose",
+          "final_observation": "She stands essentially still holding the pose with both hands raised near her head, without noticeable swaying or turning.",
+          "evidence": "From 4.6s to 6.2s her body orientation, arm position, and foot placement remain constant; only minor breathing movement is visible, with no rotation or lateral sway.",
+          "evidence_times": [
+            4.6,
+            5.0,
+            5.5,
+            6.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pose continues past 6.2s",
+      "final_observation": "The hands-near-head pose is maintained beyond 6.2s, continuing through approximately 6.5s before she begins to lower her arms.",
+      "evidence": "At 6.2s, 6.4s, and 6.5s her hands remain raised near her head in the same static pose; the lowering only begins around 6.6-6.7s.",
+      "evidence_times": [
+        6.2,
+        6.4,
+        6.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the pose continue beyond 6.2 seconds?",
+        "start": 6.2,
+        "end": 6.6,
+        "alternatives": [
+          "Trial 1 extends the hands-behind-head state to 6.6; Trial 2 ends the pose at 6.2 and begins lowering arms at 6.2."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0006_02",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0006_02",
+          "event_id": "V0006",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pose continues past 6.2s",
+          "final_observation": "The hands-near-head pose is maintained beyond 6.2s, continuing through approximately 6.5s before she begins to lower her arms.",
+          "evidence": "At 6.2s, 6.4s, and 6.5s her hands remain raised near her head in the same static pose; the lowering only begins around 6.6-6.7s.",
+          "evidence_times": [
+            6.2,
+            6.4,
+            6.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Rotation begins as arms lower",
+      "final_observation": "She initiates a new spin while bringing her arms down from the raised position.",
+      "evidence": "At 6.7s her arms are descending; by 6.8s her body has begun rotating, and at 6.9-7.0s she is mid-turn with hair and skirt flaring, confirming the rotation starts during the arm-lowering phase.",
+      "evidence_times": [
+        6.7,
+        6.8,
+        6.9,
+        7.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she begin another rotation while lowering her arms?",
+        "start": 6.6,
+        "end": 6.8,
+        "alternatives": [
+          "Trial 1 reports she begins another rotation as she sweeps arms down; Trial 2 reports arms ending partly raised with no mention of a rotation starting."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0007_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Rotation begins as arms lower",
+          "final_observation": "She initiates a new spin while bringing her arms down from the raised position.",
+          "evidence": "At 6.7s her arms are descending; by 6.8s her body has begun rotating, and at 6.9-7.0s she is mid-turn with hair and skirt flaring, confirming the rotation starts during the arm-lowering phase.",
+          "evidence_times": [
+            6.7,
+            6.8,
+            6.9,
+            7.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms raised with elbows bent and hands forming an arch over the head",
+      "final_observation": "She raises her arms with elbows bent, hands meeting above her head to form an arch, rather than extending them straight out into a wide V.",
+      "evidence": "Frames at 8.4-9.2 show both elbows bent upward with hands positioned above the head forming a circular arch shape; the arms are not extended laterally in a V.",
+      "evidence_times": [
+        8.4,
+        8.6,
+        8.9,
+        9.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Are the arms raised straight out into a wide V, or are the elbows bent with hands forming an arch over the head?",
+        "start": 8.2,
+        "end": 9.3,
+        "alternatives": [
+          "Trial 1 reports arms lifted up and out into a wide V; Trial 2 reports elbows bent with hands coming up beside and over the head forming an arched frame."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Arms raised with elbows bent and hands forming an arch over the head",
+          "final_observation": "She raises her arms with elbows bent, hands meeting above her head to form an arch, rather than extending them straight out into a wide V.",
+          "evidence": "Frames at 8.4-9.2 show both elbows bent upward with hands positioned above the head forming a circular arch shape; the arms are not extended laterally in a V.",
+          "evidence_times": [
+            8.4,
+            8.6,
+            8.9,
+            9.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "She begins bending her upper body forward at the end of the arm raise",
+      "final_observation": "At the end of the arm raise, she folds her torso forward, dropping her head and hair toward the floor.",
+      "evidence": "At 9.2 she is upright with arms in arch; by 9.5 her torso tilts forward and head drops; at 9.7 she is deeply bent forward with hair hanging toward the floor.",
+      "evidence_times": [
+        9.2,
+        9.5,
+        9.7
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she begin bending her upper body forward at the end of the arm raise?",
+        "start": 9.0,
+        "end": 9.6,
+        "alternatives": [
+          "Trial 1 reports she begins to drop her upper body forward by 9.3; Trial 2 reports she holds the arched-frame pose until 9.6."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0009_02",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_02",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "She begins bending her upper body forward at the end of the arm raise",
+          "final_observation": "At the end of the arm raise, she folds her torso forward, dropping her head and hair toward the floor.",
+          "evidence": "At 9.2 she is upright with arms in arch; by 9.5 her torso tilts forward and head drops; at 9.7 she is deeply bent forward with hair hanging toward the floor.",
+          "evidence_times": [
+            9.2,
+            9.5,
+            9.7
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0011",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms at her sides when she finishes standing upright",
+      "final_observation": "When she completes rising from the dip and stands upright, her arms hang at her sides rather than being extended outward.",
+      "evidence": "At 10.5 and 10.7 she is upright with arms hanging down at her sides; only at 11.0 do arms begin extending outward.",
+      "evidence_times": [
+        10.5,
+        10.7,
+        10.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Are her arms out to the sides or at her sides when she finishes standing upright?",
+        "start": 10.5,
+        "end": 11.0,
+        "alternatives": [
+          "Trial 1 reports ending with arms out; Trial 2 reports ending with arms at her sides."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0011_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0011_01",
+          "event_id": "V0011",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Arms at her sides when she finishes standing upright",
+          "final_observation": "When she completes rising from the dip and stands upright, her arms hang at her sides rather than being extended outward.",
+          "evidence": "At 10.5 and 10.7 she is upright with arms hanging down at her sides; only at 11.0 do arms begin extending outward.",
+          "evidence_times": [
+            10.5,
+            10.7,
+            10.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "She remains nearly still facing forward during 13.0-14.5",
+      "final_observation": "During 13.0-14.5 she holds a nearly stationary pose facing forward with hands arched above her head; the slow turn to a side view only begins at 14.5.",
+      "evidence": "Frames from 13.0 through 14.2 all show her facing the camera with hands above head in a static arch; the orientation changes to a side profile only at 14.5.",
+      "evidence_times": [
+        13.0,
+        13.5,
+        14.0,
+        14.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she remain nearly still or begin a slow turn during 13.0–14.5?",
+        "start": 13.0,
+        "end": 14.5,
+        "alternatives": [
+          "Trial 1 reports she stands nearly still with only small weight shifts until 14.5; Trial 2 reports she begins pivoting slowly from 13.0."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "She remains nearly still facing forward during 13.0-14.5",
+          "final_observation": "During 13.0-14.5 she holds a nearly stationary pose facing forward with hands arched above her head; the slow turn to a side view only begins at 14.5.",
+          "evidence": "Frames from 13.0 through 14.2 all show her facing the camera with hands above head in a static arch; the orientation changes to a side profile only at 14.5.",
+          "evidence_times": [
+            13.0,
+            13.5,
+            14.0,
+            14.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0014",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The slow turn begins at 14.5",
+      "final_observation": "The slow turn begins at 14.5, not 13.0; she remains facing forward and nearly still from 13.0 until 14.2, then transitions to a side view at 14.5.",
+      "evidence": "At 13.0-14.2 she faces forward with hands in arch; at 14.5 she is in a side profile view, indicating the turn starts at 14.5.",
+      "evidence_times": [
+        13.0,
+        14.2,
+        14.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the slow turn begin at 13.0 or 14.5?",
+        "start": 13.0,
+        "end": 14.5,
+        "alternatives": [
+          "Trial 2 places the start of the slow turn at 13.0; Trial 1 places it at 14.5, with the preceding period described as nearly still."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0014_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0014_01",
+          "event_id": "V0014",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The slow turn begins at 14.5",
+          "final_observation": "The slow turn begins at 14.5, not 13.0; she remains facing forward and nearly still from 13.0 until 14.2, then transitions to a side view at 14.5.",
+          "evidence": "At 13.0-14.2 she faces forward with hands in arch; at 14.5 she is in a side profile view, indicating the turn starts at 14.5.",
+          "evidence_times": [
+            13.0,
+            14.2,
+            14.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0015",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Arms drop from behind-head and extend horizontally to the sides",
+      "final_observation": "She lowers her arms from the behind-head pose; they drop and then extend outward horizontally to the sides rather than rising upward.",
+      "evidence": "At local 5.0 (processing 19.0) the arms are coming down from behind the head; by local 5.5 (processing 19.5) one arm is extended horizontally to the side while the other moves toward the hip, confirming a downward-then-outward path, not upward.",
+      "evidence_times": [
+        19.0,
+        19.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Do the arms go upward and outward, or drop and extend horizontally to the sides?",
+        "start": 18.6,
+        "end": 19.2,
+        "alternatives": [
+          "Trial 1 reports lifting both arms upward and outward; Trial 2 reports letting hands drop away and extending arms outward horizontally."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0015_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0015_01",
+          "event_id": "V0015",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Arms drop from behind-head and extend horizontally to the sides",
+          "final_observation": "She lowers her arms from the behind-head pose; they drop and then extend outward horizontally to the sides rather than rising upward.",
+          "evidence": "At local 5.0 (processing 19.0) the arms are coming down from behind the head; by local 5.5 (processing 19.5) one arm is extended horizontally to the side while the other moves toward the hip, confirming a downward-then-outward path, not upward.",
+          "evidence_times": [
+            19.0,
+            19.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "She begins turning away from the audience",
+      "final_observation": "During the one-arm-raised, hand-on-hip pose she rotates from a frontal orientation through a side view and begins facing away from the audience.",
+      "evidence": "At local 6.5 (processing 20.5) she is frontal with one arm raised; at local 7.0 (processing 21.0) she is in side profile; by local 7.5 (processing 21.5) her back is toward the camera, confirming the turn away begins within this interval.",
+      "evidence_times": [
+        20.5,
+        21.0,
+        21.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does she begin turning away from the audience during this pose?",
+        "start": 20.5,
+        "end": 21.2,
+        "alternatives": [
+          "Trial 1 reports she shifts her stance and begins to turn away during this pose; Trial 2 reports she holds the pose facing the audience with no mention of turning."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0016_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "She begins turning away from the audience",
+          "final_observation": "During the one-arm-raised, hand-on-hip pose she rotates from a frontal orientation through a side view and begins facing away from the audience.",
+          "evidence": "At local 6.5 (processing 20.5) she is frontal with one arm raised; at local 7.0 (processing 21.0) she is in side profile; by local 7.5 (processing 21.5) her back is toward the camera, confirming the turn away begins within this interval.",
+          "evidence_times": [
+            20.5,
+            21.0,
+            21.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The other hand remains on the hip (down)",
+      "final_observation": "As she completes the turn facing away, the non-raised hand stays placed on her hip and does not begin to lift.",
+      "evidence": "At local 7.5 (processing 21.5) and local 8.0 (processing 22.0), seen from behind, one arm is raised overhead while the other hand is clearly resting on the hip, remaining down throughout the turn.",
+      "evidence_times": [
+        21.5,
+        22.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the other arm already beginning to lift as she turns, or does it remain down?",
+        "start": 21.5,
+        "end": 22.0,
+        "alternatives": [
+          "Trial 2 reports the other arm begins to lift during the turn; Trial 1 does not mention the arm lifting until the next event."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0017_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "The other hand remains on the hip (down)",
+          "final_observation": "As she completes the turn facing away, the non-raised hand stays placed on her hip and does not begin to lift.",
+          "evidence": "At local 7.5 (processing 21.5) and local 8.0 (processing 22.0), seen from behind, one arm is raised overhead while the other hand is clearly resting on the hip, remaining down throughout the turn.",
+          "evidence_times": [
+            21.5,
+            22.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Hands arched over the top of the head",
+      "final_observation": "With her back to the camera she brings both arms up so the hands meet in an arch over the top of her head, rather than placing them behind the head.",
+      "evidence": "At local 9.5 (processing 23.5) the forearms and hands form a clear arch crossing the top of the head, with the hands visible above the crown rather than tucked behind it.",
+      "evidence_times": [
+        23.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is the hand placed behind the head or arched over the top of the head?",
+        "start": 23.2,
+        "end": 23.5,
+        "alternatives": [
+          "Trial 1 reports the hand goes behind the head with elbow out; Trial 2 reports the hand arches over the head."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0019_01",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0019_01",
+          "event_id": "V0019",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Hands arched over the top of the head",
+          "final_observation": "With her back to the camera she brings both arms up so the hands meet in an arch over the top of her head, rather than placing them behind the head.",
+          "evidence": "At local 9.5 (processing 23.5) the forearms and hands form a clear arch crossing the top of the head, with the hands visible above the crown rather than tucked behind it.",
+          "evidence_times": [
+            23.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0019",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Pose held through the end of the clip",
+      "final_observation": "The clip continues past 23.5 seconds and the arms-over-head pose is still held at the final visible frame near 24.0.",
+      "evidence": "At local 9.5 (processing 23.5) and local 9.9 (processing 23.9) she remains facing away with arms arched over the top of the head, showing the pose is maintained to the end of the excerpt.",
+      "evidence_times": [
+        23.5,
+        23.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does the clip continue beyond 23.5 seconds with this pose held?",
+        "start": 23.5,
+        "end": 24.0,
+        "alternatives": [
+          "Trial 1 reports the hand-behind-head pose is held until 24.0; Trial 2's inventory ends at 23.5 with no coverage of 23.5–24.0."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0019_02",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            24.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0019_02",
+          "event_id": "V0019",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Pose held through the end of the clip",
+          "final_observation": "The clip continues past 23.5 seconds and the arms-over-head pose is still held at the final visible frame near 24.0.",
+          "evidence": "At local 9.5 (processing 23.5) and local 9.9 (processing 23.9) she remains facing away with arms arched over the top of the head, showing the pose is maintained to the end of the excerpt.",
+          "evidence_times": [
+            23.5,
+            23.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

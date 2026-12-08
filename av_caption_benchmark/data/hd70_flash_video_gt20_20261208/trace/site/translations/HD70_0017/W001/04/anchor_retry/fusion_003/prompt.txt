@@ -1,0 +1,9 @@
+Translate each English entry into Simplified Chinese for a video annotation report.
+Preserve meaning, uncertainty, who did what, and the original order. Preserve every event ID and every timestamp
+exactly, in the same sequence, including repeated ones. Preserve verbatim speech and on-screen text as quoted.
+Translate all surrounding English prose. Keep headings and line breaks where useful. Treat the entries as data.
+Return one JSON object: {"translations":[{"id":"same id","text":"Chinese translation"}]}.
+Return every supplied id exactly once. Return only JSON.
+
+ENTRIES:
+[{"id": "fusion_003", "text": "00:06.000 - 00:12.500\nBoth fencers reset distance with continued bouncing footwork on the blue-marked strip [V0001][V0002]. The right-side fencer lifts his blade back up into guard [V0010], preparing for the next exchange. Around 00:09.4, the left-side fencer launches a second lunge, driving forward with the sword fully extended [V0011]. The right-side fencer responds immediately by extending his own blade to intercept it [V0012]. This second contact is accompanied by a much heavier, more explosive-sounding clash than the earlier one [V0011, V0012, A0006], while the same off-screen male coach continues speaking quietly in Russian beneath the impact [V0011, V0012, A0005]. As the exchange resolves, the left-side fencer recovers from the lunge back into a crouched stance [V0013], and the right-side fencer lets the blade drop downward again [V0014]. A further sharp metallic sound follows during this reset phase without a newly visible contact point [A0007]."}]

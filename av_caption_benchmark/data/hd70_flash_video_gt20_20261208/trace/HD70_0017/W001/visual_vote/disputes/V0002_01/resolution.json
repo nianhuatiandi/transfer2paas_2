@@ -1,0 +1,117 @@
+{
+  "event_id": "V0002",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "bouncing footwork (en garde advance/retreat)",
+  "final_observation": "P2's bouncing en garde footwork continues into the reviewed tail fragment: P2 retreats/advances with small stepping motions while holding the blade lowered (~22.4-23.5) and then steps forward as the blade returns horizontal (~24.0). It is not limited to the opening interval. P2's footwork also continues beyond the initial 2.8 s across the reviewed window, with weight shifts, a step back during P1's first lunge (~3.3–4.2 s), and repositioning during the second exchange (~6.9–8.0 s). P2's bouncing/stepping footwork continues throughout the excerpt rather than stopping after the initial interval.",
+  "evidence": "At local ~8.4-9.45 (proc 22.4-23.46) P2 shifts weight with small steps while the sword tip stays low; at local ~9.98 (proc 23.99) P2 steps forward with the blade extended horizontal, showing ongoing footwork. P2's foot positions change visibly after processing 2.8 s; he steps and shifts stance during both lunge exchanges, e.g., frames at ~3.5, ~7.1, and ~7.8 s. P2 steps/bounces in en garde at 12.8-14.5, retreats with stepping ~15.3-17.0, advances/retreats stepping ~18.0-20.5, and moves in en garde ~21.0-22.7.",
+  "evidence_times": [
+    3.5,
+    7.1,
+    7.8,
+    12.8128,
+    14.0,
+    16.5,
+    18.5,
+    20.5,
+    22.4,
+    22.5,
+    23.46,
+    23.99
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does P2's bouncing footwork continue throughout the entire clip (0.0–23.9) as reported by trial 2, or is it limited to the initial 0.0–2.8 interval as reported by trial 1?",
+    "start": 2.8,
+    "end": 23.9,
+    "alternatives": [
+      "Trial 2 reports continuous bouncing for P2 from 0.0 to 23.9; trial 1 reports a discrete bouncing event only from 0.0 to 2.8."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0002_01",
+  "source_window_seconds": [
+    2.8,
+    23.990633
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    },
+    {
+      "window_id": "G004",
+      "source_window_seconds": [
+        2.8,
+        12.8
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G004/response.txt"
+    },
+    {
+      "window_id": "G005",
+      "source_window_seconds": [
+        12.8,
+        22.8
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G005/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0002_01__part03",
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "bouncing footwork (en garde advance/retreat)",
+      "final_observation": "P2's bouncing en garde footwork continues into the reviewed tail fragment: P2 retreats/advances with small stepping motions while holding the blade lowered (~22.4-23.5) and then steps forward as the blade returns horizontal (~24.0). It is not limited to the opening interval.",
+      "evidence": "At local ~8.4-9.45 (proc 22.4-23.46) P2 shifts weight with small steps while the sword tip stays low; at local ~9.98 (proc 23.99) P2 steps forward with the blade extended horizontal, showing ongoing footwork.",
+      "evidence_times": [
+        22.4,
+        23.46,
+        23.99
+      ]
+    },
+    {
+      "issue_id": "V0002_01__part01",
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "bouncing footwork continues through the excerpt",
+      "final_observation": "P2's footwork also continues beyond the initial 2.8 s across the reviewed window, with weight shifts, a step back during P1's first lunge (~3.3–4.2 s), and repositioning during the second exchange (~6.9–8.0 s).",
+      "evidence": "P2's foot positions change visibly after processing 2.8 s; he steps and shifts stance during both lunge exchanges, e.g., frames at ~3.5, ~7.1, and ~7.8 s.",
+      "evidence_times": [
+        3.5,
+        7.1,
+        7.8
+      ]
+    },
+    {
+      "issue_id": "V0002_01__part02",
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "continuous bouncing footwork",
+      "final_observation": "P2's bouncing/stepping footwork continues throughout the excerpt rather than stopping after the initial interval.",
+      "evidence": "P2 steps/bounces in en garde at 12.8-14.5, retreats with stepping ~15.3-17.0, advances/retreats stepping ~18.0-20.5, and moves in en garde ~21.0-22.7.",
+      "evidence_times": [
+        12.8128,
+        14.0,
+        16.5,
+        18.5,
+        20.5,
+        22.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

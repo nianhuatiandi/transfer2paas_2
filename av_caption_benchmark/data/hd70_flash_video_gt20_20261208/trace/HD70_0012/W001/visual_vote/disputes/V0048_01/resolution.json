@@ -1,0 +1,54 @@
+{
+  "event_id": "V0048",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "pink girl bends and kicks over for flip",
+  "final_observation": "The pink-tank-top girl bends and kicks her legs over her head into a backward flip.",
+  "evidence": "At 16.514 she is bent forward (bend); at 17.014 she is inverted on hands with legs overhead.",
+  "evidence_times": [
+    16.514,
+    17.014
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 16.547466666666665,
+    "end": 17.247466666666668
+  },
+  "folder": "V0048_01",
+  "source_window_seconds": [
+    14.0,
+    23.990633
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        23.990633
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0048_01",
+      "event_id": "V0048",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "pink girl bends and kicks over for flip",
+      "final_observation": "The pink-tank-top girl bends and kicks her legs over her head into a backward flip.",
+      "evidence": "At 16.514 she is bent forward (bend); at 17.014 she is inverted on hands with legs overhead.",
+      "evidence_times": [
+        16.514,
+        17.014
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

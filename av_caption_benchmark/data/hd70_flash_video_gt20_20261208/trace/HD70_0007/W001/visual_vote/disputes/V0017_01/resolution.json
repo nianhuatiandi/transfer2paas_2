@@ -1,0 +1,57 @@
+{
+  "event_id": "V0017",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "The other hand remains on the hip (down)",
+  "final_observation": "As she completes the turn facing away, the non-raised hand stays placed on her hip and does not begin to lift.",
+  "evidence": "At local 7.5 (processing 21.5) and local 8.0 (processing 22.0), seen from behind, one arm is raised overhead while the other hand is clearly resting on the hip, remaining down throughout the turn.",
+  "evidence_times": [
+    21.5,
+    22.0
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Is the other arm already beginning to lift as she turns, or does it remain down?",
+    "start": 21.5,
+    "end": 22.0,
+    "alternatives": [
+      "Trial 2 reports the other arm begins to lift during the turn; Trial 1 does not mention the arm lifting until the next event."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0017_01",
+  "source_window_seconds": [
+    14.0,
+    24.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G003",
+      "source_window_seconds": [
+        14.0,
+        24.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G003/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0017_01",
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The other hand remains on the hip (down)",
+      "final_observation": "As she completes the turn facing away, the non-raised hand stays placed on her hip and does not begin to lift.",
+      "evidence": "At local 7.5 (processing 21.5) and local 8.0 (processing 22.0), seen from behind, one arm is raised overhead while the other hand is clearly resting on the hip, remaining down throughout the turn.",
+      "evidence_times": [
+        21.5,
+        22.0
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G003/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

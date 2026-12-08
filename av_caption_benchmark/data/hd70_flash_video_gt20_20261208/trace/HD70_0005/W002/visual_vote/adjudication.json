@@ -1,0 +1,682 @@
+{
+  "visual_runs": 2,
+  "padding_seconds": 3.0,
+  "review_mode": "grouped_10s",
+  "review_model": "qwen3.8-flash",
+  "reviewed_count": 12,
+  "excluded_event_ids": [
+    "V0017"
+  ],
+  "resolutions": [
+    {
+      "event_id": "V0001",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 swings racket and strikes shuttle",
+      "final_observation": "P1 swings her racket and strikes the shuttle during this event.",
+      "evidence": "P1 is seen swinging her racket on the left side of the frame, and the shuttle is struck and moves away.",
+      "evidence_times": [
+        0.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does P1 actually swing the racket and strike the shuttle during this event?",
+        "start": 0.0,
+        "end": 0.9,
+        "alternatives": [
+          "P1 raises her arm holding the racket and then lowers it without striking (trial 1).",
+          "P1 swings the racket down to strike the shuttle, which travels away from her (trial 2)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0001_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0001_01",
+          "event_id": "V0001",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 swings racket and strikes shuttle",
+          "final_observation": "P1 swings her racket and strikes the shuttle during this event.",
+          "evidence": "P1 is seen swinging her racket on the left side of the frame, and the shuttle is struck and moves away.",
+          "evidence_times": [
+            0.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0002",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P2 squares up facing the net",
+      "final_observation": "P2 moves her feet to square up facing the net.",
+      "evidence": "P2 takes small adjustment steps, keeping her body oriented toward the net.",
+      "evidence_times": [
+        0.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 0.0,
+        "end": 1.2
+      },
+      "folder": "V0002_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0002_01",
+          "event_id": "V0002",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P2 squares up facing the net",
+          "final_observation": "P2 moves her feet to square up facing the net.",
+          "evidence": "P2 takes small adjustment steps, keeping her body oriented toward the net.",
+          "evidence_times": [
+            0.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0003",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P2 swings racket to hit shuttle",
+      "final_observation": "P2 swings her racket to hit the incoming shuttle.",
+      "evidence": "P2 is seen swinging her racket and making contact with the shuttle.",
+      "evidence_times": [
+        1.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 1.2,
+        "end": 1.9
+      },
+      "folder": "V0003_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0003_01",
+          "event_id": "V0003",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P2 swings racket to hit shuttle",
+          "final_observation": "P2 swings her racket to hit the incoming shuttle.",
+          "evidence": "P2 is seen swinging her racket and making contact with the shuttle.",
+          "evidence_times": [
+            1.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0004",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 swings overhead and strikes shuttle",
+      "final_observation": "P1 swings the racket overhead to strike the shuttle while entering the frame.",
+      "evidence": "P1 enters the frame, raises her racket overhead, and strikes the shuttle.",
+      "evidence_times": [
+        2.6
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does P1 swing the racket overhead to strike the shuttle while entering the frame?",
+        "start": 1.9,
+        "end": 3.0,
+        "alternatives": [
+          "P1 walks forward with the racket held out at her side, no strike (trial 1).",
+          "P1 raises the racket above her head and brings it down in an overhead swing as the shuttle appears (trial 2)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0004_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0004_01",
+          "event_id": "V0004",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 swings overhead and strikes shuttle",
+          "final_observation": "P1 swings the racket overhead to strike the shuttle while entering the frame.",
+          "evidence": "P1 enters the frame, raises her racket overhead, and strikes the shuttle.",
+          "evidence_times": [
+            2.6
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0007",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 is walking while raising hand",
+      "final_observation": "P1 is walking while raising her hand.",
+      "evidence": "P1's legs are in a walking stride as she raises her hand to prepare for a serve.",
+      "evidence_times": [
+        5.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is P1 walking or standing still while raising her hand?",
+        "start": 4.8,
+        "end": 5.7,
+        "alternatives": [
+          "P1 takes steps sideways and forward while raising her hand (trial 1).",
+          "P1 stands in place while lifting her hand to brush her face and hair (trial 2)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0007_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0007_01",
+          "event_id": "V0007",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 is walking while raising hand",
+          "final_observation": "P1 is walking while raising her hand.",
+          "evidence": "P1's legs are in a walking stride as she raises her hand to prepare for a serve.",
+          "evidence_times": [
+            5.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0008",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 releases shuttle upward",
+      "final_observation": "P1 is holding a shuttlecock in the raised hand and releasing it upward.",
+      "evidence": "P1's raised hand opens, and the shuttle is seen falling from it.",
+      "evidence_times": [
+        6.2
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is P1 holding a shuttlecock in the raised hand and releasing it upward?",
+        "start": 6.0,
+        "end": 6.3,
+        "alternatives": [
+          "P1 raises an open hand as if about to toss, but no shuttle release is confirmed (trial 1).",
+          "P1 holds the shuttle in the raised hand and opens her fingers so the shuttle rises above her (trial 2)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0008_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0008_01",
+          "event_id": "V0008",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 releases shuttle upward",
+          "final_observation": "P1 is holding a shuttlecock in the raised hand and releasing it upward.",
+          "evidence": "P1's raised hand opens, and the shuttle is seen falling from it.",
+          "evidence_times": [
+            6.2
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0009",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 makes contact with shuttle",
+      "final_observation": "P1 makes contact with the shuttle during this swing.",
+      "evidence": "P1 swings the racket forward, and the shuttle is seen moving away after contact.",
+      "evidence_times": [
+        6.8
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does P1 make contact with the shuttle during this swing?",
+        "start": 6.7,
+        "end": 6.9,
+        "alternatives": [
+          "P1 completes the swing and then steps back; shuttle contact is not described (trial 1).",
+          "P1 contacts the shuttle so it travels over the net toward P2 (trial 2)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0009_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0009_01",
+          "event_id": "V0009",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 makes contact with shuttle",
+          "final_observation": "P1 makes contact with the shuttle during this swing.",
+          "evidence": "P1 swings the racket forward, and the shuttle is seen moving away after contact.",
+          "evidence_times": [
+            6.8
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0010",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P2 moves and swings to return shuttle",
+      "final_observation": "P2 moves toward the shuttle and swings her racket to return it.",
+      "evidence": "P2 adjusts her position and swings her racket, sending the shuttle back over the net.",
+      "evidence_times": [
+        8.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 7.6,
+        "end": 8.7
+      },
+      "folder": "V0010_01",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G001",
+          "source_window_seconds": [
+            0.0,
+            10.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G001/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0010_01",
+          "event_id": "V0010",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P2 moves and swings to return shuttle",
+          "final_observation": "P2 moves toward the shuttle and swings her racket to return it.",
+          "evidence": "P2 adjusts her position and swings her racket, sending the shuttle back over the net.",
+          "evidence_times": [
+            8.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G001/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0013",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "Holds white shuttlecock in hand before serve swing",
+      "final_observation": "Before swinging to serve, P1 is seen holding a white shuttlecock pinched in her hand at chest height while bringing the racket down and forward; the shuttle then appears just off her hand as the swing begins.",
+      "evidence": "At processing ~13.3-13.5 s (excerpt-local ~6.3-6.5 s) a small white shuttlecock is visible gripped in P1's non-racket hand near her chest while she lowers the racket; by ~13.6-13.9 s the white shuttle is seen airborne just in front of the racket head as she swings, confirming it was held and then released.",
+      "evidence_times": [
+        13.4,
+        13.5,
+        13.6,
+        13.9
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is P1 holding a white shuttlecock pinched in her raised hand before the swing?",
+        "start": 13.4,
+        "end": 13.6,
+        "alternatives": [
+          "P1 stands with a white shuttlecock pinched in the raised hand and the racket drawn back to the side (trial 1).",
+          "P1 lowers the racket behind her and sweeps forward; holding the shuttle is not mentioned (trial 2)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0013_01",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G002",
+          "source_window_seconds": [
+            7.0,
+            17.0
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G002/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0013_01",
+          "event_id": "V0013",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "Holds white shuttlecock in hand before serve swing",
+          "final_observation": "Before swinging to serve, P1 is seen holding a white shuttlecock pinched in her hand at chest height while bringing the racket down and forward; the shuttle then appears just off her hand as the swing begins.",
+          "evidence": "At processing ~13.3-13.5 s (excerpt-local ~6.3-6.5 s) a small white shuttlecock is visible gripped in P1's non-racket hand near her chest while she lowers the racket; by ~13.6-13.9 s the white shuttle is seen airborne just in front of the racket head as she swings, confirming it was held and then released.",
+          "evidence_times": [
+            13.4,
+            13.5,
+            13.6,
+            13.9
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G002/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0016",
+      "status": "unresolved",
+      "keep_event": true,
+      "final_label": "P2 lunges low and reaches the racket toward the floor (sweep direction uncertain)",
+      "final_observation": "P2 bends into a low lunge and extends the racket toward the floor; the sampled frames do not clearly disambiguate a downward sweep versus an upward lift of the shuttle.",
+      "evidence": "At local ~3.5-4.0s (processing ~17.5-18.0s) P2 is in a deep forward lunge with the racket head held low near the floor; no clear upward flick is captured between samples, so the exact sweep direction cannot be confirmed.",
+      "evidence_times": [
+        17.5,
+        18.0
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Does P2 sweep the racket downward toward the floor or upward to lift the shuttle?",
+        "start": 17.2,
+        "end": 18.1,
+        "alternatives": [
+          "P2 extends the racket hand low toward the floor to contact the shuttle (trial 1).",
+          "P2 sweeps the racket up to lift the shuttle high back over the net (trial 2)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0016_01",
+      "source_window_seconds": [
+        14.0,
+        21.021
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            21.021
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0016_01",
+          "event_id": "V0016",
+          "status": "unresolved",
+          "keep_event": true,
+          "final_label": "P2 lunges low and reaches the racket toward the floor (sweep direction uncertain)",
+          "final_observation": "P2 bends into a low lunge and extends the racket toward the floor; the sampled frames do not clearly disambiguate a downward sweep versus an upward lift of the shuttle.",
+          "evidence": "At local ~3.5-4.0s (processing ~17.5-18.0s) P2 is in a deep forward lunge with the racket head held low near the floor; no clear upward flick is captured between samples, so the exact sweep direction cannot be confirmed.",
+          "evidence_times": [
+            17.5,
+            18.0
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0017",
+      "status": "resolved",
+      "keep_event": false,
+      "final_label": "",
+      "final_observation": "",
+      "evidence": "In the interval (processing ~18.1-18.4s, local ~4.1-4.4s) P1 simply lowers the racket from a raised position and begins walking; no shuttle is near P1 and no striking swing occurs, so the proposed 'swing to hit again' is not supported.",
+      "evidence_times": [
+        18.1,
+        18.4
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "presence",
+      "dispute": {
+        "review_type": "presence",
+        "question": "Does the proposed visual action occur in this interval?",
+        "start": 18.1,
+        "end": 18.4
+      },
+      "folder": "V0017_01",
+      "source_window_seconds": [
+        14.0,
+        21.021
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            21.021
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0017_01",
+          "event_id": "V0017",
+          "status": "resolved",
+          "keep_event": false,
+          "final_label": "",
+          "final_observation": "",
+          "evidence": "In the interval (processing ~18.1-18.4s, local ~4.1-4.4s) P1 simply lowers the racket from a raised position and begins walking; no shuttle is near P1 and no striking swing occurs, so the proposed 'swing to hit again' is not supported.",
+          "evidence_times": [
+            18.1,
+            18.4
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    },
+    {
+      "event_id": "V0018",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "P1 walks toward the shuttle resting on the floor",
+      "final_observation": "P1 walks forward on her own side of the court toward the shuttle that has come to rest on the floor.",
+      "evidence": "From local ~5.5-6.5s (processing ~19.5-20.5s) a shuttle is visible lying on the floor to P1's right, and P1's walking path leads toward it rather than straight to the net.",
+      "evidence_times": [
+        19.5,
+        20.0,
+        20.5
+      ],
+      "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+      "review_type": "detail",
+      "dispute": {
+        "question": "Is P1 walking toward the net or toward a shuttle resting on the floor?",
+        "start": 19.0,
+        "end": 20.8,
+        "alternatives": [
+          "P1 walks forward toward the net (trial 1).",
+          "P1 walks toward the shuttle lying on the court floor (trial 2)."
+        ],
+        "review_type": "detail"
+      },
+      "folder": "V0018_01",
+      "source_window_seconds": [
+        14.0,
+        21.021
+      ],
+      "grouped_windows": [
+        {
+          "window_id": "G003",
+          "source_window_seconds": [
+            14.0,
+            21.021
+          ],
+          "input": "native_silent_video",
+          "response_path": "grouped_reviews/G003/response.txt"
+        }
+      ],
+      "review_fragments": [
+        {
+          "issue_id": "V0018_01",
+          "event_id": "V0018",
+          "status": "resolved",
+          "keep_event": true,
+          "final_label": "P1 walks toward the shuttle resting on the floor",
+          "final_observation": "P1 walks forward on her own side of the court toward the shuttle that has come to rest on the floor.",
+          "evidence": "From local ~5.5-6.5s (processing ~19.5-20.5s) a shuttle is visible lying on the floor to P1's right, and P1's walking path leads toward it rather than straight to the net.",
+          "evidence_times": [
+            19.5,
+            20.0,
+            20.5
+          ]
+        }
+      ],
+      "response_path": "grouped_reviews/G003/response.txt",
+      "response_path_base": "visual_vote",
+      "nearby_action_ids": []
+    }
+  ]
+}

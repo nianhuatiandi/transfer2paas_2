@@ -1,0 +1,60 @@
+{
+  "event_id": "V0006",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "stands poised to serve with shuttlecock and racket",
+  "final_observation": "The girl stands holding the shuttlecock extended in one hand and the racket in the other, in a ready-to-serve posture facing the man.",
+  "evidence": "From 7.5s through 9.5s the girl remains standing on the left with her left arm extended holding the shuttlecock and her right hand holding the racket tip-down, facing toward the man on the right.",
+  "evidence_times": [
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "presence",
+  "dispute": {
+    "review_type": "presence",
+    "question": "Does the proposed visual action occur in this interval?",
+    "start": 7.5,
+    "end": 9.5
+  },
+  "folder": "V0006_01",
+  "source_window_seconds": [
+    0.0,
+    10.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G001",
+      "source_window_seconds": [
+        0.0,
+        10.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G001/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0006_01",
+      "event_id": "V0006",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "stands poised to serve with shuttlecock and racket",
+      "final_observation": "The girl stands holding the shuttlecock extended in one hand and the racket in the other, in a ready-to-serve posture facing the man.",
+      "evidence": "From 7.5s through 9.5s the girl remains standing on the left with her left arm extended holding the shuttlecock and her right hand holding the racket tip-down, facing toward the man on the right.",
+      "evidence_times": [
+        7.5,
+        8.0,
+        8.5,
+        9.0,
+        9.5
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G001/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

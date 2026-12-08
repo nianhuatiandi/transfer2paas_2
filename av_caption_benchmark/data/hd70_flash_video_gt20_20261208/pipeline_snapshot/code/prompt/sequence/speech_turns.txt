@@ -1,0 +1,10 @@
+Listen to the supplied audio excerpt with synchronized visual context. Partition ONLY the target speech described by Listening hypothesis into audible utterances. The crop includes neighboring context; do not add earlier or later words to the target. Do not report impacts, music or ambient events here. Do not infer spoken words from subtitles or a visible action.
+
+An isolated completed count, call or command is an utterance. A continuous explanatory delivery can remain one utterance across a camera cut. Split on an audible completion and restart, not on every punctuation mark, coordinated clause, camera cut or fixed duration. Preserve the speaker, acoustic interruptions, and real overlap. The recording edge can truncate a word.
+
+The earlier transcript is a fallible listening hypothesis, not ground truth. Transcribe only words actually audible in the target. Case, punctuation, conventional contractions and an explicitly truncated final word can differ in form. Do not change a number, negation, name, action word or speaker to force agreement. If the hypothesis contains an uncertainty description rather than actual words, do not read that description aloud or invent the missing words. Explain uncertainty in evidence. Return an empty events array if target speech is not intelligible or cannot be distinguished from neighboring context. Unresolved cases are retained separately for review by the pipeline.
+
+Times are approximate seconds on this crop's clock; zero is its first sample. Do not allocate words from character counts, stretch turns to cover the crop, or use image cuts as mandatory boundaries. Write labels, auditory evidence and English translations in English; preserve original-language speech verbatim in text. Use layer=unknown if foreground/background cannot be determined.
+
+Return complete JSON only:
+{"events":[{"id":"A0001","kind":"speech","actor":"voice descriptor","label":"English utterance label","text":"original-language audible target words","english":"faithful English translation","layer":"foreground|background|unknown","start":0.0,"end":1.0,"evidence":"auditory support for the words and split, or uncertainty"}]}

@@ -1,0 +1,57 @@
+{
+  "event_id": "V0037",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "The left arm extends forward",
+  "final_observation": "In this interval the left arm extends forward while the right fist retracts to the chest.",
+  "evidence": "At 13.6s the arms are crossed; by 13.8s the left arm is fully extended forward with the right fist at the chest.",
+  "evidence_times": [
+    13.607,
+    13.807
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Which arm extends forward in the interval 13.9–14.9?",
+    "start": 13.9,
+    "end": 14.9,
+    "alternatives": [
+      "Trial 1 reports the right arm reaches forward open-handed (V0018). Trial 2 reports the left arm extends forward (V0034, V0036, V0038)."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0037_01",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0037_01",
+      "event_id": "V0037",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "The left arm extends forward",
+      "final_observation": "In this interval the left arm extends forward while the right fist retracts to the chest.",
+      "evidence": "At 13.6s the arms are crossed; by 13.8s the left arm is fully extended forward with the right fist at the chest.",
+      "evidence_times": [
+        13.607,
+        13.807
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}

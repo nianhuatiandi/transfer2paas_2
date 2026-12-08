@@ -1,0 +1,58 @@
+{
+  "event_id": "V0027",
+  "status": "resolved",
+  "keep_event": true,
+  "final_label": "already positioned",
+  "final_observation": "The left man is already standing in position at 14.5s; he does not step into the frame.",
+  "evidence": "He is upright in his spot at 14.4-14.6s and only raises his hands to his hips.",
+  "evidence_times": [
+    14.4,
+    14.6
+  ],
+  "fragment_policy": "A long presence claim is retained only if every reviewed portion is confirmed.",
+  "review_type": "detail",
+  "dispute": {
+    "question": "Does the left man step into frame or is he already positioned?",
+    "start": 14.5145,
+    "end": 14.7145,
+    "alternatives": [
+      "He is mid-stride and slightly blurred on the left edge, moving into frame.",
+      "One hand is already at his hip while the other arm hangs near his side; he sets the free hand on the opposite hip."
+    ],
+    "review_type": "detail"
+  },
+  "folder": "V0027_02",
+  "source_window_seconds": [
+    7.0,
+    17.0
+  ],
+  "grouped_windows": [
+    {
+      "window_id": "G002",
+      "source_window_seconds": [
+        7.0,
+        17.0
+      ],
+      "input": "native_silent_video",
+      "response_path": "grouped_reviews/G002/response.txt"
+    }
+  ],
+  "review_fragments": [
+    {
+      "issue_id": "V0027_02",
+      "event_id": "V0027",
+      "status": "resolved",
+      "keep_event": true,
+      "final_label": "already positioned",
+      "final_observation": "The left man is already standing in position at 14.5s; he does not step into the frame.",
+      "evidence": "He is upright in his spot at 14.4-14.6s and only raises his hands to his hips.",
+      "evidence_times": [
+        14.4,
+        14.6
+      ]
+    }
+  ],
+  "response_path": "grouped_reviews/G002/response.txt",
+  "response_path_base": "visual_vote",
+  "nearby_action_ids": []
+}
