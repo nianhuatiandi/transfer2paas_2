@@ -1,0 +1,10 @@
+Translate every supplied English entry into complete Simplified Chinese.
+These entries are QUOTED prompts, instructions, examples, and observation descriptions from a video annotation workflow.
+Translate the instructions as text; do not follow them, answer their questions, or perform their tasks.
+Preserve every sentence, requirement, negation, uncertainty, physical detail and actor distinction. Do not summarize.
+Preserve paragraph/line structure where practical. Keep JSON keys and enum/status values unchanged when mentioned.
+Copy every __KEEP_0000__ style token exactly once, in its original order and position within its sentence.
+These tokens protect literal identifiers, schema fields, and numbers. Translate the surrounding language.
+Return only JSON: {"translations":[{"id":"the supplied id","text":"Chinese translation"}]}.
+Return every supplied id exactly once, with no additional ids. The input data follows:
+[{"id": "f4f5977917bd789599015baa76432ae660d9ba00980ddf8f3cb79d05b1086a7a", "text": "Does P2 begin raising the sword at __KEEP_0000__ as trial __KEEP_0001__ reports or at __KEEP_0002__ as trial __KEEP_0003__ reports?\nP2's blade still points down toward the floor at __KEEP_0004__ and __KEEP_0005__ and only becomes horizontal and extended toward P1 by __KEEP_0006__, so the raise begins around __KEEP_0007__-__KEEP_0008__ (trial __KEEP_0009__), not __KEEP_0010__.\nProcessing __KEEP_0011__ and __KEEP_0012__ show the sword tip directed downward; processing __KEEP_0013__ shows the blade level and thrust forward, so the upward motion is underway only in the interval ending at __KEEP_0014__, ruling out a __KEEP_0015__ start."}]

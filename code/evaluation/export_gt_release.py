@@ -212,6 +212,10 @@ def export(batch, destination):
     for p in sorted((batch / 'site/translations').rglob('*')):
         if p.is_file() and p.suffix in ('.json', '.txt'):
             copy(p)
+    prompt_cache = batch / 'site/prompt_translations'
+    for p in sorted(prompt_cache.rglob('*')):
+        if p.is_file() and p.suffix in ('.json', '.txt'):
+            copy(p, destination / 'site/prompt_translations' / p.relative_to(prompt_cache))
     for p in sorted((batch / 'execution_runs').rglob('*')):
         if p.is_file() and p.suffix in ('.json', '.log', '.py'):
             copy(p)
@@ -371,9 +375,78 @@ def export(batch, destination):
                       'files': len(files), 'size_mb': round(sum(p.stat().st_size for p in files) / 1e6, 2)}))
 
 
+def refresh_prompt_translations(batch, destination):
+    """Update a published display layer, checking that GT and original traces stay identical."""
+    from translate_report_prompts import apply, inventory
+    batch, destination = batch.resolve(), destination.resolve()
+    destination.relative_to(ROOT)
+    cache = batch / 'site/prompt_translations'
+    validation = read(cache / 'validation.json')
+    if not validation['passed'] or not validation['all_displayed_prompts_translated']:
+        raise ValueError('Complete prompt translations required')
+    catalog = read(cache / 'prompts.json')
+    before = dict(line.split('  ', 1)[::-1] for line in (destination / 'SHA256SUMS').read_text('utf8').splitlines())
+    if sha(destination / 'gt.jsonl') != read(destination / 'manifest.json')['gt_sha256']:
+        raise ValueError('Published GT changed')
+    prompts, _, occurrences = inventory(destination / 'site')
+    if set(prompts) != set(catalog['prompts']) or occurrences != validation['prompt_occurrences']:
+        raise ValueError('Published prompts do not match translated inputs')
+    modified = {'README.md', 'cost_summary.html', 'publication_validation.json'}
+    modified.update(p.relative_to(destination).as_posix() for p in (destination / 'site').glob('*.html'))
+    target_cache = destination / 'site/prompt_translations'
+    for source in sorted(cache.rglob('*')):
+        if not source.is_file() or source.suffix not in ('.json', '.txt'):
+            continue
+        if SECRET.search(source.read_text(encoding='utf-8-sig')):
+            raise ValueError('Potential credential in ' + str(source))
+        target = target_cache / source.relative_to(cache)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, target)
+        modified.add(target.relative_to(destination).as_posix())
+    if apply(destination / 'site', catalog) != occurrences:
+        raise ValueError('Incomplete translated prompt display')
+    readme = destination / 'README.md'
+    marker = '## Prompt 中文译文'
+    body = readme.read_text('utf8').split(marker, 1)[0].rstrip()
+    body += ('\n\n' + marker + '\n\n'
+        f'20 条视频的 {occurrences} 处 Prompt 展示已补齐中文译文，共 {validation["unique_prompts"]} 份不同请求。'
+        '在各阶段的“请求与 Prompt”中展开对应请求，再查看“Prompt · 中文译文”；英文原文同时保留。'
+        '译文覆盖完整任务说明、输入描述和输出约束，JSON 字段、状态值、ID 与数字保留。\n\n'
+        '本次仅更新展示，英文 GT 和原始生成记录未变。追加翻译模型：'
+        + '、'.join(validation.get('translation_models', ['qwen-flash'])) + '，按量费用估算 '
+        f'¥{validation["new_api_spend_cny"]:.6f}；[完整性与费用记录](site/prompt_translations/validation.json)'
+        '及翻译请求、响应保存在 `site/prompt_translations/`。\n')
+    readme.write_bytes(body.encode('utf8'))
+    cost_page = destination / 'cost_summary.html'
+    body = cost_page.read_text('utf8')
+    note = ('<p id="prompt-translation-cost">追加 Prompt 中文翻译：'
+            + escape('、'.join(validation.get('translation_models', ['qwen-flash'])))
+            + f'，估算 ¥{validation["new_api_spend_cny"]:.6f}。'
+            '此费用另计，原始管道费用表保持本轮生成时的记录。'
+            '<a href="site/prompt_translations/cost.json">翻译用量明细</a></p>')
+    body = re.sub(r'<p id="prompt-translation-cost">.*?</p>', '', body, flags=re.S)
+    cost_page.write_bytes(body.replace('</html>', note + '</html>').encode('utf8'))
+    hashes = {p.relative_to(destination).as_posix(): sha(p) for p in sorted(destination.rglob('*'))
+              if p.is_file() and p.name != 'SHA256SUMS'}
+    if any(hashes.get(name) != value for name, value in before.items() if name not in modified):
+        raise ValueError('Non-display artifact changed during prompt publication')
+    publication = read(destination / 'publication_validation.json')
+    publication['prompt_translation_update'] = {**validation, 'gt_and_original_traces_unchanged': True,
+                                               'published_prompt_occurrences': occurrences}
+    write(destination / 'publication_validation.json', publication)
+    hashes['publication_validation.json'] = sha(destination / 'publication_validation.json')
+    (destination / 'SHA256SUMS').write_bytes(''.join(hashes[p] + '  ' + p + '\n' for p in sorted(hashes)).encode('utf8'))
+    print(json.dumps({'prompt_translation_update': 'complete', 'occurrences': occurrences,
+                      'gt_sha256': hashes['gt.jsonl'], 'new_api_spend_cny': validation['new_api_spend_cny']}))
+
+
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--batch', type=Path, required=True)
     p.add_argument('--out', type=Path, required=True)
+    p.add_argument('--refresh-prompts', action='store_true', help='Update only published prompt translations and display metadata')
     a = p.parse_args()
-    export(a.batch, a.out)
+    if a.refresh_prompts:
+        refresh_prompt_translations(a.batch, a.out)
+    else:
+        export(a.batch, a.out)

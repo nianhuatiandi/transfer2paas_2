@@ -56,3 +56,9 @@ reference = gt["HD70_0001"]["caption_en"]
 个别成稿出现 JSON 缺少闭合符号或详情段缺少事件 ID 时，只对成稿步骤执行一次相同输入重试；原始失败版本和请求保留在 `trace/execution_runs/fusion_format_retry_01/`，视觉、音频和复核结果复用。中文翻译的两处 JSON 缺失引号仅在解析副本中补齐，未改译文，原始响应及恢复记录均保留。
 
 复现运行配置、原视频来源和视频权利说明见 [HD70 数据集](../motion_life_hd70_20261203/README.md) 与 [管道代码](../../../code/README.md)。
+
+## Prompt 中文译文
+
+20 条视频的 691 处 Prompt 展示已补齐中文译文，共 404 份不同请求。在各阶段的“请求与 Prompt”中展开对应请求，再查看“Prompt · 中文译文”；英文原文同时保留。译文覆盖完整任务说明、输入描述和输出约束，JSON 字段、状态值、ID 与数字保留。
+
+本次仅更新展示，英文 GT 和原始生成记录未变。追加翻译模型：qwen-flash、qwen3.8-omni-flash，按量费用估算 ¥2.004657；[完整性与费用记录](site/prompt_translations/validation.json)及翻译请求、响应保存在 `site/prompt_translations/`。

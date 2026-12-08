@@ -214,7 +214,7 @@ def disclose(label, text):
     return f'<details><summary>{escape(label)}</summary><pre>{escape(text)}</pre></details>'
 
 
-def request_details(paths, root, title='请求与 Prompt'):
+def request_details(paths, root, title='请求与 Prompt', prompt_translations=None):
     parts = []
     for path in paths:
         request = path.parent
@@ -227,7 +227,16 @@ def request_details(paths, root, title='请求与 Prompt'):
         if metadata.get('status'):
             label += ' · ' + metadata['status']
         result = slurp(request / 'response.txt') or slurp(request / 'response.partial.txt')
-        content = disclose('Prompt', slurp(path))
+        prompt = slurp(path)
+        content = disclose('Prompt · 英文原文', prompt)
+        if prompt_translations:
+            from translate_report_prompts import digest
+            translated = prompt_translations.get(digest(prompt))
+            if translated:
+                if translated['english_sha256'] != digest(prompt) or translated['chinese_sha256'] != digest(translated['zh']):
+                    raise ValueError('Prompt translation cache changed')
+                content += ('<details class="prompt-zh"><summary>Prompt · 中文译文</summary><pre>'
+                            + escape(translated['zh']) + '</pre></details>')
         if result:
             content += disclose('模型原始输出', result)
         if metadata.get('error'):
@@ -236,7 +245,7 @@ def request_details(paths, root, title='请求与 Prompt'):
     return f'<details><summary>{escape(title)}（{len(parts)}）</summary>{"".join(parts)}</details>' if parts else ''
 
 
-def render_window(folder, window, result, report, multiple):
+def render_window(folder, window, result, report, multiple, prompt_translations=None):
     offset = f"原视频 {window['start']:.3f}–{window['end']:.3f} 秒"
     body = f'<section class="window" id="{window["id"]}"><h2>{window["id"]} <small>{offset}</small></h2>'
     if result is None:
@@ -312,9 +321,11 @@ def render_window(folder, window, result, report, multiple):
             recovery = slurp(folder / 'av_event_review_recovery' / 'coverage_audit.json')
             if recovery:
                 body += disclose('复审补跑记录', recovery)
-        body += request_details(stage_requests(folder, stage), folder) + '</details>'
+        body += request_details(stage_requests(folder, stage), folder,
+                                prompt_translations=prompt_translations) + '</details>'
     translation_root = report / 'translations' / folder.parent.name / folder.name
-    body += request_details(sorted(translation_root.rglob('prompt.txt')), translation_root, '翻译请求与 Prompt')
+    body += request_details(sorted(translation_root.rglob('prompt.txt')), translation_root, '翻译请求与 Prompt',
+                            prompt_translations=prompt_translations)
     status = read_json(folder / 'status.json')
     if not status['fusion_format_passed'] or not status['av_alignment_passed']:
         body += '<p class="warning">此窗口存在成稿格式或音画对齐问题，详情见联合成稿的检查记录。</p>'
@@ -345,6 +356,8 @@ def source_poster(video, image):
 
 
 def build(batch, report, jobs):
+    prompt_catalog = report / 'prompt_translations/prompts.json'
+    prompt_translations = read_json(prompt_catalog)['prompts'] if prompt_catalog.is_file() else {}
     cases = read_json(batch / 'cases.json')['cases']
     plans = {case['case_id']: read_json(batch / case['case_id'] / 'window_plan.json')
              for case in cases if (batch / case['case_id'] / 'window_plan.json').exists()}
@@ -360,6 +373,9 @@ def build(batch, report, jobs):
 
     main = report / 'index.html'
     home = '<header><h1>HD70 音画标注</h1><p class="quiet">选择视频，查看阶段输出、英文原文和可展开的请求 Prompt。</p></header>'
+    if prompt_translations:
+        from translate_report_prompts import NOTICE
+        home += NOTICE
     experiment = read_json(batch / 'dataset_experiment.json') if (batch / 'dataset_experiment.json').is_file() else {}
     if experiment.get('visual_dispute_model'):
         grouped_input=('上传无声视频，API fps=10' if experiment.get('visual_dispute_input')=='native_silent_video'
@@ -390,6 +406,8 @@ def build(batch, report, jobs):
         home += f'<a class="card" href="{page.name}">{image}<strong>{cid}</strong><br>{escape(name)}<br><small>{complete}/{len(windows)} 个窗口</small>{warning}</a>'
         body = f'<header><a href="index.html">全部视频</a><h1>{cid} · {escape(name)}</h1>'
         body += f'<p class="quiet">{complete}/{len(windows)} 个窗口 · 中文展示译自英文阶段输出 · {TRANSLATOR}</p></header>'
+        if prompt_translations:
+            body += NOTICE
         body += warning
         poster_attribute = f' poster="{local_link(poster, page)}"' if poster.is_file() else ''
         body += f'<video controls preload="metadata"{poster_attribute} src="{local_link(Path(case["video"]), page)}"></video>'
@@ -397,7 +415,8 @@ def build(batch, report, jobs):
         body += f'<a href="{local_link(case_dir / "caption_en.txt", page)}">英文全文</a></nav>'
         for window in windows:
             folder = case_dir / window['id']
-            body += render_window(folder, window, translated.get(folder), report, len(windows) > 1)
+            body += render_window(folder, window, translated.get(folder), report, len(windows) > 1,
+                                  prompt_translations=prompt_translations)
         write_page(page, f'{cid} · {name}', body)
     write_page(main, 'HD70 音画标注', home + '</div>')
     usage = []
