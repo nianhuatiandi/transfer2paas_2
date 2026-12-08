@@ -7,6 +7,7 @@
 | 内容 | 入口 |
 | --- | --- |
 | 当前 Qwen 音视频 Caption 管道 | [代码、prompt、安装与运行说明](code/README.md) |
+| 2026-12-08：Flash 两次视觉，10 秒窗口视频复核 | [当前运行入口](code/evaluation/run_final_pipeline.py) · [Flash 配置](code/config/visual_flash.json) · [当前发布清单](code/config/flash_video_review_release.json) |
 | 2026-12-07：最终管线，两次视觉与整段音频波形候选 | [固定流程入口](code/evaluation/run_final_pipeline.py) · [分阶段网页](code/evaluation/build_final_report.py) · [发布配置](code/config/final_pipeline_release.json) |
 | 2026-12-04：10 FPS 三阶段与并发批量标注 | [批量入口、断点续跑与预计剩余时间](code/evaluation/run_batch.py) · [HD70清单](code/config/hd70.json) |
 | 40 条运动音视频与四模型 2 / 5 / 10 FPS 对照 | [视频、480 条标注、来源清单和并排浏览页](av_caption_benchmark/data/motion_av_40_20261203/README.md) |

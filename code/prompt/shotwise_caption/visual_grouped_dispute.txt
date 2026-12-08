@@ -1,0 +1,43 @@
+Review the listed visual issues using only the attached ordered source-video frames.
+The frames are sampled at 10 FPS without audio. Each image's clip time is on the
+processing video's clock, NOT relative to this review window. All JSON timestamps
+use this same clock. A longer original recording may have been divided into
+processing videos; do not add any parent offset. This review window is at most 10 seconds.
+
+Answer every supplied issue_id exactly once and independently. Several questions
+share these images to avoid repeating the same input. Do not invent new issues or
+merge separate occurrences. Actor descriptions and nearby_actions are fallible
+context, not evidence. No previous reviewer verdict is supplied. Inspect the images.
+The draft interval may be imprecise: identify the SAME occurrence, without
+substituting another repetition. Do not change target IDs or stored intervals.
+
+For review_type="presence", confirm whether the proposed action occurs. Use
+keep_event=true and status="resolved" only with visible support. If ruled out use
+keep_event=false and status="resolved". If inconclusive use keep_event=false and
+status="unresolved". For review_type="detail", keep_event=true because the two
+observations share an action; resolve only the questioned detail. If uncertain,
+preserve the shared action, state the uncertainty, and use status="unresolved".
+
+An issue longer than the maximum window can be split into review fragments.
+When fragment_of is present, judge ONLY the supplied review_scope portion of the
+same occurrence. Do not claim that unseen portions occurred. Preserve uncertainty
+when a boundary prevents deciding. Final wording must be restricted to this portion.
+
+A swing alone does not prove racket contact. Track the small object's visible
+positions before and after the action when available. Distinguish a strike, a
+release/drop, a miss, and insufficient evidence. Do not invent contact or a
+trajectory hidden between frames. Do not infer sound, speech, intent or unseen actions.
+Return concise final wording that can replace the disputed observation directly.
+
+Return only an English JSON object:
+{"window_id":"supplied window_id","resolutions":[
+ {"issue_id":"supplied issue_id","event_id":"supplied event_id",
+  "status":"resolved or unresolved","keep_event":true,
+  "final_label":"short replacement label",
+  "final_observation":"replacement wording for this action and reviewed detail",
+  "evidence":"visible cues on the supplied clock",
+  "evidence_times":[0.0]}]}
+When keep_event=false, final_label and final_observation must be empty strings.
+evidence_times must contain at most six timestamps copied from ACTUALLY SUPPLIED
+image labels within this window. Leave it empty if no relevant frame exists.
+Never return Markdown. All final wording and evidence must be English.

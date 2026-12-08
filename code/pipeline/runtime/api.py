@@ -59,13 +59,18 @@ def save_request(stage_dir, descriptor, prompt):
 
 
 def make_payload(prompt, media, provider):
+    openai = provider.get('api_style') == 'openai_chat'
     parts = []
     for item in media:
+        if openai and item['kind'] != 'image':
+            raise ValueError('This OpenAI adapter accepts timestamped images, not native video/audio')
         if file_hash(item["path"]) != item["sha256"]:
             raise ValueError("Input attachment changed: " + str(item["path"]))
         encoded = base64.b64encode(Path(item["path"]).read_bytes()).decode("ascii")
         if item["kind"] == "image":
             image_url = {"url": "data:image/jpeg;base64," + encoded}
+            if openai:
+                image_url['detail'] = provider.get('image_detail', 'high')
             parts += [{"type": "text", "text": f"Source frame {item['index']}, clip time {item['time']:.6f} s, logical shot {item['shot_id']}."},
                       {"type": "image_url", "image_url": image_url}]
         elif item["kind"]=="video":
@@ -78,6 +83,9 @@ def make_payload(prompt, media, provider):
     payload = {"model": provider["model"], "messages": [{"role": "user", "content": parts}],
                "modalities": ["text"], "max_tokens": provider["max_tokens"], "stream": True,
                "stream_options": {"include_usage": True}, **provider.get("extra_body", {})}
+    if openai:
+        payload.pop('modalities')
+        payload['max_completion_tokens'] = payload.pop('max_tokens')
     body = json.dumps(payload, ensure_ascii=False, allow_nan=False).encode("utf-8")
     if len(body) > provider.get("max_request_bytes", 80 * 1024 * 1024):
         raise ValueError(f"Request is {len(body)} bytes, above configured cap; reduce window/frame size explicitly")
@@ -139,6 +147,8 @@ def _execute_once(stage_dir, descriptor, prompt, media, provider, get_key, valid
                         raise RuntimeError(json.dumps(chunk["error"]))
                     if chunk.get("id"):
                         meta["response_id"] = chunk["id"]
+                    if chunk.get('model'):
+                        meta['returned_model'] = chunk['model']
                     if chunk.get("usage"):
                         meta["usage"] = chunk["usage"]
                     for choice in chunk.get("choices", []):

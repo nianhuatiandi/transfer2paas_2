@@ -2,6 +2,8 @@
 from pathlib import Path
 import hashlib
 import json
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'pipeline'))
 
 OUT=None
 def read(p,d=None):return json.loads(p.read_text('utf-8-sig')) if p.exists() else d
@@ -12,6 +14,7 @@ def main(out):
     global OUT
     OUT=Path(out).resolve()
     english_only=read(OUT/'dataset_experiment.json',{}).get('caption_language')=='en'
+    protocol=read(OUT/'dataset_experiment.json',{})
     cases=read(OUT/'cases.json')['cases'];errors=[];checks=[];rows=[];unique={};unmetered=[]
     for case in cases:
         folder=OUT/case['case_id'];plan=read(folder/'window_plan.json');state=read(folder/'dataset_case_status.json',{})
@@ -31,7 +34,8 @@ def main(out):
             for p in [*sub.glob('C*/**/inventory/attempt*/request.json'),sub/'fusion/request.json']:
                 if not p.exists():continue
                 request=read(p);attachments=request.get('attachments',[])
-                if request['inference']['model']!='qwen3.8-omni-flash':errors.append(str(p.relative_to(OUT))+': wrong model')
+                expected=protocol.get('fusion_model','qwen3.8-omni-flash') if 'fusion' in p.parts else protocol.get('visual_observation_model','qwen3.8-omni-flash')
+                if request['inference']['model']!=expected:errors.append(str(p.relative_to(OUT))+': wrong model')
                 if len(attachments)!=1 or attachments[0].get('kind')!='video' or attachments[0].get('fps')!=10:errors.append(str(p.relative_to(OUT))+': video/fps mismatch')
                 if 'fusion' in p.parts:fusion_requests+=1
                 else:visual_requests+=1
@@ -52,7 +56,11 @@ def main(out):
     for m in unique.values():
         u=m['usage'];a=u.get('prompt_tokens',0);b=u.get('completion_tokens',0);d=u.get('prompt_tokens_details') or {};cached=d.get('cached_tokens',0)
         pt+=a;ot+=b;vt+=d.get('video_tokens',0);cost+=((a-cached)*.8+cached*.1+b*2.7)/1e6
-    usage={'new_api_responses_with_usage':len(unique),'input_tokens':pt,'video_tokens':vt,'output_tokens':ot,'estimated_cny':cost,'rates_cny_per_million':{'input':.8,'cached_input':.1,'output':2.7},'historical_rates_not_invoice':True,'unmetered_failed_metadata':unmetered,'responses':unique}
+    from runtime.billing import cost_report
+    billing=cost_report(OUT);cost=billing['new_api_spend_cny']
+    usage={'new_api_responses_with_usage':len(unique),'input_tokens':pt,'video_tokens':vt,'output_tokens':ot,'estimated_cny':cost,
+           'token_plan_payg_equivalent_cny':billing['token_plan_payg_equivalent_cny'],
+           'token_plan_actual_credits':None,'billing_details':'cost.json','historical_rates_not_invoice':True,'unmetered_failed_metadata':unmetered,'responses':unique}
     write(OUT/'usage_summary.json',usage)
     with (OUT/'captions.jsonl').open('w',encoding='utf8') as f:
         for row in rows:f.write(json.dumps(row,ensure_ascii=False)+'\n')

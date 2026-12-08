@@ -3,11 +3,12 @@
 from concurrent.futures import ThreadPoolExecutor
 import copy
 import json
+import os
 from pathlib import Path
 
 import av
 
-from runtime import annotations
+from runtime import annotations, visual_reviewer, visual_profile, grouped_visual_review
 from runtime.api import describe_request, execute
 from runtime.config import PROMPTS
 from runtime.io_utils import file_hash, object_hash, parse_completed_model_json, read_json, write_json
@@ -157,6 +158,9 @@ def review_dispute(folder, video, event, dispute, events, duration, provider, ke
             'nearby_actions': narrative_rows(nearby)}
     prompt = DISPUTE_PROMPT.read_text(encoding='utf-8') + '\nSOURCE OBSERVATIONS:\n' + json.dumps(task, ensure_ascii=False)
     media = [reference('video', excerpt, fps=10), *detail_frames(video, folder, dispute, start, end)]
+    if visual_reviewer.provider() is not None:
+        prompt, media, provider = visual_reviewer.adapt(folder, excerpt, media[1:], task, prompt)
+        key = os.environ[provider['api_key_env']]
     descriptor = describe_request('visual_dispute', prompt, media, provider, {'input_sha256': object_hash(task)})
 
     def validate(value):
@@ -214,6 +218,9 @@ def recover_vote_serialization(folder, descriptor, validate):
 def vote_and_resolve(out, video, duration, observations, provider, key):
     if len(observations) != VISUAL_RUNS:
         raise ValueError('Visual voting needs two complete observations.')
+    if visual_profile.provider():
+        provider=visual_profile.provider()
+        key=os.environ[provider['api_key_env']]
     trials = []
     for index, observation in enumerate(observations, 1):
         people, visual = annotations.source_events(observation)
@@ -244,7 +251,10 @@ def vote_and_resolve(out, video, duration, observations, provider, key):
             pending.append((event, dispute, folder / 'disputes' / f'{event["id"]}_{index:02}'))
 
     resolutions = []
-    if pending:
+    if pending and visual_profile.provider():
+        resolutions=grouped_visual_review.review(folder,video,events,pending,duration,
+                                                 visual_profile.provider(),key,narrative_rows)
+    elif pending:
         with ThreadPoolExecutor(max_workers=min(4, len(pending))) as pool:
             resolutions = list(pool.map(lambda item: review_dispute(item[2], video, item[0], item[1], events,
                                                                      duration, vote_provider, key), pending))
@@ -262,6 +272,8 @@ def vote_and_resolve(out, video, duration, observations, provider, key):
     excluded = {resolution['event_id'] for resolution in resolutions if not resolution['keep_event']}
     final_events = [event for event in final_events if event['id'] not in excluded]
     write_json(folder / 'adjudication.json', {'visual_runs':VISUAL_RUNS, 'padding_seconds': PADDING_SECONDS,
+                                             'review_mode':'grouped_10s' if visual_profile.provider() else 'individual_padded',
+                                             'review_model':provider['model'] if visual_profile.provider() else (visual_reviewer.provider() or provider)['model'],
                                              'reviewed_count': len(resolutions), 'excluded_event_ids': sorted(excluded),
                                              'resolutions': resolutions})
     return cast, {'events': final_events, 'concurrent_pairs': [], 'uncertainties': [row['final_observation'] for row in resolutions

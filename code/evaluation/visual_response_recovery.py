@@ -4,10 +4,16 @@ The observation prompts, media and adjudication policy are unchanged. Original
 failed responses are retained, and schema-only retries have their own paths.
 """
 import json
+import base64
+import io
+import math
 import os
 import re
 import shutil
+import threading
+import time
 import traceback
+from PIL import Image
 
 import run_batch
 import visual_vote
@@ -17,9 +23,31 @@ execute = visual_vote.execute
 review_dispute = visual_vote.review_dispute
 one = run_batch.one
 post = run_batch.ORIGINAL_POST
+OPENAI_LOCK = threading.Lock()
+OPENAI_NEXT_START = 0.0
 
 
 def send_with_long_upload(*args, **kwargs):
+    global OPENAI_NEXT_START
+    # Smooth image-heavy requests below the account's 1M TPM limit. This is
+    # dispatch pacing only; it does not alter prompts, media or inference settings.
+    url = args[0] if args else kwargs.get('url', '')
+    if str(url).startswith('https://api.openai.com/'):
+        content = kwargs.get('data', b'')
+        estimated = 200000
+        if isinstance(content, bytes):
+            count = content.count(b'"type": "image_url"')
+            first = re.search(rb'data:image/jpeg;base64,([A-Za-z0-9+/=]+)', content)
+            if first and count:
+                with Image.open(io.BytesIO(base64.b64decode(first[1]))) as image:
+                    patches = min(2500, math.ceil(image.width / 32) * math.ceil(image.height / 32))
+                estimated = count * (patches * 1.25 + 10) + 13300
+        spacing = max(float(os.getenv('OPENAI_REVIEW_MIN_INTERVAL', '0')), estimated * 60 / 850000)
+        with OPENAI_LOCK:
+            delay = max(0., OPENAI_NEXT_START - time.monotonic())
+            if delay and run_batch.STOP.wait(delay):
+                raise RuntimeError('Batch checkpoint stop requested')
+            OPENAI_NEXT_START = time.monotonic() + spacing
     content = kwargs.get('data')
     timeout = kwargs.get('timeout')
     if isinstance(content, bytes) and len(content) >= 1024 * 1024 and isinstance(timeout, tuple):
@@ -78,10 +106,58 @@ def review_with_attempt_path(folder, *args, **kwargs):
     corrected = folder / 'retry_once' / 'explicit_target' / 'metadata.json'
     if corrected.is_file() and read_json(corrected).get('status') == 'complete':
         resolution['response_path'] = corrected.with_name('response.txt').relative_to(folder.parent).as_posix()
+    reply_folder = (folder.parent / resolution['response_path']).parent
+    accepted = reply_folder / 'accepted_transport_attempt.json'
+    if accepted.is_file():
+        resolution['response_path'] = (reply_folder / read_json(accepted)['relative_path'] / 'response.txt').relative_to(folder.parent).as_posix()
     return resolution
 
 
+def execute_rate_limited(folder, descriptor, prompt, media, provider, get_key, validate):
+    """Keep rejected requests; replay the identical request after a rate-limit wait."""
+    # The inherited Qwen guard was 80 MiB. OpenAI documents 512 MB total image
+    # payloads. Raise only the local transport guard; keep every original byte,
+    # frame, timestamp and inference parameter. This is outside the signature.
+    provider = {**provider, 'max_request_bytes': 512_000_000}
+    write_json(folder / 'transport_budget.json', {'max_request_bytes': 512_000_000,
+               'source': 'https://developers.openai.com/api/docs/guides/images-vision',
+               'frames_resized_or_reencoded': False, 'inference_signature': descriptor['signature']})
+    for attempt in range(9):
+        target = folder if attempt == 0 else folder / f'rate_retry_{attempt:02}'
+        metadata = target / 'metadata.json'
+        prior = read_json(metadata) if metadata.is_file() else {}
+        if (not prior.get('api_call_made') and 'above configured cap' in prior.get('error', '')
+                and not (target / 'preflight_failure.json').exists()):
+            write_json(target / 'preflight_failure.json', prior)
+        if prior.get('signature') not in (None, descriptor['signature']):
+            raise ValueError('Transport retry signature changed')
+        rejected = prior.get('http_status') == 429 and 'rate_limit_exceeded' in prior.get('error', '')
+        if not rejected:
+            try:
+                result = execute(target, descriptor, prompt, media, provider, get_key, validate)
+                if attempt:
+                    write_json(folder / 'accepted_transport_attempt.json', {'relative_path': target.name,
+                               'same_signature': descriptor['signature'], 'reason': 'HTTP 429 rate limit'})
+                return result
+            except RuntimeError:
+                prior = read_json(metadata) if metadata.is_file() else {}
+                if prior.get('http_status') != 429 or 'rate_limit_exceeded' not in prior.get('error', ''):
+                    raise
+        next_path = folder / f'rate_retry_{attempt + 1:02}' / 'metadata.json'
+        if next_path.is_file():
+            continue
+        match = re.search(r'try again in ([0-9.]+)(ms|s)', prior.get('error', ''), re.I)
+        delay = float(match[1]) * (.001 if match[2] == 'ms' else 1) if match else 30
+        delay = max(15, delay + 2)
+        print(f'OpenAI rate limit: {folder.name}, waiting {delay:.1f}s before identical retry', flush=True)
+        if run_batch.STOP.wait(delay):
+            raise RuntimeError('Batch checkpoint stop requested')
+    raise RuntimeError('OpenAI rate limit retry budget exhausted')
+
+
 def retry_invalid_vote(folder, descriptor, prompt, media, provider, get_key, validate):
+    if descriptor['stage'] == 'visual_dispute' and provider.get('api_style') == 'openai_chat':
+        return execute_rate_limited(folder, descriptor, prompt, media, provider, get_key, validate)
     preserve_failed_upload(folder, descriptor)
     if descriptor['stage'] == 'visual_dispute':
         recover_dispute_id(folder, descriptor, prompt, validate)

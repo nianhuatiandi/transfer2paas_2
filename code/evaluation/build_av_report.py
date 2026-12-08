@@ -26,8 +26,9 @@ PROVIDER = {**CFG, 'model': TRANSLATOR, 'max_tokens': 16384, 'max_json_string_ch
             'extra_body': {'enable_thinking': False, 'temperature': 0.1}}
 ANCHORS = re.compile(r'(?<![0-9])[0-9]{1,2}:[0-9]{2}\.[0-9]{3}(?![0-9])|'
                      r'(?<![A-Za-z0-9_])(?:W[0-9]{3}_)?(?:NA|N|V|A)[0-9]{3,4}(?![A-Za-z0-9_])')
-STAGES = ('visual', 'audio', 'review', 'fusion')
-STAGE_TITLES = {'visual': '视觉观察', 'audio': '音频观察', 'review': '逐条音画复审', 'fusion': '联合成稿'}
+STAGES = ('trial_1','trial_2','disputes','visual', 'audio', 'review', 'fusion')
+STAGE_TITLES = {'trial_1':'视觉独立观察 1','trial_2':'视觉独立观察 2','disputes':'视觉争议复核',
+                'visual': '匹配与复核后的视觉结果', 'audio': '音频观察', 'review': '逐条音画复审', 'fusion': '联合成稿'}
 ASSOCIATION = {'action_linked': '关联具体动作', 'scene_context': '场景声音',
                'standalone': '独立声音', 'unresolved': '关系未确定'}
 
@@ -87,6 +88,20 @@ def translated_entries(folder, window, multiple):
             identifier = f'{stage}_{len(sections[stage]):03}'
             entries[identifier] = content
             sections[stage].append((identifier, label))
+
+    for trial in (1,2):
+        for path in sorted(folder.glob(f'C*/visual_votes/trial_{trial:02}/try_01/visual_result.json')):
+            group=path.parents[3]
+            segment=read_json(group/'segment.json')
+            for event in read_json(path)['events']:
+                label=f'{group.name} · '+heading(event)+f'（片段内时间；片段起点 {segment["start"]:.3f}s）'
+                add(f'trial_{trial}',label,'\n'.join(dict.fromkeys(event.get(f,'') for f in ('actor','brief','detail'))))
+    adjudication=folder/'visual_vote/adjudication.json'
+    if adjudication.exists():
+        for row in read_json(adjudication)['resolutions']:
+            disposition='保留' if row['keep_event'] else '未纳入成稿'
+            add('disputes',f'{row["event_id"]} · {row["review_type"]} · {row["status"]} · {disposition}',
+                row['dispute']['question']+'\n'+row.get('final_observation','')+'\n'+row['evidence'])
 
     for event in visual:
         text = '\n'.join(dict.fromkeys(event.get(field, '') for field in ('actor', 'brief', 'detail'))).strip()
@@ -188,6 +203,8 @@ def stage_requests(folder, stage):
               'audio': lambda path: 'audio_legacy' in path.parts,
               'review': lambda path: 'av_event_review' in path.parts,
               'fusion': lambda path: 'fusion' in path.parts}
+    tokens.update(trial_1=lambda p:'trial_01' in p.parts,trial_2=lambda p:'trial_02' in p.parts,
+                  disputes=lambda p:'grouped_reviews' in p.parts or 'disputes' in p.parts)
     return [path for path in sorted(folder.rglob('prompt.txt'))
             if 'implementation_snapshot' not in path.relative_to(folder).parts
             and tokens[stage](path.relative_to(folder))]
@@ -203,6 +220,10 @@ def request_details(paths, root, title='请求与 Prompt'):
         request = path.parent
         metadata = read_json(request / 'metadata.json') if (request / 'metadata.json').exists() else {}
         label = request.relative_to(root).as_posix()
+        descriptor = read_json(request / 'request.json') if (request / 'request.json').is_file() else {}
+        model = metadata.get('returned_model') or descriptor.get('inference', {}).get('model')
+        if model:
+            label += ' · ' + model
         if metadata.get('status'):
             label += ' · ' + metadata['status']
         result = slurp(request / 'response.txt') or slurp(request / 'response.partial.txt')
@@ -249,7 +270,7 @@ def render_window(folder, window, result, report, multiple):
                 body += f'<div class="row"><strong>{escape(label)}</strong><p>{escape(translations[identifier])}</p></div>'
             if not sections[stage]:
                 body += '<p class="quiet">此窗口没有该阶段的事件记录。</p>'
-        for filename in raw_files[stage]:
+        for filename in raw_files.get(stage,()):
             body += disclose(f'原始输出 · {filename}', slurp(folder / filename))
         adjudication = folder / 'visual_vote' / 'adjudication.json'
         if stage == 'visual' and adjudication.is_file():
@@ -263,7 +284,29 @@ def render_window(folder, window, result, report, multiple):
                 disposition = '保留' if included else '未纳入成稿'
                 body += f'<div class="row"><strong>{escape(row["event_id"])} · {category} · {disposition} · {start:.3f}–{end:.3f} 秒</strong>'
                 body += f'<p>{escape(row["dispute"]["question"])}</p><p>{escape(row.get("final_observation") if included else row["evidence"])}</p>'
-                body += f'<a href="{local_link(excerpt, report / "index.html")}">查看复审片段</a></div>'
+                if row.get('grouped_windows'):
+                    for grouped in row['grouped_windows']:
+                        response=adjudication.parent/grouped['response_path']
+                        a,b=grouped['source_window_seconds']
+                        body += f'<p>{grouped["window_id"]} · {a:.3f}–{b:.3f} 秒 · '
+                        body += f'<a href="{local_link(response, report/"index.html")}">窗口原始裁决</a> · '
+                        video_manifest=response.parent/'video_manifest.json'
+                        if video_manifest.is_file():
+                            video_data=read_json(video_manifest)
+                            body += f'<a href="{local_link(Path(video_data["video_path"]), report/"index.html")}">10 FPS 复核视频</a> · '
+                            body += f'<a href="{local_link(video_manifest, report/"index.html")}">视频时间轴记录</a></p>'
+                        else:
+                            body += f'<a href="{local_link(response.parent/"frame_manifest.json", report/"index.html")}">10 FPS 输入帧清单</a></p>'
+                    body += '</div>'
+                    continue
+                body += f'<a href="{local_link(excerpt, report / "index.html")}">查看复审片段</a>'
+                frame_manifest = excerpt.parent / 'frame_manifest.json'
+                if frame_manifest.is_file():
+                    frame_data = read_json(frame_manifest)
+                    body += ('<p>' + escape(frame_data['model']) + f' · {frame_data["context_fps"]} FPS · '
+                             + f'{frame_data["context_count"]} 张连续帧 + {frame_data["detail_count"]} 张重点帧 · '
+                             + f'<a href="{local_link(frame_manifest, report / "index.html")}">采样记录</a></p>')
+                body += '</div>'
             body += '</details>'
         if stage == 'review':
             recovery = slurp(folder / 'av_event_review_recovery' / 'coverage_audit.json')
@@ -317,6 +360,16 @@ def build(batch, report, jobs):
 
     main = report / 'index.html'
     home = '<header><h1>HD70 音画标注</h1><p class="quiet">选择视频，查看阶段输出、英文原文和可展开的请求 Prompt。</p></header>'
+    experiment = read_json(batch / 'dataset_experiment.json') if (batch / 'dataset_experiment.json').is_file() else {}
+    if experiment.get('visual_dispute_model'):
+        grouped_input=('上传无声视频，API fps=10' if experiment.get('visual_dispute_input')=='native_silent_video'
+                       else '按 10 FPS 传帧')
+        policy=(f'每个窗口最多 10 秒，{grouped_input}，同窗争议逐条裁决。' if experiment.get('visual_review_mode')=='grouped_10s'
+                else '争议前后各 3 秒，10 FPS 连续帧。')
+        home += ('<p>视觉观察：<b>'+escape(experiment.get('visual_observation_model','qwen3.8-omni-flash'))
+                 + '</b>，无声视频、API 10 FPS、独立观察两次。视觉争议复核：<b>' + escape(experiment['visual_dispute_model'])
+                 + '</b>；'+policy+'音画联合复核及联合成稿：Qwen（含原声）。'
+                 + '页面翻译：qwen-flash。</p><p><a href="../cost_summary.html">费用与复核统计</a></p>')
     home += '<nav><a href="' + local_link(batch / 'batch_summary.json', main) + '">批次汇总</a>'
     home += '<a href="' + local_link(batch / 'validation.json', main) + '">完整性检查</a></nav><div class="layout">'
     for case in cases:
@@ -329,9 +382,15 @@ def build(batch, report, jobs):
         source_poster(Path(case['video']), poster)
         image = f'<img src="{local_link(poster, main)}" alt="" loading="lazy">' if poster.is_file() else ''
         complete = sum((case_dir / window['id']) in translated for window in windows)
-        home += f'<a class="card" href="{page.name}">{image}<strong>{cid}</strong><br>{escape(name)}<br><small>{complete}/{len(windows)} 个窗口</small></a>'
+        alignment_failed=[window['id'] for window in windows
+                          if (case_dir/window['id']) in translated and
+                          not read_json(case_dir/window['id']/'status.json')['av_alignment_passed']]
+        warning=(f'<p class="warning">音画一致性待核验：{escape("、".join(alignment_failed))}</p>'
+                 if alignment_failed else '')
+        home += f'<a class="card" href="{page.name}">{image}<strong>{cid}</strong><br>{escape(name)}<br><small>{complete}/{len(windows)} 个窗口</small>{warning}</a>'
         body = f'<header><a href="index.html">全部视频</a><h1>{cid} · {escape(name)}</h1>'
         body += f'<p class="quiet">{complete}/{len(windows)} 个窗口 · 中文展示译自英文阶段输出 · {TRANSLATOR}</p></header>'
+        body += warning
         poster_attribute = f' poster="{local_link(poster, page)}"' if poster.is_file() else ''
         body += f'<video controls preload="metadata"{poster_attribute} src="{local_link(Path(case["video"]), page)}"></video>'
         body += '<nav>' + ''.join(f'<a href="#{window["id"]}">{window["id"]}</a>' for window in windows)

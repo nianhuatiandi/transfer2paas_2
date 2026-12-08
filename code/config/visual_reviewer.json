@@ -1,0 +1,15 @@
+{
+  "base_url": "https://api.openai.com/v1",
+  "model": "gpt-6.1-sol",
+  "api_key_env": "OPENAI_API_KEY",
+  "api_style": "openai_chat",
+  "image_detail": "high",
+  "context_fps": 10,
+  "max_tokens": 8192,
+  "request_timeout_seconds": 300,
+  "connect_timeout_seconds": 120,
+  "max_request_bytes": 83886080,
+  "max_json_string_characters": 4096,
+  "transport": "requests",
+  "extra_body": {"reasoning_effort": "medium", "store": false}
+}

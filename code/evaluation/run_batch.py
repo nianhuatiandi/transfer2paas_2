@@ -22,6 +22,8 @@ from types import SimpleNamespace
 
 ROOT=Path(__file__).resolve().parents[2]
 OUT=None
+REUSE_OBSERVATIONS=None
+REVIEW_PROFILE={}
 sys.path.insert(0,str(ROOT/'code/pipeline'))
 spec=importlib.util.spec_from_file_location('frozen_dataset',ROOT/'code/evaluation/run_dataset.py')
 dataset=importlib.util.module_from_spec(spec);spec.loader.exec_module(dataset)
@@ -41,8 +43,11 @@ NETWORK_LOCK=threading.Lock()
 NETWORK_STATS={'active':0,'limit':6,'started':0}
 
 def clean(exc):
-    value=str(exc);key=os.getenv('QWEN_API_KEY','')
-    return value.replace(key,'[REDACTED]') if key else value
+    value=str(exc)
+    for name in ('QWEN_API_KEY', 'QWEN_FLASH_API_KEY', 'OPENAI_API_KEY'):
+        key=os.getenv(name,'')
+        if key:value=value.replace(key,'[REDACTED]')
+    return value
 
 def normalize(value,stage,length):
     obj,audit=ORIGINAL_NORMALIZE(value,stage,length)
@@ -123,7 +128,11 @@ def one(case,cases,prepare_only,review_av_english=False,visual_vote_review=False
     cid=case['case_id'];folder=OUT/cid
     if STOP.is_set():return
     print('START '+cid,flush=True)
-    try:plan=dataset.prepare_case(case,OUT)
+    try:
+        plan=dataset.prepare_case(case,OUT)
+        if REUSE_OBSERVATIONS:
+            from reuse_observations import seed
+            seed(REUSE_OBSERVATIONS, folder, plan)
     except Exception as exc:
         folder.mkdir(exist_ok=True);write_json(folder/'prepare_failure.json',{'error':clean(exc)})
         print('PREPARE FAILED '+cid+' '+clean(exc)[:200],flush=True);return
@@ -149,7 +158,7 @@ def one(case,cases,prepare_only,review_av_english=False,visual_vote_review=False
     print('FINISHED '+cid,flush=True)
 
 def main():
-    global NETWORK, OUT
+    global NETWORK, OUT, REUSE_OBSERVATIONS
     p=argparse.ArgumentParser(description='HD70: resume the frozen Qwen native 10 FPS three-stage pipeline with live progress and ETA.')
     p.add_argument('--manifest',type=Path,default=ROOT/'code/config/hd70.json')
     p.add_argument('--out',type=Path,default=ROOT/'output/test/hd70_native10')
@@ -160,12 +169,15 @@ def main():
     p.add_argument('--verbose',action='store_true',help='Show all stage logs in the terminal')
     p.add_argument('--prepare-only',action='store_true');p.add_argument('--report-only',action='store_true')
     p.add_argument('--check-only',action='store_true',help='Validate resume compatibility and print progress without API calls')
+    p.add_argument('--reuse-observations-from',type=Path,help='Reuse exact two-pass observations, whole audio and text matching, then rerun reviews/fusion')
     p.add_argument('--review-av-english',action='store_true',help='Review each audio event before English-only fusion')
     p.add_argument('--visual-vote-review',action='store_true',help='Run two visual passes and review unmatched actions and disputes individually')
     p.add_argument('--cases',nargs='*');a=p.parse_args()
     if min(a.jobs,a.api_concurrency,a.progress_every)<1:p.error('jobs, api-concurrency and progress-every must be positive')
     NETWORK=threading.BoundedSemaphore(a.api_concurrency);NETWORK_STATS['limit']=a.api_concurrency
     OUT=a.out.resolve();OUT.mkdir(parents=True,exist_ok=True)
+    REUSE_OBSERVATIONS=a.reuse_observations_from.resolve() if a.reuse_observations_from else None
+    if REUSE_OBSERVATIONS == OUT:p.error('Reuse source must differ from output directory')
     control=OUT/'batch_control';control.mkdir(exist_ok=True)
     with run_lock(control):run_locked(a)
 
@@ -211,6 +223,8 @@ def run_locked(a):
         protocol['model_stages'][0] = 'two_visual_observations_and_review'
         protocol.update(visual_vote_review=True, prompt_hashes=entry.active_prompt_hashes(a.review_av_english, True),
                         implementation_hashes=entry.implementation_hashes(a.review_av_english, True))
+    protocol.update(REVIEW_PROFILE)
+    protocol['observation_reuse_source'] = str(REUSE_OBSERVATIONS) if REUSE_OBSERVATIONS else None
     prior=OUT/'dataset_experiment.json'
     # Scheduling/logging changes do not invalidate model checkpoints. Model,
     # media/prompt policy, parser policy and frozen core hashes remain strict.

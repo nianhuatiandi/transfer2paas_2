@@ -23,7 +23,7 @@ from runtime.config import CFG, ACTIVE_PROMPTS
 from runtime.execution import run_lock
 from runtime.media import reference, wav_slice, inspect_source, detect_shots, ffmpeg_path, run_ffmpeg
 from runtime import media as prepare
-from runtime import annotations
+from runtime import annotations, visual_profile
 from runtime import audio_pipeline
 from runtime import av_alignment
 from runtime import robustness
@@ -42,6 +42,8 @@ def active_prompt_hashes(review_av_english=False, visual_vote_review=False):
         paths.append(REVIEW_PROMPT)
     if visual_vote_review:
         paths.extend((visual_vote.VOTE_PROMPT, visual_vote.DISPUTE_PROMPT))
+        if visual_profile.provider():
+            paths.append(visual_vote.grouped_visual_review.active_prompt(visual_profile.provider()))
     return {str(p.relative_to(ROOT)):file_hash(p) for p in paths}
 
 
@@ -52,6 +54,8 @@ def implementation_hashes(review_av_english=False, visual_vote_review=False):
         paths.append(Path(__file__).with_name('av_event_review.py'))
     if visual_vote_review:
         paths.append(Path(visual_vote.__file__))
+    if visual_profile.provider():
+        paths.append(visual_profile.CONFIG)
     return {str(p.relative_to(ROOT)):file_hash(p) for p in paths}
 
 
@@ -279,7 +283,8 @@ def single_json(folder, stage, prompt, refs, validator, reuse_root=None, length=
             updated={**old,'status':'complete','result_sha256':file_hash(dest/'result.json'),
                      'recovered_without_api_call':True,'original_validation_error':old.get('error')}
             updated.pop('error',None);write_json(meta_path,updated)
-    return execute(dest,descriptor,prompt,refs,provider,lambda:os.environ['QWEN_API_KEY'],normalized_validator)
+    return execute(dest,descriptor,prompt,refs,provider,
+                   lambda:os.environ[provider.get('api_key_env','QWEN_API_KEY')],normalized_validator)
 
 
 def discover_terms(video,out):
@@ -321,7 +326,8 @@ def observe_visual(group, folder, refs, candidate_terms, reuse_root=None, granul
         annotations.visual_check(obj,length,obj['people'])
     if len(refs)!=1 or refs[0].get('kind')!='video' or refs[0].get('fps')!=10:
         raise ValueError('Visual observation requires one native silent video with API fps=10')
-    final = single_json(folder,'inventory',common,refs,check,reuse_root,length=length)
+    final = single_json(folder,'inventory',common,refs,check,reuse_root,length=length,
+                        provider=visual_profile.provider())
     final['events'] = annotations.visual_check(final,length,final['people'])
     write_json(folder/'visual_result.json',final)
     print(group['id']+': visual complete, '+str(len(final['events']))+' events',flush=True)
@@ -420,6 +426,13 @@ def run(args):
         manifest['visual_vote_review'] = True
         visual_index = manifest['model_stages'].index('single_visual_per_clip')
         manifest['model_stages'][visual_index] = 'two_visual_observations_and_review'
+    if visual_profile.provider():
+        profile=visual_profile.provider()
+        manifest.update(visual_observation_model=profile['model'],visual_dispute_model=profile['model'],
+                        visual_review_enabled=True,visual_review_input=profile['review_input'],
+                        visual_review_max_seconds=profile['review_max_seconds'],
+                        visual_credentials_env=profile['api_key_env'],
+                        audio_av_fusion_model=CFG['model'])
     previous = out/'experiment.json'
     if previous.exists() and object_hash(read_json(previous))!=object_hash(manifest):
         raise ValueError('Experiment changed; use a fresh output directory')
