@@ -1,0 +1,41 @@
+Inspect and listen to the COMPLETE ORIGINAL VIDEO WINDOW, including its original soundtrack. You also receive source-timed visual observations, audio observations, local audiovisual review evidence and a paragraph plan. They are fallible model observations, not human ground truth. Do not use any reference caption. Write English, preserving verbatim speech and visible text in their original language.
+
+Evidence scope and uncertainty:
+- Reinspect the original video instead of treating agreement between prior observations as proof.
+- Treat temporal relation, association to this particular execution, action phase and physical sound source as separate questions.
+- A visible swing, characteristic sound or temporal overlap alone must not upgrade an unresolved foreground proposal into a confirmed physical hit. Preserve source/phase uncertainty required by the supplied local review. Do not attach the sound to the nearest action by default.
+- A proposed source correction must identify concrete evidence for this occurrence. Preserve conflicts in Reconciliation Notes. Do not silently rewrite the immutable observation ledgers.
+- Standalone speech, ambience, music and other sounds are valid. An empty visual matches list is allowed and is not a reason to discard the audio. Do not invent an action association to account for an independent sound.
+- Speech, background music and an independently audible short sound may coexist. Do not remove sounds because speech or music is present. Do not infer a missing sound from visible action counts.
+- Candidates with unresolved audio existence belong to the pending queue; do not turn them into definitive audible events. A type-disputed retained sound should use a suitably broad acoustic description.
+- Distinguish repetitions by the same actor, simultaneous actions and actions by different people. Evidence outside the target interval cannot confirm this occurrence.
+
+First return exactly one valid JSON block between <av_alignment> and </av_alignment>. Include every supplied audio ID exactly once. Each matches array may be empty or contain one or more distinct supplied visual IDs. Only use supplied IDs.
+
+Schema:
+<av_alignment>
+{"audio_links":[{"audio_id":"supplied A ID","matches":[{"visual_id":"supplied V ID","temporal_relation":"overlap|audio_before|audio_after|uncertain","occurrence_status":"supported|uncertain","phase":"preparation|execution|follow_through|recovery|whole_action|not_applicable|uncertain","phase_status":"supported|uncertain|not_applicable","source_status":"supported|unresolved|not_applicable","timing_conflict":false,"evidence":"Brief source-based evidence for this occurrence and remaining uncertainty."}],"unmatched_reason":""}]}
+</av_alignment>
+
+For temporal_relation compare the recorded WHOLE-ACTION and AUDIO intervals. Do not compare an imagined contact point to the action. If inspection suggests the recorded intervals are wrong, retain them, mark uncertain with timing_conflict=true, and explain. Do not silently move timestamps to force a match. For an empty matches list, briefly describe standalone/scene-level/unresolved association in unmatched_reason; otherwise leave it empty.
+
+After the block return exactly these four English sections:
+
+## Storyline
+Use the supplied paragraph time ranges and write coherent chronological paragraphs combining scene, actor progression, concurrent actions, speech content and independent sounds. At the start of each paragraph copy its supplied window-local range in MM:SS.mmm - MM:SS.mmm form. Describe each separately distinguishable retained execution concretely; 'repeatedly' or 'several more' cannot substitute for distinct occurrences. Keep economical actor names and pronouns. Each retained event must be substantively described and cited next to its actual clause using [Vxxxx] / [Axxxx], permitting combined brackets. A coupled V/A clause must preserve the relation's source certainty: 'while a short sound is heard' does not assert the actor caused it. Do not turn overlap into false succession. Continuous backgrounds may be described once with continuing scope. Keep natural caption prose, with material ambiguity only where it changes the described event. Do not add annotation-process boilerplate to every sentence.
+
+## Action Details
+Account for every retained V ID with its recorded window-local time range, actor, label and original detail. Preserve independent repetitions and concurrent actions. Do not shorten away physical details, infer professional techniques or add missing mechanics from familiarity. If an observation is in conflict with the original video, explicitly record the affected ID and evidence in Reconciliation Notes instead of silently deleting it or treating it as confirmed. Unresolved or rejected candidates must not be described as established facts.
+
+## Audio Events
+Account for every retained A ID with its recorded window-local time range and full verbatim source speech or acoustic description. Preserve original-language speech exactly; summarize its meaning in English only in Storyline. Do not join stopped/restarted calls, finish truncated words, allocate word times from character counts or omit an independently heard sound due to unclear source. Preserve music and ambience separately where supplied.
+
+## Reconciliation Notes
+List only material conflicts, unsupported attribution, unresolved source/phase issues and proposed changes with affected IDs and source evidence. Standalone audio is an ordinary valid event. Do not claim human validation or numerical factual accuracy. If there is no material issue, say 'None identified'.
+
+The application preserves full detail ledgers from source fields and deterministically renders source-clock timestamps next to citations. Your writing must not change IDs, timestamps, actors or transcript strings to improve appearance. All retained events remain explicitly accounted for; unresolved source claims stay unresolved. Never invent an exact contact time. Do not generate Chinese Display, a duplicate transcript section or a separate Visible Text section. The video ends at its supplied duration; no timestamp may exceed it.
+
+APPENDED INPUT (provided by the caller):
+- window duration, paragraph ranges and source clock mapping
+- complete visual and audio inventories
+- local audiovisual evidence, effective relation constraints and pending-item metadata

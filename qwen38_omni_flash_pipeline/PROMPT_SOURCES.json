@@ -1,0 +1,91 @@
+{
+  "purpose": "Documentation and prompt pack for a Qwen3.8-Omni-Flash rerun; no implementation code or inference credentials",
+  "source_run": "polyphonic_complete20_20261210_v1",
+  "files": [
+    {
+      "file": "prompts/01_visual_inventory.txt",
+      "source": "code/prompt/sequence/atomic_inventory.txt",
+      "source_sha256": "c1a88d28d43f3b6fadf6ee04ed61ff726f73ed7522fcfbfe6f02862f9400937a",
+      "adaptation": "unchanged",
+      "packaged_sha256": "c1a88d28d43f3b6fadf6ee04ed61ff726f73ed7522fcfbfe6f02862f9400937a"
+    },
+    {
+      "file": "prompts/01_visual_context.txt",
+      "source": "code/prompt/shotwise_caption/segment_context.txt",
+      "source_sha256": "136f76b8c86cc41a7358f9271bcdc49ddcb42fa73de51434422d08c38a930da9",
+      "adaptation": "unchanged",
+      "packaged_sha256": "136f76b8c86cc41a7358f9271bcdc49ddcb42fa73de51434422d08c38a930da9"
+    },
+    {
+      "file": "prompts/02_audio_inventory.txt",
+      "source": "code/prompt/sequence/audio.txt",
+      "source_sha256": "a923951248254eaf8591797fedf18dbffda8ec432fc61a510ee60bc09bc8d900",
+      "adaptation": "unchanged",
+      "packaged_sha256": "a923951248254eaf8591797fedf18dbffda8ec432fc61a510ee60bc09bc8d900"
+    },
+    {
+      "file": "prompts/03_audio_target_probe.txt",
+      "source": "code/prompt/sequence/polyphonic_probe.txt",
+      "source_sha256": "59aa19630768fdcb3af0da8ade041b8bd4b32a27f0e15224c8169b1975ee7d34",
+      "adaptation": "unchanged",
+      "packaged_sha256": "59aa19630768fdcb3af0da8ade041b8bd4b32a27f0e15224c8169b1975ee7d34"
+    },
+    {
+      "file": "prompts/04_audio_interval_scan.txt",
+      "source": "code/prompt/sequence/polyphonic_scan.txt",
+      "source_sha256": "b53434d169728f04fa6bc2b272bdd9f6eb6bd3ddb0da12acd98561311a6d4308",
+      "adaptation": "unchanged",
+      "packaged_sha256": "b53434d169728f04fa6bc2b272bdd9f6eb6bd3ddb0da12acd98561311a6d4308"
+    },
+    {
+      "file": "prompts/06_local_av_review.txt",
+      "source": "code/prompt/sequence/polyphonic_av.txt",
+      "source_sha256": "7099b3900344df3946dc8d54f5ffcd2a60ee0dba96ce0c1fd0e64dbd16d6cdde",
+      "adaptation": "unchanged",
+      "packaged_sha256": "7099b3900344df3946dc8d54f5ffcd2a60ee0dba96ce0c1fd0e64dbd16d6cdde"
+    },
+    {
+      "file": "prompts/05a_visual_blind_review.txt",
+      "source": ".tools/role_mix_20261209/target_scope_trial.py::BLIND",
+      "source_file_sha256": "7ba71210e54c7310085dfe10f0033c35f2860a9d6887be318c2b97382190cbb8",
+      "adaptation": "extracted verbatim prompt text",
+      "packaged_sha256": "c106613308ede9f8316f055c02674726c0f6c25b3aeaffbf6a389deedd635655"
+    },
+    {
+      "file": "prompts/05b_visual_reconcile.txt",
+      "source": ".tools/role_mix_20261209/target_scope_trial.py::RECONCILE",
+      "source_file_sha256": "7ba71210e54c7310085dfe10f0033c35f2860a9d6887be318c2b97382190cbb8",
+      "adaptation": "extracted verbatim prompt text",
+      "packaged_sha256": "4e08d470505a7cbd3086eada99081d99a229410bc828c5f8e77d85d1a3f1da7c"
+    },
+    {
+      "file": "prompts/08_storyline_write.txt",
+      "source": ".tools/role_mix_20261209/prose_fusion.py::WRITE",
+      "source_file_sha256": "5e1ec1ed3d6aa68bb49db041b7fc07dfbe1315ed2e986c61b03c9f9feaa093fd",
+      "adaptation": "extracted verbatim prompt text",
+      "packaged_sha256": "d9ff5c6ba6db218e85944a515414853fba23a6a74c5e0fad72a8327274400766"
+    },
+    {
+      "file": "prompts/09_storyline_retention_review.txt",
+      "source": ".tools/role_mix_20261209/prose_fusion.py::REVIEW",
+      "source_file_sha256": "5e1ec1ed3d6aa68bb49db041b7fc07dfbe1315ed2e986c61b03c9f9feaa093fd",
+      "adaptation": "extracted verbatim prompt text",
+      "packaged_sha256": "0c2c56fab0b54f9f61a4e9eff4b4779f3a8df0dbd17f6c12f9d5d32d86504e89"
+    },
+    {
+      "file": "prompts/07_native_av_fusion.txt",
+      "source": [
+        "code/prompt/baselines/qwen38_official_caption.txt",
+        "code/prompt/shotwise_caption/official_merge_adapter.txt",
+        "code/prompt/shotwise_caption/av_alignment.txt",
+        "code/prompt/sequence/polyphonic_av.txt",
+        ".tools/role_mix_20261209/complete_current_finalizer.py::EXTRA"
+      ],
+      "adaptation": "Consolidated English-only contract; immutable observations, separate audibility/source states, local evidence constraints and mandatory paragraph times. Explicitly not a verbatim historical prompt.",
+      "packaged_sha256": "691e3d48aaaa9bb1ad59c4fc07994fb8969ec83048877e367bd7ee40adfc9201"
+    }
+  ],
+  "target_model": "qwen3.8-omni-flash",
+  "target_protocol_is_new_run_not_already_executed": true,
+  "single_model_adaptation": "Independent requests and label-blind scopes are retained; agreement is same-model repeated support, never independent cross-model verification."
+}
